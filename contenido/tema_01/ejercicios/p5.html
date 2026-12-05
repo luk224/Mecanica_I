@@ -1,0 +1,20 @@
+<p class="enun">Un punto recorre una circunferencia de radio $R=4$ m partiendo del reposo, con ley horaria $s(t)=t^3$ (SI). En $t=2$ s calcular la rapidez, $a_t$, $a_n$, el módulo de la aceleración y el ángulo que forma con la velocidad. ¿En qué instante son iguales $a_t$ y $a_n$?</p>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Función cinemática: $v=\dot s$, $\;a_t=\dot v=\ddot s$</li>
+      <li>Aceleración normal en una circunferencia: $a_n=v^2/R$</li>
+      <li>$a=\sqrt{a_t^2+a_n^2}$; ángulo con la velocidad: $\tan\beta=a_n/a_t$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $s$ arco recorrido; $v$ rapidez; $R$ radio; $\beta$ ángulo entre $\vec a$ y $\vec v$.</p></div>
+  <ol class="steps">
+    <li><b>Rapidez y aceleración tangencial:</b>
+      $$v=3t^2=\mathbf{12\ m/s},\qquad a_t=6t=12\ \text{m/s}^2$$</li>
+    <li><b>Aceleración normal:</b>
+      $$a_n=\frac{v^2}{R}=\frac{144}{4}=\mathbf{36\ m/s^2}$$</li>
+    <li><b>Módulo y dirección:</b>
+      $$a=\sqrt{12^2+36^2}=\sqrt{1440}\approx\mathbf{37{,}95\ m/s^2},\qquad \beta=\arctan\frac{36}{12}\approx\mathbf{71{,}57^\circ}$$</li>
+    <li><b>Instante en que $a_t=a_n$:</b>
+      $$6t=\frac{9t^4}{4}\ \Rightarrow\ t^3=\frac83\ \Rightarrow\ t\approx\mathbf{1{,}387\ s}$$
+      <span class="por">Antes domina $a_t$ (arranca desde el reposo, $a_n=0$); después domina $a_n$, que crece como $t^4$.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> con la ley horaria $s(t)$ sobre una curva conocida, deriva $s$ dos veces para $v$ y $a_t$, y usa el radio de curvatura de la curva para $a_n=v^2/\rho$.</div>

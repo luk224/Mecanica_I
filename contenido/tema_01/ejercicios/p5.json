@@ -1,0 +1,11 @@
+{
+ "id": "p5",
+ "etiqueta": "P5",
+ "titulo": "Movimiento circular con ley horaria $s(t)$",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §1.2, p. 27, y §1.6, pp. 35-36)",
+  "txt": "P"
+ }
+}

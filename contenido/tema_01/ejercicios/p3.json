@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Aceleración central; velocidad areolar",
+  "metodo": "$\\vec a\\parallel\\vec r\\Rightarrow\\vec v_a=\\tfrac12\\vec r\\times\\vec v$ constante; $\\rho^2\\dot\\theta=2v_a$ relaciona puntos"
+ },
+ "id": "p3",
+ "etiqueta": "P3",
+ "titulo": "Velocidad areolar en una elipse con aceleración central",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §1.7, pp. 36-37)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Calcula $\\vec a$ y compárala con $\\vec r$: ¿es proporcional?",
+  "Deriva $\\tfrac12\\vec r\\times\\vec v$ con la regla del producto y usa $\\vec v\\times\\vec v=\\vec 0$."
+ ]
+}

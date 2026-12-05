@@ -1,0 +1,39 @@
+<section class="en5" id="en5" aria-labelledby="en5-t">
+<h2 id="en5-t" style="display:block">El tema en 5 minutos <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §1.1-1.7 y en los ejercicios de este tema">P</span></h2>
+<p><b>La cinemática describe el movimiento sin preguntar por qué ocurre.</b> Todo el tema es una sola idea repetida: conoces la posición $\vec r(t)$ de un punto y <b>derivas</b> para obtener la velocidad y la aceleración; o conoces algo de la velocidad o de la aceleración y <b>integras</b> para volver a la posición. Lo que cambia de un problema a otro es <b>en qué coordenadas</b> lo escribes: cartesianas, cilíndricas (polares en el plano), esféricas o intrínsecas (tangente y normal a la trayectoria).</p>
+
+<p><b>Es la base de toda la asignatura:</b> el triedro intrínseco y las coordenadas polares reaparecen en el movimiento relativo (T3), el movimiento plano (T4), la dinámica del punto (T9-T11) y las fuerzas centrales (T10, donde la velocidad areolar es la protagonista).</p>
+
+<p><b>Necesitas:</b> vectores (componentes, producto escalar $\vec u\cdot\vec w$ y vectorial $\vec u\times\vec w$), derivadas (regla del producto y de la cadena), y saber integrar ecuaciones de variables separables ($\int dy/f(y)=\int dt$). Derivar un vector es derivar cada componente <b>solo si la base es fija</b> ($\vec\imath,\vec\jmath,\vec k$); si los unitarios giran (polares, intrínsecas), también hay que derivarlos.</p>
+
+<h3>El método en 4 pasos (úsalo siempre, en este orden)</h3>
+<div class="dcev">
+  <div><b>1 · Elige coordenadas</b>¿Te dan $x(t),y(t)$? Cartesianas. ¿Distancia a un centro y un ángulo? Polares o cilíndricas. ¿Rapidez, curvatura, «tangencial» o «normal»? Intrínsecas.</div>
+  <div><b>2 · Escribe lo que sabes</b>La posición $\vec r(t)$, o la trayectoria ($y^2=2px$, $\rho=\rho(\theta)$…) y la condición sobre $\vec v$ o $\vec a$ que da el enunciado.</div>
+  <div><b>3 · Deriva o integra</b>Deriva con la fórmula de esas coordenadas (no olvides los términos que vienen de los unitarios móviles). Si te dan la aceleración, integra con las condiciones iniciales.</div>
+  <div><b>4 · Comprueba</b>Unidades ($\rho\dot\theta$ en m/s, no rad/s), un caso conocido (movimiento circular uniforme, recta) y $a_t^2+a_n^2=a^2$.</div>
+</div>
+
+<h3>Las 6 fórmulas que hay que saber</h3>
+<table>
+<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
+<tr><td>$\vec v=\dfrac{d\vec r}{dt}=v\,\vec\tau$, $\;v=\dot s$</td><td>Siempre: la velocidad es tangente a la trayectoria y su módulo es la rapidez con que se recorre el arco.</td></tr>
+<tr><td>$\vec a=\dfrac{d\vec v}{dt}=\dfrac{d^2\vec r}{dt^2}$</td><td>Siempre; en cartesianas basta derivar cada componente: $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$.</td></tr>
+<tr><td>$\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$</td><td>Polares o cilíndricas: giros, espirales, curvas dadas como $\rho(\theta)$, hélices.</td></tr>
+<tr><td>$\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</td><td>Ídem para la aceleración. Los términos $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$ son los que se olvidan.</td></tr>
+<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$</td><td>Cuando el enunciado habla de aceleración tangencial o normal, de curvatura o de frenar en una curva.</td></tr>
+<tr><td>$a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\;\rho=\dfrac{v^2}{a_n}$</td><td>Te dan $\vec r(t)$ en cartesianas y piden componentes intrínsecas o el radio de curvatura.</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec r$ vector de posición; $\vec v$ velocidad; $v$ su módulo (rapidez); $s$ arco recorrido; $\vec\tau$ unitario tangente; $\vec\nu$ unitario normal principal (hacia el centro de curvatura); $\vec a$ aceleración; $a_t$, $a_n$ aceleración tangencial y normal; $\rho$ radio de curvatura (en intrínsecas) o distancia al eje $z$ (en cilíndricas); $\theta$ ángulo polar; $\vec u_\rho,\vec u_\theta,\vec u_z$ unitarios cilíndricos.</p>
+
+<h3>Qué cae en examen</h3>
+<p><b>Todavía no hay exámenes catalogados de este tema:</b> los ejercicios de esta página son los del libro (E1-E3 = Ejercicios 1.1-1.3 de U) y ejemplos propios (P1-P5). Por el tipo de ejercicios del libro, lo que se pide es: dada una trayectoria y una condición sobre la velocidad o la aceleración, hallar las componentes y las ecuaciones horarias; calcular la hodógrafa; y manejar las componentes intrínsecas ($a_t$, $a_n$, radio de curvatura). Como teoría, la deducción de las componentes intrínsecas o de la aceleración en polares es la pregunta natural (guion al final). <span class="src" data-l="E" data-ref="U Ejercicios 1.1-1.3, p. 55 (sol. pp. 57-63)">E</span></p>
+
+<h3>Elige tu ruta</h3>
+<div class="rutas">
+  <div><b>Ruta rápida</b><br>Esta página + lo marcado <span class="prio p1">🔴 imprescindible</span> (secciones 1-6) + ejercicios del bloque «Núcleo».</div>
+  <div><b>Ruta completa</b><br>Todo lo anterior + <span class="prio p2">🟡 conveniente</span> (esféricas, hodógrafa, sobreaceleración, velocidad areolar) + «Práctica» + «Encuentra el error».</div>
+  <div><b>Repaso final</b><br>Chuleta, errores frecuentes, lista de comprobación y los ejercicios del Núcleo sin mirar la solución.</div>
+</div>
+<div class="leyprio"><span><span class="prio p1">🔴 imprescindible</span> cae o hace falta para resolver lo que cae</span><span><span class="prio p2">🟡 conveniente</span> refuerza, aparece en el libro</span><span><span class="prio p3">⚪ extra</span> cultura, no suele pedirse</span></div>
+</section>

@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Curva en polares $\\rho(\\theta)$",
+  "metodo": "Calcula $\\rho,\\dot\\rho,\\ddot\\rho,\\dot\\theta,\\ddot\\theta$ y sustituye en $\\vec v$ y $\\vec a$ polares"
+ },
+ "id": "p2",
+ "etiqueta": "P2",
+ "titulo": "Velocidad y aceleración en polares: la cardioide",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §1.5, pp. 32-33, y §1.6, pp. 35-36)",
+  "txt": "P"
+ },
+ "pistas": [
+  "$\\dot\\rho=\\dfrac{d\\rho}{d\\theta}\\,\\dot\\theta$ (regla de la cadena). Con $\\dot\\theta$ constante, $\\ddot\\theta=0$.",
+  "Que $\\ddot\\theta=0$ no hace cero a $a_\\theta$: queda el término $2\\dot\\rho\\dot\\theta$."
+ ]
+}

@@ -3,8 +3,8 @@
  "temas": {
   "1": {
    "lema": "Cinemática del punto",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "Derivar la posición da la velocidad ($\\vec v=v\\vec\\tau$, tangente) y la aceleración; en polares los unitarios giran y aparecen $-\\rho\\dot\\theta^2$ y $2\\dot\\rho\\dot\\theta$; en intrínsecas $\\vec a=\\dot v\\,\\vec\\tau+(v^2/\\rho)\\,\\vec\\nu$.",
+   "ojo": "$a_t=dv/dt$ es la derivada del módulo, no $|\\vec a|$; el radio de curvatura no es la coordenada $\\rho$; la hodógrafa usa $(\\dot x,\\dot y)$, no $(x,y)$."
   },
   "2": {
    "lema": "Cinemática de los sistemas",

@@ -1,0 +1,31 @@
+<p class="enun">Un punto se mueve en el plano según $x=A\cos\omega t$, $y=B\sin\omega t$, con $A=3$ m, $B=2$ m y $\omega=0{,}5$ rad/s. a) Demostrar que la aceleración es central (dirigida siempre hacia $O$). b) Calcular la velocidad areolar y comprobar que es constante. c) Deducir de ella el área de la elipse. d) Velocidad y aceleración en el punto $(A,0)$. e) En $t=1$ s, calcular $\rho$ y $\dot\theta$ usando $|\vec v_a|=\tfrac12\rho^2\dot\theta$.</p>
+  {{fig:p3-elipse-area-barrida}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Velocidad areolar: $\vec v_a=\tfrac12(\vec r\times\vec v)$; en el plano, $|\vec v_a|=\tfrac12\rho^2\dot\theta$</li>
+      <li>Su derivada: $\dfrac{d\vec v_a}{dt}=\tfrac12(\vec v\times\vec v+\vec r\times\vec a)=\tfrac12\,\vec r\times\vec a$</li>
+      <li>Área barrida en un periodo $T$, si $\vec v_a$ es constante: $S=|\vec v_a|\,T$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $A,B$ semiejes de la elipse; $\omega$ pulsación; $\vec v_a$ velocidad areolar; $\rho,\theta$ coordenadas polares del punto; $T$ periodo; $S$ área.</p></div>
+  <ol class="steps">
+    <li><b>a) Velocidad y aceleración:</b>
+      $$\vec v=(-A\omega\sin\omega t,\ B\omega\cos\omega t),\qquad \vec a=(-A\omega^2\cos\omega t,\ -B\omega^2\sin\omega t)=\mathbf{-\omega^2\,\vec r}$$
+      <span class="por">$\vec a$ es proporcional a $\vec r$ y de sentido contrario: apunta siempre a $O$ (aceleración central).</span></li>
+    <li><b>Consecuencia general:</b>
+      $$\frac{d\vec v_a}{dt}=\tfrac12\,\vec r\times(-\omega^2\vec r)=\vec 0$$
+      <span class="por">Aceleración central $\Rightarrow$ velocidad areolar constante. Es el resultado que se usará en el tema 10 (fuerzas centrales).</span></li>
+    <li><b>b) Cálculo directo:</b>
+      $$\vec v_a=\tfrac12(x\,v_y-y\,v_x)\,\vec k=\tfrac12AB\omega(\cos^2\omega t+\sin^2\omega t)\,\vec k=\tfrac12AB\omega\,\vec k$$
+      $$|\vec v_a|=\tfrac12\cdot3\cdot2\cdot0{,}5=\mathbf{1{,}5\ m^2/s}$$</li>
+    <li><b>c) Área de la elipse:</b>
+      $$T=\frac{2\pi}{\omega}=4\pi\approx\mathbf{12{,}57\ s},\qquad S=|\vec v_a|\,T=1{,}5\cdot4\pi=6\pi\approx\mathbf{18{,}85\ m^2}$$
+      <span class="por">Coincide con la fórmula conocida $\pi AB=6\pi$ ✓.</span></li>
+    <li><b>d) En $(A,0)$</b> ($t=0$):
+      $$\vec v=(0,\ B\omega),\quad v=\mathbf{1{,}0\ m/s};\qquad a=\omega^2A=\mathbf{0{,}75\ m/s^2}$$
+      <span class="por">Comprobación con $v_a$: $\tfrac12\,r\,v_\perp=\tfrac12\cdot3\cdot1=1{,}5$ ✓. En $(0,B)$, más cerca de $O$, va más deprisa: $v=A\omega=1{,}5$ m/s.</span></li>
+    <li><b>e) En $t=1$ s:</b> $x=3\cos0{,}5=2{,}633$ m, $y=2\sin0{,}5=0{,}959$ m:
+      $$\rho=\sqrt{x^2+y^2}\approx\mathbf{2{,}80\ m},\qquad \dot\theta=\frac{2|\vec v_a|}{\rho^2}=\frac{3}{7{,}851}\approx\mathbf{0{,}382\ rad/s}$$
+      <span class="por">$\dot\theta$ no es constante (no es $\omega$): lo constante es $\rho^2\dot\theta$.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> para saber si $\vec v_a$ se conserva, mira $\vec r\times\vec a$: si $\vec a\parallel\vec r$ (central), $\vec v_a$ es constante y $\rho^2\dot\theta=\text{cte}$. Úsalo para relacionar distancia y velocidad angular en puntos distintos.</div>
+  <div class="recipe"><b>Error típico:</b> confundir velocidad areolar (área por unidad de tiempo, m²/s) con velocidad angular o con la rapidez; o suponer $\dot\theta$ constante en un movimiento central.</div>

@@ -48,7 +48,7 @@ class Navegador(unittest.TestCase):
         pag = paginas()[0]
         guion = ('<script>window.addEventListener("load",function(){document.dispatchEvent(new KeyboardEvent("keydown",{key:"/"}));'
                  'var out=[];(function n(){if(!window.BUSQUEDA)return setTimeout(n,100);var i=document.querySelector(".bq-in");'
-                 '["peso aparente","fricción estática","tan beta","qwertyzz"].forEach(function(q){i.value=q;i.dispatchEvent(new Event("input"));'
+                 '["velocidad areolar","hodógrafa","radio de curvatura","qwertyzz"].forEach(function(q){i.value=q;i.dispatchEvent(new Event("input"));'
                  'out.push(q+"="+document.querySelectorAll(".bq-l li[data-i]").length)});'
                  'var p=document.createElement("pre");p.id="res";p.textContent=out.join(";");document.body.appendChild(p)})()});</script></body>')
         copia = TEMAS / '_tmp_busqueda.html'
@@ -58,9 +58,9 @@ class Navegador(unittest.TestCase):
         m = re.search(r'<pre id="res">(.*?)</pre>', dom)
         self.assertTrue(m, 'el buscador no respondió')
         r = dict(x.split('=') for x in m.group(1).split(';'))
-        self.assertGreater(int(r['peso aparente']), 0)
-        self.assertGreater(int(r['fricción estática']), 0)
-        self.assertGreater(int(r['tan beta']), 0)
+        self.assertGreater(int(r['velocidad areolar']), 0)
+        self.assertGreater(int(r['hodógrafa']), 0)
+        self.assertGreater(int(r['radio de curvatura']), 0)
         self.assertEqual(int(r['qwertyzz']), 0)
 
 

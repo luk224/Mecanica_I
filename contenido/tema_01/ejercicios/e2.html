@@ -1,0 +1,27 @@
+<p class="enun">Un punto recorre una hipérbola de ecuación $xy=k$ de modo que el extremo del vector velocidad se encuentra en todo instante sobre el eje $OX$. Calcular: a) el módulo del vector velocidad; b) la ecuación de la hodógrafa.</p>
+  {{fig:e2-hiperbola-y-hodografa}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>La velocidad es tangente a la trayectoria (U §1.2)</li>
+      <li>Recta tangente a $y=f(x)$ en $P$: $\;y-y_P=f'(x_P)\,(x-x_P)$</li>
+      <li>Hodógrafa: curva de puntos $X=\dot x$, $Y=\dot y$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $k$ constante de la hipérbola; $P(x,y)$ posición del punto; $P_0$ extremo del vector velocidad dibujado en $P$; $X,Y$ coordenadas en el plano de la hodógrafa.</p></div>
+  <ol class="steps">
+    <li><b>Pendiente de la tangente:</b>
+      $$y=\frac kx\ \Rightarrow\ y'=-\frac{k}{x^2}$$</li>
+    <li><b>Dónde corta la tangente al eje $OX$</b> (hacemos $y=0$ en la recta tangente):
+      $$-y_P=-\frac{k}{x_P^2}(x_0-x_P)\ \xrightarrow{\ y_P=k/x_P\ }\ x_0-x_P=x_P\ \Rightarrow\ \mathbf{x_0=2x_P}$$
+      <span class="por">El extremo $P_0$ de $\vec v$ tiene que estar a la vez en la tangente (porque $\vec v$ es tangente) y en $OX$ (lo dice el enunciado).</span></li>
+    <li><b>Componentes de la velocidad</b> ($\vec v=\overrightarrow{PP_0}$, con $P_0=(2x,0)$):
+      $$v_x=2x-x=x,\qquad v_y=0-y=-y\ \Rightarrow\ \vec v=x\,\vec\imath-y\,\vec\jmath$$
+      <span class="por">$v_y\lt0$: el punto baja por la rama de la hipérbola mientras se aleja del eje $OY$.</span></li>
+    <li><b>a) Módulo</b> (en función de $y$, con $x=k/y$; tomamos $y\gt0$, rama del primer cuadrante, $k\gt0$):
+      $$|\vec v|=\sqrt{x^2+y^2}=\sqrt{\frac{k^2}{y^2}+y^2}=\mathbf{\frac1y\sqrt{k^2+y^4}}$$
+      <span class="por">Intuición: $|\vec v|=\sqrt{x^2+y^2}=|\vec r|$, la rapidez es igual a la distancia del punto al origen.</span></li>
+    <li><b>b) Hodógrafa</b> ($X=\dot x=x$, $Y=\dot y=-y$; eliminamos con $xy=k$):
+      $$XY=-xy\ \Rightarrow\ \mathbf{XY=-k}$$
+      <span class="por">Otra hipérbola equilátera, simétrica de la trayectoria respecto al eje $OX$ (está en el cuarto cuadrante).</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> si una condición geométrica fija dónde acaba $\vec v$, escribe la recta tangente (el soporte de $\vec v$), córtala con el lugar indicado y lee las componentes como diferencia de coordenadas. La hodógrafa sale eliminando $x,y$ con la ecuación de la trayectoria.</div>
+  <div class="recipe"><b>Error típico:</b> confundir hodógrafa y trayectoria (la hodógrafa se dibuja con $\vec v$ <i>llevado al origen</i>: sus puntos son $(\dot x,\dot y)$, no $(x,y)$), u olvidar el signo de $v_y$, que daría $XY=+k$.</div>

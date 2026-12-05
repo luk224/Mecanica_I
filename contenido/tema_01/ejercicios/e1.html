@@ -1,0 +1,34 @@
+<p class="enun">Un punto describe la parábola de ecuación $y^2=2px$, siendo su aceleración constantemente paralela a la recta $y=ax$. En el instante inicial el móvil se encuentra en el vértice de la parábola y el módulo de su velocidad es $v_0$. Calcular: 1.º las componentes de la velocidad y de la aceleración en función de la ordenada; 2.º las ecuaciones horarias del movimiento.</p>
+  {{fig:e1-parabola-y-recta}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Cartesianas: $\vec v=\dot x\vec\imath+\dot y\vec\jmath$, $\;\vec a=\ddot x\vec\imath+\ddot y\vec\jmath$</li>
+      <li>Vector paralelo a la recta $y=ax$ $\iff$ su componente $y$ es $a$ veces la $x$</li>
+      <li>Derivar la trayectoria (regla de la cadena): $\dfrac{d}{dt}(y^2)=2y\dot y$</li>
+      <li>Variables separables: $\dfrac{dy}{dt}=f(y)\Rightarrow\displaystyle\int\frac{dy}{f(y)}=\int dt$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $p$ parámetro de la parábola; $a$ pendiente de la recta; $v_0$ rapidez inicial; $x,y$ coordenadas del punto.</p></div>
+  <ol class="steps">
+    <li><b>Condición de paralelismo:</b>
+      $$\ddot y=a\,\ddot x$$
+      <span class="por">$\vec a\parallel(1,a)$ significa que la pendiente de $\vec a$ es $a$.</span></li>
+    <li><b>Integrar una vez</b> con las condiciones iniciales. En el vértice la tangente a la parábola es el eje $OY$, así que $\dot x(0)=0$ y $\dot y(0)=v_0$:
+      $$\dot y=a\dot x+C,\quad C=v_0\ \Rightarrow\ \dot y=a\dot x+v_0$$
+      <span class="por">La velocidad es tangente a la trayectoria: en el vértice es vertical, no horizontal. Tomamos $\dot y(0)=+v_0$: el punto sale por la rama superior.</span></li>
+    <li><b>Derivar la ecuación de la trayectoria:</b>
+      $$y^2=2px\ \Rightarrow\ 2y\dot y=2p\dot x\ \Rightarrow\ \dot y=\frac{p\,\dot x}{y}$$
+      <span class="por">El punto está siempre sobre la parábola, así que la relación vale en todo instante y se puede derivar.</span></li>
+    <li><b>Igualar los pasos 2 y 3 y despejar:</b>
+      $$\frac{p\dot x}{y}=a\dot x+v_0\ \Rightarrow\ \mathbf{\dot x=\frac{v_0\,y}{p-ay}},\qquad \mathbf{\dot y=\frac{p\,v_0}{p-ay}}$$</li>
+    <li><b>Aceleración</b> (derivar $\dot x$ como cociente; aparece $\dot y$, que ya conocemos):
+      $$\ddot x=v_0\frac{\dot y\,(p-ay)+ay\,\dot y}{(p-ay)^2}=\frac{v_0\,p\,\dot y}{(p-ay)^2}\ \Rightarrow\ \mathbf{\ddot x=\frac{p^2v_0^2}{(p-ay)^3}},\qquad \mathbf{\ddot y=a\ddot x=\frac{a\,p^2v_0^2}{(p-ay)^3}}$$</li>
+    <li><b>Ecuación horaria de $y$</b> (separar variables en $\dot y=pv_0/(p-ay)$, con $y=0$ en $t=0$):
+      $$\int_0^y(p-ay)\,dy=\int_0^t p\,v_0\,dt\ \Rightarrow\ py-\tfrac12ay^2=p\,v_0\,t$$</li>
+    <li><b>Resolver la ecuación de segundo grado</b> $ay^2-2py+2pv_0t=0$:
+      $$y=\frac{p\pm\sqrt{p^2-2apv_0t}}{a}\ \Rightarrow\ \mathbf{y(t)=\frac{p-\sqrt{p^2-2ap\,v_0\,t}}{a}}$$
+      <span class="por">Con el signo «+» saldría $y(0)=2p/a\neq0$: no cumple que parta del vértice. La solución vale mientras $p-ay\gt0$, es decir, $t\lt p/(2av_0)$: al acercarse a $y=p/a$ la velocidad crece sin límite.</span></li>
+    <li><b>Ecuación horaria de $x$</b> (de la trayectoria):
+      $$\mathbf{x(t)=\frac{y(t)^2}{2p}}$$</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> trayectoria conocida + condición sobre $\vec a$: (i) traduce la condición a una relación entre componentes e intégrala una vez; (ii) deriva la ecuación de la trayectoria; (iii) resuelve el sistema para $\dot x,\dot y$ en función de la coordenada; (iv) separa variables para la ley horaria.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $\dot x(0)=v_0$ (en el vértice de $y^2=2px$ la tangente es vertical) o quedarse con el signo «+» de la raíz sin comprobar la condición inicial.</div>

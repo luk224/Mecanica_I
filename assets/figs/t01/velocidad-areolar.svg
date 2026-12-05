@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig" viewBox="0 0 320 205" width="100%" role="img" aria-label="Área barrida por el vector de posición">
+  <defs><marker id="maar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="40" y1="180" x2="305" y2="180" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="305" y="194" class="sm" text-anchor="end">x</text>
+  <path d="M 40 180 L 263.2 124.4 L 263.2 124.4 L 259.3 121.3 L 255.4 118.4 L 251.6 115.5 L 247.9 112.7 L 244.2 109.9 L 240.5 107.3 L 237.0 104.7 L 233.4 102.1 L 230.0 99.6 L 226.6 97.2 L 223.2 94.9 L 219.9 92.6 L 216.7 90.4 L 213.5 88.2 L 210.4 86.1 L 207.3 84.1 L 204.3 82.2 L 201.3 80.3 L 198.4 78.5 L 195.5 76.7 L 192.7 75.0 L 190.0 73.4 L 187.3 71.9 L 184.7 70.4 L 182.1 69.0 L 179.6 67.6 L 177.1 66.3 L 174.7 65.1 L 172.3 64.0 L 170.1 62.9 Z" fill="var(--A)" fill-opacity="0.2" stroke="none"/>
+  <path d="M 294.3 149.1 L 289.2 145.0 L 284.3 141.0 L 279.4 137.1 L 274.6 133.3 L 269.9 129.6 L 265.2 126.0 L 260.7 122.4 L 256.2 119.0 L 251.7 115.6 L 247.4 112.3 L 243.1 109.2 L 238.9 106.1 L 234.8 103.1 L 230.8 100.2 L 226.8 97.4 L 222.9 94.6 L 219.1 92.0 L 215.3 89.4 L 211.6 87.0 L 208.0 84.6 L 204.5 82.3 L 201.1 80.1 L 197.7 78.0 L 194.4 76.0 L 191.2 74.1 L 188.0 72.3 L 185.0 70.6 L 182.0 68.9 L 179.0 67.4 L 176.2 65.9 L 173.4 64.5 L 170.7 63.2 L 168.1 62.0 L 165.6 60.9 L 163.1 59.9 L 160.7 59.0 L 158.4 58.1 L 156.1 57.4 L 154.0 56.7 L 151.9 56.2" fill="none" stroke="var(--mut)" stroke-width="2"/>
+  <line x1="40" y1="180" x2="263.2" y2="124.4" stroke="var(--acc)" stroke-width="3" fill="none" marker-end="url(#maar)"/>
+  <line x1="40" y1="180" x2="170.1" y2="62.9" stroke="var(--acc)" stroke-width="3" fill="none" marker-end="url(#maar)"/>
+  <line x1="263.2" y1="124.4" x2="170.1" y2="62.9" stroke="var(--X)" stroke-width="2.4" fill="none" marker-end="url(#mgar)"/>
+  <path d="M 80.0 180.0 A 40 40 0 0 0 78.8 170.3" fill="none" stroke="var(--mut)" stroke-width="1.3"/>
+  <text x="86" y="178" class="sm bd">θ</text>
+  <circle cx="40" cy="180" r="7" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.5"/><circle cx="40" cy="180" r="2" fill="var(--fg)"/>
+  <text x="38" y="200" class="sm bd" text-anchor="middle">O</text>
+  <text x="170" y="158" class="sm bd" style="fill:var(--acc)">r(t)</text>
+  <text x="96" y="100" class="sm bd" text-anchor="end" style="fill:var(--acc)">r(t+Δt)</text>
+  <text x="259.2" y="95.6" class="sm bd" text-anchor="end" style="fill:var(--X)">Δr</text>
+  <text x="150" y="128" class="sm bd" text-anchor="middle" style="fill:var(--A)">ΔS</text>
+  <text x="54" y="200" class="sm">v<tspan dy="3" font-size="9">a</tspan><tspan dy="-3"> sale del papel</tspan></text>
+</svg>

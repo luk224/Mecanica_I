@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig" viewBox="0 0 320 200" width="100%" role="img" aria-label="Elipse recorrida con aceleración central y el área barrida">
+  <defs><marker id="map3" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbp3" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmp3" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgp3" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpp3" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfp3" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line class="ax" x1="25" y1="100" x2="300" y2="100"/>
+  <line class="ax" x1="160" y1="192" x2="160" y2="8"/>
+  <text x="304" y="116" class="sm" text-anchor="end">x (m)</text>
+  <text x="154" y="16" class="sm" text-anchor="end">y (m)</text>
+  <path d="M 160 100 L 265.3 61.6 L 264.0 60.1 L 262.6 58.5 L 261.2 57.0 L 259.7 55.5 L 258.2 54.0 L 256.6 52.5 L 255.0 51.1 L 253.3 49.7 L 251.6 48.3 L 249.8 46.9 L 248.0 45.6 L 246.1 44.3 L 244.2 43.0 L 242.3 41.8 L 240.3 40.6 L 238.3 39.4 L 236.2 38.2 L 234.1 37.1 L 232.0 36.0 L 229.8 34.9 Z" fill="var(--A)" fill-opacity="0.22" stroke="none"/>
+  <path d="M 280.0 100.0 L 279.8 95.8 L 279.3 91.6 L 278.5 87.5 L 277.4 83.4 L 275.9 79.3 L 274.1 75.3 L 272.0 71.3 L 269.6 67.5 L 266.9 63.7 L 263.9 60.0 L 260.6 56.4 L 257.1 53.0 L 253.3 49.7 L 249.2 46.5 L 244.9 43.4 L 240.3 40.5 L 235.5 37.8 L 230.5 35.3 L 225.4 32.9 L 220.0 30.7 L 214.5 28.7 L 208.8 26.9 L 203.0 25.3 L 197.1 23.9 L 191.1 22.7 L 184.9 21.7 L 178.8 21.0 L 172.5 20.4 L 166.3 20.1 L 160.0 20.0 L 153.7 20.1 L 147.5 20.4 L 141.2 21.0 L 135.1 21.7 L 128.9 22.7 L 122.9 23.9 L 117.0 25.3 L 111.2 26.9 L 105.5 28.7 L 100.0 30.7 L 94.6 32.9 L 89.5 35.3 L 84.5 37.8 L 79.7 40.5 L 75.1 43.4 L 70.8 46.5 L 66.7 49.7 L 62.9 53.0 L 59.4 56.4 L 56.1 60.0 L 53.1 63.7 L 50.4 67.5 L 48.0 71.3 L 45.9 75.3 L 44.1 79.3 L 42.6 83.4 L 41.5 87.5 L 40.7 91.6 L 40.2 95.8 L 40.0 100.0 L 40.2 104.2 L 40.7 108.4 L 41.5 112.5 L 42.6 116.6 L 44.1 120.7 L 45.9 124.7 L 48.0 128.7 L 50.4 132.5 L 53.1 136.3 L 56.1 140.0 L 59.4 143.6 L 62.9 147.0 L 66.7 150.3 L 70.8 153.5 L 75.1 156.6 L 79.7 159.5 L 84.5 162.2 L 89.5 164.7 L 94.6 167.1 L 100.0 169.3 L 105.5 171.3 L 111.2 173.1 L 117.0 174.7 L 122.9 176.1 L 128.9 177.3 L 135.1 178.3 L 141.2 179.0 L 147.5 179.6 L 153.7 179.9 L 160.0 180.0 L 166.3 179.9 L 172.5 179.6 L 178.8 179.0 L 184.9 178.3 L 191.1 177.3 L 197.1 176.1 L 203.0 174.7 L 208.8 173.1 L 214.5 171.3 L 220.0 169.3 L 225.4 167.1 L 230.5 164.7 L 235.5 162.2 L 240.3 159.5 L 244.9 156.6 L 249.2 153.5 L 253.3 150.3 L 257.1 147.0 L 260.6 143.6 L 263.9 140.0 L 266.9 136.3 L 269.6 132.5 L 272.0 128.7 L 274.1 124.7 L 275.9 120.7 L 277.4 116.6 L 278.5 112.5 L 279.3 108.4 L 279.8 104.2 L 280.0 100.0" fill="none" stroke="var(--mut)" stroke-width="2.2"/>
+  <line x1="160" y1="100" x2="265.3" y2="61.6" stroke="var(--acc)" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="212.7" y="74.8" class="sm bd" text-anchor="middle" style="fill:var(--acc)">r</text>
+  <line x1="265.3" y1="61.6" x2="232.9" y2="22.2" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgp3)"/>
+  <line x1="265.3" y1="61.6" x2="225.8" y2="76.0" stroke="var(--E)" stroke-width="3" fill="none" marker-end="url(#mpp3)"/>
+  <circle cx="265.3" cy="61.6" r="3.5" fill="var(--fg)"/>
+  <circle cx="160" cy="100" r="3" fill="var(--fg)"/>
+  <text x="156" y="115" class="sm bd" text-anchor="end">O</text>
+  <text x="273.3" y="73.6" class="sm bd">P</text>
+  <text x="228.9" y="18.2" class="sm bd" text-anchor="end" style="fill:var(--X)">v</text>
+  <text x="225.8" y="116" class="sm bd" text-anchor="middle" style="fill:var(--E)">a = −ω² r</text>
+  <text x="230.0" y="68.0" class="sm bd" text-anchor="middle" style="fill:var(--A)">ΔS</text>
+  <text x="283" y="94" class="sm">(3, 0)</text>
+  <text x="166" y="14" class="sm">(0, 2)</text>
+</svg>

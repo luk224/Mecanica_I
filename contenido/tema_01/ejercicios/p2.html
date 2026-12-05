@@ -1,0 +1,29 @@
+<p class="enun">Un punto recorre la cardioide $\rho=b\,(1+\cos\theta)$ con $\dot\theta=\omega$ constante, siendo $b=0{,}5$ m y $\omega=2$ rad/s. Cuando $\theta=\pi/3$, calcular las componentes radial y transversal de la velocidad y de la aceleración, sus módulos y, como ampliación, $a_t$, $a_n$ y el radio de curvatura $R_c$.</p>
+  {{fig:p2-cardioide}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Polares: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta$, $\;\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta$</li>
+      <li>Intrínsecas: $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\sqrt{a^2-a_t^2}$, $\;R_c=\dfrac{v^2}{a_n}$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\rho$ distancia al polo (coordenada polar); $\theta$ ángulo polar; $\omega$ velocidad angular; $b$ parámetro de la cardioide; $R_c$ radio de curvatura (lo llamamos así para no confundirlo con la coordenada $\rho$).</p></div>
+  <ol class="steps">
+    <li><b>Posición:</b>
+      $$\rho=b(1+\cos\theta)=0{,}5\,(1+0{,}5)=\mathbf{0{,}75\ m}$$</li>
+    <li><b>Derivadas de $\rho$</b> (regla de la cadena, $\ddot\theta=0$):
+      $$\dot\rho=-b\sin\theta\,\dot\theta=-0{,}5\cdot\tfrac{\sqrt3}{2}\cdot2=\mathbf{-0{,}866\ m/s},\qquad \ddot\rho=-b\cos\theta\,\dot\theta^2=-0{,}5\cdot0{,}5\cdot4=-1\ \text{m/s}^2$$</li>
+    <li><b>Velocidad:</b>
+      $$v_\rho=\dot\rho=-0{,}866\ \text{m/s},\qquad v_\theta=\rho\dot\theta=0{,}75\cdot2=\mathbf{1{,}5\ m/s},\qquad v=\sqrt{0{,}75+2{,}25}=\sqrt3\approx\mathbf{1{,}732\ m/s}$$
+      <span class="por">Aquí $\vec v$ resulta horizontal: en $\theta=60^\circ$ el punto está en lo alto de la cardioide.</span></li>
+    <li><b>Aceleración radial:</b>
+      $$a_\rho=\ddot\rho-\rho\dot\theta^2=-1-0{,}75\cdot4=\mathbf{-4\ m/s^2}$$</li>
+    <li><b>Aceleración transversal:</b>
+      $$a_\theta=\rho\ddot\theta+2\dot\rho\dot\theta=0+2\,(-0{,}866)(2)=-2\sqrt3\approx\mathbf{-3{,}464\ m/s^2}$$</li>
+    <li><b>Módulo de la aceleración:</b>
+      $$a=\sqrt{16+12}=2\sqrt7\approx\mathbf{5{,}292\ m/s^2}$$</li>
+    <li><b>(Ampliación) Componentes intrínsecas y radio de curvatura:</b>
+      $$a_t=\frac{v_\rho a_\rho+v_\theta a_\theta}{v}=\frac{3{,}464-5{,}196}{1{,}732}=-1\ \text{m/s}^2,\qquad a_n=\sqrt{28-1}=3\sqrt3\approx\mathbf{5{,}196\ m/s^2}$$
+      $$R_c=\frac{v^2}{a_n}=\frac{3}{5{,}196}\approx\mathbf{0{,}577\ m}$$
+      <span class="por">$a_t\lt0$: el punto frena aunque $\dot\theta$ sea constante, porque $v=\sqrt{\dot\rho^2+\rho^2\omega^2}=2b\omega\cos(\theta/2)$, que disminuye al crecer $\theta$.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> en polares, calcula $\rho,\dot\rho,\ddot\rho,\dot\theta,\ddot\theta$ en el instante pedido y sustituye en $\vec v$ y $\vec a$. Los términos $-\rho\dot\theta^2$ (centrípeto) y $2\dot\rho\dot\theta$ son los que se olvidan.</div>
+  <div class="recipe"><b>Error típico:</b> escribir $a_\rho=\ddot\rho$ y $a_\theta=\rho\ddot\theta$ (como si los unitarios fueran fijos), o usar la coordenada $\rho=0{,}75$ m como radio de curvatura en $a_n=v^2/\rho$.</div>

@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "U 1.1",
+  "tipo": "Trayectoria conocida + condición sobre $\\vec a$",
+  "metodo": "Condición → relación entre componentes, intégrala; deriva la trayectoria; separa variables"
+ },
+ "id": "e1",
+ "etiqueta": "E1",
+ "titulo": "Parábola con la aceleración paralela a una recta",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 1.1, p. 55 (sol. pp. 57-59)",
+  "txt": "E"
+ },
+ "pistas": [
+  "«Paralela a $y=ax$» es una ecuación entre $\\ddot x$ y $\\ddot y$. ¿Qué obtienes al integrarla una vez? Ojo con la velocidad en el vértice.",
+  "Te falta otra relación entre $\\dot x$ y $\\dot y$: deriva $y^2=2px$ respecto al tiempo."
+ ]
+}

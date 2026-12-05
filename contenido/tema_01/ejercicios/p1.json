@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "$\\vec r(t)$ cartesiano → intrínsecas",
+  "metodo": "Deriva dos veces; $a_t=\\vec v\\cdot\\vec a/v$, $a_n=|\\vec v\\times\\vec a|/v$, $\\rho=v^2/a_n$"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "De $\\vec r(t)$ a $a_t$, $a_n$ y el radio de curvatura",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §1.3, p. 28; §1.5, p. 31; §1.6, pp. 35-36)",
+  "txt": "P"
+ },
+ "pistas": [
+  "$a_t$ es la componente de $\\vec a$ en la dirección de $\\vec v$: proyecta con el producto escalar.",
+  "$a_n^2=|\\vec a|^2-a_t^2$, o bien $a_n=|\\vec v\\times\\vec a|/v$. Con $a_n$ ya tienes $\\rho=v^2/a_n$."
+ ]
+}

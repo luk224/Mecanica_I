@@ -1,0 +1,20 @@
+<p class="enun">Un punto describe una hélice: $\rho=R$, $\theta=\omega t$, $z=c\,t$, con $R=2$ m, $\omega=3$ rad/s y $c=4$ m/s. Calcular la velocidad, la aceleración, sus componentes intrínsecas y el radio de curvatura de la trayectoria.</p>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$, $\;\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</li>
+      <li>Intrínsecas: $a_t=dv/dt$, $\;a_n=\sqrt{a^2-a_t^2}$, $\;R_c=v^2/a_n$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $R$ radio del cilindro; $\omega$ velocidad angular; $c$ velocidad de avance según $z$; $R_c$ radio de curvatura.</p></div>
+  <ol class="steps">
+    <li><b>Velocidad</b> ($\dot\rho=0$, $\dot\theta=\omega$, $\dot z=c$):
+      $$\vec v=R\omega\,\vec u_\theta+c\,\vec u_z=6\,\vec u_\theta+4\,\vec u_z,\qquad v=\sqrt{36+16}=\sqrt{52}\approx\mathbf{7{,}211\ m/s}$$</li>
+    <li><b>Aceleración</b> ($\ddot\rho=\ddot\theta=\ddot z=0$):
+      $$\vec a=-R\omega^2\,\vec u_\rho=-18\,\vec u_\rho\ \text{m/s}^2$$
+      <span class="por">Horizontal y dirigida hacia el eje del cilindro.</span></li>
+    <li><b>Componentes intrínsecas:</b> $v$ es constante, luego
+      $$a_t=0,\qquad a_n=|\vec a|=R\omega^2=\mathbf{18\ m/s^2}$$</li>
+    <li><b>Radio de curvatura:</b>
+      $$R_c=\frac{v^2}{a_n}=\frac{52}{18}\approx\mathbf{2{,}889\ m}=R\left(1+\frac{c^2}{R^2\omega^2}\right)$$
+      <span class="por">Mayor que $R=2$ m: el avance en $z$ «estira» la curva. Solo si $c=0$ (circunferencia) sería $R_c=R$.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> en cilíndricas, identifica qué coordenadas son constantes y cuáles lineales en $t$; los términos que sobreviven suelen ser $\rho\dot\theta$ y $-\rho\dot\theta^2$. El radio de curvatura se calcula siempre como $v^2/a_n$, nunca se «lee» de la coordenada $\rho$.</div>

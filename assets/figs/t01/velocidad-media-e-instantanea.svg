@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="fig" viewBox="0 0 320 200" width="100%" role="img" aria-label="Velocidad media según la cuerda y velocidad instantánea tangente">
+  <defs><marker id="mavm" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbvm" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmvm" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgvm" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpvm" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfvm" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line class="ax" x1="40" y1="180" x2="315" y2="180"/>
+  <line class="ax" x1="40" y1="180" x2="40" y2="15"/>
+  <text x="310" y="195" class="sm" text-anchor="end">x</text>
+  <text x="30" y="22" class="sm" text-anchor="end">y</text>
+  <path d="M 60.0 150.0 L 63.1 146.8 L 66.2 143.6 L 69.4 140.5 L 72.5 137.5 L 75.6 134.5 L 78.8 131.6 L 81.9 128.8 L 85.0 126.0 L 88.1 123.3 L 91.2 120.6 L 94.4 118.0 L 97.5 115.5 L 100.6 113.0 L 103.8 110.6 L 106.9 108.3 L 110.0 106.0 L 113.1 103.8 L 116.2 101.6 L 119.4 99.5 L 122.5 97.5 L 125.6 95.5 L 128.8 93.6 L 131.9 91.8 L 135.0 90.0 L 138.1 88.3 L 141.2 86.6 L 144.4 85.0 L 147.5 83.5 L 150.6 82.0 L 153.8 80.6 L 156.9 79.3 L 160.0 78.0 L 163.1 76.8 L 166.2 75.6 L 169.4 74.5 L 172.5 73.5 L 175.6 72.5 L 178.8 71.6 L 181.9 70.8 L 185.0 70.0 L 188.1 69.3 L 191.2 68.6 L 194.4 68.0 L 197.5 67.5 L 200.6 67.0 L 203.8 66.6 L 206.9 66.3 L 210.0 66.0 L 213.1 65.8 L 216.2 65.6 L 219.4 65.5 L 222.5 65.5 L 225.6 65.5 L 228.8 65.6 L 231.9 65.8 L 235.0 66.0 L 238.1 66.3 L 241.2 66.6 L 244.4 67.0 L 247.5 67.5 L 250.6 68.0 L 253.8 68.6 L 256.9 69.3 L 260.0 70.0 L 263.1 70.8 L 266.2 71.6 L 269.4 72.5 L 272.5 73.5 L 275.6 74.5 L 278.8 75.6 L 281.9 76.8 L 285.0 78.0 L 288.1 79.3 L 291.2 80.6 L 294.4 82.0 L 297.5 83.5 L 300.6 85.0 L 303.8 86.6 L 306.9 88.3 L 310.0 90.0" fill="none" stroke="var(--mut)" stroke-width="2"/>
+  <text x="312" y="100" class="sm bd" text-anchor="end">T</text>
+  <line x1="40" y1="180" x2="90.0" y2="121.7" stroke="var(--acc)" stroke-width="3" fill="none" marker-end="url(#mavm)"/>
+  <line x1="40" y1="180" x2="215.0" y2="65.7" stroke="var(--acc)" stroke-width="3" fill="none" marker-end="url(#mavm)"/>
+  <line x1="90.0" y1="121.7" x2="252.5" y2="48.9" stroke="var(--A)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="90.0" y1="121.7" x2="215.0" y2="65.7" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbvm)"/>
+  <line x1="90.0" y1="121.7" x2="154.8" y2="66.7" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgvm)"/>
+  <circle cx="90.0" cy="121.7" r="3.5" fill="var(--fg)"/>
+  <circle cx="215.0" cy="65.7" r="3.5" fill="var(--fg)"/>
+  <text x="82.0" y="117.7" class="sm bd" text-anchor="end">P</text>
+  <text x="217.0" y="55.7" class="sm bd">P<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="73.0" y="160.8" class="sm bd" style="fill:var(--acc)">r(t)</text>
+  <text x="137.5" y="138.8" class="sm bd" style="fill:var(--acc)">r(t+Δt)</text>
+  <text x="156.5" y="111.7" class="sm bd" style="fill:var(--A)">Δr</text>
+  <text x="148.8" y="60.7" class="sm bd" text-anchor="end" style="fill:var(--X)">v (tangente)</text>
+  <text x="312" y="140" class="sm" text-anchor="end">v<tspan dy="3" font-size="9">m</tspan><tspan dy="-3"> = Δr/Δt</tspan></text>
+  <text x="312" y="154" class="sm" text-anchor="end">tiene la dirección de Δr</text>
+</svg>

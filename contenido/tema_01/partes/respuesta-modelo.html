@@ -1,0 +1,26 @@
+<details class="mas"><summary>Respuesta modelo de teoría: «Componentes intrínsecas de la aceleración: deducción y significado»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.6, pp. 35-36; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: punto de partida y deducción (40 %) · significado de cada componente (30 %) · casos particulares (20 %) · ejemplo o cuestión corta (10 %). Escríbela en este orden, con frases cortas y nombrando cada fórmula que uses.</p>
+<ol>
+<li><b>Punto de partida.</b> La velocidad es tangente a la trayectoria: $\vec v=v\,\vec\tau$, con $v=ds/dt$ y $\vec\tau$ el unitario tangente (en el sentido del movimiento).</li>
+<li><b>Deducción.</b> Derivo respecto al tiempo con la regla del producto:
+$$\vec a=\frac{dv}{dt}\vec\tau+v\frac{d\vec\tau}{dt}=\frac{dv}{dt}\vec\tau+v\frac{d\vec\tau}{ds}\frac{ds}{dt}.$$
+Por la primera fórmula de Frenet, $d\vec\tau/ds=\vec\nu/\rho$ ($\vec\nu$ normal principal, $\rho$ radio de curvatura), y $ds/dt=v$:
+$$\vec a=\frac{dv}{dt}\,\vec\tau+\frac{v^2}{\rho}\,\vec\nu.$$
+La aceleración está siempre en el plano osculador (el de $\vec\tau$ y $\vec\nu$): no tiene componente binormal.</li>
+<li><b>Significado.</b> $a_t=dv/dt$ mide cómo cambia el <i>módulo</i> de la velocidad; $a_n=v^2/\rho$ mide cómo cambia su <i>dirección</i> y apunta siempre hacia el centro de curvatura.</li>
+<li><b>Casos particulares.</b> $a_t=0$: movimiento uniforme (o un máximo o mínimo de $v$). $a_n=0$: trayectoria rectilínea, punto de inflexión ($\rho\to\infty$) o $v=0$. $a_t=0$ y $\rho$ constante: movimiento circular uniforme, con $\vec a=(v^2/R)\vec\nu$ hacia el centro.</li>
+<li><b>Ejemplo o cuestión corta.</b> «¿Puede un punto con rapidez constante tener aceleración?» Sí, si su trayectoria es curva: $a_t=0$ pero $a_n=v^2/\rho\neq0$. Con números: $v=6$ m/s en una circunferencia de 3 m da $a=a_n=12\ \text{m/s}^2$.</li>
+</ol>
+<p><b>Error que más descuenta:</b> no justificar $d\vec\tau/dt=(v/\rho)\vec\nu$ (decir de dónde sale: Frenet y regla de la cadena) o confundir $a_t=dv/dt$ con $|d\vec v/dt|$.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Velocidad y aceleración en coordenadas polares (cilíndricas)»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.3 y §1.5, pp. 28-33; el reparto de puntos es orientativo">P</span></span>
+<ol>
+<li><b>Coordenadas y unitarios.</b> $x=\rho\cos\theta$, $y=\rho\sin\theta$, $z$. Unitarios $\vec u_\rho=\cos\theta\,\vec\imath+\sin\theta\,\vec\jmath$, $\vec u_\theta=-\sin\theta\,\vec\imath+\cos\theta\,\vec\jmath$, $\vec u_z=\vec k$: los dos primeros <i>dependen de $\theta$</i>, giran con el punto.</li>
+<li><b>Derivadas de los unitarios.</b> Derivando sus componentes: $\dot{\vec u}_\rho=\dot\theta\,\vec u_\theta$, $\dot{\vec u}_\theta=-\dot\theta\,\vec u_\rho$, $\dot{\vec u}_z=\vec 0$.</li>
+<li><b>Velocidad.</b> $\vec r=\rho\,\vec u_\rho+z\,\vec u_z\Rightarrow\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$.</li>
+<li><b>Aceleración.</b> Derivando otra vez y agrupando: $\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$.</li>
+<li><b>Comprobación.</b> Movimiento circular uniforme ($\rho=R$, $\dot\theta=\omega$): $\vec v=R\omega\,\vec u_\theta$, $\vec a=-R\omega^2\vec u_\rho$, la aceleración centrípeta conocida.</li>
+</ol></div>
+</details>

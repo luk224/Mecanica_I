@@ -61,6 +61,40 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <tr><td>Ángulos</td><td>$180^\circ=\pi$ rad; 1 rpm $=2\pi/60$ rad/s</td></tr>
 </table>
 <p class="form-bloque">Bloque 1. Cinemática del punto y de los sistemas · Temas 1-2</p>
+<section class="form-tema" id="f1">
+<h2 id="f1-t"><span class="n">1</span> Cinemática del punto</h2>
+<p class="lema">Cinemática del punto</p>
+<h3>Lo imprescindible y cuándo se usa</h3>
+<table>
+<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
+<tr><td>$\vec v=\dfrac{d\vec r}{dt}=v\,\vec\tau$, $\;v=\dot s$</td><td>Siempre: la velocidad es tangente a la trayectoria y su módulo es la rapidez con que se recorre el arco.</td></tr>
+<tr><td>$\vec a=\dfrac{d\vec v}{dt}=\dfrac{d^2\vec r}{dt^2}$</td><td>Siempre; en cartesianas basta derivar cada componente: $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$.</td></tr>
+<tr><td>$\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$</td><td>Polares o cilíndricas: giros, espirales, curvas dadas como $\rho(\theta)$, hélices.</td></tr>
+<tr><td>$\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</td><td>Ídem para la aceleración. Los términos $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$ son los que se olvidan.</td></tr>
+<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$</td><td>Cuando el enunciado habla de aceleración tangencial o normal, de curvatura o de frenar en una curva.</td></tr>
+<tr><td>$a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\;\rho=\dfrac{v^2}{a_n}$</td><td>Te dan $\vec r(t)$ en cartesianas y piden componentes intrínsecas o el radio de curvatura.</td></tr>
+</table>
+<details class="chul" open><summary>Chuleta completa del tema 1</summary>
+<table>
+<tr><th>Situación</th><th>Ecuaciones clave</th></tr>
+<tr><td>Posición, velocidad, aceleración</td><td>$\vec r(t)=\overrightarrow{OP}$; $\vec v=d\vec r/dt=v\vec\tau$ [1.3]-[1.4]; $\vec a=d\vec v/dt=d^2\vec r/dt^2$ [1.8]</td></tr>
+<tr><td>Valores medios</td><td>$\vec v_m=\Delta\vec r/\Delta t$; $\vec a_m=\Delta\vec v/\Delta t$</td></tr>
+<tr><td>Arco y rapidez</td><td>$ds=\sqrt{dx^2+dy^2+dz^2}$; $v=\dot s$; $a_t=\ddot s$</td></tr>
+<tr><td>Cartesianas</td><td>$\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$ [1.5]; $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</td></tr>
+<tr><td>Cilíndricas (polares si $z=0$)</td><td>$\vec v=\dot\rho\vec u_\rho+\rho\dot\theta\vec u_\theta+\dot z\vec u_z$ [1.6]; $\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\vec u_z$ [1.12]</td></tr>
+<tr><td>Unitarios polares</td><td>$\dot{\vec u}_\rho=\dot\theta\vec u_\theta$, $\dot{\vec u}_\theta=-\dot\theta\vec u_\rho$ [1.11]</td></tr>
+<tr><td>Esféricas ($\varphi$ desde el plano $xOy$)</td><td>$\vec v=\dot r\vec u_r+r\dot\theta\cos\varphi\,\vec u_\theta+r\dot\varphi\,\vec u_\varphi$ [1.7]; $\vec a$: fórmula [1.16]</td></tr>
+<tr><td>Intrínsecas</td><td>$\vec a=\dfrac{dv}{dt}\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ [1.18]; Frenet $d\vec\tau/ds=\vec\nu/\rho$</td></tr>
+<tr><td>Intrínsecas desde $\vec r(t)$</td><td>$a_t=\vec v\cdot\vec a/v$; $a_n=|\vec v\times\vec a|/v=\sqrt{a^2-a_t^2}$; $\rho=v^2/a_n$; $\vec\nu=(\vec a-a_t\vec\tau)/a_n$</td></tr>
+<tr><td>Datos intrínsecos ($a_t$, $a_n$)</td><td>$a_t=v\,dv/ds$; curva plana: $\rho=ds/d\varphi$, $dx=ds\cos\varphi$, $dy=ds\sin\varphi$</td></tr>
+<tr><td>Hodógrafa</td><td>curva $(\dot x,\dot y,\dot z)$: extremo de $\vec v$ llevado a un origen fijo</td></tr>
+<tr><td>Sobreaceleración</td><td>$\vec a^{(n)}=d^n\vec a/dt^n=d^{n+2}\vec r/dt^{n+2}$</td></tr>
+<tr><td>Velocidad areolar</td><td>$\vec v_a=\tfrac12\vec r\times\vec v$ [1.19]; plano: $|\vec v_a|=\tfrac12\rho^2\dot\theta$ [1.20]; constante si $\vec a\parallel\vec r$</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec r$ vector de posición; $\vec v$ velocidad; $v$ rapidez; $s$ arco recorrido; $\vec\tau$ unitario tangente; $\vec\nu$ unitario normal principal; $\vec a$ aceleración; $a_t$ aceleración tangencial; $a_n$ aceleración normal; $\rho$ radio de curvatura (intrínsecas) o distancia al eje $z$ (cilíndricas); $\theta$ ángulo polar (acimut); $z$ altura; $r$ distancia al origen (esféricas); $\varphi$ ángulo con el plano $xOy$ (esféricas) o ángulo de la tangente con $OX$ (curva plana); $\vec u_\rho,\vec u_\theta,\vec u_z,\vec u_r,\vec u_\varphi$ unitarios de cada sistema; $\vec v_a$ velocidad areolar.</p>
+</details>
+<p class="ir"><a href="tema_01_cinematica_punto.html">→ Abrir el tema 1 completo</a></p>
+</section>
 <p class="form-bloque">Bloque 2. Cinemática del movimiento relativo · Tema 3</p>
 <p class="form-bloque">Bloque 3. Movimiento plano y esférico · Temas 4-5</p>
 <p class="form-bloque">Bloque 4. Estática del punto y de los sistemas · Temas 6-7</p>
@@ -69,6 +103,9 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <h2 id="resumen">Resumen de los 12 temas</h2>
 <p>Una idea y un error típico por tema. El detalle está en cada tema («El tema en 5 minutos»).</p>
 <div class="resumen-grid">
+<div class="rcard"><h3><a href="tema_01_cinematica_punto.html"><span>1</span>Cinemática del punto</a></h3>
+<p>Derivar la posición da la velocidad ($\vec v=v\vec\tau$, tangente) y la aceleración; en polares los unitarios giran y aparecen $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$; en intrínsecas $\vec a=\dot v\,\vec\tau+(v^2/\rho)\,\vec\nu$.</p>
+<p class="ojo"><b>Ojo:</b> $a_t=dv/dt$ es la derivada del módulo, no $|\vec a|$; el radio de curvatura no es la coordenada $\rho$; la hodógrafa usa $(\dot x,\dot y)$, no $(x,y)$.</p></div>
 </div>
 
 <footer>Fórmulas tomadas de la chuleta de cada tema (fuente principal: U, Artés, Mecánica 2.ª ed.). Página generada: se edita en cada tema.</footer>

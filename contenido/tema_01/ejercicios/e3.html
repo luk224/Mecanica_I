@@ -1,0 +1,39 @@
+<p class="enun">Un punto se mueve en un plano de modo que su aceleración tangencial y su aceleración normal son constantes. En el instante inicial su velocidad es $v_0$. Determinar: 1.º la hodógrafa del movimiento; 2.º la ecuación de la trayectoria.</p>
+  <p><b>Planteamiento.</b> Llamamos $a_t=a$ y $a_n=b$ (constantes positivas). Origen en la posición inicial y eje $OX$ en la dirección de $\vec v_0$; $\varphi$ es el ángulo que forma la tangente (la velocidad) con $OX$, con $\varphi(0)=0$, y el punto gira en sentido antihorario.</p>
+  {{fig:e3-espiral-logaritmica}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Intrínsecas: $a_t=\dfrac{dv}{dt}$, $\;a_n=\dfrac{v^2}{\rho}$</li>
+      <li>Regla de la cadena: $\dfrac{dv}{dt}=\dfrac{dv}{ds}\dfrac{ds}{dt}=v\dfrac{dv}{ds}$</li>
+      <li>Curva plana: $\rho=\dfrac{ds}{d\varphi}$; $\;dx=ds\cos\varphi$, $\;dy=ds\sin\varphi$</li>
+      <li>$\displaystyle\int e^{m\varphi}\cos\varphi\,d\varphi=\frac{e^{m\varphi}(m\cos\varphi+\sin\varphi)}{1+m^2}$, $\;\displaystyle\int e^{m\varphi}\sin\varphi\,d\varphi=\frac{e^{m\varphi}(m\sin\varphi-\cos\varphi)}{1+m^2}$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $a,b$ aceleraciones tangencial y normal (constantes); $v$ rapidez; $s$ arco recorrido desde el punto inicial; $\rho$ radio de curvatura; $\varphi$ ángulo de la tangente con $OX$; $v_0$ rapidez inicial.</p></div>
+  <ol class="steps">
+    <li><b>Planteamiento intrínseco:</b>
+      $$\frac{dv}{dt}=a,\qquad \frac{v^2}{\rho}=b$$
+      <span class="por">El enunciado da justo las componentes intrínsecas: se trabaja con $v$, $s$ y $\varphi$, no con $x,y$.</span></li>
+    <li><b>Primera ecuación con la regla de la cadena:</b>
+      $$v\frac{dv}{ds}=a\ \Rightarrow\ v\,dv=a\,ds$$</li>
+    <li><b>Segunda ecuación con $\rho=ds/d\varphi$:</b>
+      $$v^2=b\frac{ds}{d\varphi}\ \Rightarrow\ ds=\frac{v^2}{b}\,d\varphi$$</li>
+    <li><b>Eliminar $ds$</b> (sustituir el paso 3 en el 2):
+      $$v\,dv=\frac ab\,v^2\,d\varphi\ \Rightarrow\ \frac{dv}{v}=\frac ab\,d\varphi$$
+      <span class="por">La hodógrafa relaciona el módulo de $\vec v$ con su dirección $\varphi$: hay que quitar $s$.</span></li>
+    <li><b>Integrar</b> con $v=v_0$ en $\varphi=0$:
+      $$\ln\frac{v}{v_0}=\frac ab\,\varphi\ \Rightarrow\ \mathbf{v=v_0\,e^{a\varphi/b}}$$</li>
+    <li><b>1.º Hodógrafa.</b> El extremo de $\vec v$ llevado al origen tiene coordenadas polares $(v,\varphi)$, así que la ecuación anterior es su ecuación polar: una <b>espiral logarítmica</b>. En paramétricas:
+      $$X=v_0e^{a\varphi/b}\cos\varphi,\qquad Y=v_0e^{a\varphi/b}\sin\varphi$$</li>
+    <li><b>Arco recorrido.</b> Del paso 2 con $s=0$ al inicio, $v^2=v_0^2+2as$; con el paso 5:
+      $$s=\frac{v_0^2}{2a}\left(e^{2a\varphi/b}-1\right),\qquad ds=\frac{v^2}{b}\,d\varphi=\frac{v_0^2}{b}\,e^{2a\varphi/b}\,d\varphi$$</li>
+    <li><b>Proyectar e integrar</b> desde $(0,0)$, con $m=2a/b$:
+      $$x=\frac{v_0^2}{b}\int_0^\varphi e^{m\varphi}\cos\varphi\,d\varphi=\frac{v_0^2}{b}\,\frac{e^{m\varphi}(m\cos\varphi+\sin\varphi)-m}{1+m^2}$$
+      $$y=\frac{v_0^2}{b}\int_0^\varphi e^{m\varphi}\sin\varphi\,d\varphi=\frac{v_0^2}{b}\,\frac{e^{m\varphi}(m\sin\varphi-\cos\varphi)+1}{1+m^2}$$</li>
+    <li><b>2.º Trayectoria en forma canónica</b> (agrupando con $\tan\alpha=b/(2a)$):
+      $$\mathbf{x-x_0=C\,e^{2a\varphi/b}\cos(\varphi-\alpha)},\qquad \mathbf{y-y_0=C\,e^{2a\varphi/b}\sin(\varphi-\alpha)}$$
+      con $C=\dfrac{v_0^2}{\sqrt{b^2+4a^2}}$, $x_0=-\dfrac{2a\,v_0^2}{b^2+4a^2}$, $y_0=\dfrac{b\,v_0^2}{b^2+4a^2}$.
+      <span class="por">La trayectoria es también una espiral logarítmica, de polo $(x_0,y_0)$: la distancia al polo crece como $e^{2a\varphi/b}$.</span></li>
+    <li><b>Comprobaciones.</b> Ley horaria: $dt=ds/v=(v/b)\,d\varphi$ da $v=v_0+at$ ✓ ($a_t=a$). Si $a\to0$: $C\to v_0^2/b$, una circunferencia de radio $v_0^2/b$ ✓ (movimiento circular uniforme).</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> con datos intrínsecos ($a_t$, $a_n$), trabaja con $v$, $s$ y el ángulo de la tangente $\varphi$: $a_t=v\,dv/ds$ y $\rho=ds/d\varphi$. Elimina la variable que no interese (para la hodógrafa, $s$); para la trayectoria, integra $dx=ds\cos\varphi$ y $dy=ds\sin\varphi$.</div>
+  <div class="recipe"><b>Error típico:</b> integrar $dv/dt=a$ y $v^2/\rho=b$ por separado sin relacionarlos con la geometría ($\rho=ds/d\varphi$), o creer que «aceleración normal constante» implica circunferencia (solo si además $a_t=0$).</div>

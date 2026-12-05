@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "U 1.3",
+  "tipo": "Datos intrínsecos: $a_t$ y $a_n$ constantes",
+  "metodo": "$a_t=v\\,dv/ds$, $\\rho=ds/d\\varphi$; elimina $ds$ (hodógrafa) e integra $dx=ds\\cos\\varphi$, $dy=ds\\sin\\varphi$"
+ },
+ "id": "e3",
+ "etiqueta": "E3",
+ "titulo": "Aceleraciones tangencial y normal constantes",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 1.3, p. 55 (sol. pp. 61-63)",
+  "txt": "E"
+ },
+ "pistas": [
+  "Escribe $a_t$ como $v\\,dv/ds$ y $a_n$ usando $\\rho=ds/d\\varphi$ ($\\varphi$, ángulo de la tangente): las dos ecuaciones contienen $ds$.",
+  "Divide una entre otra para quitar $ds$: queda $dv/v$ en función de $d\\varphi$. Eso ya es la hodógrafa en polares."
+ ]
+}

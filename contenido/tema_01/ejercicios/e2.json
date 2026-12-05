@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "U 1.2",
+  "tipo": "Condición geométrica sobre $\\vec v$; hodógrafa",
+  "metodo": "$\\vec v$ sobre la tangente: córtala con el lugar dado; hodógrafa $=(\\dot x,\\dot y)$ eliminando $x,y$"
+ },
+ "id": "e2",
+ "etiqueta": "E2",
+ "titulo": "Hipérbola con el extremo de la velocidad en el eje $OX$",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 1.2, p. 55 (sol. pp. 59-61)",
+  "txt": "E"
+ },
+ "pistas": [
+  "$\\vec v$ está sobre la tangente a la hipérbola en $P$: ¿en qué punto corta esa tangente al eje $OX$?",
+  "Conocidos $P$ y el extremo $P_0$, $\\vec v=\\overrightarrow{PP_0}$. Para la hodógrafa, sus puntos son $(\\dot x,\\dot y)$: elimina $x$ e $y$ con $xy=k$."
+ ]
+}

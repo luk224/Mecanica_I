@@ -1,0 +1,29 @@
+<p class="enun">Un punto se mueve según $\vec r(t)=2t\,\vec\imath+t^2\,\vec\jmath+\dfrac{t^3}{3}\,\vec k$ (unidades SI). Para $t=1$ s, calcular $\vec v$, $\vec a$, las componentes intrínsecas $a_t$ y $a_n$, el radio de curvatura $\rho$ y los unitarios $\vec\tau$ y $\vec\nu$.</p>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Cartesianas: $\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\;\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</li>
+      <li>Intrínsecas: $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}=\sqrt{a^2-a_t^2}$, $\;\rho=\dfrac{v^2}{a_n}$</li>
+      <li>Unitarios: $\vec\tau=\vec v/v$, $\;\vec\nu=(\vec a-a_t\vec\tau)/a_n$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec v$ velocidad; $v$ su módulo; $\vec a$ aceleración; $a_t$, $a_n$ aceleración tangencial y normal; $\rho$ radio de curvatura; $\vec\tau$, $\vec\nu$ unitarios tangente y normal principal.</p></div>
+  <ol class="steps">
+    <li><b>Velocidad</b> (derivar cada componente: la base es fija):
+      $$\vec v=2\,\vec\imath+2t\,\vec\jmath+t^2\,\vec k\ \Rightarrow\ \vec v(1)=(2,\,2,\,1)\ \text{m/s},\qquad v=\sqrt{4+4+1}=\mathbf{3\ m/s}$$
+      <span class="por">En general $v=\sqrt{4+4t^2+t^4}=t^2+2$: útil para comprobar $a_t$.</span></li>
+    <li><b>Aceleración:</b>
+      $$\vec a=2\,\vec\jmath+2t\,\vec k\ \Rightarrow\ \vec a(1)=(0,\,2,\,2)\ \text{m/s}^2,\qquad |\vec a|=2\sqrt2\approx\mathbf{2{,}83\ m/s^2}$$</li>
+    <li><b>Aceleración tangencial</b> (proyección de $\vec a$ sobre $\vec v$):
+      $$a_t=\frac{\vec v\cdot\vec a}{v}=\frac{0+4+2}{3}=\mathbf{2\ m/s^2}$$
+      <span class="por">Comprobación: $v=t^2+2\Rightarrow dv/dt=2t=2$ en $t=1$ ✓.</span></li>
+    <li><b>Aceleración normal:</b>
+      $$\vec v\times\vec a=(2,\,-4,\,4),\quad |\vec v\times\vec a|=6\ \Rightarrow\ a_n=\frac{6}{3}=\mathbf{2\ m/s^2}$$
+      <span class="por">Comprobación: $a_t^2+a_n^2=4+4=8=|\vec a|^2$ ✓.</span></li>
+    <li><b>Radio de curvatura:</b>
+      $$\rho=\frac{v^2}{a_n}=\frac{9}{2}=\mathbf{4{,}5\ m}$$</li>
+    <li><b>Unitarios del triedro intrínseco:</b>
+      $$\vec\tau=\tfrac13(2,\,2,\,1),\qquad \vec\nu=\frac{(0,2,2)-2\cdot\tfrac13(2,2,1)}{2}=\tfrac13(-2,\,1,\,2)$$
+      <span class="por">Comprueba que $\vec\tau\cdot\vec\nu=\tfrac19(-4+2+2)=0$: son perpendiculares.</span></li>
+  </ol>
+  <p><b>Resultado:</b> $v=3$ m/s, $|\vec a|=2{,}83\ \text{m/s}^2$, $a_t=a_n=2\ \text{m/s}^2$, $\rho=4{,}5$ m.</p>
+  <div class="recipe"><b>Receta:</b> deriva dos veces; $a_t$ es la proyección de $\vec a$ sobre $\vec v$; $a_n$ sale del producto vectorial (o de Pitágoras); el radio de curvatura es $v^2/a_n$.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $a_t=|\vec a|$, o derivar las componentes de $\vec v$ y llamar a eso «$dv/dt$»: $dv/dt$ es la derivada del <i>módulo</i>.</div>

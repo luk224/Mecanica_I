@@ -1,0 +1,1090 @@
+{
+ "num": 1,
+ "kick": "Bloque 1 · Tema 1",
+ "titulo": "Cinemática del punto",
+ "descripcion": "Describir cómo se mueve un punto: posición, velocidad y aceleración en cartesianas, cilíndricas, esféricas y en el triedro intrínseco (aceleración tangencial y normal). Es el lenguaje que usa toda la asignatura.",
+ "chips": [
+  "Libro oficial: Artés, Mecánica, cap. 1, §1.1-1.7 (pp. 23-37)",
+  "Ejercicios de examen real: todavía no hay catalogados",
+  "Ejercicios del libro (fin de capítulo): 3 (1.1-1.3)",
+  "Ejemplos propios: 5",
+  "⏱ ruta rápida ~3 h · completa ~6 h"
+ ],
+ "pie": "Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U.",
+ "titulo_pagina": "Mecánica I · Tema 1 Cinemática del punto",
+ "archivo": "tema_01_cinematica_punto.html",
+ "examenes_requeridos": [],
+ "figuras": {
+  "trayectoria-y-ecuacion-horaria": {
+   "w": "320",
+   "h": "190",
+   "label": "Trayectoria, vector de posición y arco recorrido",
+   "pie": "El vector de posición $\\vec r(t)=\\overrightarrow{OP}$ va del origen al punto. La trayectoria (gris) dice <i>por dónde</i> pasa; el arco $s(t)$ medido desde $P_0$ (naranja) dice <i>cuándo</i> está en cada sitio: eso es la ecuación horaria.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (conceptos de U §1.1)",
+    "txt": "P"
+   }
+  },
+  "velocidad-media-e-instantanea": {
+   "w": "320",
+   "h": "200",
+   "label": "Velocidad media según la cuerda y velocidad instantánea tangente",
+   "pie": "Entre $t$ y $t+\\Delta t$ el punto pasa de $P$ a $P_1$: el desplazamiento $\\Delta\\vec r$ (naranja) es la cuerda, y la velocidad media tiene su dirección. Al hacer $\\Delta t\\to0$, $P_1$ se acerca a $P$ y la cuerda gira hasta la tangente: la velocidad instantánea (verde) es tangente a la trayectoria.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 1.1 de U (p. 25)",
+    "txt": "P"
+   }
+  },
+  "hodografa-tiro-parabolico": {
+   "w": "330",
+   "h": "215",
+   "label": "Trayectoria de un tiro parabólico y su hodógrafa",
+   "pie": "Izquierda: tiro parabólico con $v_x=1$, $v_y=2-2t$ (unidades arbitrarias), y su velocidad en $t=0;\\ 0{,}5;\\ 1;\\ 1{,}5;\\ 2$. Derecha: los mismos vectores llevados a un origen común $O'$. Sus extremos están en una recta vertical: esa es la hodógrafa ($X=\\dot x=1$).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (definición de hodógrafa de U §1.2, p. 26)",
+    "txt": "P"
+   }
+  },
+  "coordenadas-cilindricas": {
+   "w": "320",
+   "h": "228",
+   "label": "Coordenadas cilíndricas y su triedro móvil",
+   "pie": "Cilíndricas: $\\rho$ es la distancia al eje $z$, $\\theta$ el ángulo de la proyección con $OX$ y $z$ la altura. En el punto, $\\vec u_\\rho$ (sale del eje), $\\vec u_\\theta$ (tangente a la circunferencia horizontal, en el sentido de $\\theta$ creciente) y $\\vec u_z$. Los dos primeros cambian de dirección cuando el punto gira.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de las figs. 1.3 y 1.6 de U (pp. 28 y 32)",
+    "txt": "P"
+   }
+  },
+  "coordenadas-esfericas": {
+   "w": "320",
+   "h": "228",
+   "label": "Coordenadas esféricas con φ medido desde el plano xOy",
+   "pie": "Esféricas tal como las usa el libro: $r=|\\overrightarrow{OP}|$, $\\theta$ en el plano $xOy$ y $\\varphi$ el ángulo de $\\overrightarrow{OP}$ con ese plano (como una latitud). $\\vec u_r$ radial, $\\vec u_\\theta$ horizontal (tangente al paralelo) y $\\vec u_\\varphi$ tangente al meridiano, hacia arriba.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de las figs. 1.4 y 1.7 de U (pp. 29 y 33)",
+    "txt": "P"
+   }
+  },
+  "unitarios-polares-giran": {
+   "w": "330",
+   "h": "215",
+   "label": "Los unitarios polares giran con el punto",
+   "pie": "Izquierda: en dos posiciones del punto, $\\vec u_\\rho$ y $\\vec u_\\theta$ apuntan a sitios distintos. Derecha: al girar $\\Delta\\theta$, el cambio de $\\vec u_\\rho$ es casi perpendicular a él, en la dirección de $\\vec u_\\theta$, y mide $\\Delta\\theta$. Dividiendo entre $\\Delta t$: $\\dot{\\vec u}_\\rho=\\dot\\theta\\,\\vec u_\\theta$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (derivadas de los unitarios, U §1.5, p. 32)",
+    "txt": "P"
+   }
+  },
+  "triedro-intrinseco-at-an": {
+   "w": "320",
+   "h": "210",
+   "label": "Componentes intrínsecas de la aceleración",
+   "pie": "En $P$ la velocidad va según la tangente $\\vec\\tau$. La aceleración $\\vec a$ (morado) se descompone en $a_t\\vec\\tau$ (naranja, cambia el módulo de $\\vec v$) y $a_n\\vec\\nu$ (verde, apunta al centro de curvatura $C$ y cambia la dirección). La circunferencia osculatriz es la que mejor se ajusta a la curva en $P$; su radio es $\\rho$. La binormal $\\vec b=\\vec\\tau\\times\\vec\\nu$ sale del papel. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §1.6, pp. 35-36)",
+    "txt": "P"
+   }
+  },
+  "velocidad-areolar": {
+   "w": "320",
+   "h": "205",
+   "label": "Área barrida por el vector de posición",
+   "pie": "Entre $t$ y $t+\\Delta t$ el vector de posición barre el área $\\Delta S$ (sombreada), casi el triángulo de lados $\\vec r$ y $\\Delta\\vec r$: $\\Delta\\vec S=\\tfrac12\\vec r\\times\\Delta\\vec r$. El vector $\\vec v_a$ es perpendicular al plano del movimiento (aquí sale del papel).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 1.8 de U (p. 37)",
+    "txt": "P"
+   }
+  },
+  "e1-parabola-y-recta": {
+   "w": "320",
+   "h": "215",
+   "label": "Parábola y² = 2px con la aceleración paralela a la recta y = ax",
+   "pie": "Parábola $y^2=2px$ con vértice en $O$. En el vértice la tangente es vertical, así que $\\vec v_0$ apunta según $OY$. En un punto genérico $P$, $\\vec v$ es tangente a la curva y $\\vec a$ es paralela a la recta $y=ax$ (discontinua). Dibujado con $p=0{,}5$ y $a=0{,}3$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (ver U Ejercicio 1.1, p. 55)",
+    "txt": "P"
+   }
+  },
+  "e2-hiperbola-y-hodografa": {
+   "w": "320",
+   "h": "235",
+   "label": "Hipérbola xy = k con la velocidad que acaba en el eje OX, y su hodógrafa",
+   "pie": "Trayectoria $xy=k$ (gris): en $P$ el vector velocidad va por la tangente y acaba en $P_0=(2x,0)$ sobre $OX$. Llevado al origen (discontinua), su extremo $(\\dot x,\\dot y)=(x,-y)$ recorre la hodógrafa $XY=-k$ (naranja), simétrica de la trayectoria respecto a $OX$. Dibujado con $k=1$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (ver U Ejercicio 1.2, p. 55)",
+    "txt": "P"
+   }
+  },
+  "e3-espiral-logaritmica": {
+   "w": "320",
+   "h": "215",
+   "label": "Trayectoria en espiral logarítmica con aceleraciones tangencial y normal constantes",
+   "pie": "Trayectoria calculada con $v_0=1$, $a=0{,}12$, $b=1$ (unidades arbitrarias): sale de $O$ según $OX$ y se abre en espiral logarítmica alrededor del polo $(x_0,y_0)$. En el punto con $\\varphi=5\\pi/2$ (tangente vertical) se marcan $a_t$ (según la tangente, que forma el ángulo $\\varphi$ con $OX$) y $a_n$ (hacia dentro). Las flechas no están a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (resultado de U Ejercicio 1.3, p. 55)",
+    "txt": "P"
+   }
+  },
+  "p2-cardioide": {
+   "w": "320",
+   "h": "250",
+   "label": "Cardioide con los unitarios polares, la velocidad y la aceleración en θ = 60°",
+   "pie": "Cardioide $\\rho=b(1+\\cos\\theta)$ con $b=0{,}5$ m. En $\\theta=60^\\circ$: unitarios $\\vec u_\\rho,\\vec u_\\theta$ (flechas finas), $\\vec v$ (azul, horizontal: $v_\\rho=-0{,}866$, $v_\\theta=1{,}5$ m/s) y $\\vec a$ (morado: $a_\\rho=-4$, $a_\\theta=-3{,}46\\ \\text{m/s}^2$). Escalas distintas para $\\vec v$ y $\\vec a$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (ejemplo P2)",
+    "txt": "P"
+   }
+  },
+  "p3-elipse-area-barrida": {
+   "w": "320",
+   "h": "200",
+   "label": "Elipse recorrida con aceleración central y el área barrida",
+   "pie": "Elipse de semiejes $3$ y $2$ m. En $t=1$ s: $\\vec r$ (azul), $\\vec v$ tangente (verde) y $\\vec a=-\\omega^2\\vec r$ apuntando a $O$ (morado). El sector sombreado es el área barrida en $0{,}9$ s; con aceleración central, en tiempos iguales se barren áreas iguales.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (ejemplo P3)",
+    "txt": "P"
+   }
+  }
+ },
+ "bloques": [
+  {
+   "t": "parte",
+   "archivo": "en5.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "decide.html"
+  },
+  {
+   "t": "h2",
+   "id": "s1",
+   "n": "1",
+   "titulo": "Conceptos fundamentales: posición, trayectoria y ecuación horaria",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §1.1, pp. 23-25",
+    "txt": "U p.23"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s1.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Antes de empezar: las matemáticas que vas a usar",
+   "html": [
+    "<p>Un vector que depende del tiempo, $\\vec r(t)=x(t)\\vec\\imath+y(t)\\vec\\jmath+z(t)\\vec k$, se deriva <b>componente a componente</b> porque $\\vec\\imath,\\vec\\jmath,\\vec k$ no cambian. Si en cambio escribes $\\vec r$ con unitarios que se mueven con el punto, también hay que derivar los unitarios (regla del producto): $\\dfrac{d}{dt}(f\\,\\vec u)=\\dot f\\,\\vec u+f\\,\\dot{\\vec u}$.</p>",
+    "<p>Además: producto escalar ($\\vec u\\cdot\\vec w$, sirve para proyectar), producto vectorial ($\\vec u\\times\\vec w$, perpendicular a ambos, de módulo el área del paralelogramo), regla de la cadena ($\\dfrac{dv}{dt}=\\dfrac{dv}{ds}\\dfrac{ds}{dt}$) e integrales de variables separables.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Prerrequisitos (explicación propia)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Movimiento, referencia y vector de posición",
+   "html": [
+    "<p>Un punto se mueve <b>respecto de algo</b>: un triedro con origen $O$ que suponemos fijo. Sin referencia no tiene sentido decir que algo se mueve (tú, sentado en el tren, estás en reposo respecto del vagón y en movimiento respecto de la vía).</p>",
+    "<p>La posición se da con el <b>vector de posición</b>, que va del origen al punto:</p>",
+    "$$\\vec r(t)=\\overrightarrow{OP}(t)=x(t)\\,\\vec\\imath+y(t)\\,\\vec\\jmath+z(t)\\,\\vec k$$",
+    "<p>El punto está inmóvil si $\\overrightarrow{OP}$ no cambia con el tiempo. El tiempo es una variable escalar, la misma para cualquier observador.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.1, pp. 23-25",
+    "txt": "U p.23"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Trayectoria",
+   "html": [
+    "<p>Es la curva formada por las posiciones sucesivas del punto (la «huella» que deja). Se puede dar como intersección de dos superficies o en paramétricas:</p>",
+    "$$\\begin{cases}f_1(x,y,z)=0\\\\ f_2(x,y,z)=0\\end{cases}\\quad\\text{[1.1]}\\qquad\\text{o}\\qquad x=x(\\lambda),\\ y=y(\\lambda),\\ z=z(\\lambda)$$",
+    "<p><b>Depende de la referencia:</b> un punto de la llanta de una bici describe una circunferencia para el ciclista y una cicloide para quien lo mira desde la acera.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.1, pp. 23-24",
+    "txt": "U p.23"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Ecuación horaria $s=s(t)$",
+   "html": [
+    "<p>La trayectoria dice <i>por dónde</i> va el punto, pero no <i>cuándo</i>. La <b>ecuación horaria</b> da el arco $s$ recorrido sobre la curva, desde un origen $P_0$, en función del tiempo. Trayectoria + ecuación horaria = movimiento completo. El elemento de arco es</p>",
+    "$$ds=\\sqrt{dx^2+dy^2+dz^2}$$",
+    "<p>Ejemplo: en una circunferencia de radio $R$, $s=R\\theta$; si $\\theta=\\omega t$, la ecuación horaria es $s=R\\omega t$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.1, pp. 24-25",
+    "txt": "U p.24"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "De la trayectoria y la ecuación horaria a $x(t)$, $y(t)$, $z(t)$",
+   "html": [
+    "<p>Si conoces <i>por dónde</i> va (trayectoria) y <i>cuánto ha recorrido</i> (ecuación horaria), puedes reconstruir la posición en cada instante:</p>",
+    "<ol><li>Despeja $y$ y $z$ en función de $x$ en las ecuaciones de la trayectoria: $y=\\varphi_1(x)$, $z=\\varphi_2(x)$ [1.2].</li>",
+    "<li>Calcula el arco desde $P_0$ (de abscisa $x_0$) en función de $x$: $\\displaystyle s=\\int_{x_0}^{x}\\sqrt{1+\\varphi_1'^{\\,2}+\\varphi_2'^{\\,2}}\\;dx=\\varphi(x)$.</li>",
+    "<li>Iguala con la ecuación horaria, $s(t)=\\varphi(x)$, y despeja $x(t)$.</li>",
+    "<li>Sustituye en el paso 1: $y(t)=\\varphi_1(x(t))$, $z(t)=\\varphi_2(x(t))$.</li></ol>",
+    "<p>Ejemplo: recta $y=\\tfrac43x$ (en el plano) recorrida con $s=5t$ desde $O$. El arco es $s=\\int_0^x\\sqrt{1+16/9}\\,dx=\\tfrac53x$; igualando, $\\tfrac53x=5t\\Rightarrow x=3t$, y entonces $y=4t$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.1, pp. 24-25",
+    "txt": "U p.24"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "trayectoria-y-ecuacion-horaria"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: $s$ no es la distancia al origen",
+   "html": "<p>$s$ es el <b>camino recorrido sobre la curva</b>; $|\\vec r|$ es la distancia en línea recta desde $O$. En una vuelta completa a una circunferencia centrada en $O$, $|\\vec r|$ no cambia y $s$ aumenta $2\\pi R$.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Por qué la trayectoria de un punto «no es única»?",
+     "a": "Porque depende del sistema de referencia: el mismo movimiento se ve como circunferencia desde un sistema y como cicloide desde otro."
+    },
+    {
+     "q": "Un punto se mueve según $\\vec r(t)=3t\\,\\vec\\imath+4t\\,\\vec\\jmath$ (m). ¿Cuál es su trayectoria y su ecuación horaria tomando $s=0$ en $t=0$?",
+     "a": "Trayectoria: la recta $y=\\tfrac43x$. Como $ds=\\sqrt{9+16}\\,dt=5\\,dt$, la ecuación horaria es $s=5t$ (m)."
+    },
+    {
+     "q": "¿Basta conocer la trayectoria para saber dónde estará el punto en $t=2$ s?",
+     "a": "No: falta la ecuación horaria $s(t)$ (o las paramétricas en función de $t$). La trayectoria no contiene el tiempo."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s2",
+   "n": "2",
+   "titulo": "Velocidad",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §1.2, pp. 25-27",
+    "txt": "U p.25"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s2.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Velocidad media e instantánea",
+   "html": [
+    "<p>Si el punto pasa de $P$ (en $t$) a $P_1$ (en $t+\\Delta t$), la <b>velocidad media</b> es el desplazamiento entre el tiempo, y la <b>instantánea</b> su límite:</p>",
+    "$$\\vec v_m=\\frac{\\Delta\\vec r}{\\Delta t},\\qquad \\vec v=\\lim_{\\Delta t\\to0}\\frac{\\Delta\\vec r}{\\Delta t}=\\frac{d\\vec r}{dt}\\quad\\text{[1.3]}$$",
+    "<p>Ejemplo: $\\vec r=2t\\,\\vec\\imath+t^2\\,\\vec\\jmath$ da $\\vec v=2\\,\\vec\\imath+2t\\,\\vec\\jmath$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.2, pp. 25-26",
+    "txt": "U p.25"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "velocidad-media-e-instantanea"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Forma intrínseca: $\\vec v=v\\,\\vec\\tau$",
+   "html": [
+    "<p>Cuando $\\Delta t\\to0$, la cuerda $\\Delta\\vec r$ se confunde con el arco $\\Delta s$ y su dirección con la tangente. Por eso</p>",
+    "$$\\vec v=\\lim_{\\Delta t\\to0}\\frac{\\Delta s}{\\Delta t}\\,\\vec\\tau=\\frac{ds}{dt}\\,\\vec\\tau=v\\,\\vec\\tau\\quad\\text{[1.4]}$$",
+    "<p>Tres datos en una fórmula: <b>módulo</b> $v=\\dot s$ (la rapidez con que se recorre el arco), <b>dirección</b> tangente a la trayectoria y <b>sentido</b> el del movimiento. A la función escalar $v=\\dot s(t)$ el libro la llama <b>función cinemática</b>; derivándola otra vez, $a=\\ddot s(t)$. Las gráficas $s(t)$, $v(t)$ y $a(t)$ son los <b>diagramas cinemáticos</b> (fig. 1.2 del libro): cada una es la pendiente de la anterior.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.2, pp. 26-27",
+    "txt": "U p.26"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: velocidad media ≠ rapidez media",
+   "html": "<p>$\\vec v_m$ usa el desplazamiento (cuerda), no el camino. Tras una vuelta completa a una pista, $\\Delta\\vec r=\\vec 0$ y $\\vec v_m=\\vec 0$, aunque hayas recorrido $2\\pi R$. Solo coinciden en un movimiento rectilíneo sin retroceso.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "h3",
+   "titulo": "Hodógrafa",
+   "prio": 2
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Hodógrafa: la «trayectoria» de la velocidad",
+   "html": [
+    "<p>Lleva todos los vectores velocidad a un mismo origen fijo. La curva que dibujan sus extremos es la <b>hodógrafa</b>. Sus puntos tienen coordenadas</p>",
+    "$$X=\\dot x(t),\\qquad Y=\\dot y(t),\\qquad Z=\\dot z(t)$$",
+    "<p>Ejemplos: en un tiro parabólico $\\vec v=(v_{0x},\\,v_{0y}-gt)$ y la hodógrafa es una <b>recta vertical</b>; en un movimiento circular uniforme, una <b>circunferencia</b> de radio $v$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.2, p. 26",
+    "txt": "U p.26"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "hodografa-tiro-parabolico"
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Das una vuelta completa a una pista de 400 m en 80 s. ¿Velocidad media y rapidez media?",
+     "a": "$\\vec v_m=\\vec 0$ (vuelves al punto de partida); rapidez media $400/80=5$ m/s."
+    },
+    {
+     "q": "Con $\\vec r=t^2\\,\\vec\\imath+2t\\,\\vec\\jmath$ (m), ¿cuánto vale $\\vec v$ en $t=1$ s y cuál es la hodógrafa?",
+     "a": "$\\vec v=2t\\,\\vec\\imath+2\\,\\vec\\jmath$, en $t=1$: $(2,2)$ m/s. Hodógrafa: $X=2t$, $Y=2$, la recta horizontal $Y=2$."
+    },
+    {
+     "q": "¿Puede ser la velocidad perpendicular a la trayectoria en algún punto?",
+     "a": "No: la velocidad es siempre tangente a la trayectoria ($\\vec v=v\\vec\\tau$). Lo que puede ser perpendicular a la trayectoria es la aceleración (en un movimiento uniforme)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s3",
+   "n": "3",
+   "titulo": "Velocidad en coordenadas cartesianas, cilíndricas y esféricas",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §1.3, pp. 28-30",
+    "txt": "U p.28"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s3.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cartesianas",
+   "html": [
+    "<p>El elemento de arco es $d\\vec s=dx\\,\\vec\\imath+dy\\,\\vec\\jmath+dz\\,\\vec k$; dividiendo entre $dt$:</p>",
+    "$$\\vec v=\\frac{d\\vec s}{dt}=\\frac{dx}{dt}\\,\\vec\\imath+\\frac{dy}{dt}\\,\\vec\\jmath+\\frac{dz}{dt}\\,\\vec k=\\dot x\\,\\vec\\imath+\\dot y\\,\\vec\\jmath+\\dot z\\,\\vec k\\quad\\text{[1.5]}$$"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.3, p. 28",
+    "txt": "U p.28"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Cilíndricas $(\\rho,\\theta,z)$ y polares",
+   "html": [
+    "<p>$\\rho$ es la distancia al eje $z$, $\\theta$ el ángulo con $OX$ de la proyección sobre $xOy$, y $z$ la altura: $x=\\rho\\cos\\theta$, $y=\\rho\\sin\\theta$. En el punto se usa el triedro móvil $\\vec u_\\rho,\\vec u_\\theta,\\vec u_z$. Un desplazamiento elemental tiene tres partes: alejarse del eje ($d\\rho$), girar (un arco $\\rho\\,d\\theta$) y subir ($dz$):</p>",
+    "$$d\\vec s=d\\rho\\,\\vec u_\\rho+\\rho\\,d\\theta\\,\\vec u_\\theta+dz\\,\\vec u_z\\ \\Rightarrow\\ \\vec v=\\dot\\rho\\,\\vec u_\\rho+\\rho\\dot\\theta\\,\\vec u_\\theta+\\dot z\\,\\vec u_z\\quad\\text{[1.6]}$$",
+    "<p>Con $z=0$ son las <b>polares</b> del plano. Ejemplo: circunferencia de radio $R$ con $\\dot\\theta=\\omega$: $\\dot\\rho=0$ y $\\vec v=R\\omega\\,\\vec u_\\theta$, tangente y de módulo $R\\omega$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.3, pp. 28-29",
+    "txt": "U p.28"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "coordenadas-cilindricas"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: «$v_\\theta=\\dot\\theta$»",
+   "html": "<p>La componente transversal es $\\rho\\dot\\theta$ (m/s), no $\\dot\\theta$ (rad/s). Si al sumar componentes te salen unidades distintas, falta un $\\rho$.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "h3",
+   "titulo": "Esféricas",
+   "prio": 2
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Esféricas $(r,\\theta,\\varphi)$",
+   "html": [
+    "<p>$r$ es la distancia a $O$, $\\theta$ el mismo ángulo que en cilíndricas y $\\varphi$ el ángulo que forma $\\overrightarrow{OP}$ con el plano $xOy$:</p>",
+    "$$x=r\\cos\\varphi\\cos\\theta,\\quad y=r\\cos\\varphi\\sin\\theta,\\quad z=r\\sin\\varphi$$",
+    "<p>El punto está en un «paralelo» de radio $r\\cos\\varphi$ y en un «meridiano» de radio $r$. Por eso girar $d\\theta$ recorre $r\\cos\\varphi\\,d\\theta$ y girar $d\\varphi$ recorre $r\\,d\\varphi$:</p>",
+    "$$d\\vec s=dr\\,\\vec u_r+r\\cos\\varphi\\,d\\theta\\,\\vec u_\\theta+r\\,d\\varphi\\,\\vec u_\\varphi\\ \\Rightarrow\\ \\vec v=\\dot r\\,\\vec u_r+r\\dot\\theta\\cos\\varphi\\,\\vec u_\\theta+r\\dot\\varphi\\,\\vec u_\\varphi\\quad\\text{[1.7]}$$"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.3, pp. 29-30",
+    "txt": "U p.29"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "coordenadas-esfericas"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Ojo con el ángulo $\\varphi$",
+   "html": "<p>Aquí $\\varphi$ se mide <b>desde el plano $xOy$</b> (como la latitud). Si alguna vez lo ves medido desde el eje $z$, senos y cosenos de $\\varphi$ se intercambian: comprueba siempre con qué convenio está escrito el enunciado.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto gira en una circunferencia de radio 2 m con $\\dot\\theta=3$ rad/s. ¿Velocidad en polares?",
+     "a": "$\\rho=2$, $\\dot\\rho=0$: $\\vec v=\\rho\\dot\\theta\\,\\vec u_\\theta=6\\,\\vec u_\\theta$ m/s, tangente a la circunferencia."
+    },
+    {
+     "q": "En polares, $\\rho=3t$ (m) y $\\theta=2t$ (rad). ¿Cuánto vale $v$ en $t=1$ s?",
+     "a": "$\\dot\\rho=3$, $\\rho\\dot\\theta=3\\cdot2=6$: $v=\\sqrt{9+36}=\\sqrt{45}\\approx6{,}7$ m/s."
+    },
+    {
+     "q": "En esféricas, ¿por qué la componente según $\\vec u_\\theta$ lleva $\\cos\\varphi$?",
+     "a": "Porque al variar $\\theta$ el punto recorre un paralelo de radio $r\\cos\\varphi$ (su distancia al eje $z$), no de radio $r$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s4",
+   "n": "4",
+   "titulo": "Aceleración",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §1.4, pp. 30-31",
+    "txt": "U p.30"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s4.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Aceleración media e instantánea",
+   "html": [
+    "<p>Igual que la velocidad mide cómo cambia la posición, la aceleración mide cómo cambia la velocidad:</p>",
+    "$$\\vec a_m=\\frac{\\Delta\\vec v}{\\Delta t},\\qquad \\vec a=\\lim_{\\Delta t\\to0}\\frac{\\Delta\\vec v}{\\Delta t}=\\frac{d\\vec v}{dt}=\\frac{d^2\\vec r}{dt^2}\\quad\\text{[1.8]}$$",
+    "<p>Ejemplo: $\\vec r=2t\\,\\vec\\imath+t^2\\,\\vec\\jmath$ da $\\vec v=(2,\\,2t)$ y $\\vec a=(0,\\,2)$, constante.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.4, p. 30",
+    "txt": "U p.30"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La aceleración mide <i>cualquier</i> cambio de la velocidad",
+   "html": "<p>Cambiar el módulo (acelerar o frenar) o cambiar la dirección (girar). Un coche que toma una curva a 60 km/h constantes <b>sí</b> tiene aceleración: su velocidad cambia de dirección. En la sección 6 se separan las dos partes.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: $\\dfrac{d|\\vec v|}{dt}\\neq\\left|\\dfrac{d\\vec v}{dt}\\right|$",
+   "html": "<p>La derivada del módulo de la velocidad (rapidez) no es el módulo de la aceleración. En un movimiento circular uniforme la primera es cero y la segunda vale $v^2/R$.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "h3",
+   "titulo": "Sobreaceleración",
+   "prio": 2
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Sobreaceleración (el «tirón»)",
+   "html": [
+    "<p>Las derivadas sucesivas de la aceleración se llaman sobreaceleraciones de orden $n$:</p>",
+    "$$\\vec a^{(n)}=\\frac{d^n\\vec a}{dt^n}=\\frac{d^{n+2}\\vec r}{dt^{n+2}}$$",
+    "<p>La de primer orden, $d\\vec a/dt$, es la que notas como un tirón cuando un vehículo cambia bruscamente de aceleración; se limita en ascensores y trenes porque produce mareo e incomodidad.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.4, p. 31",
+    "txt": "U p.31"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Con $\\vec r=t^3\\,\\vec\\imath+2t\\,\\vec\\jmath$ (m), ¿cuánto vale $\\vec a$ en $t=2$ s?",
+     "a": "$\\vec v=(3t^2,\\,2)$, $\\vec a=(6t,\\,0)$; en $t=2$: $\\vec a=12\\,\\vec\\imath\\ \\text{m/s}^2$."
+    },
+    {
+     "q": "¿Puede un punto con rapidez constante tener aceleración no nula?",
+     "a": "Sí, si su trayectoria es curva: la velocidad cambia de dirección (por ejemplo, el movimiento circular uniforme)."
+    },
+    {
+     "q": "¿Cuál es la sobreaceleración de primer orden de $\\vec r=t^3\\,\\vec\\imath$?",
+     "a": "$\\vec a=6t\\,\\vec\\imath$, luego $d\\vec a/dt=6\\,\\vec\\imath\\ \\text{m/s}^3$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s5",
+   "n": "5",
+   "titulo": "Aceleración en coordenadas cartesianas, cilíndricas y esféricas",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §1.5, pp. 31-35",
+    "txt": "U p.31"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s5.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cartesianas: derivar cada componente",
+   "html": [
+    "$$\\vec a=\\ddot x\\,\\vec\\imath+\\ddot y\\,\\vec\\jmath+\\ddot z\\,\\vec k$$",
+    "<p>Es tan sencillo porque $\\vec\\imath,\\vec\\jmath,\\vec k$ son fijos. En las demás coordenadas no lo son.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.5, p. 31",
+    "txt": "U p.31"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Los unitarios cilíndricos giran con el punto",
+   "html": [
+    "<p>Escritos en la base fija, dependen de $\\theta$:</p>",
+    "$$\\vec u_\\rho=\\cos\\theta\\,\\vec\\imath+\\sin\\theta\\,\\vec\\jmath,\\qquad \\vec u_\\theta=-\\sin\\theta\\,\\vec\\imath+\\cos\\theta\\,\\vec\\jmath,\\qquad \\vec u_z=\\vec k$$",
+    "<p>Derivando (regla de la cadena, $\\theta=\\theta(t)$):</p>",
+    "$$\\frac{d\\vec u_\\rho}{dt}=\\dot\\theta\\,\\vec u_\\theta,\\qquad \\frac{d\\vec u_\\theta}{dt}=-\\dot\\theta\\,\\vec u_\\rho,\\qquad \\frac{d\\vec u_z}{dt}=\\vec 0\\quad\\text{[1.11]}$$",
+    "<p>Regla para recordarlo: al girar, cada unitario «se inclina» hacia el siguiente, con velocidad $\\dot\\theta$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.5, p. 32",
+    "txt": "U p.32"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "unitarios-polares-giran"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Aceleración en cilíndricas (y polares)",
+   "html": [
+    "<p>Se deriva $\\vec v=\\dot\\rho\\,\\vec u_\\rho+\\rho\\dot\\theta\\,\\vec u_\\theta+\\dot z\\,\\vec u_z$ término a término con la regla del producto y [1.11]:</p>",
+    "$$\\vec a=\\ddot\\rho\\,\\vec u_\\rho+\\dot\\rho\\dot\\theta\\,\\vec u_\\theta+\\dot\\rho\\dot\\theta\\,\\vec u_\\theta+\\rho\\ddot\\theta\\,\\vec u_\\theta-\\rho\\dot\\theta^2\\,\\vec u_\\rho+\\ddot z\\,\\vec u_z$$",
+    "$$\\boxed{\\ \\vec a=\\left(\\ddot\\rho-\\rho\\dot\\theta^{2}\\right)\\vec u_\\rho+\\left(\\rho\\ddot\\theta+2\\dot\\rho\\dot\\theta\\right)\\vec u_\\theta+\\ddot z\\,\\vec u_z\\ }\\quad\\text{[1.12]}$$",
+    "<p>$-\\rho\\dot\\theta^2$ es el término <b>centrípeto</b>; $2\\dot\\rho\\dot\\theta$ aparece al alejarse del eje mientras se gira (es el mismo término que en el tema 3 se llamará de Coriolis). Ejemplo: circular uniforme ($\\rho=R$, $\\dot\\theta=\\omega$): $\\vec a=-R\\omega^2\\,\\vec u_\\rho$, hacia el centro.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.5, pp. 32-33",
+    "txt": "U p.33"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Truco: $a_\\theta=\\dfrac1\\rho\\dfrac{d}{dt}\\left(\\rho^2\\dot\\theta\\right)$",
+   "html": "<p>Desarrollando la derivada sale exactamente $\\rho\\ddot\\theta+2\\dot\\rho\\dot\\theta$. Así se ve de un vistazo que si $a_\\theta=0$ (aceleración radial, central) entonces $\\rho^2\\dot\\theta$ es constante: es la velocidad areolar de la sección 7 y la clave del tema 10.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: «añadir un punto a cada componente»",
+   "html": "<p>Escribir $\\vec a=\\ddot\\rho\\,\\vec u_\\rho+\\rho\\ddot\\theta\\,\\vec u_\\theta$ es olvidar que $\\vec u_\\rho$ y $\\vec u_\\theta$ giran: faltan $-\\rho\\dot\\theta^2$ y $2\\dot\\rho\\dot\\theta$. Con $\\dot\\theta$ constante, $\\ddot\\theta=0$ pero $a_\\theta$ <b>no</b> es cero si $\\dot\\rho\\neq0$.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "h3",
+   "titulo": "Esféricas",
+   "prio": 2
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Aceleración en esféricas",
+   "html": [
+    "<p>El método es el mismo: escribir los unitarios en la base fija, derivarlos, y derivar $\\vec v$ [1.7] con la regla del producto. Las derivadas de los unitarios son</p>",
+    "$$\\dot{\\vec u}_r=\\dot\\theta\\cos\\varphi\\,\\vec u_\\theta+\\dot\\varphi\\,\\vec u_\\varphi,\\quad \\dot{\\vec u}_\\theta=-\\dot\\theta\\left(\\cos\\varphi\\,\\vec u_r-\\sin\\varphi\\,\\vec u_\\varphi\\right),\\quad \\dot{\\vec u}_\\varphi=-\\dot\\theta\\sin\\varphi\\,\\vec u_\\theta-\\dot\\varphi\\,\\vec u_r$$",
+    "<p>(la segunda es la [1.14]; las otras dos están en la misma p. 34).</p>",
+    "<p>y el resultado es</p>",
+    "$$\\begin{aligned}\\vec a=&\\left(\\ddot r-r\\dot\\theta^{2}\\cos^{2}\\varphi-r\\dot\\varphi^{2}\\right)\\vec u_r\\\\ &+\\left(2\\dot r\\dot\\theta\\cos\\varphi+r\\ddot\\theta\\cos\\varphi-2r\\dot\\theta\\dot\\varphi\\sin\\varphi\\right)\\vec u_\\theta\\\\ &+\\left(2\\dot r\\dot\\varphi+r\\dot\\theta^{2}\\sin\\varphi\\cos\\varphi+r\\ddot\\varphi\\right)\\vec u_\\varphi\\end{aligned}\\quad\\text{[1.16]}$$",
+    "<p><b>No la memorices a ciegas: compruébala.</b> Si el punto se mueve en el plano $xOy$ ($\\varphi=0$ constante), queda $a_r=\\ddot r-r\\dot\\theta^2$, $a_\\theta=r\\ddot\\theta+2\\dot r\\dot\\theta$, $a_\\varphi=0$: las polares.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.5, pp. 33-35",
+    "txt": "U p.34"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto se mueve por una recta que gira: $\\rho=t$ (m), $\\theta=2t$ (rad). ¿Cuánto vale $a_\\theta$?",
+     "a": "$a_\\theta=\\rho\\ddot\\theta+2\\dot\\rho\\dot\\theta=0+2(1)(2)=4\\ \\text{m/s}^2$, aunque $\\ddot\\theta=0$."
+    },
+    {
+     "q": "¿Qué da [1.12] para un movimiento circular de radio $R$ con $\\dot\\theta=\\omega$ constante?",
+     "a": "$\\vec a=-R\\omega^2\\,\\vec u_\\rho$: la aceleración centrípeta, de módulo $R\\omega^2=v^2/R$."
+    },
+    {
+     "q": "¿Cuánto vale $d\\vec u_\\rho/dt$ si $\\dot\\theta=5$ rad/s?",
+     "a": "$5\\,\\vec u_\\theta$ (s$^{-1}$): perpendicular a $\\vec u_\\rho$, porque un unitario no cambia de módulo, solo gira."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s6",
+   "n": "6",
+   "titulo": "Componentes intrínsecas de la aceleración",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §1.6, pp. 35-36",
+    "txt": "U p.35"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s6.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Triedro intrínseco y radio de curvatura",
+   "html": [
+    "<p>En cada punto de la curva se monta un triedro que viaja con el punto. $\\vec\\tau$ es el <b>unitario tangente</b>. Al avanzar un arco $ds$, la tangente gira un ángulo $d\\varphi$: cuanto más rápido gira, más curvada está la curva. La <b>curvatura</b> es $1/\\rho=d\\varphi/ds$, y $\\rho$ es el <b>radio de curvatura</b>: el radio de la <b>circunferencia osculatriz</b>, la que mejor se ajusta a la curva en ese punto.</p>",
+    "<p>Como $|\\vec\\tau|=1$ siempre, su derivada es perpendicular a él (un unitario solo puede girar) y apunta hacia el centro de curvatura. Ese es el <b>unitario normal principal</b> $\\vec\\nu$, y la <b>primera fórmula de Frenet</b> dice cuánto vale:</p>",
+    "$$\\frac{d\\vec\\tau}{ds}=\\frac{\\vec\\nu}{\\rho}$$",
+    "<p>El tercer vector es la <b>binormal</b> $\\vec b=\\vec\\tau\\times\\vec\\nu$. El plano de $\\vec\\tau$ y $\\vec\\nu$ es el <b>plano osculador</b>. Ejemplo: en una circunferencia de radio $R$, $ds=R\\,d\\varphi$, luego $\\rho=ds/d\\varphi=R$; en una recta $\\vec\\tau$ no gira y $\\rho\\to\\infty$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.6, pp. 35-36",
+    "txt": "U p.35"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "$\\vec a=\\dfrac{dv}{dt}\\,\\vec\\tau+\\dfrac{v^2}{\\rho}\\,\\vec\\nu$",
+   "html": [
+    "<p>Se parte de $\\vec v=v\\,\\vec\\tau$ y se deriva con la regla del producto. Como $\\vec\\tau$ depende del arco, se usa la regla de la cadena y la primera fórmula de Frenet, $d\\vec\\tau/ds=\\vec\\nu/\\rho$:</p>",
+    "$$\\vec a=\\frac{d}{dt}(v\\,\\vec\\tau)=\\frac{dv}{dt}\\,\\vec\\tau+v\\,\\frac{d\\vec\\tau}{ds}\\,\\frac{ds}{dt}\\quad\\text{[1.17]}$$",
+    "<p>y con $d\\vec\\tau/ds=\\vec\\nu/\\rho$, $ds/dt=v$:</p>",
+    "$$\\boxed{\\ \\vec a=\\frac{dv}{dt}\\,\\vec\\tau+\\frac{v^{2}}{\\rho}\\,\\vec\\nu\\ }\\quad\\text{[1.18]}$$",
+    "<p>$\\vec\\nu$ es el unitario normal principal (apunta hacia el centro de curvatura) y $\\rho$ el radio de curvatura en ese punto. La aceleración está siempre en el <b>plano osculador</b> ($\\vec\\tau,\\vec\\nu$): no tiene componente binormal.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.6, p. 35",
+    "txt": "U p.35"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "triedro-intrinseco-at-an"
+  },
+  {
+   "t": "parte",
+   "archivo": "interactivo-triedro-helice.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Qué mide cada componente",
+   "html": [
+    "<p><b>Tangencial</b> $a_t=\\dfrac{dv}{dt}$: cambia el <i>módulo</i> de la velocidad. Es cero si el movimiento es uniforme, o en un máximo o mínimo de $v$.</p>",
+    "<p><b>Normal</b> $a_n=\\dfrac{v^2}{\\rho}$: cambia la <i>dirección</i>. Es cero si $v=0$, en un punto de inflexión ($\\rho\\to\\infty$) o si la trayectoria es recta. Si $a_t=0$ y $\\rho$ es constante, el movimiento es circular uniforme.</p>",
+    "<p>Ejemplo: frenando en una curva a la izquierda, $a_t\\lt0$ (hacia atrás) y $a_n\\gt0$ (hacia la izquierda): $\\vec a$ apunta entre ambas.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.6, p. 36",
+    "txt": "U p.36"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Cómo calcularlas si te dan $\\vec r(t)$",
+   "html": [
+    "<p>No hace falta conocer la curva: con $\\vec v$ y $\\vec a$ en cartesianas,</p>",
+    "$$a_t=\\frac{\\vec v\\cdot\\vec a}{v},\\qquad a_n=\\frac{|\\vec v\\times\\vec a|}{v}=\\sqrt{a^2-a_t^2},\\qquad \\rho=\\frac{v^2}{a_n}=\\frac{v^3}{|\\vec v\\times\\vec a|}$$",
+    "<p>y los unitarios $\\vec\\tau=\\vec v/v$, $\\vec\\nu=(\\vec a-a_t\\vec\\tau)/a_n$. Ejemplo completo en <a href=\"#p1\">P1</a>.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia (consecuencia de U §1.6, [1.18])",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Clasificación de movimientos con $a_t$ y $a_n$",
+   "html": [
+    "<table><tr><th></th><th>$a_n=0$</th><th>$a_n\\neq0$</th></tr>",
+    "<tr><td>$a_t=0$</td><td>rectilíneo uniforme</td><td>curvilíneo uniforme (circular uniforme si $\\rho$ es constante)</td></tr>",
+    "<tr><td>$a_t\\neq0$</td><td>rectilíneo variado</td><td>curvilíneo variado (el caso general)</td></tr></table>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Errores típicos",
+   "html": "<p>(1) Tomar $a_t=|\\vec a|$: solo es así en una recta. (2) Usar como radio de curvatura la coordenada $\\rho$ de las polares o el radio del cilindro: en una hélice de radio $R$ el radio de curvatura es mayor que $R$ (ver <a href=\"#p4\">P4</a>). (3) Creer que $a_n$ constante implica circunferencia: hace falta además $a_t=0$ (ver <a href=\"#e3\">E3</a>).</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un coche toma una curva de radio 50 m a 20 m/s y frena a razón de 3 m/s². ¿$a_t$, $a_n$ y $|\\vec a|$?",
+     "a": "$a_t=-3\\ \\text{m/s}^2$, $a_n=400/50=8\\ \\text{m/s}^2$, $|\\vec a|=\\sqrt{9+64}\\approx8{,}5\\ \\text{m/s}^2$."
+    },
+    {
+     "q": "En un punto de inflexión de la trayectoria, ¿cuánto vale $a_n$?",
+     "a": "Cero: allí $\\rho\\to\\infty$ y $a_n=v^2/\\rho\\to0$. La aceleración, si la hay, es tangente."
+    },
+    {
+     "q": "Con $\\vec v=(3,0)$ m/s y $\\vec a=(4,3)\\ \\text{m/s}^2$, ¿$a_t$, $a_n$ y $\\rho$?",
+     "a": "$a_t=\\vec v\\cdot\\vec a/v=12/3=4$, $a_n=\\sqrt{25-16}=3\\ \\text{m/s}^2$, $\\rho=v^2/a_n=9/3=3$ m."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s7",
+   "n": "7",
+   "titulo": "Velocidad areolar",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §1.7, pp. 36-37",
+    "txt": "U p.36"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s7.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Por qué importa aunque sea 🟡",
+   "html": "<p>En este tema es una definición más, pero es <b>la herramienta del tema 10</b> (movimiento bajo fuerzas centrales: órbitas, leyes de Kepler). Entiéndela ahora y te ahorrarás tiempo allí.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Velocidad areolar $\\vec v_a=\\tfrac12\\,\\vec r\\times\\vec v$",
+   "html": [
+    "<p>Mide el <b>área que barre el vector de posición por unidad de tiempo</b>. En $\\Delta t$ el vector $\\vec r$ barre casi un triángulo de lados $\\vec r$ y $\\Delta\\vec r$, cuya área (con dirección) es $\\Delta\\vec S=\\tfrac12\\,\\vec r\\times\\Delta\\vec r$. Dividiendo entre $\\Delta t$ y pasando al límite:</p>",
+    "$$\\vec v_a=\\frac{d\\vec S}{dt}=\\frac12\\left(\\vec r\\times\\vec v\\right)\\quad\\text{[1.19]}$$",
+    "<p>Es perpendicular al plano que forman $\\vec r$ y $\\vec v$. En un movimiento plano, en polares ($\\vec r=\\rho\\,\\vec u_\\rho$, $\\vec v=\\dot\\rho\\,\\vec u_\\rho+\\rho\\dot\\theta\\,\\vec u_\\theta$):</p>",
+    "$$|\\vec v_a|=\\tfrac12\\,\\rho^{2}\\,|\\dot\\theta|\\quad\\text{[1.20]}$$",
+    "<p>Unidades: m²/s.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §1.7, pp. 36-37",
+    "txt": "U p.36"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "velocidad-areolar"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Aceleración central $\\Rightarrow$ velocidad areolar constante",
+   "html": [
+    "<p>Derivando con la regla del producto, y como $\\vec v\\times\\vec v=\\vec 0$:</p>",
+    "$$\\frac{d\\vec v_a}{dt}=\\tfrac12\\left(\\vec v\\times\\vec v+\\vec r\\times\\vec a\\right)=\\tfrac12\\,\\vec r\\times\\vec a$$",
+    "<p>Si la aceleración es <b>central</b> (paralela a $\\vec r$, dirigida hacia $O$ o desde $O$), $\\vec r\\times\\vec a=\\vec 0$ y $\\vec v_a$ es constante: el movimiento es plano y barre áreas iguales en tiempos iguales (segunda ley de Kepler). En polares, $\\rho^2\\dot\\theta=\\text{cte}$: cuanto más cerca de $O$, más deprisa gira. Ejemplo con números en <a href=\"#p3\">P3</a>.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia (consecuencia de U §1.7, [1.19])",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": "<p>Confundir la velocidad areolar (m²/s) con la velocidad angular $\\dot\\theta$ (rad/s) o con la rapidez (m/s); o suponer $\\dot\\theta$ constante en un movimiento central: lo constante es $\\rho^2\\dot\\theta$, no $\\dot\\theta$.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto en movimiento circular uniforme, radio 2 m, $\\omega=3$ rad/s. ¿Velocidad areolar?",
+     "a": "$|\\vec v_a|=\\tfrac12\\rho^2\\dot\\theta=\\tfrac12\\cdot4\\cdot3=6\\ \\text{m}^2/\\text{s}$."
+    },
+    {
+     "q": "En un movimiento central, a 2 m de $O$ gira con $\\dot\\theta=1$ rad/s. ¿Cuánto vale $\\dot\\theta$ a 1 m?",
+     "a": "$\\rho^2\\dot\\theta$ constante: $4\\cdot1=1\\cdot\\dot\\theta\\Rightarrow\\dot\\theta=4$ rad/s."
+    },
+    {
+     "q": "¿Por qué un movimiento con aceleración central es plano?",
+     "a": "Porque $\\vec v_a=\\tfrac12\\vec r\\times\\vec v$ es un vector constante: $\\vec r$ y $\\vec v$ están siempre en el plano perpendicular a él."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "ejercicios",
+   "n": "8",
+   "titulo": "Ejercicios resueltos",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "ejercicios-intro.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-nucleo.html"
+  },
+  {
+   "t": "metodos"
+  },
+  {
+   "t": "ej",
+   "ref": "p1"
+  },
+  {
+   "t": "ej",
+   "ref": "e2"
+  },
+  {
+   "t": "ej",
+   "ref": "p2"
+  },
+  {
+   "t": "ej",
+   "ref": "e1"
+  },
+  {
+   "t": "ej",
+   "ref": "p3"
+  },
+  {
+   "t": "ej",
+   "ref": "e3"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-practica.html"
+  },
+  {
+   "t": "ej",
+   "ref": "p4"
+  },
+  {
+   "t": "ej",
+   "ref": "p5"
+  },
+  {
+   "t": "parte",
+   "archivo": "encuentra-error.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-teoria.html"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Si te toca una pregunta de teoría: «Componentes intrínsecas de la aceleración» o «Velocidad y aceleración en polares»",
+   "html": [
+    "<p>Guion propio (en este tema todavía no hay teoría de examen catalogada). Estructura que funciona para cualquier deducción de cinemática:</p>",
+    "<ol><li>Definición de partida y notación (qué es cada símbolo).</li><li>Deducción paso a paso, diciendo qué regla usas en cada uno (producto, cadena, Frenet, derivadas de los unitarios).</li><li>Resultado recuadrado e interpretación física de cada término.</li><li>Comprobación en un caso conocido (movimiento circular uniforme, recta).</li></ol>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Guion propio basado en U §1.5-1.6",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "respuesta-modelo.html"
+  },
+  {
+   "t": "h2",
+   "id": "chuleta",
+   "n": "9",
+   "titulo": "Chuleta, errores frecuentes y lista de comprobación",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "chuleta-tabla.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Otros errores frecuentes de este tema",
+   "html": [
+    "<ul>",
+    "    <li>Derivar componente a componente en polares o intrínsecas como si los unitarios fueran fijos.</li>",
+    "    <li>Escribir $\\dot\\theta$ en lugar de $\\rho\\dot\\theta$ en la velocidad transversal (unidades incoherentes).</li>",
+    "    <li>Confundir velocidad media (desplazamiento entre tiempo) con rapidez media (camino entre tiempo).</li>",
+    "    <li>Tomar $a_t=|\\vec a|$, o $dv/dt$ como el módulo de $d\\vec v/dt$.</li>",
+    "    <li>Usar la coordenada $\\rho$ o el radio de un cilindro como radio de curvatura.</li>",
+    "    <li>Dibujar la hodógrafa con las coordenadas $(x,y)$ en vez de $(\\dot x,\\dot y)$.</li>",
+    "    <li>Olvidar comprobar las condiciones iniciales al elegir el signo de una raíz al integrar.</li>",
+    "</ul>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "lista-comprobacion.html"
+  },
+  {
+   "t": "h2",
+   "id": "fuentes",
+   "n": "★",
+   "titulo": "Fuentes de este tema",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "panel-fuentes.html"
+  }
+ ]
+}

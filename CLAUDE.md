@@ -112,13 +112,16 @@ Reglas de contenido (para alguien que estudia por primera vez):
 Pipeline: (1) `fuentes-mecanica` → dossier del tema; (2) `resolutor-ejercicios` (puede ir en paralelo con 3 si el dossier ya está); (3) `redactor-tema`; (4) `revisor-tema`; (5) corregir, actualizar `index.html` y avisar al usuario. Al empezar un tema, la conversación principal coordina y **no** escribe el HTML a mano salvo retoques puntuales.
 Skills de diseño disponibles para el redactor: `frontend-design:frontend-design`, `carattere` (tipografía), `componi` (layout), `scrutinio` (accesibilidad/rendimiento), `lucida` (pulido final). Skill propio: `resumen-mecanica` (`.claude/skills/`).
 
-## 4b. Publicación en GitHub
-**Aún no hay repositorio.** Antes de crear uno, preguntar al usuario (público/privado, nombre; en Física es `luk224/Fisica_I`, público, con GitHub Pages). Mientras no exista, no se publica nada: el proyecto vive en local. Cuando exista, el procedimiento es el de Física (§4b de su CLAUDE.md):
-1. Tras cada tema o cambio coherente: `python herramientas/construir.py --probar` y solo subir si pasa.
+## 4b. Publicación en GitHub (obligatorio tras cada cambio)
+Repositorio: `git@github.com:luk224/Mecanica_I.git` (rama `main`, **público**). Web: https://luk224.github.io/Mecanica_I/ (GitHub Pages desde `main`, carpeta raíz; hay `.nojekyll`). En este equipo no hay `gh`: se sube por SSH.
+**Cada vez que se termine un tema o se haga un cambio en el proyecto, y antes de dar la tarea por cerrada:**
+1. Actualizar `index.html` (tarjeta del tema a «listo») si se terminó un tema. Ejecutar `python3 herramientas/construir.py --probar` y solo subir si pasa.
 2. `git add -A`, revisar `git status` (no debe entrar nada de `.gitignore`: los `.pdf` y el texto completo con copyright `fuentes_txt/artes.txt` se quedan fuera; `guia.md` y `examenes_por_tema.md` sí se suben).
-3. Commit en español («Tema 4: movimiento plano»), con la línea de coautoría del entorno. Un commit por tema; sin `--force`.
-4. `git pull --rebase origin main` si hace falta, `git push origin main`, y comprobar con `git log -1` / `git status`.
-Ojo: si el repo es **público**, los recortes del libro (`assets/img/*.png` sacados de U) quedarían publicados; decidir con el usuario si van en `.gitignore` o si el repo es privado.
+3. `git commit` con mensaje en español («Tema 4: movimiento plano»), con la línea de coautoría del entorno. Un commit por tema o cambio coherente; sin `--force`.
+4. `python3 herramientas/construir.py` otra vez regenera `cambios.html` con el commit nuevo: commit «Historial de cambios actualizado» si cambió.
+5. `git pull --rebase origin main` si hace falta, `git push origin main`, comprobar con `git log -1` / `git status` e indicar al usuario el enlace de la web.
+Si el push falla (red, credenciales), avisar al usuario en lugar de dejarlo sin subir en silencio.
+**Recortes del libro:** el repo es público. Antes de subir el primer recorte de U (`assets/img/*.png`), preguntar al usuario si se suben o se excluyen con `.gitignore` (en ese caso la web los mostrará rotos y solo se verán en local).
 
 ## 5. Comandos útiles
 - Buscar en el libro: `Grep pattern=… path=fuentes_txt/artes.txt` (con `-C` para contexto; el OCR rompe tildes y mayúsculas de los títulos: buscar palabras sueltas de la prosa).

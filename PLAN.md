@@ -18,7 +18,7 @@
 ## Fase 0 — Datos que faltan (pedir al usuario cuando se pueda; no bloquean los temas)
 - [ ] 0.1 **Guía docente en PDF** → `MECANICA/Guia.pdf`, extraer a `fuentes_txt/guia.txt`; completar `fuentes_txt/guia.md`, CLAUDE.md §2 «Sistema de evaluación» y el bloque «Cómo se aprueba» de `index.html` (formato del examen, PEC, fechas, código de la asignatura). Confirmar el reparto de secciones de los capítulos 1, 3 y 4 entre temas (1-2, 4-5, 6-7).
 - [ ] 0.2 **Exámenes reales** → `MECANICA/Examenes/*.pdf`; extraer a `fuentes_txt/examenes/*.txt` y catalogar por tema en `fuentes_txt/examenes_por_tema.md` (formato en su cabecera). Después, revisar los temas ya hechos para añadir sus X al Núcleo.
-- [ ] 0.3 **Repositorio GitHub**: preguntar al usuario si quiere uno (nombre, público/privado, GitHub Pages) y qué hacer con los recortes del libro si es público (CLAUDE.md §4b). Al crearlo: `git init`, primer commit, y `construir.py` empezará a generar `cambios.html`.
+- [x] 0.3 Hecho 2026-12-05: `luk224/Mecanica_I` (público), subido por SSH; Pages en https://luk224.github.io/Mecanica_I/. (Original: **Repositorio GitHub**: preguntar al usuario si quiere uno (nombre, público/privado, GitHub Pages) y qué hacer con los recortes del libro si es público (CLAUDE.md §4b). Al crearlo: `git init`, primer commit, y `construir.py` empezará a generar `cambios.html`.)
 - [ ] 0.4 Prueba de humo de `herramientas/tema_datos.py generar` con el tema 1 (primer tema real): si el generador o alguna prueba depende de algo propio de Física, adaptarlo aquí y anotarlo.
 
 ## Fase A — Temas (formato «estudio» desde el principio; flujo CLAUDE.md §4)

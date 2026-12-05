@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%232f5bd8%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2240%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3EM%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mecánica I UNED · Resúmenes</title>
+<link rel="stylesheet" href="assets/resumen.css">
+<style>
+/* Índice: estilo «cuaderno de papel cálido» (inspirado en Notion). No afecta a los temas. */
+:root{--bg:#fbfaf7;--paper:#f6f5f4;--fg:#111;--mut:#615d59;--card:#fff;--bd:rgba(0,0,0,.08);--acc:#0075de;--tint:#e6f3fe;--ok:#1a7f4b;--okbg:#e7f5ed;
+  --serif:'Lyon Text','Source Serif Pro','Source Serif 4',Georgia,serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+:root[data-theme="dark"]{--bg:#191817;--paper:#222120;--fg:#f1efec;--mut:#a8a29c;--card:#242322;--bd:rgba(255,255,255,.1);--acc:#62aef0;--tint:#14304a;--ok:#6fd09b;--okbg:#17301f}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 var(--sans)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px 64px}
+
+/* Portada */
+.cover{position:relative;margin:20px 0 0;border-radius:16px;overflow:hidden;min-height:300px;display:flex;align-items:flex-end;border:1px solid var(--bd);background:#1a2b4a}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,16,30,.85) 0%,rgba(10,16,30,.35) 60%,rgba(10,16,30,.1) 100%)}
+.cover .in{position:relative;z-index:1;padding:32px;color:#fff;max-width:640px}
+.cover .kick{display:inline-block;font:600 12px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(10,16,30,.72);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:99px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.cover h1{font:600 clamp(2rem,5.5vw,3.3rem)/1.08 var(--serif);letter-spacing:-.02em;margin:.25em 0 .3em}
+.cover p{margin:0;color:#e8edf5;font-size:1rem}
+
+/* Progreso */
+.prog{display:flex;align-items:center;gap:14px;margin:18px 0 0;padding:14px 18px;background:var(--paper);border:1px solid var(--bd);border-radius:12px;font-size:14px;color:var(--mut)}
+.prog b{color:var(--fg);white-space:nowrap}
+
+/* Módulos */
+.mod{position:relative;margin:44px 0 14px;border-radius:12px;overflow:hidden;min-height:96px;display:flex;align-items:flex-end;border:1px solid var(--bd);background:#1a2b4a}
+.mod img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mod::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,16,30,.82) 0%,rgba(10,16,30,.45) 70%,rgba(10,16,30,.25) 100%)}
+.mod div{position:relative;z-index:1;padding:16px 22px;color:#fff}
+.mod small{display:block;font:600 11.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#bfe0ff}
+.mod h2{margin:2px 0 0;font:600 1.45rem/1.2 var(--serif);letter-spacing:-.01em;border:0;padding:0;color:#fff}
+.mod span{display:block;font-size:13px;color:#d6dde9;margin-top:2px}
+.mod .pec b{color:#fff;background:rgba(98,174,240,.35);border-radius:99px;padding:1px 9px;margin-right:2px}
+
+/* Tarjetas */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.card{display:flex;flex-direction:column;gap:4px;border:1px solid var(--bd);border-radius:12px;background:var(--card);padding:18px 20px;text-decoration:none;color:var(--fg);font:15px/1.4 var(--sans);transition:border-color .15s,background .15s,transform .15s}
+a.card:hover{border-color:var(--acc);background:var(--tint);transform:translateY(-2px)}
+a.card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.card .th{width:100%;height:auto;aspect-ratio:240/90;background:var(--paper);border:1px solid var(--bd);border-radius:8px;margin-bottom:10px}
+.card.off .th{opacity:.75}
+.card .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.card .num{font:600 1.7rem/1 var(--serif);letter-spacing:-.02em;color:var(--acc)}
+.card b{font:600 1.05rem/1.3 var(--serif)}
+.card small{color:var(--mut);font-size:13.5px}
+.badge{font:600 11px var(--sans);border-radius:99px;padding:3px 9px;background:var(--okbg);color:var(--ok)}
+.card.off{background:var(--paper);border-style:dashed}
+.card.off .num{color:var(--mut)}
+.card.off .badge{background:transparent;border:1px solid var(--bd);color:var(--mut)}
+
+.card{position:relative}
+.card-link{color:inherit;text-decoration:none}
+.card-link::after{content:"";position:absolute;inset:0;border-radius:12px;z-index:1}
+.card--sim:hover{border-color:var(--acc);background:var(--tint);transform:translateY(-2px)}
+.card-link:focus-visible{outline:none}
+.card-link:focus-visible::after{outline:2px solid var(--acc);outline-offset:2px}
+.btn-sim{position:relative;z-index:2;align-self:flex-start;margin-top:10px;min-height:40px;display:inline-flex;align-items:center;gap:6px;padding:0 14px;border-radius:99px;border:1px solid var(--acc);color:var(--acc);background:var(--card);font:600 13.5px var(--sans);text-decoration:none}
+.btn-sim:hover{background:var(--acc);color:var(--card)}
+.btn-sim:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.foot{margin-top:56px;padding-top:16px;border-top:1px solid var(--bd);font-size:12.5px;color:var(--mut)}
+.foot a{color:inherit}
+@media (max-width:600px){.cover{min-height:240px}.cover .in{padding:22px}.wrap{padding:0 14px 48px}.mod h2{font-size:1.2rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{.cover img,.mod img{display:none}.btn-sim{display:none}}
+.crono{margin:18px 0 0;padding:16px 18px;background:var(--paper);border:1px solid var(--bd);border-radius:12px}
+.crono h2{margin:0 0 10px;font:600 1.1rem var(--serif);border:0;padding:0}
+.crono .nota{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin:0;padding:0;list-style:none}
+.crono .nota li{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px 12px;font-size:14px}
+.crono .nota li b{display:block;font-weight:600}
+.crono .nota li span{color:var(--mut);font-size:13px}
+.crono p{margin:10px 0 0;font-size:13.5px;color:var(--mut)}
+.crono p b{color:var(--fg)}
+</style>
+<style>
+.prog .barra{flex:1;height:8px;border-radius:99px;background:var(--bd);overflow:hidden;min-width:80px}
+.prog .barra i{display:block;height:100%;width:0;background:var(--acc);border-radius:99px}
+.crono ul.enfoque{margin:8px 0 0;padding-left:1.2em;font-size:14px}
+.crono .pend{border-left:3px solid var(--acc);padding-left:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="cover">
+<img src="assets/img/stock/f2.jpg" alt="Vía Láctea sobre un bosque de noche" width="900" height="600" style="object-position:center 40%">
+<div class="in"><div class="kick">UNED · Grado en Ingeniería · Mecánica I</div>
+<h1>Mecánica I — resúmenes de estudio</h1>
+<p>Un resumen por tema, organizado en los 6 bloques de la guía docente: cinemática, estática y dinámica del punto. Ejercicios resueltos paso a paso y fuentes (libro + página) en cada bloque. Libro oficial: <i>Mariano Artés Gómez, Mecánica (2.ª ed., UNED)</i>, capítulos 1-9.</p></div>
+</header>
+<div class="prog"><b id="cuenta">0 de 12 temas listos</b><span class="barra" aria-hidden="true"><i id="barra"></i></span></div>
+<div class="prog"><b>Para repasar</b><span><a href="temas/formulario.html">Fórmulas de los temas terminados y resumen de una página →</a></span></div>
+<section class="crono"><h2>Qué entra y cómo se aprueba</h2>
+<ul class="nota">
+<li><b>Temario · 12 temas</b><span>6 bloques = capítulos 1-9 del libro de Artés. Del capítulo 10 en adelante (geometría de masas, dinámica de sistemas y del sólido…) no entra.</span></li>
+<li><b>Cinemática · temas 1-5</b><span>Punto, sistemas, movimiento relativo, movimiento plano y esférico.</span></li>
+<li><b>Estática · temas 6-8</b><span>Punto, sistemas (sólido rígido) e hilos.</span></li>
+<li><b>Dinámica del punto · temas 9-12</b><span>Punto libre, fuerzas centrales, punto ligado y movimiento relativo.</span></li>
+</ul>
+<p><b>La guía pide especial atención a:</b></p>
+<ul class="enfoque">
+<li>la cinemática del <b>movimiento plano y esférico</b> (temas 4-5),</li>
+<li>la <b>estática de hilos</b> (tema 8),</li>
+<li>los <b>principios y teoremas fundamentales de la dinámica</b> (tema 9),</li>
+<li>sin descuidar fuerzas centrales, punto ligado y movimiento relativo (temas 10-12).</li>
+</ul>
+<p class="pend"><b>Pendiente:</b> formato del examen, PEC y fechas. Se completarán cuando esté la guía docente completa; aquí no se inventa nada.</p>
+</section>
+
+<div class="mod"><img src="assets/img/stock/f1.jpg" alt="" loading="lazy" style="object-position:center 55%"><div><small>Bloque 1 · temas 1-2 · capítulo 1</small><h2>Cinemática del punto y de los sistemas</h2></div></div>
+<div class="grid">
+<div class="card off" data-t="1" data-href="temas/tema_01_cinematica_punto.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M20 74C60 70 80 20 130 24S200 70 226 30" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="24" r="4" fill="var(--acc)"/><path d="M130 24L176 22M168.1 26.2L176 22L167.8 18.4" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 24L126 62M122.9 53.6L126 62L130.7 54.4" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="182" y="16" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">v</text><text x="142" y="64" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">a</text></svg><div class="top"><span class="num">1</span><span class="badge">pendiente</span></div><b>Cinemática del punto</b><small>Trayectoria, velocidad, aceleración, componentes intrínsecas · cap. 1, §1.1–1.7</small></div>
+<div class="card off" data-t="2" data-href="temas/tema_02_cinematica_sistemas.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M70 70L150 30L190 66Z" fill="var(--tint)" stroke="none"/><path d="M120 86L120 8M116.1 16.1L120 8L123.9 16.1" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 30L176 46M167.2 45.0L176 46L171.2 38.4" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 70L52 52M55.2 60.4L52 52L60.7 55.0" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="134" y="16" font-size="16" text-anchor="middle" fill="var(--acc)" font-family="Georgia,serif" font-style="italic">ω</text></svg><div class="top"><span class="num">2</span><span class="badge">pendiente</span></div><b>Cinemática de los sistemas</b><small>Sólido rígido, grupo cinemático, eje instantáneo, axoides · cap. 1, §1.8–1.16</small></div>
+</div>
+<div class="mod"><img src="assets/img/stock/f4.jpg" alt="" loading="lazy" style="object-position:center 40%"><div><small>Bloque 2 · tema 3 · capítulo 2</small><h2>Cinemática del movimiento relativo</h2></div></div>
+<div class="grid">
+<div class="card off" data-t="3" data-href="temas/tema_03_movimiento_relativo.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M30 78H120M30 78V18" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 60L190 30M120 60L150 0" stroke="var(--acc)" fill="none" stroke-width="1.8" stroke-linecap="round"/><path d="M130 50A22 22 0 0 1 150 40" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="176" cy="18" r="4.5" fill="var(--acc)"/><text x="40" y="14" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">O</text><text x="130" y="74" font-size="14" text-anchor="middle" fill="var(--acc)" font-family="Georgia,serif" font-style="italic">O′</text></svg><div class="top"><span class="num">3</span><span class="badge">pendiente</span></div><b>Cinemática del movimiento relativo</b><small>Arrastre, Coriolis, triedros fijo y móvil · cap. 2</small></div>
+</div>
+<div class="mod"><img src="assets/img/stock/f6.jpg" alt="" loading="lazy" style="object-position:center 50%"><div><small>Bloque 3 · temas 4-5 · capítulo 3</small><h2>Movimiento plano y esférico</h2><span class="pec"><b>🔴</b> Prioridad de la guía</span></div></div>
+<div class="grid">
+<div class="card off" data-t="4" data-href="temas/tema_04_movimiento_plano.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M14 76H226" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="110" cy="46" r="30" fill="var(--tint)" stroke="var(--acc)" stroke-width="2"/><circle cx="110" cy="76" r="4" fill="var(--acc)"/><path d="M110 46L140 46" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 16L160 16M151.9 19.9L160 16L151.9 12.1" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 46L135 46M126.9 49.9L135 46L126.9 42.1" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="128" y="90" font-size="13" text-anchor="middle" fill="var(--acc)" font-family="Georgia,serif" font-style="italic">I</text><text x="176" y="20" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">v</text></svg><div class="top"><span class="num">4</span><span class="badge">pendiente</span></div><b>Movimiento plano</b><small>CIR, base y ruleta, Euler-Savary, cinemas · cap. 3, §3.1–3.11</small></div>
+<div class="card off" data-t="5" data-href="temas/tema_05_movimiento_esferico.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><circle cx="120" cy="46" r="34" fill="var(--tint)" stroke="var(--mut)" stroke-width="1.3"/><ellipse cx="120" cy="46" rx="34" ry="10" fill="none" stroke="var(--mut)" stroke-width="1" stroke-dasharray="3 3"/><circle cx="120" cy="46" r="3.5" fill="var(--acc)"/><path d="M120 46L150 8M146.3 16.2L150 8L142.3 13.6" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M138 18A24 8 -20 1 1 164 14" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="166" y="34" font-size="16" text-anchor="middle" fill="var(--acc)" font-family="Georgia,serif" font-style="italic">ω</text></svg><div class="top"><span class="num">5</span><span class="badge">pendiente</span></div><b>Movimiento esférico</b><small>Ángulos de Euler, precesión · cap. 3, §3.12–3.15</small></div>
+</div>
+<div class="mod"><img src="assets/img/stock/f1.jpg" alt="" loading="lazy" style="object-position:center 20%"><div><small>Bloque 4 · temas 6-7 · capítulo 4</small><h2>Estática del punto y de los sistemas</h2></div></div>
+<div class="grid">
+<div class="card off" data-t="6" data-href="temas/tema_06_estatica_punto.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M30 76L210 76L210 26Z" fill="var(--tint)" stroke="none"/><path d="M30 76L210 26" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="130" cy="48" r="6" fill="var(--acc)"/><path d="M130 48L130 84M126.1 75.9L130 84L133.9 75.9" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M130 48L116 2M121.9 8.9L116 2L114.4 10.9" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="146" y="88" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">P</text><text x="100" y="16" font-size="14" text-anchor="middle" fill="var(--acc)" font-family="Georgia,serif" font-style="italic">N</text></svg><div class="top"><span class="num">6</span><span class="badge">pendiente</span></div><b>Estática del punto</b><small>Ligaduras, punto ligado, rozamiento · cap. 4, §4.1–4.8</small></div>
+<div class="card off" data-t="7" data-href="temas/tema_07_estatica_sistemas.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M30 46H210" stroke="var(--acc)" stroke-width="5" stroke-linecap="round"/><path d="M50 50L40 66H60Z" fill="var(--tint)" stroke="var(--mut)" stroke-width="1.3"/><path d="M190 50L180 66H200Z" fill="var(--tint)" stroke="var(--mut)" stroke-width="1.3"/><path d="M180 70H200" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M110 10L110 40M106.1 31.9L110 40L113.9 31.9" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 18L150 40M146.1 31.9L150 40L153.9 31.9" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="98" y="22" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">F₁</text><text x="164" y="24" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">F₂</text></svg><div class="top"><span class="num">7</span><span class="badge">pendiente</span></div><b>Estática de los sistemas</b><small>Equilibrio del sólido, apoyos, rodadura · cap. 4, §4.9–4.17</small></div>
+</div>
+<div class="mod"><img src="assets/img/stock/f4.jpg" alt="" loading="lazy" style="object-position:center 70%"><div><small>Bloque 5 · tema 8 · capítulo 5</small><h2>Estática de hilos</h2><span class="pec"><b>🔴</b> Prioridad de la guía</span></div></div>
+<div class="grid">
+<div class="card off" data-t="8" data-href="temas/tema_08_estatica_hilos.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M30 12V80M210 12V80" stroke="var(--mut)" stroke-width="3" stroke-linecap="round"/><path d="M30.0 16.0L40.0 30.5L50.0 42.0L60.0 51.6L70.0 59.3L80.0 65.3L90.0 69.8L100.0 72.9L110.0 74.8L120.0 75.4L130.0 74.8L140.0 72.9L150.0 69.8L160.0 65.3L170.0 59.3L180.0 51.6L190.0 42.0L200.0 30.5L210.0 16.0" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M120 75L150 75M141.9 78.9L150 75L141.9 71.1" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="162" y="88" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">T₀</text></svg><div class="top"><span class="num">8</span><span class="badge">pendiente</span></div><b>Estática de hilos</b><small>Funicular, catenaria, puente colgante · cap. 5</small></div>
+</div>
+<div class="mod"><img src="assets/img/stock/f2.jpg" alt="" loading="lazy" style="object-position:center 60%"><div><small>Bloque 6 · temas 9-12 · capítulos 6-9</small><h2>Dinámica del punto</h2><span class="pec"><b>🔴</b> Prioridad de la guía: teoremas fundamentales (tema 9)</span></div></div>
+<div class="grid">
+<div class="card off" data-t="9" data-href="temas/tema_09_dinamica_punto_libre.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M14 80H228M22 86V10" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 78C70 0 150 0 214 78" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="120" cy="20" r="4.5" fill="var(--acc)"/><path d="M120 24L120 54M116.1 45.9L120 54L123.9 45.9" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 70C60 -14 170 -14 222 70" stroke="var(--mut)" fill="none" stroke-width="1" stroke-dasharray="4 4"/><text x="138" y="48" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">mg</text></svg><div class="top"><span class="num">9</span><span class="badge">pendiente</span></div><b>Dinámica del punto material libre</b><small>Teoremas fundamentales, medio resistente, tiro · cap. 6</small></div>
+<div class="card off" data-t="10" data-href="temas/tema_10_fuerzas_centrales.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><ellipse cx="120" cy="45" rx="86" ry="34" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="74" cy="45" r="7" fill="var(--tint)" stroke="var(--acc)" stroke-width="2"/><circle cx="170" cy="18" r="5" fill="var(--acc)"/><path d="M170 18L124 33M130.3 26.3L124 33L132.9 33.6" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="140" y="20" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">F(r)</text></svg><div class="top"><span class="num">10</span><span class="badge">pendiente</span></div><b>Movimiento en un campo de fuerzas centrales</b><small>Binet, Kepler, dos cuerpos · cap. 7</small></div>
+<div class="card off" data-t="11" data-href="temas/tema_11_dinamica_punto_ligado.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><path d="M40 20A90 90 0 0 0 200 20" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="66" r="6" fill="var(--acc)"/><path d="M76 66L96 36M93.8 44.7L96 36L88.4 41.6" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M76 66L76 88M72.1 79.9L76 88L79.9 79.9" stroke="var(--mut)" fill="none" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="106" y="40" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">N</text><text x="92" y="86" font-size="14" text-anchor="middle" fill="var(--mut)" font-family="Georgia,serif" font-style="italic">mg</text></svg><div class="top"><span class="num">11</span><span class="badge">pendiente</span></div><b>Dinámica del punto material ligado</b><small>Curvas y superficies lisas, péndulo, geodésicas · cap. 8</small></div>
+<div class="card off" data-t="12" data-href="temas/tema_12_dinamica_movimiento_relativo.html"><svg class="th" viewBox="0 0 240 90" aria-hidden="true"><circle cx="120" cy="50" r="34" fill="var(--tint)" stroke="var(--mut)" stroke-width="1.3"/><path d="M120 6V94" stroke="var(--mut)" stroke-width="1" stroke-dasharray="3 3"/><path d="M100 10A26 7 0 1 0 140 10" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M140 10L132 7" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 34L152 64" stroke="var(--mut)" fill="none" stroke-width="1" stroke-dasharray="2 3"/><path d="M150 34L160 62M154.0 55.4L160 62L161.4 52.8" stroke="var(--acc)" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="184" y="40" font-size="12" text-anchor="middle" fill="var(--acc)" font-family="Georgia,serif" font-style="italic">Coriolis</text></svg><div class="top"><span class="num">12</span><span class="badge">pendiente</span></div><b>Dinámica del movimiento relativo</b><small>Fuerzas de inercia, caída libre, Foucault · cap. 9</small></div>
+</div>
+
+<footer class="foot">Fotografías de <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (licencia Unsplash), solo decorativas. Estilo del índice igual que el de Física I. Proyecto gemelo de Física I: misma metodología.</footer>
+</div>
+<script>
+/* progreso: cuenta las tarjetas ya enlazadas (tema listo = a.card[data-t]) */
+(function(){var n=document.querySelectorAll('a.card[data-t]').length,t=document.querySelectorAll('.card[data-t]').length;
+document.getElementById('cuenta').textContent=n+' de '+t+' temas listos';document.getElementById('barra').style.width=(t?100*n/t:0)+'%'})();
+/* al volver desde un tema, scroll automático hasta su tarjeta */
+(function(){try{var p=sessionStorage.getItem('volverA');if(!p)return;sessionStorage.removeItem('volverA');
+var c=[].slice.call(document.querySelectorAll('a.card')).filter(function(a){return a.pathname===p})[0];if(!c)return;
+function go(){c.scrollIntoView({block:'center'});c.classList.add('vuelta');setTimeout(function(){c.classList.remove('vuelta')},2200)}
+if(document.readyState==='complete')go();else window.addEventListener('load',go)}catch(e){}})();
+</script>
+<style>a.card.vuelta{outline:3px solid var(--acc);outline-offset:3px;transition:outline-color .6s}</style>
+<script defer src="assets/busqueda.js"></script>
+</body>
+</html>

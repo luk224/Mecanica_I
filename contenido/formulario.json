@@ -1,0 +1,83 @@
+{
+ "_nota": "lema/idea/ojo de cada tema: se rellenan al terminar el tema (los usa herramientas/formulario.py). Constantes: añadir solo las que usen los temas.",
+ "temas": {
+  "1": {
+   "lema": "Cinemática del punto",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "2": {
+   "lema": "Cinemática de los sistemas",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "3": {
+   "lema": "Cinemática del movimiento relativo",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "4": {
+   "lema": "Movimiento plano",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "5": {
+   "lema": "Movimiento esférico",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "6": {
+   "lema": "Estática del punto",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "7": {
+   "lema": "Estática de los sistemas",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "8": {
+   "lema": "Estática de hilos",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "9": {
+   "lema": "Dinámica del punto material libre",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "10": {
+   "lema": "Movimiento en un campo de fuerzas centrales",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "11": {
+   "lema": "Dinámica del punto material ligado",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  },
+  "12": {
+   "lema": "Dinámica del movimiento relativo",
+   "idea": "(pendiente: se escribe al terminar el tema)",
+   "ojo": "(pendiente)"
+  }
+ },
+ "constantes": [
+  [
+   "Aceleración de la gravedad",
+   "$g=9{,}81\\ \\text{m/s}^2$"
+  ],
+  [
+   "Constante de gravitación",
+   "$G=6{,}67\\times10^{-11}\\ \\mathrm{N\\cdot m^2/kg^2}$"
+  ],
+  [
+   "Velocidad angular de la Tierra",
+   "$\\omega_T=7{,}29\\times10^{-5}$ rad/s"
+  ],
+  [
+   "Ángulos",
+   "$180^\\circ=\\pi$ rad; 1 rpm $=2\\pi/60$ rad/s"
+  ]
+ ]
+}

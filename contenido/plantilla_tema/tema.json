@@ -1,0 +1,46 @@
+{
+ "num": 0,
+ "kick": "Bloque N · Tema NN",
+ "titulo": "Título del tema",
+ "descripcion": "Una frase: qué vas a aprender y para qué sirve.",
+ "chips": [
+  "Libro oficial: Artés, Mecánica, cap. N (pp. …)",
+  "Ejercicios de examen real: N (todos conservados)",
+  "Ejercicios del libro (fin de capítulo): N",
+  "⏱ ruta rápida ~3 h · completa ~6 h"
+ ],
+ "pie": "Resumen generado a partir de los libros y exámenes indicados. Numeración de páginas: la impresa en U; el resto sin página, ver leyenda.",
+ "titulo_pagina": "Mecánica I · Tema NN Título del tema",
+ "archivo": "tema_NN_slug.html",
+ "examenes_requeridos": ["Examen Febrero 2025 (1ª semana) P-1"],
+ "figuras": {
+  "nombre-de-la-figura": {
+   "w": "320", "h": "200",
+   "label": "Texto alternativo breve",
+   "pie": "Pie de figura: qué se ve y qué hay que fijarse.",
+   "src": {"l": "P", "ref": "Diagrama propio (ver U Ej. N.N)", "txt": "P"}
+  }
+ },
+ "bloques": [
+  {"t": "parte", "archivo": "en5.html"},
+  {"t": "parte", "archivo": "decide.html"},
+  {"t": "h2", "id": "s1", "n": "1", "titulo": "Primer concepto", "prio": 1,
+   "src": {"l": "U", "ref": "U §N.N, pp. NN-NN", "txt": "U p.NN"}},
+  {"t": "caja", "k": "thm", "h": "Ley o definición", "html": ["<p>Idea en lenguaje llano y la fórmula $F=ma$.</p>"],
+   "src": {"l": "U", "ref": "U §N.N ec. (N.N), p. NN", "txt": "U p.NN"}},
+  {"t": "caja", "k": "warn", "h": "Error típico", "html": "<p>…</p>"},
+  {"t": "fig", "ref": "nombre-de-la-figura"},
+  {"t": "test", "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [{"q": "Pregunta 1", "a": "Respuesta y por qué."}]},
+  {"t": "parte", "archivo": "ejercicios-intro.html"},
+  {"t": "parte", "archivo": "nivel-nucleo.html"},
+  {"t": "ej", "ref": "x1"},
+  {"t": "metodos"},
+  {"t": "parte", "archivo": "nivel-practica.html"},
+  {"t": "ej", "ref": "e1"},
+  {"t": "parte", "archivo": "nivel-teoria.html"},
+  {"t": "parte", "archivo": "chuleta-tabla.html"},
+  {"t": "parte", "archivo": "lista-comprobacion.html"},
+  {"t": "parte", "archivo": "panel-fuentes.html"}
+ ]
+}

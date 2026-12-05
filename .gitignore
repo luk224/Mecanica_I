@@ -1,0 +1,13 @@
+# Texto completo extraído del libro (con copyright; se regenera desde el PDF, ver CLAUDE.md §1)
+fuentes_txt/artes.txt
+fuentes_txt/examenes/*.txt
+fuentes_txt/dossier_*.md
+# PDFs del libro y exámenes, y temporales
+*.pdf
+segs.json
+__pycache__/
+*.pyc
+assets/img/pag_tmp*.png
+
+# Copias temporales de las pruebas en navegador
+temas/_tmp_*.html

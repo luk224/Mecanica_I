@@ -1,0 +1,116 @@
+/* Componentes del formato «estudio» (tema 5): prioridades, resumen de 5 minutos, mini-tests, ejemplos opcionales. */
+.prio{display:inline-block;font:700 11px/1 var(--sans);letter-spacing:.04em;padding:3px 8px;border-radius:99px;margin-left:.5em;vertical-align:middle;white-space:nowrap;border:1px solid var(--bd);background:var(--card);color:var(--fg)}
+.prio.p1{border-color:var(--warn-b);color:var(--warn-b)}
+.prio.p2{border-color:var(--tip-b);color:var(--tip-b)}
+.prio.p3{color:var(--mut)}
+.leyprio{display:flex;flex-wrap:wrap;gap:8px 18px;font:13px var(--sans);margin:.8em 0;color:var(--mut)}
+
+.en5{border:2px solid var(--acc);border-radius:12px;padding:6px 20px 14px;margin:1.4em 0;background:var(--card)}
+.en5>h2{margin:.5em 0 .2em;padding:0;border:0;font-size:1.35rem}
+.en5 h3{font-size:1.02rem;margin:1.1em 0 .2em;font-family:var(--sans)}
+.en5 table{width:100%;border-collapse:collapse;font-size:.93rem}
+.en5 th,.en5 td{border:1px solid var(--bd);padding:5px 9px;text-align:left;vertical-align:top}
+.dcev{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:.6em 0}
+.dcev>div{border:1px solid var(--bd);border-radius:10px;padding:8px 11px;font:14px/1.4 var(--sans);background:var(--bg)}
+.dcev b{display:block;color:var(--acc);font-size:1.02rem}
+.rutas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;margin:.6em 0}
+.rutas>div{border:1px solid var(--bd);border-radius:10px;padding:9px 12px;font:14px/1.45 var(--sans);background:var(--bg)}
+.rutas b{color:var(--acc)}
+
+table.decide{width:100%;border-collapse:collapse;font-size:.93rem;margin:.8em 0}
+table.decide th,table.decide td{border:1px solid var(--bd);padding:6px 9px;text-align:left;vertical-align:top}
+table.decide th{background:var(--card);font-family:var(--sans);font-size:.85rem}
+table.decide td:first-child{font-weight:600}
+
+details.mas{border:1px dashed var(--bd);border-radius:10px;margin:1em 0;padding:0 14px;background:transparent}
+details.mas>summary{cursor:pointer;font:600 14px var(--sans);padding:9px 0;color:var(--mut)}
+details.mas[open]>summary{border-bottom:1px dashed var(--bd);margin-bottom:6px}
+details.mas>.box{margin:.6em 0 .8em}
+
+details.check{border:1px solid var(--intu-b);border-radius:10px;margin:1.4em 0;padding:0 16px;background:var(--intu)}
+details.check>summary{cursor:pointer;font:700 14px var(--sans);padding:10px 0;color:var(--intu-b)}
+details.check ol{padding-left:1.3em;margin:.4em 0 .8em}
+details.check li{margin:.55em 0}
+details.check details{display:inline-block;margin-left:.3em;font:14px var(--sans)}
+details.check details>summary{cursor:pointer;color:var(--acc);display:inline}
+details.check details[open]{display:block;margin:.3em 0 0;padding:6px 10px;border-left:3px solid var(--acc);background:var(--bg);border-radius:0 6px 6px 0}
+
+.nivel{margin:2.2em 0 .4em;padding:8px 14px;border-left:6px solid var(--acc);background:var(--card);border-radius:0 10px 10px 0;font-family:var(--sans)}
+.nivel b{display:block;font-size:1.1rem}
+.nivel span{color:var(--mut);font-size:.9rem}
+table.metodos{width:100%;border-collapse:collapse;font-size:.9rem;margin:.6em 0}
+table.metodos th,table.metodos td{border:1px solid var(--bd);padding:5px 8px;text-align:left;vertical-align:top}
+table.metodos th{background:var(--card);font-family:var(--sans)}
+details.sol>summary .prio{font-size:10px;margin-left:.4em}
+ul.checklist input{margin-right:.5em}
+
+@media print{
+  details.mas,details.check{break-inside:avoid;border:.7pt solid #666}
+  .en5{border:1pt solid #000}
+  details.check{display:none}
+  .prio{border:.6pt solid #000;color:#000}
+}
+
+/* Figuras SVG de carga perezosa: el hueco conserva la proporción para que la página no salte al cargarlas */
+.figph{width:100%;max-width:min(100%,360px);margin:0 auto;box-sizing:border-box;border:1px dashed var(--bd);border-radius:8px;background:var(--card);display:flex;align-items:center;justify-content:center;padding:8px;color:var(--mut);font:12px/1.4 var(--sans);text-align:center}
+.pistas-intro{font:14px var(--sans);color:var(--mut);margin:.6em 0 .2em}
+details.pista>summary{color:var(--acc)}
+details.pasos>summary{color:var(--fg)}
+.previa{border-left:4px solid var(--acc);background:var(--tint);border-radius:0 8px 8px 0;padding:8px 12px;margin:.8em 0;font:15px var(--sans)}
+
+/* Vistas del tema (solo en pantalla; al imprimir sale todo). Las pone assets/estudio.js. */
+.vistas{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:1em 0 0;font-family:var(--sans)}
+.vistas button{font:600 13.5px var(--sans);background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:99px;padding:6px 14px;cursor:pointer}
+.vistas button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.vistas .ves{margin-left:auto;font:600 13.5px var(--sans);color:var(--mut);display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+@media screen{
+  body.v-teoria [data-vg="dec"],body.v-teoria [data-vg="ejer"]{display:none}
+  body.v-ejercicios [data-vg="intro"],body.v-ejercicios [data-vg="teo"],body.v-ejercicios [data-vg="cierre"]{display:none}
+  body.v-examen [data-vg="intro"],body.v-examen [data-vg="dec"],body.v-examen [data-vg="teo"],body.v-examen [data-vg="cierre"]{display:none}
+  body.v-examen [data-vg="ejer"]:not([data-examen]):not(h2){display:none}
+  body.solo-esencial [data-extra]{display:none}
+  .vh,.side-toc a[hidden],.mnav-list a[hidden]{display:none!important}
+}
+@media print{.vistas{display:none}}
+
+/* Series de práctica al azar (assets/practica.js, temas/practica.html) */
+.drill{border:2px solid var(--acc);border-radius:12px;padding:10px 16px 14px;margin:1.2em 0;background:color-mix(in srgb,var(--acc) 4%,var(--card));font-family:var(--sans);min-height:90px}
+.dr-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:.4em}
+.dr-head b{color:var(--acc);font-size:16px}
+.dr-prog .pt{margin:0 2px;color:var(--mut)}.dr-prog .pt.ok{color:#2e9e5b}.dr-prog .pt.mal{color:#d4542a}.dr-prog small{color:var(--mut);margin-right:6px}
+.dr-enun{margin:.4em 0 .7em;font-size:1.02rem}
+.dr-n{display:inline-block;font:700 12px var(--sans);background:var(--acc);color:#fff;border-radius:99px;padding:2px 8px;margin-right:6px;vertical-align:middle}
+:root[data-theme="dark"] .dr-n{color:#10131b}
+.dr-ans{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dr-ans input{font:16px var(--sans);padding:7px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--fg);min-width:min(220px,100%)}
+.dr-ans input.err{border-color:#d4542a}
+.dr-u{color:var(--mut);font-weight:600}
+.dr-btn,.dr-opt{font:600 15px var(--sans);border:1px solid var(--acc);background:var(--card);color:var(--acc);border-radius:8px;padding:7px 14px;cursor:pointer}
+.dr-btn:hover,.dr-opt:hover:not(:disabled){background:var(--acc);color:#fff}
+:root[data-theme="dark"] .dr-btn:hover,:root[data-theme="dark"] .dr-opt:hover:not(:disabled){color:#10131b}
+.dr-opt{display:block;text-align:left;font-weight:500;color:var(--fg);border-color:var(--bd);flex:1 1 100%}
+.dr-opt:disabled{cursor:default}
+.dr-opt.ok{border-color:#2e9e5b;background:color-mix(in srgb,#2e9e5b 14%,var(--bg));color:var(--fg)}
+.dr-opt.mal{border-color:#d4542a;background:color-mix(in srgb,#d4542a 12%,var(--bg));color:var(--fg)}
+.dr-fb{margin-top:.8em;padding:8px 14px;border-left:4px solid var(--bd);border-radius:0 8px 8px 0;font:15px/1.55 var(--sans)}
+.dr-fb.ok{border-color:#2e9e5b;background:color-mix(in srgb,#2e9e5b 8%,transparent)}
+.dr-fb.mal{border-color:#d4542a;background:color-mix(in srgb,#d4542a 8%,transparent)}
+.dr-fb p{margin:.3em 0}
+.dr-fb summary{cursor:pointer;color:var(--acc);font-weight:600}
+.dr-next{margin-top:.5em}
+.dr-fin{font-size:1.05rem}
+.pr-mod{margin:2.2em 0 .2em;font:600 12.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.pr-tema .ir{font:14px var(--sans);margin:.2em 0 .6em}
+@media print{.drill{display:none!important}}
+/* Resolución estilo examen: fórmulas arriba, un paso = cuenta + «por qué» */
+.formulas ul{margin:.2em 0;padding-left:1.1em}.formulas li{margin:.25em 0}
+.formulas .nota{font:.85rem var(--sans);color:var(--mut)}
+.donde{font-size:.92em;line-height:1.55;color:var(--mut)}.donde b{color:var(--fg)}.formulas .donde{margin:.55em 0 0;padding-top:.45em;border-top:1px dashed var(--bd)}
+ol.steps>li>.por{display:block;font:.9rem/1.4 var(--sans);color:var(--mut);border-left:3px solid var(--acc);padding-left:.6em;margin:.15em 0 .3em}
+ol.steps>li>.por::before{content:"Por qué: ";font-weight:700;color:var(--acc)}
+ol.steps>li .katex-display{margin:.4em 0}
+@media(max-width:640px){.katex-display>.katex{font-size:1em}ol.steps .katex-display>.katex{font-size:.86em}}
+/* Ecuaciones destacadas: se parten en varias líneas (tras =, ⇒, +, −) en vez de desbordar con scroll */
+.katex-display>.katex{white-space:normal}
+.katex-display>.katex>.katex-html{display:block}
+.katex-display>.katex>.katex-html>.base{margin:.12em 0}

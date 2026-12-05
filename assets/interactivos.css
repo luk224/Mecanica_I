@@ -1,0 +1,84 @@
+/* Marco de los ejemplos interactivos (three.js). Ver threejs_interactivos.md */
+figure.interactivo{margin:1.2em 0;border:1px solid var(--bd);border-radius:10px;background:var(--card);overflow:hidden;font:.95rem/1.5 var(--sans)}
+figure.interactivo .int-stage{position:relative;width:100%;aspect-ratio:16/10;max-height:min(70vh,440px);background:var(--bg)}
+figure.interactivo canvas{display:block;width:100%;height:100%;touch-action:none}
+figure.interactivo canvas.zoom2d{cursor:grab}
+figure.interactivo canvas.zoom2d:active{cursor:grabbing}
+figure.interactivo .int-reset{position:absolute;top:8px;right:8px;font:600 .8rem var(--sans);padding:4px 10px;border:1px solid var(--bd);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+figure.interactivo .int-ticks{position:absolute;inset:0;pointer-events:none;overflow:hidden;font:.7rem var(--sans);color:var(--mut)}
+figure.interactivo .int-ticks span{position:absolute;white-space:nowrap;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}
+figure.interactivo .int-ticks .x{transform:translateX(-50%)}
+figure.interactivo .int-ticks .y{transform:translate(-100%,-50%)}
+figure.interactivo .int-ticks .o{transform:translate(-100%,0)}
+figure.interactivo .int-labs{position:absolute;inset:0;pointer-events:none;overflow:hidden;font:.72rem/1.1 var(--sans);color:var(--fg)}
+figure.interactivo .int-lab{position:absolute;white-space:nowrap;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg),0 0 3px var(--bg)}
+figure.interactivo .int-lab.c{transform:translate(-50%,-50%)}
+figure.interactivo .int-lab.l{transform:translate(0,-50%)}
+figure.interactivo .int-lab.r{transform:translate(-100%,-50%)}
+figure.interactivo .int-grips{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+figure.interactivo .int-grip{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;box-sizing:border-box;border-radius:50%;border:2.5px solid var(--acc);background:color-mix(in srgb,var(--acc) 22%,var(--bg));box-shadow:0 1px 4px rgba(0,0,0,.3);animation:int-pulso 2s ease-out infinite}
+figure.interactivo .int-grip::after{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:var(--acc)}
+figure.interactivo .int-grip.on{animation:none;background:color-mix(in srgb,var(--acc) 55%,var(--bg));transform:scale(1.15)}
+@keyframes int-pulso{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 55%,transparent)}70%,100%{box-shadow:0 0 0 12px transparent}}
+@media (prefers-reduced-motion:reduce){figure.interactivo .int-grip{animation:none}}
+@media print{figure.interactivo .int-grips{display:none}}
+figure.interactivo .int-hint:empty{display:none}
+figure.interactivo .int-hint{position:absolute;left:8px;bottom:6px;font:.72rem var(--sans);color:var(--mut);background:color-mix(in srgb,var(--bg) 80%,transparent);padding:1px 6px;border-radius:4px;pointer-events:none}
+figure.interactivo .int-msg{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;color:var(--mut);background:var(--bg);padding:1em;text-align:center}
+figure.interactivo .int-spin{width:34px;height:34px;border:3px solid var(--bd);border-top-color:var(--acc);border-radius:50%;animation:int-giro .8s linear infinite}
+figure.interactivo .int-fallo .int-spin{display:none}
+@keyframes int-giro{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){figure.interactivo .int-spin{animation-duration:2.4s}}
+/* Reproductor */
+figure.interactivo .int-play{display:flex;align-items:center;gap:10px;padding:8px 14px;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);background:color-mix(in srgb,var(--card) 92%,var(--acc))}
+figure.interactivo .int-btn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;padding:0;border:1px solid var(--bd);border-radius:50%;background:var(--card);color:var(--fg);cursor:pointer;transition:background .15s,transform .1s,border-color .15s}
+figure.interactivo .int-btn svg{width:18px;height:18px;fill:currentColor}
+figure.interactivo .int-btn:hover{border-color:var(--acc);color:var(--acc)}
+figure.interactivo .int-btn:active{transform:scale(.93)}
+figure.interactivo .int-pp{width:42px;height:42px;background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 1px 4px color-mix(in srgb,var(--acc) 45%,transparent)}
+figure.interactivo .int-pp:hover{color:#fff;background:color-mix(in srgb,var(--acc) 85%,#000)}
+figure.interactivo .int-pp svg{width:22px;height:22px}
+figure.interactivo .int-btn:focus-visible,figure.interactivo .int-vel button:focus-visible,figure.interactivo input[type=range]:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+figure.interactivo .int-time{flex:none;min-width:5.2em;text-align:right;font:600 .82rem var(--sans);font-variant-numeric:tabular-nums;color:var(--acc)}
+figure.interactivo .int-vel{flex:none;display:inline-flex;border:1px solid var(--bd);border-radius:999px;overflow:hidden;background:var(--card)}
+figure.interactivo .int-vel button{border:0;background:transparent;color:var(--mut);font:600 .75rem var(--sans);padding:5px 9px;cursor:pointer}
+figure.interactivo .int-vel button+button{border-left:1px solid var(--bd)}
+figure.interactivo .int-vel button[aria-pressed=true]{background:var(--acc);color:#fff}
+@media (max-width:520px){figure.interactivo .int-play{flex-wrap:wrap}figure.interactivo .int-scrub{order:5;flex-basis:100%}figure.interactivo .int-time{margin-left:auto}}
+@media (max-width:520px){figure.interactivo .int-hint:empty{display:none}
+figure.interactivo .int-hint{display:none}figure.interactivo .int-lab{font-size:.66rem}}
+/* Deslizadores */
+figure.interactivo input[type=range]{-webkit-appearance:none;appearance:none;height:22px;background:transparent;cursor:pointer;margin:0;--p:0%}
+figure.interactivo .int-scrub{flex:1 1 120px;min-width:0}
+figure.interactivo input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(to right,var(--acc) var(--p,0%),var(--bd) var(--p,0%))}
+figure.interactivo input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:var(--bd)}
+figure.interactivo input[type=range]::-moz-range-progress{height:6px;border-radius:3px;background:var(--acc)}
+figure.interactivo input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-6px;border-radius:50%;background:var(--card);border:2px solid var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .1s}
+figure.interactivo input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--card);border:2px solid var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.25)}
+figure.interactivo input[type=range]:hover::-webkit-slider-thumb,figure.interactivo input[type=range]:active::-webkit-slider-thumb{transform:scale(1.15)}
+figure.interactivo .int-ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 22px;padding:12px 14px}
+figure.interactivo .int-ctl label{display:flex;flex-direction:column;gap:3px;font-size:.82rem;color:var(--mut);line-height:1.3}
+figure.interactivo .int-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+figure.interactivo .int-ctl output{display:inline-block;flex:none;padding:0 8px;border-radius:999px;background:color-mix(in srgb,var(--acc) 12%,transparent);font-weight:700;color:var(--acc);font-variant-numeric:tabular-nums}
+figure.interactivo .int-ctl select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:6px 8px;margin-top:2px}
+figure.interactivo .int-ro{padding:2px 14px 12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;text-align:left}
+figure.interactivo .int-ro>div{display:flex;flex-direction:column;gap:1px;padding:7px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);font-size:.8rem;line-height:1.3}
+figure.interactivo .int-ro .k{color:var(--mut);font-size:.74rem}
+figure.interactivo .int-ro b{color:var(--acc);font-size:.92rem;font-variant-numeric:tabular-nums}
+figure.interactivo .int-ctl,figure.interactivo .int-leg{text-align:left}
+figure.interactivo figcaption{text-align:left}
+figure.interactivo .int-lab{font-weight:600}
+figure.interactivo .int-leg{display:flex;flex-wrap:wrap;gap:4px 16px;padding:2px 14px 10px;font-size:.85rem;color:var(--fg)}
+figure.interactivo .int-leg span{display:inline-flex;align-items:center;gap:6px}
+figure.interactivo .int-sw{display:inline-block;flex:none;background:var(--c)}
+figure.interactivo .int-sw.linea{width:22px;height:3px;border-radius:2px}
+figure.interactivo .int-sw.area{width:16px;height:12px;border-radius:2px;opacity:.6}
+figure.interactivo .int-sw.punto{width:10px;height:10px;border-radius:50%}
+figure.interactivo figcaption{padding:6px 14px 10px;border-top:1px solid var(--bd);color:var(--mut)}
+figure.interactivo .int-static{display:none;width:100%;height:auto}
+figure.interactivo.int-sinwebgl .int-static{display:block}
+@media print{
+  figure.interactivo{break-inside:avoid;border:1px solid #000}
+  figure.interactivo .int-stage,figure.interactivo .int-play,figure.interactivo .int-ctl,figure.interactivo .int-ro,figure.interactivo .int-leg{display:none}
+  figure.interactivo .int-static{display:block}
+}

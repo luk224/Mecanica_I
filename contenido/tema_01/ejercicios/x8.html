@@ -1,0 +1,38 @@
+<p class="enun">En la superficie de un cilindro de revolución de radio $R$ se mueve un punto $P$. Supuestos unos ejes móviles $OXYZ$ en el que los ejes $OX$ y $OY$ son perpendiculares entre sí y están contenidos en un plano horizontal dado, el eje $OX$ lleva dirección radial, el eje $OY$ es tangente al cilindro, el eje $OZ$ es vertical, coincide con una generatriz del cilindro y pasa por el punto $P$ y el punto $O$ se encuentra en la intersección de los tres ejes. La posición del punto queda definida por el ángulo $\varphi$ que forma el eje $OX$ con un plano fijo vertical y por la altura $z$ al plano $OXY$. Si $\dot\varphi=\omega=\text{cte}$, $z=R\sin(2\omega t)$, $\omega=1$ rad/s y $t=\pi/6$ s, hallar, para la posición referida, los módulos de la aceleración normal y del radio de curvatura de la trayectoria del punto $P$. (3,5 puntos.)</p>
+  {{fig:x8-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Cilíndricas con eje en el eje del cilindro: $\rho=R$ (constante), $\theta=\varphi$, $\dot\varphi=\omega$, $z=R\sin2\omega t$</li>
+      <li>$\omega=1$ rad/s, $t=\pi/6$ s ($2\omega t=\pi/3$)</li>
+      <li>Incógnitas: $a_n$ y $\rho_c$ (radio de curvatura; lo llamamos $\rho_c$ para no confundirlo con la coordenada $\rho$)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$; $\ \vec a=(\ddot\rho-\rho\dot\theta^2)\,\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\,\vec u_\theta+\ddot z\,\vec u_z$</li>
+      <li>Intrínsecas: $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\ a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\ \rho_c=\dfrac{v^2}{a_n}$ (U §1.6)</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Velocidad</b> ($\dot\rho=0$, $\dot\theta=\omega$):
+      $$\vec v=R\omega\,\vec u_\theta+\dot z\,\vec u_z,\qquad \dot z=2R\omega\cos2\omega t$$</li>
+    <li><b>Aceleración</b> ($\ddot\rho=0$, $\ddot\theta=0$, $\ddot z=-4R\omega^2\sin2\omega t$):
+      $$\vec a=-R\omega^2\,\vec u_\rho+\ddot z\,\vec u_z$$
+      <span class="por">La parte horizontal es la centrípeta del giro; la vertical, la de la oscilación en $z$. No hay componente $\vec u_\theta$ porque $\dot\theta$ es constante y $\rho$ también.</span></li>
+    <li><b>Valores en $t=\pi/6$</b> ($\omega=1$; $\cos\tfrac\pi3=\tfrac12$, $\sin\tfrac\pi3=\tfrac{\sqrt3}2$):
+      $$\dot z=R,\quad \ddot z=-2\sqrt3\,R\ \Rightarrow\ \vec v=R\,\vec u_\theta+R\,\vec u_z,\quad \vec a=-R\,\vec u_\rho-2\sqrt3\,R\,\vec u_z$$
+      $$v=\sqrt2\,R,\qquad |\vec a|^2=R^2+12R^2=13R^2$$</li>
+    <li><b>Aceleración tangencial:</b>
+      $$a_t=\frac{\vec v\cdot\vec a}{v}=\frac{0+0+R\,(-2\sqrt3R)}{\sqrt2R}=-\sqrt6\,R$$</li>
+    <li><b>Aceleración normal</b> ($a_n^2=a^2-a_t^2$):
+      $$a_n=\sqrt{13R^2-6R^2}=\mathbf{\sqrt7\,R\approx2{,}65\,R}$$
+      <span class="por">Comprobación con el producto vectorial: $\vec v\times\vec a=(-2\sqrt3,\,-1,\,1)R^2$, de módulo $\sqrt{14}\,R^2$, y $\sqrt{14}R^2/(\sqrt2R)=\sqrt7R$ ✓.</span></li>
+    <li><b>Radio de curvatura:</b>
+      $$\rho_c=\frac{v^2}{a_n}=\frac{2R^2}{\sqrt7R}=\mathbf{\frac{2}{\sqrt7}\,R\approx0{,}756\,R}$$</li>
+  </ol>
+  <p><b>Resultado:</b> $a_n=\sqrt7\,R\approx2{,}65\,R$ (en unidades de $R$ por s$^2$) y $\rho_c=\dfrac{2R}{\sqrt7}\approx0{,}756\,R$.</p>
+  <div class="recipe"><b>Receta:</b> identifica el sistema (aquí cilíndricas con $\rho=R$), escribe $\vec v$ y $\vec a$ componente a componente y particulariza en el instante pedido. $a_n$ sale de $a^2=a_t^2+a_n^2$ y $\rho_c=v^2/a_n$.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $\rho_c=R$ (el radio del cilindro): la trayectoria es una curva alabeada, su curvatura mezcla giro y subida; o dar solo la componente centrípeta como aceleración normal.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): velocidad y aceleración (1,5) · $a_t$ y $a_n$ (1) · radio de curvatura (1). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> identificar las coordenadas cilíndricas ($\rho=R$, $\theta=\varphi$, $z$) y los unitarios.</li><li><b>Ecuaciones (≈40 %):</b> $\vec v$ y $\vec a$ componentes; $a_t=\vec v\cdot\vec a/v$, $a_n=\sqrt{a^2-a_t^2}$.</li><li><b>Resultado y unidades (≈30 %):</b> $a_n=\sqrt7R$ y $\rho_c=2R/\sqrt7$, con unidades.</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

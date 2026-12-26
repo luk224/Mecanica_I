@@ -1,0 +1,25 @@
+<p class="enun">El tablero de una mesa (peso total $P=300$ N) se apoya sin rozamiento en un suelo horizontal mediante tres patas en $A_1(0,0)$, $A_2(1{,}2;\,0)$ y $A_3(0;\,0{,}9)$ m. El centro de gravedad del conjunto está en la vertical de $(0{,}4;\,0{,}3)$ m. a) Reacciones de las patas. b) Se coloca un peso $Q$ sobre un voladizo del tablero, en la vertical de $E(1{,}0;\,0{,}6)$ m. ¿Qué valor máximo puede tener $Q$ sin que la mesa vuelque?</p>
+  {{fig:p3-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Sólido apoyado en un plano horizontal liso [4.9]: $\sum N_i=P_{\text{tot}}$, $\;\sum N_ix_i=\sum P_jx_j$, $\;\sum N_iy_i=\sum P_jy_j$</li>
+      <li>Con tres apoyos es isostático; hay equilibrio si todas las $N_i\ge0$ (la proyección de $G$ dentro del recinto convexo de los apoyos)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $N_i$ reacción vertical de la pata $A_i$ de coordenadas $(x_i,y_i)$; $P_j$ cada peso, en la vertical de $(x_j,y_j)$.</p></div>
+  <ol class="steps">
+    <li><b>a) Ecuaciones</b> (fuerza vertical; momentos respecto al eje $y$ y al eje $x$):
+      $$N_1+N_2+N_3=300,\qquad 1{,}2\,N_2=300\cdot0{,}4,\qquad 0{,}9\,N_3=300\cdot0{,}3$$
+      $$\mathbf{N_1=N_2=N_3=100\ N}$$
+      <span class="por">Tiene sentido: $(0{,}4;\,0{,}3)$ es el baricentro del triángulo de las patas.</span></li>
+    <li><b>b) Con la carga $Q$ en $E$:</b>
+      $$N_1+N_2+N_3=300+Q,\qquad 1{,}2\,N_2=120+1{,}0\,Q,\qquad 0{,}9\,N_3=90+0{,}6\,Q$$
+      $$N_2=100+\tfrac56Q,\qquad N_3=100+\tfrac23Q,\qquad N_1=100-\tfrac12Q$$</li>
+    <li><b>Condición de no vuelco.</b> Un apoyo solo puede empujar: $N_i\ge0$. La que disminuye es $N_1$, la de la pata opuesta al lado por el que sale la carga:
+      $$N_1=100-\tfrac12Q\ge0\ \Rightarrow\ \mathbf{Q_{\max}=200\ N}$$
+      En ese límite $N_2\approx\mathbf{266{,}7\ N}$ y $N_3\approx\mathbf{233{,}3\ N}$ (suman $500$ N).</li>
+    <li><b>Comprobación con el recinto convexo.</b> Con $Q=200$ N el centro de gravedad conjunto está en
+      $$x=\frac{120+200}{500}=\mathbf{0{,}64\ m},\qquad y=\frac{90+120}{500}=\mathbf{0{,}42\ m},\qquad \frac{0{,}64}{1{,}2}+\frac{0{,}42}{0{,}9}=1:$$
+      justo sobre el lado $A_2A_3$. Con más carga saldría del triángulo y la mesa giraría alrededor de $A_2A_3$.</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> sólido sobre apoyos puntuales: $\sum N_i=P$ y dos ecuaciones de momentos respecto a ejes horizontales que pasen por apoyos; el vuelco empieza cuando se anula la reacción del apoyo más alejado de la carga (equivale a que el $G$ conjunto llegue al borde del recinto de apoyo).</div>
+  <div class="recipe"><b>Error típico:</b> dar por buena una solución con alguna $N_i\lt0$ (el suelo no tira de la pata), o creer que el límite lo marca la pata más cercana a la carga.</div>

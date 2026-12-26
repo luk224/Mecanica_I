@@ -1,0 +1,21 @@
+<p class="enun">Un rodillo cilíndrico de peso $P=500$ N y radio $r=0{,}25$ m descansa sobre un suelo horizontal. El coeficiente de resistencia a la rodadura es $h=0{,}5$ mm y el de rozamiento al deslizamiento $\mu=0{,}3$. a) Fuerza horizontal $F$, aplicada en el eje, necesaria para que empiece a rodar. ¿Desliza? b) Inclinación $\theta$ de una rampa a partir de la cual el rodillo empieza a rodar por sí solo. Compárala con el ángulo al que deslizaría un bloque con el mismo $\mu$.</p>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Momento de resistencia a la rodadura: $M_r=hF_n$ ($h$ es una longitud)</li>
+      <li>Equivalente: la normal actúa una distancia $h$ por delante del punto más bajo</li>
+      <li>Rozamiento al deslizamiento: $F_r\le\mu F_n$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $F_n$ fuerza normal del suelo; $F_r$ fuerza de rozamiento en el contacto; $r$ radio; $\theta$ inclinación de la rampa.</p></div>
+  <ol class="steps">
+    <li><b>Normal:</b> $\sum F_y=0\Rightarrow F_n=P=500$ N.</li>
+    <li><b>Momentos respecto al punto por el que pasa $F_n$</b> (ahí ni $F_n$ ni $F_r$ dan momento): $F$ tiene brazo $r$ y $P$ tiene brazo $h$. En el límite de empezar a rodar:
+      $$F\,r=P\,h\ \Rightarrow\ F=\frac{P\,h}{r}=\frac{500\cdot0{,}0005}{0{,}25}=\mathbf{1\ N}$$
+      <span class="por">Es lo mismo que decir que el par de $F$ respecto al contacto vence al momento resistente $M_r=hF_n$.</span></li>
+    <li><b>¿Desliza?</b> $\sum F_x=0\Rightarrow F_r=F=1$ N, y el máximo que puede dar el suelo es $\mu F_n=0{,}3\cdot500=\mathbf{150\ N}$. Como $1\ll150$, <b>rueda sin deslizar</b>.</li>
+    <li><b>Rampa.</b> Ahora $F_n=P\cos\theta$ y la componente del peso según la rampa, $P\operatorname{sen}\theta$, actúa en el eje (brazo $r$ respecto al contacto). Empieza a rodar cuando
+      $$P\operatorname{sen}\theta\cdot r=h\,P\cos\theta\ \Rightarrow\ \operatorname{tg}\theta=\frac hr=\mathbf{0{,}002}\ \Rightarrow\ \mathbf{\theta\approx0{,}115^\circ}$$</li>
+    <li><b>Comparación.</b> Un bloque desliza cuando $\operatorname{tg}\theta=\mu$: $\theta=\operatorname{arctg}0{,}3\approx\mathbf{16{,}70^\circ}$.
+      <span class="por">Rodar cuesta muchísimo menos que deslizar porque $h/r\ll\mu$: por eso se inventó la rueda.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> rodadura en equilibrio límite: momentos respecto al punto de contacto con la condición $\sum M=M_r=hF_n$ (o, lo mismo, adelanta la normal una distancia $h$); después comprueba que el rozamiento necesario cumple $F_r\le\mu F_n$.</div>
+  <div class="recipe"><b>Error típico:</b> tratar $h$ como si fuera adimensional y escribir $F=hP$; o usar $M_r=hP$ en una rampa, cuando lo correcto es $hF_n=hP\cos\theta$.</div>

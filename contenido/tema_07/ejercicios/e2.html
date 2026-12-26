@@ -1,0 +1,35 @@
+<p class="enun">Una escalera no homogénea está apoyada en una pared vertical lisa y en un suelo horizontal rugoso de coeficiente de rozamiento $\mu$. Su peso es $P$ y su centro de gravedad se encuentra a una distancia $a$ del extremo apoyado sobre la pared y a una distancia $b$ del extremo apoyado sobre el suelo. Determinar el menor ángulo para que la escalera permanezca en equilibrio.</p>
+  {{fig:e2-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Equilibrio del sólido en el plano [4.6]: $\sum F_x=0$, $\sum F_y=0$, $\sum M_B=0$</li>
+      <li>Apoyo liso: solo reacción normal</li>
+      <li>Rozamiento (Coulomb): $R_B\le\mu N_B$; en el límite de deslizar, $R_B=\mu N_B$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $N_A$ normal de la pared; $N_B$ normal del suelo; $R_B$ fuerza de rozamiento en el pie; $\alpha$ ángulo de la escalera con el suelo; $a+b$ longitud de la escalera.</p></div>
+  <ol class="steps">
+    <li><b>Reacciones.</b> Pared lisa: en $A$ solo la normal $N_A$, horizontal. Suelo rugoso: en $B$ la normal $N_B$ y el rozamiento $R_B$, horizontal y <b>hacia la pared</b>.
+      <span class="por">Si no hubiera rozamiento, el pie se iría hacia fuera; el rozamiento se opone a ese deslizamiento.</span></li>
+    <li><b>Ecuaciones</b> (momentos respecto a $B$, donde concurren dos incógnitas):
+      $$N_A-R_B=0,\qquad N_B-P=0,\qquad P\,b\cos\alpha-N_A\,(a+b)\operatorname{sen}\alpha=0$$
+      <span class="por">$G$ está a $b$ de $B$ sobre la escalera: su distancia horizontal a $B$ es $b\cos\alpha$. $A$ está a una altura $(a+b)\operatorname{sen}\alpha$ y $N_A$ es horizontal.</span></li>
+    <li><b>Despejar:</b>
+      $$N_B=P,\qquad R_B=N_A=\frac{P\,b}{(a+b)\operatorname{tg}\alpha}$$
+      <span class="por">Este es el rozamiento que <i>hace falta</i> para el equilibrio con ese $\alpha$; todavía no sabemos si el suelo puede darlo.</span></li>
+    <li><b>Imponer la ley del rozamiento:</b>
+      $$R_B\le\mu N_B\ \iff\ \frac{P\,b}{(a+b)\operatorname{tg}\alpha}\le\mu P\ \iff\ \mathbf{\operatorname{tg}\alpha\ge\frac{b}{\mu\,(a+b)}},\qquad \mathbf{\alpha_{\min}=\operatorname{arctg}\frac{b}{\mu\,(a+b)}}$$
+      <span class="por">Cuanto más tumbada (menor $\alpha$), más rozamiento hace falta; el mínimo es el ángulo en que el necesario iguala al máximo $\mu N_B$.</span></li>
+    <li><b>Con números</b> ($a=2{,}5$ m, $b=1{,}5$ m, $\mu=0{,}4$):
+      $$\operatorname{tg}\alpha_{\min}=\frac{1{,}5}{0{,}4\cdot4}=0{,}9375\ \Rightarrow\ \mathbf{\alpha_{\min}\approx43{,}15^\circ}$$
+      Escalera homogénea ($a=b$) con el mismo $\mu$: $\operatorname{tg}\alpha_{\min}=\dfrac{1}{2\mu}=1{,}25$, $\alpha_{\min}\approx51{,}34^\circ$.
+      <span class="por">Con el centro de gravedad más bajo ($b$ pequeño) se puede tumbar más. Compruébalo en el interactivo de la sección 7.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> «¿hasta dónde aguanta sin deslizar?»: resuelve el equilibrio con el rozamiento como una incógnita más (momentos en el apoyo con más incógnitas), obtén el rozamiento <b>necesario</b> y exige $F_r\le\mu N$; la igualdad da el valor crítico.</div>
+  <div class="recipe"><b>Error típico:</b> escribir $R_B=\mu N_B$ desde el principio como si valiera siempre (solo vale en el límite); poner rozamiento en la pared lisa; o confundir el ángulo con el suelo con el ángulo con la pared (cambia $\operatorname{tg}$ por $\operatorname{cotg}$).</div>
+
+  <p class="tambien"><b>Este problema (con este mismo enunciado) ha caído también en examen:</b> Junio 2019 (2ª semana) P-3 <span class="src" data-l="X" data-ref="Examen Junio 2019 (2ª semana) P-3">X</span>, Septiembre 2026 (ordinaria) P-3 <span class="src" data-l="X" data-ref="Examen Septiembre 2026 (ordinaria) P-3">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) ecuaciones de equilibrio (1,5) · b) ángulo mínimo (2). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> dibujar la escalera con sus cuatro fuerzas ($N_A$ horizontal, $P$, $N_B$, $R_B$ hacia la pared) y elegir los momentos respecto a $B$.</li><li><b>Ecuaciones (≈40 %):</b> $N_A=R_B$, $N_B=P$ y $P\,b\cos\alpha=N_A(a+b)\sin\alpha$; imponer $R_B\le\mu N_B$.</li><li><b>Resultado y unidades (≈30 %):</b> $\tan\alpha_{\min}=b/[\mu(a+b)]$ y su interpretación (cuanto más bajo el centro de gravedad, menor ángulo).</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

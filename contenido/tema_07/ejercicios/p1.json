@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Barra con peso, articulación y cable",
+  "metodo": "Reducir a tres fuerzas; su punto de corte da la dirección de la reacción; módulos por momentos"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "Barra con cable: tres fuerzas concurrentes",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §4.10, p. 168, y §4.11, pp. 169-170)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Cambia $P$ y $Q$ por una sola fuerza. ¿Dónde está aplicada?",
+  "La vertical de esa resultante corta al cable en un punto. ¿Por dónde tiene que pasar entonces $\\vec R_A$?"
+ ]
+}

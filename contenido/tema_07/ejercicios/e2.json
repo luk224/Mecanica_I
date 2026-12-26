@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "U 4.6 · 2 convoc.",
+  "tipo": "Rozamiento: ángulo límite de deslizamiento",
+  "metodo": "Equilibrio con $F_r$ incógnita; exigir $F_r\\le\\mu N$; la igualdad da el valor crítico"
+ },
+ "id": "e2",
+ "etiqueta": "E2",
+ "titulo": "Escalera con pared lisa y suelo rugoso: ángulo mínimo",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 4.6, p. 188 (sol. pp. 198-199)",
+  "txt": "E"
+ },
+ "pistas": [
+  "Cuatro fuerzas: $N_A$ (horizontal), $P$, $N_B$ y el rozamiento $R_B$. ¿Hacia dónde tiende a irse el pie?",
+  "Momentos respecto a $B$ te dan $N_A$ en función de $\\alpha$. ¿Qué condición tiene que cumplir $R_B=N_A$?"
+ ]
+}

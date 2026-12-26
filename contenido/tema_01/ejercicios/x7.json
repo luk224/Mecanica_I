@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc.",
+  "tipo": "Curva en polares y velocidad areolar",
+  "metodo": "Curva → polares; $dA/dt=\\tfrac12r^2\\dot\\theta$ fija $r$; $\\theta$ de la curva; $v^2=\\dot r^2+r^2\\dot\\theta^2$"
+ },
+ "id": "x7",
+ "etiqueta": "X7",
+ "titulo": "Velocidad areolar en la cardioide",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2018 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Escribe la curva en polares: divide entre $r$.",
+  "La velocidad areolar es $\\tfrac12r^2\\dot\\theta$: con $\\dot\\theta=\\omega$ te da $r$ en ese instante.",
+  "Con $r$ obtienes $\\theta$ de la curva; después $v^2=\\dot r^2+r^2\\dot\\theta^2$."
+ ]
+}

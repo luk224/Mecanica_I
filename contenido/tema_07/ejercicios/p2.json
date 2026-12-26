@@ -1,0 +1,16 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Resistencia a la rodadura",
+  "metodo": "Momentos respecto al contacto con $M_r=hF_n$; comprobar $F_r\\le\\mu F_n$"
+ },
+ "id": "p2",
+ "etiqueta": "P2",
+ "titulo": "Resistencia a la rodadura de un rodillo",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §4.16, pp. 178-179, y §4.6, p. 162)",
+  "txt": "P"
+ }
+}

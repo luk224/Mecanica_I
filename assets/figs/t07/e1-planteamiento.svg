@@ -1,0 +1,31 @@
+<svg class="fig" viewBox="0 0 330 205" width="100%" role="img" aria-label="Barra apoyada dentro de una semicircunferencia lisa y en su borde, con su diagrama de fuerzas">
+  <defs><marker id="mae1p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbe1p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mme1p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mge1p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpe1p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfe1p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 50.0 70.0 L 50.1 73.7 L 50.4 77.3 L 50.9 81.0 L 51.5 84.6 L 52.4 88.1 L 53.4 91.6 L 54.6 95.1 L 56.1 98.5 L 57.6 101.8 L 59.4 105.0 L 61.3 108.1 L 63.4 111.1 L 65.6 114.1 L 68.0 116.8 L 70.5 119.5 L 73.2 122.0 L 75.9 124.4 L 78.9 126.6 L 81.9 128.7 L 85.0 130.6 L 88.2 132.4 L 91.5 133.9 L 94.9 135.4 L 98.4 136.6 L 101.9 137.6 L 105.4 138.5 L 109.0 139.1 L 112.7 139.6 L 116.3 139.9 L 120.0 140.0 L 123.7 139.9 L 127.3 139.6 L 131.0 139.1 L 134.6 138.5 L 138.1 137.6 L 141.6 136.6 L 145.1 135.4 L 148.5 133.9 L 151.8 132.4 L 155.0 130.6 L 158.1 128.7 L 161.1 126.6 L 164.1 124.4 L 166.8 122.0 L 169.5 119.5 L 172.0 116.8 L 174.4 114.1 L 176.6 111.1 L 178.7 108.1 L 180.6 105.0 L 182.4 101.8 L 183.9 98.5 L 185.4 95.1 L 186.6 91.6 L 187.6 88.1 L 188.5 84.6 L 189.1 81.0 L 189.6 77.3 L 189.9 73.7 L 190.0 70.0" fill="none" stroke="var(--fg)" stroke-width="2.2"/>
+  <line x1="50" y1="70" x2="190" y2="70" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="71.8" y1="120.7" x2="264.7" y2="37.9" stroke="var(--fg)" stroke-width="6" stroke-linecap="round" stroke-opacity=".55"/>
+  <circle cx="120" cy="70" r="2.5" fill="var(--fg)"/>
+  <text x="116" y="65" class="sm" text-anchor="end">O</text>
+  <line x1="71.8" y1="120.7" x2="168.2" y2="19.3" stroke="var(--E)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="190" y1="70" x2="168.2" y2="19.3" stroke="var(--E)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="168.2" y1="79.3" x2="168.2" y2="19.3" stroke="var(--E)" stroke-width="1" stroke-dasharray="4 3"/>
+  <circle cx="168.2" cy="19.3" r="3" fill="var(--E)"/>
+  <text x="173.2" y="16.3" class="sm" style="fill:var(--E)">A′</text>
+  <line x1="168.2" y1="79.3" x2="168.2" y2="123.3" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbe1p)"/>
+  <text x="173.2" y="121.3" class="sm bd" style="fill:var(--A)">P</text>
+  <line x1="71.8" y1="120.7" x2="102.1" y2="88.8" stroke="var(--acc)" stroke-width="3" fill="none" marker-end="url(#mae1p)"/>
+  <text x="104.1" y="102.8" class="sm bd" style="fill:var(--acc)">R<tspan dy="3" font-size="9">A</tspan><tspan dy="-3"></tspan></text>
+  <line x1="190" y1="70" x2="172.7" y2="29.6" stroke="var(--acc)" stroke-width="3" fill="none" marker-end="url(#mae1p)"/>
+  <text x="168.7" y="33.6" class="sm bd" text-anchor="end" style="fill:var(--acc)">R<tspan dy="3" font-size="9">B</tspan><tspan dy="-3"></tspan></text>
+  <text x="65.8" y="132.7" class="sm bd" text-anchor="end">A</text>
+  <text x="194" y="86" class="sm bd">B</text>
+  <text x="268.7" y="33.9" class="sm bd">C</text>
+  <circle cx="168.2" cy="79.3" r="3" fill="var(--fg)"/>
+  <text x="162.2" y="72.3" class="sm" text-anchor="end">G</text>
+  <line x1="190" y1="70" x2="240" y2="70" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <path d="M 220.0 70.0 L 220.0 69.6 L 220.0 69.2 L 220.0 68.8 L 220.0 68.4 L 219.9 68.0 L 219.9 67.6 L 219.9 67.2 L 219.8 66.8 L 219.8 66.4 L 219.7 66.0 L 219.7 65.6 L 219.6 65.2 L 219.5 64.8 L 219.5 64.4 L 219.4 64.0 L 219.3 63.6 L 219.2 63.2 L 219.1 62.8 L 219.0 62.4 L 218.9 62.0 L 218.8 61.6 L 218.7 61.2 L 218.6 60.8 L 218.4 60.4 L 218.3 60.1 L 218.2 59.7 L 218.0 59.3 L 217.9 58.9 L 217.7 58.5 L 217.6 58.2" fill="none" stroke="var(--fg)" stroke-width="1.3"/>
+  <text x="224" y="66" class="sm bd">α</text>
+  <text x="196" y="150" class="sm">AB = 2R cos α</text>
+  <text x="196" y="166" class="sm">AG = L/2</text>
+  <text x="196" y="182" class="sm">incógnitas: α, R<tspan dy="3" font-size="9">A</tspan><tspan dy="-3">, R</tspan><tspan dy="3" font-size="9">B</tspan><tspan dy="-3"></tspan></text>
+  <text x="196" y="198" class="sm">sin rozamiento</text>
+</svg>

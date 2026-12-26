@@ -205,3 +205,95 @@ def comprobaciones(c):
     rho_h = sp.trigsimp(v.dot(v)) / Rh                                   # ρ = v²/a_n, a_n = Rω²
     assert _cero(rho_h - Rh * (1 + kh**2))
     c('pagina', 'hélice del interactivo, k = 0,5: ρ = 1,875 m', rho_h.subs(kh, sp.Rational(1, 2)), 3)
+
+    # ================= Ejercicios de examen real (x1-x9), comprobados con sympy =================
+    # ---- x1: parábola y² = 2px, extremo de v sobre x = 0
+    tt = sp.symbols('t', real=True); px, x0_, y0_ = sp.symbols('p x_0 y_0', positive=True)
+    xs1, ys1 = x0_ * sp.exp(-tt), y0_ * sp.exp(-tt / 2)
+    # tangente en (x, y): y·Y' = p (x + X'); con X' = 0 -> Y' = p x / y = y/2 (usando y² = 2px)
+    assert _cero((px * xs1 / ys1).subs(x0_, y0_**2 / (2 * px)) - ys1 / 2)
+    assert _cero(sp.diff(xs1, tt) + xs1) and _cero(sp.diff(ys1, tt) + ys1 / 2)       # ẋ = −x, ẏ = −y/2
+    assert _cero((ys1**2 - 2 * px * xs1).subs(x0_, y0_**2 / (2 * px)))               # sigue en la parábola
+    Xh, Yh = sp.diff(xs1, tt), sp.diff(ys1, tt)
+    assert _cero((Yh**2 + px / 2 * Xh).subs(x0_, y0_**2 / (2 * px)))                 # Y² = −(p/2) X
+    Ah, Bh = sp.diff(xs1, tt, 2), sp.diff(ys1, tt, 2)
+    assert _cero((Bh**2 - px / 8 * Ah).subs(x0_, y0_**2 / (2 * px)))                 # B² = (p/8) A
+
+    # ---- x2: ρ̈ = −1 + 1/ρ³, ρ(0) = 1, ρ̇(0) = 0  ->  ρ ≡ 1, θ = t
+    rho_ = sp.Function('rho')
+    assert _cero((sp.Integer(1)).diff(tt, 2) - (-1 + 1 / sp.Integer(1)**3))
+    assert _cero((sp.Integer(1) / sp.Integer(1)**2) - 1)
+
+    # ---- x3: cono ρ = z/2, ż = t, θ = πt²/R
+    R_ = sp.symbols('R', positive=True)
+    z3 = tt**2 / 2; rho3 = z3 / 2; th3 = 4 * sp.pi * rho3 / R_
+    assert _cero(th3 - sp.pi * tt**2 / R_)
+    tb = sp.solve(sp.Eq(z3, 2 * R_), tt)[0] if False else 2 * sp.sqrt(R_)
+    assert _cero(z3.subs(tt, tb) - 2 * R_) and _cero(rho3.subs(tt, tb) - R_)
+    vr, vth, vz = sp.diff(rho3, tt), rho3 * sp.diff(th3, tt), sp.diff(z3, tt)
+    assert (_cero(vr.subs(tt, tb) - sp.sqrt(R_)) and _cero(vth.subs(tt, tb) - 4 * sp.pi * sp.sqrt(R_))
+            and _cero(vz.subs(tt, tb) - 2 * sp.sqrt(R_)))
+    assert _cero(sp.sqrt(vr**2 + vth**2 + vz**2).subs(tt, tb) - sp.sqrt(R_) * sp.sqrt(5 + 16 * sp.pi**2))
+    c('x3', '|v| en la base = √(5+16π²) √R ≈ 12,8 √R', sp.sqrt(5 + 16 * sp.pi**2), 1)
+
+    # ---- x4: circunferencia con ẋ = vd
+    vd = sp.symbols('v_d', positive=True)
+    xx, yy = sp.symbols('x y', real=True)
+    yd4 = -xx / yy * vd
+    ydd4 = sp.diff(yd4, xx) * vd + sp.diff(yd4, yy) * yd4
+    assert _cero((ydd4 + vd**2 * (xx**2 + yy**2) / yy**3))                           # ÿ = −vd² R²/y³ con x²+y²=R²
+    assert _cero(sp.simplify((vd**2 + yd4**2) - vd**2 * (xx**2 + yy**2) / yy**2))
+
+    # ---- x5: r̈ = ω² r, r(0) = r0, ṙ(0) = 0 -> r = r0 cosh ωt; a_θ = 2 ṙ ω
+    w_, r0_ = sp.symbols('omega r_0', positive=True)
+    r5 = r0_ * sp.cosh(w_ * tt)
+    assert _cero(sp.diff(r5, tt, 2) - w_**2 * r5) and _cero(r5.subs(tt, 0) - r0_) and _cero(sp.diff(r5, tt).subs(tt, 0))
+    assert _cero(2 * sp.diff(r5, tt) * w_ - 2 * r0_ * w_**2 * sp.sinh(w_ * tt))
+
+    # ---- x6: persecución, D = h tan^k(φ/2)/sen φ; impacto en (kh/(k²−1), h)
+    import numpy as np
+    k_, h_, v_ = 2.0, 1.0, 1.0
+    X_, Y_, tm, dt = 0.0, 0.0, 0.0, 1e-4
+    def f(s):
+        x_, y_, tt_ = s
+        dx_, dy_ = v_ * tt_ - x_, h_ - y_
+        d_ = np.hypot(dx_, dy_)
+        return np.array([k_ * v_ * dx_ / d_, k_ * v_ * dy_ / d_, 1.0])
+    s = np.array([0.0, 0.0, 0.0])
+    while np.hypot(v_ * s[2] - s[0], h_ - s[1]) > 1e-3:
+        k1 = f(s); k2 = f(s + dt / 2 * k1); k3 = f(s + dt / 2 * k2); k4 = f(s + dt * k3)
+        s = s + dt / 6 * (k1 + 2 * k2 + 2 * k3 + k4)
+    assert abs(s[0] - 2 * h_ / 3) < 2e-3 and abs(s[1] - h_) < 2e-3                  # impacto en (2h/3, h)
+    kk = sp.symbols('k', positive=True); uu = sp.symbols('u', positive=True)
+    xk = kk / 2 * ((1 - uu**(kk - 1)) / (kk - 1) - (1 - uu**(kk + 1)) / (kk + 1))
+    assert _cero(sp.limit(xk.subs(kk, 2), uu, 0) - sp.Rational(2, 3))
+    assert _cero(sp.simplify(sp.limit(sp.Rational(1, 2) * 0 + (kk / 2) * (1 / (kk - 1) - 1 / (kk + 1)), kk, 2) - sp.Rational(2, 3)))
+
+    # ---- x7: cardioide r = 1 + cos θ, r = 3/2 -> θ = π/3; v = √3 ω
+    th7 = sp.symbols('theta', real=True)
+    assert _cero((1 + sp.cos(sp.pi / 3)) - sp.Rational(3, 2))
+    xy7 = (sp.Rational(3, 2) * sp.cos(sp.pi / 3), sp.Rational(3, 2) * sp.sin(sp.pi / 3))
+    assert _cero(xy7[0] - sp.Rational(3, 4)) and _cero(xy7[1] - 3 * sp.sqrt(3) / 4)
+    assert _cero((xy7[0]**2 + xy7[1]**2) - (xy7[0] + sp.sqrt(xy7[0]**2 + xy7[1]**2)))
+    r7 = 1 + sp.cos(th7)
+    v7 = sp.sqrt(sp.diff(r7, th7)**2 + r7**2).subs(th7, sp.pi / 3)
+    assert _cero(v7 - sp.sqrt(3))
+
+    # ---- x8: cilindro, ρ = R, θ = ωt, z = R sen 2ωt; ω = 1, t = π/6
+    R8 = sp.symbols('R', positive=True); t8 = sp.symbols('t', real=True)
+    z8 = R8 * sp.sin(2 * t8)
+    vv = sp.Matrix([0, R8, sp.diff(z8, t8)]); aa = sp.Matrix([-R8, 0, sp.diff(z8, t8, 2)])
+    vv, aa = vv.subs(t8, sp.pi / 6), aa.subs(t8, sp.pi / 6)
+    an8 = sp.simplify(vv.cross(aa).norm() / vv.norm()); at8 = sp.simplify(vv.dot(aa) / vv.norm())
+    assert _cero(an8 - sp.sqrt(7) * R8) and _cero(at8 + sp.sqrt(6) * R8)
+    assert _cero(vv.norm()**2 / an8 - 2 * R8 / sp.sqrt(7))
+    c('x8', 'a_n = √7 R ≈ 2,65 R', sp.sqrt(7), 2)
+    c('x8', 'ρ de curvatura = 2R/√7 ≈ 0,756 R', 2 / sp.sqrt(7), 3)
+
+    # ---- x9: ẋ = a y, ẏ = b x (ab > 0)
+    a9, b9, x9, y9, k9 = sp.symbols('a b x_0 y_0 k', positive=True)
+    xs9 = x9 * sp.cosh(k9 * tt) + a9 * y9 / k9 * sp.sinh(k9 * tt)
+    ys9 = y9 * sp.cosh(k9 * tt) + b9 * x9 / k9 * sp.sinh(k9 * tt)
+    ks = {k9: sp.sqrt(a9 * b9)}
+    assert _cero((sp.diff(xs9, tt) - a9 * ys9).subs(ks)) and _cero((sp.diff(ys9, tt) - b9 * xs9).subs(ks))
+    assert _cero(sp.simplify((a9 * ys9**2 - b9 * xs9**2 - (a9 * y9**2 - b9 * x9**2)).subs(ks)))

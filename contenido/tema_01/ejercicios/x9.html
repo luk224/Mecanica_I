@@ -1,0 +1,34 @@
+<p class="enun">Un punto se mueve de forma que las proyecciones de su velocidad sobre los ejes $OX$ y $OY$ son proporcionales, respectivamente, a la ordenada y a la abscisa del punto en todo instante. Llámense $a$ y $b$ a las constantes de proporcionalidad. Se pide: a) trayectoria; b) ecuaciones horarias. (3,5 puntos.)</p>
+  {{fig:x9-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$\dot x=a\,y$, $\quad\dot y=b\,x$ ($a,b$ constantes)</li>
+      <li>Posición inicial cualquiera $(x_0,y_0)$ (el enunciado no la fija: la dejamos general)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Trayectoria: $\dfrac{dy}{dx}=\dfrac{\dot y}{\dot x}$ (variables separables)</li>
+      <li>Ecuación lineal $\ddot x=k^2x$: solución con $\cosh kt$ y $\sinh kt$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $k=\sqrt{ab}$ (con $ab\gt0$); si $ab\lt0$, $\Omega=\sqrt{-ab}$ y las soluciones son trigonométricas.</p></div>
+  <ol class="steps">
+    <li><b>a) Trayectoria</b> (dividimos las dos ecuaciones y separamos variables):
+      $$\frac{dy}{dx}=\frac{b\,x}{a\,y}\ \Rightarrow\ a\,y\,dy=b\,x\,dx\ \Rightarrow\ \mathbf{a\,y^2-b\,x^2=a\,y_0^2-b\,x_0^2}$$
+      <span class="por">Si $ab\gt0$ es una hipérbola de asíntotas $y=\pm\sqrt{b/a}\,x$ (dos rectas si la constante es 0); si $ab\lt0$, una elipse.</span></li>
+    <li><b>b) Ecuaciones horarias.</b> Derivamos $\dot x=ay$ y sustituimos $\dot y=bx$:
+      $$\ddot x=a\,\dot y=ab\,x\ \Rightarrow\ \ddot x-k^2x=0,\qquad k^2=ab$$</li>
+    <li><b>Resolver con las condiciones iniciales</b> ($x(0)=x_0$, $\dot x(0)=a\,y_0$; análogo para $y$ con $\dot y(0)=b\,x_0$), caso $ab\gt0$:
+      $$\mathbf{x=x_0\cosh kt+\frac{a\,y_0}{k}\sinh kt},\qquad \mathbf{y=y_0\cosh kt+\frac{b\,x_0}{k}\sinh kt}$$
+      <span class="por">Comprobación: derivando, $\dot x=k x_0\sinh kt+a y_0\cosh kt=a\,y$ ✓ (usa $k^2=ab$).</span></li>
+    <li><b>Caso $ab\lt0$</b> ($\Omega=\sqrt{-ab}$, $\ddot x=-\Omega^2x$):
+      $$x=x_0\cos\Omega t+\frac{a\,y_0}{\Omega}\sin\Omega t,\qquad y=y_0\cos\Omega t+\frac{b\,x_0}{\Omega}\sin\Omega t$$
+      <span class="por">El punto recorre la elipse $a\,y^2-b\,x^2=\text{cte}$ (con $ab\lt0$ ambos términos suman) de forma periódica.</span></li>
+  </ol>
+  <p><b>Resultado:</b> trayectoria $a\,y^2-b\,x^2=\text{cte}$; con $ab\gt0$, $x=x_0\cosh kt+\tfrac{ay_0}{k}\sinh kt$, $y=y_0\cosh kt+\tfrac{bx_0}{k}\sinh kt$, $k=\sqrt{ab}$.</p>
+  <div class="recipe"><b>Receta:</b> sistema lineal $\dot x=ay$, $\dot y=bx$: la trayectoria sale dividiendo (una sola integral); las ecuaciones horarias, derivando una vez y desacoplando ($\ddot x=ab\,x$). El signo de $ab$ decide entre hiperbólico y circular/elíptico.</div>
+  <div class="recipe"><b>Error típico:</b> resolver $\ddot x=abx$ sin imponer también $\dot x(0)=ay_0$ (se pierde la condición que liga $x$ con $y$), o dar soluciones $e^{\pm kt}$ con constantes arbitrarias que no cumplen el sistema original.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) trayectoria (1,5) · b) ecuaciones horarias (2). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> escribir $\dot x=ay$, $\dot y=bx$ y decidir por dónde empezar (cociente o derivada).</li><li><b>Ecuaciones (≈40 %):</b> integrar la trayectoria; $\ddot x=ab\,x$ y condiciones iniciales.</li><li><b>Resultado y unidades (≈30 %):</b> trayectoria $ay^2-bx^2=\text{cte}$ y $x(t),y(t)$ con cosh/sinh (o sen/cos).</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "Sep 2015",
+  "tipo": "Curva de persecución (velocidad hacia el blanco)",
+  "metodo": "Variables $D,\\varphi$ de la visual; $\\dot D$ y $D\\dot\\varphi$ por geometría; separar variables; alcance si $D\\to0$"
+ },
+ "id": "x6",
+ "etiqueta": "X6",
+ "titulo": "Misil que persigue a un avión: curva de persecución",
+ "prio": "<span class=\"prio p2\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2015 (ordinaria) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Elige como variables la distancia $D$ misil-avión y el ángulo $\\varphi$ de la visual con la horizontal.",
+  "Derivando $D\\cos\\varphi=vt-x$ y $D\\sin\\varphi=h-y$ salen $\\dot D$ y $D\\dot\\varphi$.",
+  "Divide: $dD/D$ es función solo de $\\varphi$. Alcance ⇔ $D\\to0$."
+ ]
+}

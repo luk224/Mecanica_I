@@ -1,0 +1,43 @@
+<p class="enun">Un bloque rectangular de masa $M$ se encuentra sobre un plano inclinado que forma un ángulo $\alpha=37^\circ$ con la horizontal. Sobre este bloque se sitúa un disco, también de masa $M$, conectado a un cable horizontal, tangente al disco y anclado por el otro extremo a un punto fijo del plano inclinado. El coeficiente de rozamiento entre el disco y el bloque es $\mu_1$, y el coeficiente de rozamiento entre el bloque y el plano inclinado es $\mu_2$. Considere que el movimiento se realiza en el plano vertical. Determinar: a) las ecuaciones de equilibrio del sistema; b) el valor de la normal entre el bloque y el disco y entre el bloque y el plano inclinado en el equilibrio; c) las expresiones de $\mu_1$ y $\mu_2$ para que el disco deslice sobre el bloque sin que éste se mueva. Nota: $\sin37^\circ=0{,}6$, $\cos37^\circ=0{,}8$. (3,5 puntos.)</p>
+  {{fig:x1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y lectura del enunciado</span>
+    <ul>
+      <li>Masas: bloque $M$, disco $M$ (radio $r$); $\alpha=37^\circ$; $\sin\alpha=0{,}6$, $\cos\alpha=0{,}8$</li>
+      <li>Contactos: disco–bloque ($\mu_1$) y bloque–plano ($\mu_2$)</li>
+      <li>Sin figura, se toma el cable horizontal, <b>tangente al disco por su punto más alto</b>, y anclado en el plano cuesta arriba: tira del disco hacia el plano. Su tensión es $T$</li>
+      <li>Incógnitas: $T$, $N_1$, $N_2$, rozamientos $f$ (disco-bloque) y $F_2$ (bloque-plano), y las condiciones sobre $\mu_1$, $\mu_2$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Equilibrio de un sólido en el plano: $\sum F_x=0$, $\sum F_y=0$, $\sum M=0$ (U §4.10)</li>
+      <li>Rozamiento (Coulomb): $f\le\mu N$; si desliza, $f=\mu N$ (U §4.6)</li>
+      <li>Componentes de la tensión horizontal: a lo largo del plano $T\cos\alpha$; normal al plano $-T\sin\alpha$ (hacia el plano)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $x$ eje a lo largo del plano, hacia arriba; $y$ eje normal al plano, hacia fuera; $N_1$ normal del bloque sobre el disco; $N_2$ normal del plano sobre el bloque; $f$ y $F_2$ fuerzas de rozamiento (supuestas hacia arriba del plano sobre el disco y sobre el bloque).</p></div>
+  <ol class="steps">
+    <li><b>Disco.</b> Fuerzas: peso $Mg$, normal $N_1$, rozamiento $f$ y tensión $T$. La tensión está a distancia $r$ por encima del centro y $f$ en el contacto, a distancia $r$ por debajo:
+      $$\sum F_x:\ T\cos\alpha+f-Mg\sin\alpha=0\ (1),\qquad \sum F_y:\ N_1-T\sin\alpha-Mg\cos\alpha=0\ (2),\qquad \sum M_{\text{centro}}:\ Tr-fr=0\Rightarrow f=T\ (3)$$
+      <span class="por">El momento es lo que obliga a que el rozamiento valga justo $T$: sin él, el cable haría girar el disco.</span></li>
+    <li><b>Bloque.</b> Recibe del disco las reacciones $-N_1$ (hacia el plano) y $-f$ (hacia abajo del plano):
+      $$\sum F_x:\ F_2-f-Mg\sin\alpha=0\ (4),\qquad \sum F_y:\ N_2-N_1-Mg\cos\alpha=0\ (5)$$</li>
+    <li><b>a) Ecuaciones de equilibrio del sistema:</b> (1)-(5), con cinco incógnitas ($T$, $f$, $N_1$, $F_2$, $N_2$).</li>
+    <li><b>b) Normales</b> (de (1) y (3): $T(1+\cos\alpha)=Mg\sin\alpha$):
+      $$T=f=\frac{Mg\sin\alpha}{1+\cos\alpha}=\frac{Mg}{3},\qquad N_1=Mg\cos\alpha+T\sin\alpha=\mathbf{Mg}\ \Big(=Mg\,\tfrac{\cos\alpha+\cos^2\alpha+\sin^2\alpha}{1+\cos\alpha}\Big)$$
+      $$N_2=N_1+Mg\cos\alpha=\mathbf{\tfrac95\,Mg=1{,}8\,Mg},\qquad F_2=f+Mg\sin\alpha=\frac{14}{15}\,Mg$$
+      <span class="por">Que $N_1$ salga exactamente $Mg$ no es casualidad: es una identidad trigonométrica para cualquier $\alpha$.</span></li>
+    <li><b>c) El disco desliza.</b> Para estar en reposo hace falta $f=\frac{Mg}{3}\le\mu_1N_1=\mu_1Mg$, es decir $\mu_1\ge\frac13$. Luego el disco desliza si
+      $$\mathbf{\mu_1\lt\frac{\sin\alpha}{1+\cos\alpha}=\tan\frac\alpha2=\frac13}$$</li>
+    <li><b>c) El bloque no se mueve.</b> Con el disco deslizando, $f=\mu_1N_1$ (el centro del disco sigue quieto, sujeto por el cable, y gira). De (1) y (2):
+      $$T=Mg\,\frac{\sin\alpha-\mu_1\cos\alpha}{\cos\alpha+\mu_1\sin\alpha},\qquad N_1=\frac{Mg}{\cos\alpha+\mu_1\sin\alpha}$$
+      y el bloque está en reposo si $F_2=\mu_1N_1+Mg\sin\alpha\le\mu_2N_2=\mu_2(N_1+Mg\cos\alpha)$:
+      $$\mathbf{\mu_2\ge\frac{\mu_1+\sin\alpha\,(\cos\alpha+\mu_1\sin\alpha)}{1+\cos\alpha\,(\cos\alpha+\mu_1\sin\alpha)}}=\frac{12+34\,\mu_1}{41+12\,\mu_1}$$
+      <span class="por">Esta cota crece con $\mu_1$; en el límite $\mu_1\to\frac13$ vale $\dfrac{14}{27}\approx0{,}52$. Con $\mu_2\ge\frac{14}{27}$ el bloque se mantiene quieto para cualquier $\mu_1\lt\frac13$.</span></li>
+  </ol>
+  <p><b>Resultado:</b> $N_1=Mg$, $N_2=1{,}8\,Mg$ (con $T=f=Mg/3$, $F_2=\tfrac{14}{15}Mg$); el disco desliza si $\mu_1\lt\tfrac13$ y el bloque no se mueve si $\mu_2\ge\tfrac{12+34\mu_1}{41+12\mu_1}$ (basta $\mu_2\ge\tfrac{14}{27}$).</p>
+  <div class="recipe"><b>Receta:</b> separa el sistema en cuerpos y haz el DCL de cada uno; la acción y la reacción entre ellos (aquí $N_1$ y $f$) aparecen con signo opuesto. Usa los ejes del plano. Para saber quién desliza, calcula el rozamiento <b>necesario</b> para el equilibrio y compáralo con $\mu N$; si hay deslizamiento, sustituye $f=\mu N$.</div>
+  <div class="recipe"><b>Error típico:</b> olvidar el momento sobre el disco (y por tanto $f=T$), o poner la tensión horizontal como si fuera paralela al plano (falta $\cos\alpha$ y su componente normal $T\sin\alpha$, que cambia $N_1$ y $N_2$).</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) ecuaciones (1) · b) normales (1) · c) condiciones sobre $\mu_1$ y $\mu_2$ (1,5). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> DCL del disco y del bloque con los ejes del plano y los signos de acción-reacción.</li><li><b>Ecuaciones (≈40 %):</b> las cinco ecuaciones (2 fuerzas + 1 momento en el disco; 2 fuerzas en el bloque) y su resolución.</li><li><b>Resultado y unidades (≈30 %):</b> $N_1=Mg$, $N_2=1{,}8\,Mg$, $\mu_1\lt1/3$ y $\mu_2\ge14/27$ con su interpretación.</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

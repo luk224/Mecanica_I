@@ -38,7 +38,8 @@ El primer tema que se termine pasa a ser el **modelo** de los demás (revisarlo 
 
 **Bloque 4. Estática del punto y de los sistemas** (cap. 4)
 - [ ] A6. Tema 6 · Estática del punto — §4.1–4.8, pp. 149–165 (axiomas, ligaduras y postulado de liberación, punto libre, ligado a superficie/línea con y sin rozamiento, leyes del rozamiento).
-- [ ] A7. Tema 7 · Estática de los sistemas — §4.9–4.17, pp. 166–186 (sólido libre y ligado, dos o tres fuerzas, punto fijo, recta fija, apoyo en plano, cuerpo suspendido, resistencia a la rodadura y al pivotamiento). Ejercicios cap. 4: p. 187, sol. pp. 189–200 (repartir entre T6 y T7).
+- [ ] A7. Tema 7 · Estática de los sistemas — §4.9–4.17, pp. 166–186 (sólido libre y ligado, dos o tres fuerzas, punto fijo, recta fija, apoyo en plano, cuerpo suspendido, resistencia a la rodadura y al pivotamiento). Ejercicios cap. 4: pp. 187–188, sol. pp. 189–199 (T6 = 4.1–4.4; T7 = 4.5–4.6).
+  - En curso (2026-12-05): hecho dossier `fuentes_txt/dossier_tema07.md`, soluciones `fuentes_txt/soluciones_tema07.md` (e1=4.5, e2=4.6, p1–p4 propios) y `pruebas/numerico/t07.py`. Redacción de `contenido/tema_07/` en marcha. Falta: revisor-tema → correcciones → `construir.py --probar` → tarjeta «listo» en index.html → commit + push.
 
 **Bloque 5. Estática de hilos** (cap. 5) — 🔴 prioridad de la guía
 - [ ] A8. Tema 8 — §5.1–5.9, pp. 205–225 (fuerzas discretas y polígono funicular, integrales generales, ecuaciones intrínsecas, función potencial, catenaria, puente colgante, hilo sobre superficie con y sin rozamiento). Ejercicios: p. 226, sol. pp. 227–238.

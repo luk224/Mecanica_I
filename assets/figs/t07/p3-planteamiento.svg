@@ -1,0 +1,21 @@
+<svg class="fig" viewBox="0 0 330 200" width="100%" role="img" aria-label="Planta de la mesa de tres patas con el centro de gravedad y el punto de la carga">
+  <defs><marker id="map3p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbp3p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmp3p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgp3p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpp3p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfp3p" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line class="ax" x1="72" y1="175" x2="267" y2="175"/>
+  <line class="ax" x1="72" y1="175" x2="72" y2="25"/>
+  <text x="269" y="179" class="sm">x (m)</text>
+  <text x="68" y="25" class="sm" text-anchor="end">y (m)</text>
+  <path d="M 72 175 L 240.0 175 L 72 49.0 Z" fill="var(--X)" fill-opacity="0.14" stroke="none"/>
+  <path d="M 72 175 L 240.0 175 L 72 49.0 Z" fill="none" stroke="var(--X)" stroke-width="1.8"/>
+  <circle cx="72" cy="175" r="3.5" fill="var(--fg)"/>
+  <text x="66" y="191" class="sm" text-anchor="end">A<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"> (0, 0)</tspan></text>
+  <circle cx="240.0" cy="175" r="3.5" fill="var(--fg)"/>
+  <text x="238.0" y="191" class="sm" text-anchor="middle">A<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"> (1,2; 0)</tspan></text>
+  <circle cx="72" cy="49.0" r="3.5" fill="var(--fg)"/>
+  <text x="78" y="49.0" class="sm" text-anchor="start">A<tspan dy="3" font-size="9">3</tspan><tspan dy="-3"> (0; 0,9)</tspan></text>
+  <circle cx="128.0" cy="133.0" r="4" fill="var(--A)"/>
+  <text x="134.0" y="147.0" class="sm" style="fill:var(--A)">G (0,4; 0,3)</text>
+  <text x="134.0" y="127.0" class="sm bd" style="fill:var(--A)">P = 300 N</text>
+  <circle cx="212.0" cy="91.0" r="4" fill="var(--E)"/>
+  <text x="218.0" y="85.0" class="sm" style="fill:var(--E)">E (1,0; 0,6)</text>
+  <text x="218.0" y="101.0" class="sm bd" style="fill:var(--E)">Q = ?</text>
+</svg>

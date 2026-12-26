@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "4 convoc.",
+  "tipo": "Polares con $a_r=0$ y $\\dot\\theta$ conocida",
+  "metodo": "$a_r=0$ ⇒ $\\ddot r=\\omega^2r$ (cosh/sinh); condiciones iniciales; $t=\\theta/\\omega$ para la trayectoria"
+ },
+ "id": "x5",
+ "etiqueta": "X5",
+ "titulo": "Aceleración normal al radio polar que gira con $\\omega$ constante",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2011 (2ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "«Normal al radio polar» ¿qué componente de $\\vec a$ anula?",
+  "Con $\\theta=\\omega t$ la ecuación $a_r=0$ es lineal en $r$: soluciones $\\cosh\\omega t$ y $\\sinh\\omega t$.",
+  "Velocidad perpendicular al radio en $t=0$ ⇒ $\\dot r(0)=0$."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "3 convoc.",
+  "tipo": "Cilíndricas con condiciones geométricas (cono + espiral)",
+  "metodo": "$z(t)$ del dato; $\\rho$ de la superficie y $\\theta$ de la proyección; deriva en cilíndricas"
+ },
+ "id": "x3",
+ "etiqueta": "X3",
+ "titulo": "Punto que sube por un cono con proyección en espiral",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2014 (ordinaria) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "La superficie del cono: radio $R$ a altura $2R$, ¿qué relación cumplen $\\rho$ y $z$?",
+  "De $\\dot z=t$ sale $z(t)$; de la superficie, $\\rho(t)$; de la espiral, $\\theta(t)$.",
+  "Llega a la base cuando $z=2R$."
+ ]
+}

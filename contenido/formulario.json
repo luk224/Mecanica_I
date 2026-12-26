@@ -33,8 +33,8 @@
   },
   "7": {
    "lema": "Estática de los sistemas",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "Sólido rígido en equilibrio: $\\sum\\vec F=0$ y $\\sum\\vec M=0$ (tres ecuaciones en el plano), con cada apoyo sustituido por su reacción; momentos donde se cortan más incógnitas; tres fuerzas no paralelas son concurrentes; rozamiento $F_r\\le\\mu N$ (cono $\\operatorname{tg}\\varphi=\\mu$) y vuelco cuando una normal llega a cero.",
+   "ojo": "$F_r=\\mu N$ solo en el límite de deslizar; una normal negativa significa vuelco; la reacción de una articulación solo va según la barra si esta tiene dos fuerzas; $h$ y $k$ (rodadura, pivotamiento) son longitudes."
   },
   "8": {
    "lema": "Estática de hilos",

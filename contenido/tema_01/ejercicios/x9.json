@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "Jun 2025",
+  "tipo": "Sistema lineal $\\dot x=ay$, $\\dot y=bx$",
+  "metodo": "Trayectoria: divide y separa variables; horarias: $\\ddot x=ab\\,x$ y condiciones iniciales ($\\cosh/\\sinh$ si $ab\\gt0$)"
+ },
+ "id": "x9",
+ "etiqueta": "X9",
+ "titulo": "Velocidad con componentes proporcionales a las coordenadas",
+ "prio": "<span class=\"prio p2\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2025 (2ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Divide $\\dot y$ entre $\\dot x$: queda una ecuación de variables separables en $x,y$.",
+  "Deriva $\\dot x=a\\,y$ y sustituye $\\dot y=b\\,x$: ¿qué ecuación queda para $x$?",
+  "No olvides $\\dot x(0)=a\\,y_0$ como segunda condición inicial."
+ ]
+}

@@ -1,0 +1,40 @@
+<p class="enun">Un avión que vuela horizontalmente a una altura $h$ se desplaza con velocidad constante $v$. Desde una batería antiaérea se dispara un misil tierra-aire que se desplaza con velocidad constante $kv$. Calcular: a) condición que debe satisfacer $k$ para que el misil alcance al avión; b) ecuación de la trayectoria seguida por el misil; c) coordenadas del punto de impacto si la velocidad del misil es el doble de la velocidad del avión. (3,5 puntos.)</p>
+  {{fig:x6-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>Avión: posición $(vt,\,h)$. Misil: $(x,y)$, rapidez $kv$ constante, <b>dirigida siempre hacia el avión</b> (curva de persecución)</li>
+      <li>Origen en la batería; en $t=0$ el avión está en la vertical de la batería</li>
+      <li>$D$ = distancia misil-avión; $\varphi$ = ángulo de la visual misil→avión con la horizontal ($\varphi_0=90^\circ$, $D_0=h$)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Misil: $\dot x=kv\cos\varphi$, $\ \dot y=kv\sin\varphi$ (la velocidad apunta al avión)</li>
+      <li>Geometría: $D\cos\varphi=vt-x$, $\ D\sin\varphi=h-y$</li>
+      <li>Tangente del ángulo mitad: $u=\tan\dfrac\varphi2$, $\ \sin\varphi=\dfrac{2u}{1+u^2}$, $\ \cos\varphi=\dfrac{1-u^2}{1+u^2}$</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Derivar las relaciones geométricas</b> (con $\dot x,\dot y$ del misil y $v$ del avión):
+      $$\dot D\cos\varphi-D\sin\varphi\,\dot\varphi=v-kv\cos\varphi,\qquad \dot D\sin\varphi+D\cos\varphi\,\dot\varphi=-kv\sin\varphi$$
+      Multiplicando por $(\cos\varphi,\sin\varphi)$ y sumando, y por $(-\sin\varphi,\cos\varphi)$ y sumando:
+      $$\dot D=v\cos\varphi-kv,\qquad D\dot\varphi=-v\sin\varphi$$
+      <span class="por">Son las componentes de la velocidad del avión respecto al misil a lo largo de la visual y perpendicular a ella.</span></li>
+    <li><b>Separar variables</b> (dividimos una por otra):
+      $$\frac{dD}{D}=\frac{k-\cos\varphi}{\sin\varphi}\,d\varphi\ \Rightarrow\ \ln D=k\ln\tan\frac\varphi2-\ln\sin\varphi+C\ \xrightarrow{\ D(\pi/2)=h\ }\ \mathbf{D=h\,\frac{\tan^k(\varphi/2)}{\sin\varphi}}$$</li>
+    <li><b>a) Condición para el alcance.</b> El impacto es $D\to0$, y ocurre cuando la visual se hace horizontal ($\varphi\to0$: misil y avión a la misma altura):
+      $$D\simeq h\,\frac{(\varphi/2)^k}{\varphi}=\frac{h}{2^k}\,\varphi^{\,k-1}\ \to0\iff \mathbf{k\gt1}$$
+      <span class="por">Si $k=1$, $D\to h/2$: se acerca pero nunca alcanza; si $k\lt1$ el avión se aleja. El misil tiene que ser más rápido que el avión.</span></li>
+    <li><b>b) Trayectoria.</b> Con $u=\tan(\varphi/2)$ ($u$ pasa de $1$ a $0$): $h-y=D\sin\varphi=h\,u^k$, y $dx=\dfrac{\dot x}{\dot\varphi}\,d\varphi=-\dfrac{kh}{2}\,u^{k-2}(1-u^2)\,du$. Integrando desde $u=1$ ($x=0$):
+      $$\mathbf{y=h\,(1-u^k),\qquad x=\frac{kh}{2}\left[\frac{1-u^{k-1}}{k-1}-\frac{1-u^{k+1}}{k+1}\right]}$$
+      Eliminando $u=(1-y/h)^{1/k}$ queda la trayectoria en forma cartesiana, válida para $0\le y\le h$.</li>
+    <li><b>c) Impacto con $k=2$</b> (el impacto es $u\to0$):
+      $$x_{\text{imp}}=\frac{kh}{2}\left(\frac1{k-1}-\frac1{k+1}\right)=\frac{kh}{k^2-1}=\frac{2h}{3},\qquad y_{\text{imp}}=h$$
+      <span class="por">El avión ha recorrido $2h/3$ en el tiempo de vuelo $T=2h/(3v)$; el misil, $kvT=4h/3$ de trayecto. Un cálculo numérico de la curva de persecución da el mismo punto.</span></li>
+  </ol>
+  <p><b>Resultado:</b> a) $k\gt1$; b) $y=h(1-u^k)$, $x=\tfrac{kh}2\big[\tfrac{1-u^{k-1}}{k-1}-\tfrac{1-u^{k+1}}{k+1}\big]$ con $u=\tan\tfrac\varphi2\in(0,1]$; c) impacto en $\big(\tfrac{2h}3,\,h\big)$.</p>
+  <div class="recipe"><b>Receta:</b> en una persecución (velocidad dirigida al blanco), toma como variables la distancia $D$ y el ángulo $\varphi$ de la visual: la geometría da $\dot D$ y $D\dot\varphi$ y la ecuación resultante es de variables separables. El alcance se decide viendo si $D\to0$.</div>
+  <div class="recipe"><b>Error típico:</b> suponer que el misil sale hacia la posición inicial del avión (trayectoria recta) o hacia el punto de encuentro, en lugar de apuntar siempre al avión; entonces no sale ninguna condición sobre $k$.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) condición (1) · b) trayectoria (1,5) · c) impacto (1). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> definir $D$, $\varphi$ y las relaciones geométricas; indicar la hipótesis (misil apuntando al avión).</li><li><b>Ecuaciones (≈40 %):</b> las dos derivadas $\dot D$, $D\dot\varphi$, la integración y la trayectoria paramétrica.</li><li><b>Resultado y unidades (≈30 %):</b> $k\gt1$ y el punto $(2h/3,\,h)$ para $k=2$.</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

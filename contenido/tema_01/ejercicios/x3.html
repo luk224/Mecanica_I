@@ -1,0 +1,41 @@
+<p class="enun">Se tiene un cono de radio $R$ y altura $2R$ cuyo vértice se encuentra situado en el origen de un sistema cartesiano $OXYZ$ y cuyo eje de simetría coincide con el eje $OZ$. Un punto $P$, situado inicialmente en el vértice del cono, asciende por la superficie de éste siguiendo una trayectoria cuya proyección sobre el plano $OXY$ es la espiral $\rho=\dfrac{R}{4\pi}\,\theta$. En todo instante la componente ascendente de la velocidad es numéricamente igual al tiempo transcurrido. Obtener: a) ecuaciones del movimiento en coordenadas cilíndricas; b) velocidad de $P$ al llegar a la base del cono. (3,5 puntos.)</p>
+  {{fig:x3-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Cono de vértice $O$, eje $OZ$, radio $R$ y altura $2R$: la superficie es $z=2\rho$</li>
+      <li>Proyección: $\rho=\dfrac{R}{4\pi}\theta$; $v_z=\dot z=t$; en $t=0$, $P=O$</li>
+      <li>Incógnitas: $\rho(t)$, $\theta(t)$, $z(t)$; $\vec v$ al llegar a la base ($z=2R$)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$ (U §1.3)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\rho$ distancia al eje $OZ$; $\theta$ ángulo polar; $z$ altura; $\vec u_\rho,\vec u_\theta,\vec u_z$ unitarios cilíndricos.</p></div>
+  <ol class="steps">
+    <li><b>Altura</b> (integramos $\dot z=t$ con $z(0)=0$):
+      $$z=\frac{t^2}{2}$$</li>
+    <li><b>Radio</b> (el punto está sobre el cono: radio $R$ a altura $2R$ ⇒ $\rho=z/2$):
+      $$\rho=\frac z2=\frac{t^2}{4}$$</li>
+    <li><b>Ángulo</b> (despejamos $\theta$ de la espiral):
+      $$\theta=\frac{4\pi}{R}\,\rho=\frac{\pi\,t^2}{R}$$
+      <span class="por">Como $\rho$ y $\theta$ son proporcionales, el punto va ganando radio al girar: la proyección es la espiral del enunciado.</span></li>
+    <li><b>a) Ecuaciones del movimiento:</b>
+      $$\mathbf{\rho=\frac{t^2}{4},\qquad \theta=\frac{\pi\,t^2}{R},\qquad z=\frac{t^2}{2}}$$</li>
+    <li><b>Instante de llegada a la base</b> ($z=2R$, que equivale a $\rho=R$):
+      $$\frac{t^2}{2}=2R\ \Rightarrow\ \mathbf{t_b=2\sqrt R}\qquad(\rho=\tfrac{4R}{4}=R\ \checkmark)$$</li>
+    <li><b>Componentes de la velocidad</b> (derivamos):
+      $$\dot\rho=\frac t2,\qquad \rho\dot\theta=\frac{t^2}{4}\cdot\frac{2\pi t}{R}=\frac{\pi t^3}{2R},\qquad \dot z=t$$</li>
+    <li><b>b) Velocidad en la base</b> ($t=2\sqrt R$):
+      $$\vec v=\sqrt R\,\vec u_\rho+4\pi\sqrt R\,\vec u_\theta+2\sqrt R\,\vec u_z,\qquad |\vec v|=\mathbf{\sqrt R\,\sqrt{5+16\pi^2}\approx12{,}8\sqrt R}$$
+      <span class="por">$\vec u_\theta$ domina: el punto ha dado dos vueltas ($\theta=4\pi$) y casi todo su movimiento es giro.</span></li>
+  </ol>
+  <p><b>Resultado:</b> $\rho=t^2/4$, $\theta=\pi t^2/R$, $z=t^2/2$; $\vec v=\sqrt R\,(\vec u_\rho+4\pi\,\vec u_\theta+2\,\vec u_z)$ y $|\vec v|=\sqrt{R\,(5+16\pi^2)}$ al llegar a la base ($t=2\sqrt R$).</p>
+  <div class="recipe"><b>Receta:</b> con una trayectoria sobre una superficie de revolución, saca $z(t)$ del dato sobre $\dot z$, el radio de la ecuación de la superficie y el ángulo de la proyección; después deriva en cilíndricas. El instante final sale de la condición geométrica («llega a la base»: $z=2R$).</div>
+  <div class="recipe"><b>Error típico:</b> olvidar el factor $\rho$ en la componente transversal ($v_\theta=\rho\dot\theta$, no $\dot\theta$) o tomar la base en $\rho=2R$ (confundir altura y radio).</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2016 (reserva) P-2 <span class="src" data-l="X" data-ref="Examen Septiembre 2016 (reserva) P-2">X</span>, Junio 2018 (2ª semana) P-2 <span class="src" data-l="X" data-ref="Examen Junio 2018 (2ª semana) P-2">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) ecuaciones (2) · b) velocidad (1,5). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> ver que la superficie es $z=2\rho$ y fijar $\rho,\theta,z$ como funciones de $t$.</li><li><b>Ecuaciones (≈40 %):</b> integración de $\dot z=t$, aplicación de las dos relaciones geométricas y derivación en cilíndricas.</li><li><b>Resultado y unidades (≈30 %):</b> tiempo de llegada $2\sqrt R$ y componentes $(\sqrt R,\ 4\pi\sqrt R,\ 2\sqrt R)$.</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

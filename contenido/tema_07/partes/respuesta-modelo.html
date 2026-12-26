@@ -1,0 +1,22 @@
+<details class="mas"><summary>Respuesta modelo de teoría: «Condiciones de equilibrio del sólido rígido. Casos de dos y tres fuerzas»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §4.9-4.11, pp. 166-170; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: ecuaciones y por qué bastan (40 %) · clasificación (20 %) · dos y tres fuerzas (30 %) · ejemplo (10 %). Escríbela en este orden, con frases cortas y nombrando cada fórmula que uses.</p>
+<ol>
+<li><b>Fuerzas interiores.</b> Si se corta idealmente el sólido en dos partes $A$ y $B$ y se impone el equilibrio de cada una, $\vec F_A+\vec f_A=0$ y $\vec F_B+\vec f_B=0$; sumando y usando que las exteriores suman cero, $\vec f_A+\vec f_B=0$: la resultante de las fuerzas interiores de un sólido rígido es nula (además se anulan por pares, por acción y reacción). Solo cuentan las exteriores.</li>
+<li><b>Ecuaciones.</b> Un sólido tiene 6 grados de libertad (3 puntos: 9 coordenadas menos 3 distancias fijas). Las condiciones necesarias y suficientes son las ecuaciones cardinales $\vec F=\sum\vec F_i=0$, $\vec M_O=\sum\overrightarrow{OP_i}\times\vec F_i=0$: seis escalares [4.6]. Separando activas y reacciones, $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]. (Para un sistema de puntos no rígido son necesarias pero no suficientes.)</li>
+<li><b>Clasificación.</b> Con 6 incógnitas, isostático; con más, hiperestático (de grado igual al exceso); con menos, hipostático.</li>
+<li><b>Dos fuerzas.</b> $\vec F_1+\vec F_2=0$ da igual módulo y sentidos opuestos; tomando momentos en un punto de la recta de cada una, $\overrightarrow{AB}\times\vec F_2=0$: son <b>colineales</b>.</li>
+<li><b>Tres fuerzas.</b> Momentos respecto a un punto de la recta de $\vec F_1$: los de $\vec F_2$ y $\vec F_3$ son opuestos, luego las tres son <b>coplanarias</b>. Si dos se cortan, la tercera pasa por ese punto (<b>concurrentes</b>); si son paralelas, la de sentido contrario vale la suma de las otras, está entre ellas y $F_1d_1=F_2d_2$.</li>
+<li><b>Ejemplo.</b> Barra con peso apoyada sin rozamiento en dos puntos: la vertical del centro de gravedad tiene que pasar por el punto donde se cortan las dos normales; eso da la posición de equilibrio.</li>
+</ol>
+<p><b>Error que más descuenta:</b> decir que $\vec F=0$ y $\vec M=0$ bastan para cualquier sistema (solo para el sólido rígido) o no justificar por qué se anulan las fuerzas interiores.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Sólido apoyado en un plano horizontal liso»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §4.14, pp. 174-176; el reparto de puntos es orientativo">P</span></span>
+<ol>
+<li><b>Fuerzas.</b> Peso $\vec P$ en $G$ y $n$ reacciones normales $\vec N_i$, verticales (plano liso), en los puntos de apoyo $(x_i,y_i)$ del plano $z=0$.</li>
+<li><b>Ecuaciones.</b> Fuerza vertical: $\sum N_i=P$. Momentos respecto al origen: $-Py_G+\sum N_iy_i=0$, $-Px_G+\sum N_ix_i=0$ [4.9]. Las otras tres ecuaciones se cumplen solas.</li>
+<li><b>Interpretación.</b> $x_G=\dfrac{\sum N_ix_i}{\sum N_i}$, $y_G=\dfrac{\sum N_iy_i}{\sum N_i}$: $G$ es la media ponderada de los apoyos con pesos $N_i\ge0$. Por eso la condición necesaria y suficiente de equilibrio es que el pie de la perpendicular desde $G$ caiga dentro del mínimo recinto convexo que contiene los apoyos.</li>
+<li><b>Grado.</b> Tres ecuaciones: isostático con tres apoyos (no alineados), hiperestático con más. Apoyo en toda una superficie: hiperestático de grado infinito; si se da la ley de presiones $p$, $P=\iint p\,dS$, $Px_G=\iint px\,dS$, $Py_G=\iint py\,dS$.</li>
+</ol></div>
+</details>

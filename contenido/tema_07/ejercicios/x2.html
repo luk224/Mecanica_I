@@ -1,0 +1,33 @@
+<p class="enun">Un sólido homogéneo está formado por una semiesfera de radio $R$ sobre el que está colocado un cubo de lado $L$. El eje de revolución de la semiesfera coincide con uno de los ejes de simetría del cubo y la cara horizontal de la semiesfera coincide con una de las caras del cubo. Hallar la relación entre $R$ y $L$ para que la posición de equilibrio sobre un plano horizontal con rozamiento sea estable. Dato: centro de masas de la semiesfera: $3R/8$. (3,5 puntos.)</p>
+  {{fig:x2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Semiesfera de radio $R$ (volumen $\tfrac23\pi R^3$), con su centro de masas $G_2$ a $\tfrac38R$ de la cara plana, hacia el lado esférico</li>
+      <li>Cubo de lado $L$ (volumen $L^3$), con $G_1$ en su centro, a $\tfrac L2$ de la cara común</li>
+      <li>Mismo material: las masas son proporcionales a los volúmenes. Apoyo con rozamiento: la semiesfera <b>rueda sin deslizar</b></li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Centro de masas de un conjunto: $z_G=\dfrac{\sum m_iz_i}{\sum m_i}$ (U §4.15)</li>
+      <li>Cuerpo apoyado por una superficie esférica de radio $R$ en un plano horizontal: el centro $O$ de la esfera está siempre a altura $R$, y la altura de $G$ al rodar un ángulo $\theta$ es $h(\theta)=R-s\cos\theta$, con $s$ la distancia de $G$ a $O$ medida hacia abajo. El equilibrio es estable si la energía potencial $Mg\,h$ tiene un mínimo: $h''(0)=s\gt0$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $O$ centro de la cara plana (centro de la esfera completa); $z$ eje vertical hacia arriba con origen en $O$; $s=-z_G$.</p></div>
+  <ol class="steps">
+    <li><b>Posición de equilibrio.</b> Con el eje del sólido vertical, el peso (en $G$) y la reacción (en el contacto $C$, en la vertical de $O$) son colineales: es una posición de equilibrio. Falta ver si es estable.
+      <span class="por">El rozamiento hace que la semiesfera ruede sin deslizar al desplazarla; sin rozamiento resbalaría y el razonamiento sería otro.</span></li>
+    <li><b>Altura del centro de masas del conjunto</b> (origen en $O$, $z$ hacia arriba; el cubo está arriba, la semiesfera abajo):
+      $$z_G=\frac{L^3\cdot\frac L2-\frac23\pi R^3\cdot\frac{3R}{8}}{L^3+\frac23\pi R^3}=\frac{\frac{L^4}{2}-\frac{\pi R^4}{4}}{L^3+\frac23\pi R^3}$$</li>
+    <li><b>Condición de estabilidad.</b> Al rodar $\theta$ sobre el suelo, $O$ no cambia de altura y $G$ pasa a $h(\theta)=R-s\cos\theta$ con $s=-z_G$. Es un mínimo ($h$ crece al separarnos de $\theta=0$) si $s\gt0$, es decir, si $G$ queda <b>por debajo de $O$</b>:
+      $$z_G\lt0\ \Longleftrightarrow\ \frac{L^4}{2}\lt\frac{\pi R^4}{4}\ \Longleftrightarrow\ L^4\lt\frac\pi2\,R^4$$</li>
+    <li><b>Relación pedida:</b>
+      $$\mathbf{\frac RL\gt\Big(\frac2\pi\Big)^{1/4}\approx0{,}893}\qquad\Big(\text{es decir, }L\lt\Big(\frac\pi2\Big)^{1/4}R\approx1{,}12\,R\Big)$$
+      <span class="por">Si $L=(\pi/2)^{1/4}R$, $G$ coincide con $O$: equilibrio indiferente. Con $L$ mayor, $G$ queda por encima de $O$ y el sólido vuelca. Además, para que el cubo quepa sobre la cara plana hace falta $L\sqrt2\le2R$, que se cumple en todo el intervalo.</span></li>
+  </ol>
+  <p><b>Resultado:</b> equilibrio estable si $R\gt(2/\pi)^{1/4}\,L\approx0{,}893\,L$ (equivalentemente $L\lt1{,}12\,R$); en $R=0{,}893\,L$ es indiferente.</p>
+  <div class="recipe"><b>Receta:</b> para un cuerpo que rueda sobre una superficie curva de radio $R$, la estabilidad se decide comparando la posición de $G$ con el centro de curvatura $O$: estable si $G$ está por debajo de $O$, inestable por encima. Calcula $z_G$ del conjunto con masas proporcionales a los volúmenes.</div>
+  <div class="recipe"><b>Error típico:</b> comparar $G$ con el punto de contacto (en vez de con $O$) o con el centro del cubo, o sumar las alturas del cubo y la semiesfera sin ponderar por las masas (volúmenes) y sin el signo de la semiesfera.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento y centro de masas (1,5) · condición de estabilidad (1,5) · relación $R/L$ (0,5). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> elegir el eje con origen en $O$, colocar $G_1$ y $G_2$ y justificar que $G$ debe quedar bajo $O$.</li><li><b>Ecuaciones (≈40 %):</b> $z_G=\sum m_iz_i/\sum m_i$ con $m\propto V$ y la condición $z_G\lt0$.</li><li><b>Resultado y unidades (≈30 %):</b> $R/L\gt(2/\pi)^{1/4}\approx0{,}893$.</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

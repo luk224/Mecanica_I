@@ -1,0 +1,37 @@
+<p class="enun">Una barra homogénea $AC$, de peso $P$ y longitud $L$ ($L\gt2R$), está apoyada en una semicircunferencia fija de radio $R$, cuya parte cóncava está dirigida hacia arriba, de modo que su extremo $A$ se apoya en uno de los puntos de la circunferencia por la parte cóncava, y un punto intermedio $B$ de la barra se apoya en uno de los dos extremos de la semicircunferencia (que están a igual altura), quedando el extremo $C$ libre. Sin rozamiento, determinar: a) el ángulo que forma la barra con la horizontal en la posición de equilibrio; b) las reacciones en $A$ y $B$.</p>
+  {{fig:e1-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Equilibrio del sólido en el plano [4.6]-[4.7]: $\sum F_x=0$, $\sum F_y=0$, $\sum M_A=0$</li>
+      <li>Apoyo liso: la reacción es normal a la superficie de contacto</li>
+      <li>Cuerda que sale del extremo de un diámetro formando el ángulo $\alpha$ con él: $\overline{AB}=2R\cos\alpha$</li>
+      <li>Comprobación: tres fuerzas no paralelas en equilibrio son concurrentes</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $P$ peso de la barra; $L$ su longitud; $R$ radio; $\alpha$ ángulo de la barra con la horizontal; $R_A$, $R_B$ módulos de las reacciones; $G$ centro de la barra ($\overline{AG}=L/2$).</p></div>
+  <ol class="steps">
+    <li><b>Direcciones de las reacciones.</b> En $A$ la barra toca la circunferencia por dentro: la normal es el radio, así que $\vec R_A$ apunta de $A$ hacia el centro $O$. En $B$ el borde es un punto y la superficie lisa es la <i>barra</i>: $\vec R_B$ es perpendicular a la barra.
+      <span class="por">Postulado de liberación: quitamos los apoyos y ponemos sus reacciones, cada una normal a la superficie lisa del contacto.</span></li>
+    <li><b>Ángulos.</b> $OA=OB=R$: el triángulo $OAB$ es isósceles y $\angle OAB=\angle OBA=\alpha$, así que la recta $AO$ forma $2\alpha$ con la horizontal:
+      $$\vec R_A=R_A\,(\cos2\alpha,\ \operatorname{sen}2\alpha),\qquad \vec R_B=R_B\,(-\operatorname{sen}\alpha,\ \cos\alpha),\qquad \overline{AB}=2R\cos\alpha$$</li>
+    <li><b>Ecuaciones de equilibrio</b> (fuerzas en $x$ e $y$; momentos respecto a $A$, antihorario positivo):
+      $$R_A\cos2\alpha-R_B\operatorname{sen}\alpha=0$$
+      $$R_A\operatorname{sen}2\alpha+R_B\cos\alpha-P=0$$
+      $$R_B\,2R\cos\alpha-P\,\frac L2\cos\alpha=0$$
+      <span class="por">Momentos en $A$ porque ahí $\vec R_A$ no da momento. Brazo del peso: la distancia horizontal $\tfrac L2\cos\alpha$; brazo de $\vec R_B$ (perpendicular a la barra): $\overline{AB}$.</span></li>
+    <li><b>Reacción en $B$</b> (de la tercera, dividiendo por $\cos\alpha\neq0$):
+      $$\mathbf{R_B=\frac{PL}{4R}}\quad(\text{no depende de }\alpha)$$</li>
+    <li><b>Reacción en $A$.</b> Multiplica la primera por $\cos\alpha$, la segunda por $\operatorname{sen}\alpha$ y suma: $R_B$ desaparece y queda $R_A(\cos2\alpha\cos\alpha+\operatorname{sen}2\alpha\operatorname{sen}\alpha)=P\operatorname{sen}\alpha$, es decir, $R_A\cos\alpha=P\operatorname{sen}\alpha$:
+      $$\mathbf{R_A=P\operatorname{tg}\alpha}$$</li>
+    <li><b>Ecuación del ángulo.</b> Sustituye $R_A$ y $R_B$ en la segunda y divide por $P$:
+      $$\operatorname{tg}\alpha\cdot2\operatorname{sen}\alpha\cos\alpha+\frac{L}{4R}\cos\alpha=1\ \Rightarrow\ 2\operatorname{sen}^2\alpha+\frac{L}{4R}\cos\alpha=1\ \Rightarrow\ \cos^2\alpha-\frac{L}{8R}\cos\alpha-\frac12=0$$</li>
+    <li><b>Resolver en $\cos\alpha$:</b>
+      $$\cos\alpha=\frac12\left(\frac{L}{8R}+\sqrt{\left(\frac{L}{8R}\right)^2+2}\right)\ \Rightarrow\ \mathbf{\cos\alpha=\frac{L+\sqrt{L^2+128R^2}}{16R}}$$
+      <span class="por">La raíz con «−» da $\cos\alpha\lt0$ ($\alpha\gt90^\circ$): $A$ no estaría en el arco inferior. Además $\cos\alpha\le1$ exige $L\le4R$ (con $L=4R$ la barra queda horizontal): el equilibrio existe para $2R\lt L\lt4R$.</span></li>
+    <li><b>Con números</b> ($L=3R$):
+      $$\cos\alpha=\frac{3+\sqrt{137}}{16}\approx0{,}919\ \Rightarrow\ \mathbf{\alpha\approx23{,}21^\circ},\qquad R_A=P\operatorname{tg}\alpha\approx\mathbf{0{,}429\,P},\qquad R_B=\tfrac34P=\mathbf{0{,}75\,P}$$</li>
+    <li><b>Comprobación por tres fuerzas.</b> Solo actúan tres fuerzas no paralelas, así que deben ser concurrentes. La recta de $\vec R_A$ (el diámetro por $A$) y la de $\vec R_B$ (perpendicular a la cuerda en $B$) se cortan en $A'$, diametralmente opuesto a $A$ (el ángulo inscrito $ABA'$ es recto). La vertical de $G$ debe pasar por $A'$: con $O$ en el origen, $x_{A'}=R\cos2\alpha$ y $x_G=-R\cos2\alpha+\tfrac L2\cos\alpha$, luego
+      $$\frac L2\cos\alpha=2R\cos2\alpha\ \iff\ \cos^2\alpha-\frac{L}{8R}\cos\alpha-\frac12=0,$$
+      la misma ecuación del paso 6.</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> sólido apoyado sin rozamiento: dibuja cada reacción normal a la superficie que es lisa en ese contacto; toma momentos en el apoyo cuya reacción quieres quitar de en medio; combina las dos ecuaciones de fuerzas para eliminar la otra reacción y llegar a una ecuación en el ángulo. Si solo hay tres fuerzas, la concurrencia da esa misma ecuación por geometría.</div>
+  <div class="recipe"><b>Error típico:</b> poner $\vec R_B$ vertical o según el radio en el borde (en $B$ lo liso es la barra: la reacción es perpendicular a la barra), o tomar como brazo de $\vec R_B$ la longitud $L$ o $L/2$ en lugar de $\overline{AB}=2R\cos\alpha$.</div>

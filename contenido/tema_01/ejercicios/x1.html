@@ -1,0 +1,41 @@
+<p class="enun">Un punto móvil recorre la parábola $y^2=2px$ de modo que el extremo del vector velocidad (aplicado en el punto) se encuentra en todo instante sobre la tangente a la parábola en su vértice. En el instante inicial el móvil se encuentra en el punto de coordenadas $(x_0,y_0)$. Calcular: a) ecuaciones horarias del movimiento; b) hodógrafa. (3,5 puntos.)</p>
+  {{fig:x1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Trayectoria $y^2=2px$, con $y_0^2=2px_0$; en el vértice $O$ la tangente es el eje $OY$ ($x=0$)</li>
+      <li>$\vec v$ aplicado en $P$ acaba en un punto $P_0$ de $OY$</li>
+      <li>Incógnitas: $x(t)$, $y(t)$ y la hodógrafa</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>La velocidad es tangente a la trayectoria (U §1.2); tangente a $y^2=2px$ en $(x,y)$: $\;y\,Y'=p\,(x+X')$</li>
+      <li>$\vec v=\overrightarrow{PP_0}$ y $\vec v=\dot x\,\vec\imath+\dot y\,\vec\jmath$</li>
+      <li>Hodógrafa: curva de puntos $(X,Y)=(\dot x,\dot y)$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $p$ parámetro de la parábola; $P(x,y)$ posición del punto; $P_0$ extremo del vector velocidad dibujado en $P$; $(X',Y')$ punto cualquiera de la recta tangente; $X,Y$ coordenadas en el plano de la hodógrafa.</p></div>
+  <ol class="steps">
+    <li><b>Dónde acaba la velocidad.</b> La tangente en $P$ corta al eje $OY$ ($X'=0$) en
+      $$y\,Y'=p\,x\ \Rightarrow\ Y'=\frac{px}{y}=\frac{y}{2}\qquad(\text{con }y^2=2px)\ \Rightarrow\ P_0=\Big(0,\ \frac y2\Big)$$
+      <span class="por">$\vec v$ está en la tangente (es tangente a la curva) y su extremo en $x=0$ (lo dice el enunciado): el extremo es el corte de las dos rectas.</span></li>
+    <li><b>Componentes de la velocidad</b> ($\vec v=\overrightarrow{PP_0}=P_0-P$):
+      $$\dot x=0-x=-x,\qquad \dot y=\frac y2-y=-\frac y2$$</li>
+    <li><b>Integrar</b> (cada ecuación es de variables separables):
+      $$\frac{dx}{x}=-dt\ \Rightarrow\ \mathbf{x=x_0\,e^{-t}},\qquad \frac{dy}{y}=-\frac12\,dt\ \Rightarrow\ \mathbf{y=y_0\,e^{-t/2}}$$
+      <span class="por">Comprobación: $y^2=y_0^2e^{-t}=2px_0e^{-t}=2px$ ✓: el punto no se sale de la parábola. Se acerca al vértice sin llegar nunca a él.</span></li>
+    <li><b>b) Hodógrafa</b> ($X=\dot x=-x_0e^{-t}$, $Y=\dot y=-\tfrac{y_0}{2}e^{-t/2}$; eliminamos $t$):
+      $$Y^2=\frac{y_0^2}{4}\,e^{-t}=\frac{y_0^2}{4}\Big(-\frac{X}{x_0}\Big)=-\frac{2px_0}{4x_0}\,X\ \Rightarrow\ \mathbf{Y^2=-\frac p2\,X}$$
+      <span class="por">Es otra parábola, con el mismo vértice $O$, abierta hacia $X\lt0$ y la mitad de abierta que la trayectoria. Sus puntos tienen $X\lt0$, $Y$ del signo de $-y_0$.</span></li>
+    <li><b>(Ampliación) Hodógrafa de aceleraciones</b> ($A=\ddot x=x_0e^{-t}$, $B=\ddot y=\tfrac{y_0}{4}e^{-t/2}$):
+      $$B^2=\frac{y_0^2}{16}\,e^{-t}=\frac{y_0^2}{16}\,\frac{A}{x_0}=\frac{p}{8}\,A\ \Rightarrow\ \mathbf{B^2=\frac p8\,A}$$
+      <span class="por">Misma idea con una derivada más: parábola abierta hacia $A\gt0$.</span></li>
+  </ol>
+  <p><b>Resultado:</b> $x=x_0e^{-t}$, $y=y_0e^{-t/2}$; hodógrafa de velocidades $Y^2=-\tfrac p2X$; hodógrafa de aceleraciones $B^2=\tfrac p8A$.</p>
+  <div class="recipe"><b>Receta:</b> «el extremo de $\vec v$ está en tal recta» = escribe la tangente, córtala con esa recta y lee $\vec v$ como $P_0-P$. Te queda una ecuación diferencial por componente; integra y comprueba que sigues en la trayectoria. La hodógrafa sale eliminando $t$ entre $\dot x(t)$ y $\dot y(t)$.</div>
+  <div class="recipe"><b>Error típico:</b> confundir la hodógrafa con la trayectoria (sus puntos son $(\dot x,\dot y)$, no $(x,y)$), o integrar $\dot y=-y/2$ con $e^{-t}$ en lugar de $e^{-t/2}$ y salirse de la parábola.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Junio 2016 (1ª semana) P-2 <span class="src" data-l="X" data-ref="Examen Junio 2016 (1ª semana) P-2">X</span>, Septiembre 2012 (ordinaria) P-2 (con hodógrafa de aceleraciones) <span class="src" data-l="X" data-ref="Examen Septiembre 2012 (ordinaria) P-2">X</span>, Junio 2024 (2ª semana) P-3 (con $p=1$) <span class="src" data-l="X" data-ref="Examen Junio 2024 (2ª semana) P-3">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) ecuaciones horarias (2) · b) hodógrafa (1,5). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> trazar la tangente, localizar $P_0$ y escribir $\vec v=\overrightarrow{PP_0}$.</li><li><b>Ecuaciones (≈40 %):</b> las dos ecuaciones diferenciales y su integración con las condiciones iniciales; eliminación de $t$ en la hodógrafa.</li><li><b>Resultado y unidades (≈30 %):</b> $x=x_0e^{-t}$, $y=y_0e^{-t/2}$ y $Y^2=-\tfrac p2X$; comprobar que sigue en la parábola.</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

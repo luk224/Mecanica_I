@@ -5,7 +5,7 @@
  "descripcion": "Describir cómo se mueve un punto: posición, velocidad y aceleración en cartesianas, cilíndricas, esféricas y en el triedro intrínseco (aceleración tangencial y normal). Es el lenguaje que usa toda la asignatura.",
  "chips": [
   "Libro oficial: Artés, Mecánica, cap. 1, §1.1-1.7 (pp. 23-37)",
-  "Ejercicios de examen real: todavía no hay catalogados",
+  "Ejercicios de examen real: 9 problemas (22 convocatorias) y 2 preguntas de teoría",
   "Ejercicios del libro (fin de capítulo): 3 (1.1-1.3)",
   "Ejemplos propios: 5",
   "⏱ ruta rápida ~3 h · completa ~6 h"
@@ -13,7 +13,30 @@
  "pie": "Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U.",
  "titulo_pagina": "Mecánica I · Tema 1 Cinemática del punto",
  "archivo": "tema_01_cinematica_punto.html",
- "examenes_requeridos": [],
+ "examenes_requeridos": [
+  "Examen Junio 2010 (1ª semana) P-1",
+  "Examen Junio 2013 (1ª semana) P-1",
+  "Examen Junio 2010 (1ª semana) P-2",
+  "Examen Junio 2016 (1ª semana) P-2",
+  "Examen Septiembre 2012 (ordinaria) P-2",
+  "Examen Junio 2024 (2ª semana) P-3",
+  "Examen Septiembre 2010 (reserva) P-2",
+  "Examen Septiembre 2014 (ordinaria) P-2",
+  "Examen Septiembre 2016 (reserva) P-2",
+  "Examen Junio 2018 (2ª semana) P-2",
+  "Examen Junio 2013 (1ª semana) P-2",
+  "Examen Junio 2016 (2ª semana) P-2",
+  "Examen Junio 2026 (1ª semana) P-2",
+  "Examen Junio 2011 (2ª semana) P-2",
+  "Examen Septiembre 2011 (reserva) P-2",
+  "Examen Junio 2017 (2ª semana) P-2",
+  "Examen Septiembre 2018 (ordinaria) P-2",
+  "Examen Septiembre 2015 (ordinaria) P-2",
+  "Examen Junio 2018 (1ª semana) P-2",
+  "Examen Septiembre 2022 (ordinaria) P-2",
+  "Examen Junio 2023 (1ª semana) P-2",
+  "Examen Junio 2025 (2ª semana) P-2"
+ ],
  "figuras": {
   "trayectoria-y-ecuacion-horaria": {
    "w": "320",
@@ -155,6 +178,105 @@
    "src": {
     "l": "P",
     "ref": "Diagrama propio (ejemplo P3)",
+    "txt": "P"
+   }
+  },
+  "x1-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Parábola y² = 2px con el vector velocidad cuyo extremo está en la tangente del vértice",
+   "pie": "Parábola $y^2=2px$ (vértice $O$, tangente en el vértice: el eje $OY$). En $P$, la velocidad es tangente a la curva y su extremo $P_0$ cae sobre $OY$: es la condición que da el enunciado. Incógnitas: $x(t),\\ y(t)$ y la hodógrafa. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x2-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Estado inicial del punto en coordenadas cilíndricas, con la velocidad y la aceleración dadas",
+   "pie": "Vista desde arriba del estado inicial: $\\rho=1$, $\\theta=0$ (y $z=1$), velocidad $v_\\theta=1$ y aceleración $a_\\rho=-1$ (hacia el eje; el enunciado da esa componente en todo instante). Incógnitas: $\\theta(t)$ y las ecuaciones horarias $\\rho(t),\\ \\theta(t),\\ z(t)$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x3-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Cono de radio R y altura 2R y la espiral que describe la proyección del movimiento",
+   "pie": "Izquierda: cono de revolución con el vértice $O$ en el origen y el eje en $OZ$ (radio $R$, altura $2R$). Derecha: la proyección del movimiento sobre $OXY$ es la espiral $\\rho=(R/4\\pi)\\theta$. El punto sube por la superficie del cono con $v_z=t$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x4-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Punto P en una circunferencia cuya proyección sobre un diámetro se mueve con velocidad constante",
+   "pie": "El punto $P$ recorre la circunferencia de radio $R$; su proyección $Q$ sobre el diámetro $OX$ se mueve con velocidad constante $v_d$ (dato). Hay que hallar la velocidad y la aceleración de $P$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x5-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Punto con radio polar que gira con velocidad angular constante y aceleración normal al radio",
+   "pie": "El radio polar gira alrededor de $O$ con $\\dot\\theta=\\omega$ constante, y la aceleración de $P$ es siempre perpendicular al radio polar (componente radial nula). En $t=0$: $P=(r_0,0)$ con $\\vec v_0$ perpendicular al radio. Incógnitas: trayectoria $r(\\theta)$ y aceleración.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x6-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Avión que vuela horizontalmente y misil que lo persigue desde una batería en el suelo",
+   "pie": "Batería $O$ en el suelo; el avión vuela a altura $h$ con velocidad constante $v$ y el misil sale de $O$ con rapidez constante $kv$ dirigida siempre hacia el avión (curva de persecución). Se toma el avión en la vertical de $O$ en el instante del disparo.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x7-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Curva dada con el vector de posición girando a velocidad angular constante y el área que barre",
+   "pie": "La curva $x^2+y^2=x+\\sqrt{x^2+y^2}$ (en polares, la que dibuja la figura) la recorre $P$ con el vector de posición girando a $\\dot\\theta=\\omega$ constante. La velocidad areolar es la rapidez con que el radio vector barre área (zona sombreada). Se pide la posición y la velocidad cuando $\\mathrm{d}A/\\mathrm{d}t=\\tfrac98\\omega$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x8-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Punto sobre un cilindro de revolución con los ejes móviles radial, tangente y vertical",
+   "pie": "Punto $P$ sobre un cilindro de radio $R$. Ejes móviles con origen $O$ en el plano horizontal de $P$: $OX$ radial, $OY$ tangente al cilindro y $OZ$ vertical (generatriz por $P$). La posición queda fijada por el ángulo $\\varphi$ y la altura $z$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x9-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Punto cuyas componentes de velocidad son proporcionales a la ordenada y a la abscisa",
+   "pie": "En cada punto $P(x,y)$ la componente $\\dot x$ es proporcional a la ordenada (constante $a$) y $\\dot y$ a la abscisa (constante $b$). Incógnitas: la trayectoria (curva que dibuja $P$) y las ecuaciones horarias $x(t),\\ y(t)$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
     "txt": "P"
    }
   }
@@ -985,6 +1107,46 @@
   },
   {
    "t": "ej",
+   "ref": "x8"
+  },
+  {
+   "t": "ej",
+   "ref": "x2"
+  },
+  {
+   "t": "ej",
+   "ref": "x4"
+  },
+  {
+   "t": "ej",
+   "ref": "x1"
+  },
+  {
+   "t": "ej",
+   "ref": "x3"
+  },
+  {
+   "t": "ej",
+   "ref": "x5"
+  },
+  {
+   "t": "ej",
+   "ref": "x7"
+  },
+  {
+   "t": "ej",
+   "ref": "x9"
+  },
+  {
+   "t": "ej",
+   "ref": "x6"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-practica.html"
+  },
+  {
+   "t": "ej",
    "ref": "p2"
   },
   {
@@ -998,10 +1160,6 @@
   {
    "t": "ej",
    "ref": "e3"
-  },
-  {
-   "t": "parte",
-   "archivo": "nivel-practica.html"
   },
   {
    "t": "ej",
@@ -1024,7 +1182,7 @@
    "k": "tip",
    "h": "Si te toca una pregunta de teoría: «Componentes intrínsecas de la aceleración» o «Velocidad y aceleración en polares»",
    "html": [
-    "<p>Guion propio (en este tema todavía no hay teoría de examen catalogada). Estructura que funciona para cualquier deducción de cinemática:</p>",
+    "<p>Esta pregunta ya ha caído como teoría (<b>Componentes intrínsecas de la aceleración</b>): <span class=\"src\" data-l=\"X\" data-ref=\"Examen Junio 2010 (1ª semana) P-1\">X</span> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Junio 2013 (1ª semana) P-1\">X</span>. Estructura que funciona para cualquier deducción de cinemática:</p>",
     "<ol><li>Definición de partida y notación (qué es cada símbolo).</li><li>Deducción paso a paso, diciendo qué regla usas en cada uno (producto, cadena, Frenet, derivadas de los unitarios).</li><li>Resultado recuadrado e interpretación física de cada término.</li><li>Comprobación en un caso conocido (movimiento circular uniforme, recta).</li></ol>"
    ],
    "src": {

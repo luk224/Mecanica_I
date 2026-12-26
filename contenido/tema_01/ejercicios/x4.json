@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "3 convoc.",
+  "tipo": "Ligadura geométrica + una componente conocida",
+  "metodo": "Escribe la ligadura, deriva una y dos veces y usa lo que fija el enunciado ($\\dot x=v_d$, $\\ddot x=0$)"
+ },
+ "id": "x4",
+ "etiqueta": "X4",
+ "titulo": "Circunferencia con la proyección sobre un diámetro uniforme",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2013 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Si la proyección sobre $OX$ es uniforme, ¿cuánto valen $\\dot x$ y $\\ddot x$?",
+  "Deriva $x^2+y^2=R^2$ para obtener $\\dot y$.",
+  "Para $\\ddot y$ deriva $\\dot y=-v_dx/y$ con la regla del cociente."
+ ]
+}

@@ -1,0 +1,25 @@
+<p class="enun">El entramado plano de la figura está formado por tres barras articuladas $AB$, $AC$ y $BC$, de peso despreciable: $A(0,0)$ es un apoyo fijo, $B(3,0)$ m un apoyo móvil (reacción vertical) y $C(1{,}5;\,2)$ m el nudo superior. En $C$ actúan una carga vertical de 1200 N hacia abajo y una fuerza horizontal de 600 N hacia la derecha. Calcular las reacciones en los apoyos y las tensiones de las tres barras, indicando si trabajan a tracción o a compresión.</p>
+  {{fig:p4-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Etapa 1, el entramado como un sólido rígido: $\sum H=0$, $\sum V=0$, $\sum M_A=0$ (apoyo móvil: 1 incógnita; fijo: 2)</li>
+      <li>Etapa 2, cada nudo: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$, con las tensiones según la barra y $\vec T_{i,i+1}=-\vec T_{i+1,i}$</li>
+      <li>Tracción si la barra tira del nudo (alejándose); compresión si lo empuja</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $R_{AH}$, $R_{AV}$ componentes de la reacción en $A$; $R_B$ reacción vertical en $B$; $T_{AB}$, $T_{AC}$, $T_{BC}$ tensiones de las barras (positivas = tracción).</p></div>
+  <ol class="steps">
+    <li><b>Momentos respecto a $A$</b> (eliminan $R_{AH}$ y $R_{AV}$; antihorario positivo). La carga vertical tiene brazo 1,5 m; la horizontal, aplicada a 2 m de altura, también gira en sentido horario:
+      $$3R_B-1200\cdot1{,}5-600\cdot2=0\ \Rightarrow\ \mathbf{R_B=1000\ N}$$</li>
+    <li><b>Fuerzas:</b>
+      $$R_{AH}+600=0\Rightarrow R_{AH}=-600\ \text{N (es decir, }\mathbf{600\ N}\text{ hacia la izquierda)},\qquad R_{AV}+1000-1200=0\Rightarrow\mathbf{R_{AV}=200\ N}$$</li>
+    <li><b>Nudo $B$</b> (solo dos barras desconocidas). Unitarios desde $B$: hacia $A$, $(-1,0)$; hacia $C$, $\tfrac{(-1{,}5;\,2)}{2{,}5}=(-0{,}6;\,0{,}8)$. Con las tensiones supuestas a tracción (saliendo del nudo):
+      $$y:\ 1000+0{,}8\,T_{BC}=0\Rightarrow T_{BC}=-1250\ \text{N},\qquad x:\ -T_{AB}-0{,}6\,T_{BC}=0\Rightarrow T_{AB}=750\ \text{N}$$</li>
+    <li><b>Nudo $A$.</b> Unitarios desde $A$: hacia $B$, $(1,0)$; hacia $C$, $(0{,}6;\,0{,}8)$:
+      $$x:\ -600+750+0{,}6\,T_{AC}=0\Rightarrow T_{AC}=-250\ \text{N};\qquad y:\ 200+0{,}8\cdot(-250)=0\ \checkmark$$</li>
+    <li><b>Nudo $C$ (comprobación).</b> Hacia $A$: $(-0{,}6;\,-0{,}8)$; hacia $B$: $(0{,}6;\,-0{,}8)$:
+      $$x:\ 600+(-0{,}6)(-250)+0{,}6\,(-1250)=600+150-750=0,\qquad y:\ -1200+(-0{,}8)(-250)+(-0{,}8)(-1250)=-1200+200+1000=0$$</li>
+    <li><b>Resultado.</b> $T_{AB}=\mathbf{750\ N}$ (tracción); $T_{AC}=\mathbf{250\ N}$ (compresión); $T_{BC}=\mathbf{1250\ N}$ (compresión).
+      <span class="por">Las barras inclinadas sostienen la carga como un caballete (empujan); la horizontal impide que se abran (tira).</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> entramado: (1) reacciones con el conjunto como un sólido (momentos en el apoyo fijo); (2) recorre los nudos empezando por uno con solo dos barras desconocidas, suponiendo todas a tracción; un resultado negativo significa compresión; (3) el último nudo sirve de comprobación.</div>
+  <div class="recipe"><b>Error típico:</b> cambiar el sentido supuesto de una tensión de un nudo al otro (la barra ejerce fuerzas opuestas en sus extremos: $\vec T_{i,i+1}=-\vec T_{i+1,i}$), u olvidar el momento de la fuerza horizontal en la etapa 1.</div>

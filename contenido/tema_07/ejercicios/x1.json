@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "Jun 2025",
+  "tipo": "Sistema de dos cuerpos con rozamiento y momento",
+  "metodo": "DCL de cada cuerpo con acción-reacción; $\\sum F=0$ y $\\sum M=0$; rozamiento necesario vs. $\\mu N$ para saber quién desliza"
+ },
+ "id": "x1",
+ "etiqueta": "X1",
+ "titulo": "Disco con cable sobre un bloque en un plano inclinado",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2025 (1ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "Dibuja dos DCL, uno del disco y otro del bloque, con ejes $x$ (a lo largo del plano) e $y$ (normal).",
+  "La tensión es horizontal: descomponla en $T\\cos\\alpha$ a lo largo del plano y $T\\sin\\alpha$ normal (hacia el plano).",
+  "En el disco hay momento: $T$ arriba y $f$ abajo, ambos a distancia $r$ del centro."
+ ]
+}

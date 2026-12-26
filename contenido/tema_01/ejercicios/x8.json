@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "Jun 2023",
+  "tipo": "Cilíndricas → componentes intrínsecas",
+  "metodo": "$\\vec v,\\vec a$ en cilíndricas; $a_t=\\vec v\\cdot\\vec a/v$, $a_n=\\sqrt{a^2-a_t^2}$, $\\rho_c=v^2/a_n$"
+ },
+ "id": "x8",
+ "etiqueta": "X8",
+ "titulo": "Punto sobre un cilindro: aceleración normal y radio de curvatura",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2023 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Cilíndricas con $\\rho=R$ constante: ¿qué términos de $\\vec v$ y $\\vec a$ sobreviven?",
+  "En $t=\\pi/6$, $2\\omega t=\\pi/3$: calcula $\\dot z$ y $\\ddot z$.",
+  "$a_n=\\sqrt{a^2-a_t^2}$ y $\\rho_c=v^2/a_n$."
+ ]
+}

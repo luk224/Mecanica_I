@@ -1,0 +1,1216 @@
+{
+ "num": 7,
+ "kick": "Bloque 4 · Tema 7",
+ "titulo": "Estática de los sistemas",
+ "descripcion": "Cuándo está en equilibrio un sólido rígido y cuánto valen las reacciones de sus apoyos: seis ecuaciones (tres en el plano), el atajo de las tres fuerzas, apoyos con y sin rozamiento, vuelco, rodadura, vigas y entramados.",
+ "chips": [
+  "Libro oficial: Artés, Mecánica, cap. 4, §4.9-4.17 (pp. 166-186)",
+  "Ejercicios de examen real: 3 problemas (4 convocatorias); ninguna pregunta de teoría",
+  "Ejercicios del libro (fin de capítulo): 2 (4.5 y 4.6)",
+  "Ejemplos propios: 4",
+  "⏱ ruta rápida ~2,5 h · completa ~5 h"
+ ],
+ "pie": "Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U. Los ejercicios 4.1-4.4 del capítulo 4 (equilibrio del punto) están en el tema 6.",
+ "titulo_pagina": "Mecánica I · Tema 7 Estática de los sistemas",
+ "archivo": "tema_07_estatica_sistemas.html",
+ "examenes_requeridos": [
+  "Examen Junio 2019 (2ª semana) P-3",
+  "Examen Septiembre 2026 (ordinaria) P-3",
+  "Examen Junio 2025 (1ª semana) P-3",
+  "Examen Junio 2023 (1ª semana) P-3"
+ ],
+ "figuras": {
+  "dcl-solido": {
+   "w": "330",
+   "h": "205",
+   "label": "Barra articulada en una pared y apoyada en un tetón liso, y su diagrama del cuerpo libre",
+   "pie": "Izquierda: barra articulada en $A$ y apoyada en un tetón liso $C$. Derecha: su <b>diagrama del cuerpo libre</b>: se quitan la pared y el tetón y se ponen sus reacciones. La articulación da una reacción de dirección desconocida (dos componentes $R_{Ax}$, $R_{Ay}$); el apoyo liso, una normal $N_C$ perpendicular a la barra. Tres incógnitas y tres ecuaciones en el plano: isostático.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (postulado de liberación, U §4.2, p. 151, y equilibrio del sólido, U §4.10, pp. 168-169)",
+    "txt": "P"
+   }
+  },
+  "tres-fuerzas": {
+   "w": "330",
+   "h": "212",
+   "label": "Sólido con tres fuerzas: concurrentes o paralelas",
+   "pie": "a) Cuerpo colgado de dos cuerdas: las rectas de $\\vec T_1$, $\\vec T_2$ y del peso $\\vec P$ pasan por un mismo punto $O$ (en la vertical de $G$). Si no se cortaran en un punto, la tercera daría momento respecto al corte de las otras dos y el cuerpo giraría. b) Tres fuerzas paralelas: la del sentido contrario está <b>entre</b> las otras dos, vale su suma y sus distancias cumplen $F_1d_1=F_2d_2$ (no está a escala exacta).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.11, pp. 169-170)",
+    "txt": "P"
+   }
+  },
+  "recta-fija": {
+   "w": "330",
+   "h": "210",
+   "label": "Puerta con dos bisagras: sólido con una recta fija",
+   "pie": "Puerta con bisagras en $A$ y $B$ (recta fija de unitario $\\vec u$). Las reacciones $\\vec R_A$, $\\vec R_B$ cortan la recta, así que su momento respecto a ella es nulo: la única condición sobre las fuerzas activas es que su <b>momento áxico</b> respecto a $AB$ sea cero. El peso es paralelo a $AB$ y lo cumple: la puerta está en equilibrio en cualquier apertura. Las reacciones no se pueden hallar del todo (5 ecuaciones, 6 incógnitas).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.13, pp. 172-173)",
+    "txt": "P"
+   }
+  },
+  "apoyo-plano-poligono": {
+   "w": "330",
+   "h": "200",
+   "label": "Sólido apoyado en un plano horizontal liso: reacciones verticales y recinto de apoyo",
+   "pie": "Sólido apoyado en un plano horizontal sin rozamiento: todas las reacciones $N_i$ son verticales y hacia arriba. En planta, el <b>mínimo recinto convexo</b> que contiene los apoyos (aquí el triángulo $A_1A_2A_3$). Hay equilibrio si la proyección $G'$ del centro de gravedad cae dentro; si cae fuera, el sólido vuelca alrededor del lado más próximo. En planta, apoyos del ejemplo P3 (escala 1 m = 100 px).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.14, pp. 174-175)",
+    "txt": "P"
+   }
+  },
+  "cono-rozamiento": {
+   "w": "330",
+   "h": "200",
+   "label": "Cono de rozamiento: la reacción total debe quedar dentro",
+   "pie": "En un contacto rugoso la reacción total $\\vec R$ tiene una parte normal $N$ y una tangencial $F_r$, opuesta a la tendencia a deslizar. Como $F_r\\le\\mu N$, el ángulo de $\\vec R$ con la normal no puede pasar de $\\varphi$, con $\\operatorname{tg}\\varphi=\\mu$: $\\vec R$ tiene que caer <b>dentro del cono de rozamiento</b>. Dibujado con $\\mu=0{,}5$ ($\\varphi\\approx26{,}6^\\circ$).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (cono de rozamiento, U §4.6, p. 161)",
+    "txt": "P"
+   }
+  },
+  "rodadura": {
+   "w": "330",
+   "h": "200",
+   "label": "Resistencia a la rodadura: la normal se adelanta una distancia h",
+   "pie": "Rodillo empujado por $F$ en su eje. Por la deformación del contacto, la normal $F_n$ actúa una distancia $h$ <b>por delante</b> del punto más bajo, y el peso le da un momento $P\\,h$ que frena el giro: es el momento de resistencia a la rodadura $M_r=hF_n$. Empieza a rodar cuando $F\\,r=hF_n$. $h$ es una longitud (aquí muy exagerada).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.16, pp. 178-179, fig. 4.16)",
+    "txt": "P"
+   }
+  },
+  "tipos-de-apoyo": {
+   "w": "330",
+   "h": "150",
+   "label": "Apoyo móvil, apoyo fijo y empotramiento con sus reacciones",
+   "pie": "Cada tipo de apoyo de una viga aporta incógnitas distintas: el <b>móvil</b> (rodillos), solo la reacción normal; el <b>fijo</b> (articulación), las dos componentes; el <b>empotramiento</b>, las dos componentes y un momento. Con las tres ecuaciones del plano, una viga es isostática si suma 3 incógnitas (p. ej. un fijo y un móvil).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 4.19 de U (p. 183)",
+    "txt": "P"
+   }
+  },
+  "entramado-nudos": {
+   "w": "330",
+   "h": "216",
+   "label": "Entramado triangular: reacciones del conjunto y equilibrio del nudo B",
+   "pie": "Método de los nudos en dos etapas. 1) Con el entramado como un sólido rígido se calculan las reacciones (apoyo fijo en $A$: dos; móvil en $B$: una). 2) Se aísla cada nudo: las barras le aplican fuerzas según su propia dirección. Se dibujan todas «saliendo» del nudo (tracción); la que salga negativa trabaja a compresión.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.17.3, pp. 185-186)",
+    "txt": "P"
+   }
+  },
+  "e1-planteamiento": {
+   "w": "330",
+   "h": "205",
+   "label": "Barra apoyada dentro de una semicircunferencia lisa y en su borde, con su diagrama de fuerzas",
+   "pie": "Semicircunferencia de centro $O$ y radio $R$ con la concavidad hacia arriba. La barra $AC$ toca el arco en $A$ y el borde en $B$. Fuerzas: peso $\\vec P$ en $G$ (mitad de la barra), $\\vec R_A$ según el radio (hacia $O$) y $\\vec R_B$ perpendicular a la barra. A trazos, las tres rectas de acción, que se cortan en $A'$, el punto diametralmente opuesto a $A$. Dibujado con $L=3R$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U Ejercicio 4.5, p. 188, fig. 4.24 de la p. 196)",
+    "txt": "P"
+   }
+  },
+  "e2-planteamiento": {
+   "w": "330",
+   "h": "212",
+   "label": "Escalera apoyada en una pared lisa y un suelo rugoso, con sus fuerzas",
+   "pie": "Escalera $AB$ con el centro de gravedad $G$ a distancia $a$ de la pared ($A$) y $b$ del suelo ($B$), formando el ángulo $\\alpha$ con el suelo. En $A$, pared lisa: solo la normal horizontal $N_A$. En $B$, suelo rugoso: normal $N_B$ y rozamiento $R_B$ hacia la pared.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U Ejercicio 4.6, p. 188, fig. 4.25 de la p. 198)",
+    "txt": "P"
+   }
+  },
+  "p1-planteamiento": {
+   "w": "330",
+   "h": "215",
+   "label": "Barra horizontal articulada en una pared y sujeta por un cable, con la carga en el extremo",
+   "pie": "Barra $AB$ ($L=2$ m) articulada en $A$ y sostenida por el cable $BC$ a $30^\\circ$. El peso y la carga se sustituyen por su resultante $W$; la vertical de $W$ corta al cable en $D$. La reacción $\\vec R_A$ (dirección desconocida) tiene que pasar por $D$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (ejemplo P1)",
+    "txt": "P"
+   }
+  },
+  "p3-planteamiento": {
+   "w": "330",
+   "h": "200",
+   "label": "Planta de la mesa de tres patas con el centro de gravedad y el punto de la carga",
+   "pie": "Vista en planta: patas $A_1,A_2,A_3$ (el triángulo sombreado es el recinto de apoyo), proyección de $G$ dentro y punto $E$ de la carga $Q$, fuera, más allá del lado $A_2A_3$. Todas las reacciones $N_1,N_2,N_3$ son verticales hacia arriba; $P$ y $Q$, hacia abajo.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (ejemplo P3)",
+    "txt": "P"
+   }
+  },
+  "p4-planteamiento": {
+   "w": "330",
+   "h": "220",
+   "label": "Entramado triangular con apoyo fijo en A, móvil en B y dos cargas en C",
+   "pie": "Entramado $ABC$ de barras sin peso: apoyo fijo en $A$ (dos incógnitas, $R_{AH}$ y $R_{AV}$, dibujadas en un sentido supuesto), apoyo móvil en $B$ (una, $R_B$ vertical) y, en el nudo $C$, la carga vertical de 1200 N y la horizontal de 600 N.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (ejemplo P4)",
+    "txt": "P"
+   }
+  },
+  "x1-planteamiento": {
+   "w": "330",
+   "h": "478",
+   "label": "Bloque con un disco sobre un plano inclinado, con el disco sujeto por un cable horizontal, y sus diagramas de cuerpo libre",
+   "pie": "Esquema (arriba) y diagramas del cuerpo libre del disco y del bloque. El cable horizontal sale del punto más alto del disco y se ancla en un punto fijo del plano inclinado (el enunciado no trae figura: es la lectura habitual de «tangente al disco»). En el disco: peso, normal $N_1$, rozamiento $f$ con el bloque y tensión $T$. En el bloque: peso, las reacciones del disco ($-N_1$, $-f$) y las del plano ($N_2$, $F_2$). Ejes: $x$ a lo largo del plano, $y$ normal. Sentidos de $f$ y $F_2$ supuestos; el cálculo dirá si son los correctos.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x2-planteamiento": {
+   "w": "330",
+   "h": "262",
+   "label": "Semiesfera de radio R con un cubo de lado L encima, apoyada sobre un plano horizontal",
+   "pie": "Semiesfera homogénea de radio $R$ apoyada por su parte esférica en el plano horizontal (contacto $C$ en la vertical de $O$, centro de la cara plana) con un cubo de lado $L$ pegado a su cara plana. $G_1$ (cubo) está a $L/2$ por encima de $O$; $G_2$ (semiesfera) a $3R/8$ por debajo. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  }
+ },
+ "bloques": [
+  {
+   "t": "parte",
+   "archivo": "en5.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "decide.html"
+  },
+  {
+   "t": "h2",
+   "id": "s1",
+   "n": "1",
+   "titulo": "Sistemas de puntos y sólido rígido: fuerzas interiores y ecuaciones cardinales",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.9, pp. 166-167",
+    "txt": "U p.166"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s1.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Antes de empezar: las matemáticas que vas a usar",
+   "html": [
+    "<p><b>Momento de una fuerza</b> respecto a un punto $O$: $\\vec M_O=\\overrightarrow{OP}\\times\\vec F$, con $P$ cualquier punto de la recta de la fuerza. En un problema plano basta su valor con signo: $M_O=\\pm F\\,d$, con $d$ la distancia de $O$ a la recta de la fuerza (el <b>brazo</b>) y signo $+$ si hace girar en sentido antihorario. Si la recta pasa por $O$, el momento es cero: por eso se eligen bien los puntos.</p>",
+    "<p><b>Momento respecto a un eje</b> (momento áxico) de unitario $\\vec u$ que pasa por $O$: $(\\overrightarrow{OP},\\vec F,\\vec u)=(\\overrightarrow{OP}\\times\\vec F)\\cdot\\vec u$, un producto mixto. Además: descomponer fuerzas con $\\operatorname{sen}$ y $\\cos$, el centro de gravedad como media ponderada ($x_G=\\sum m_ix_i/\\sum m_i$) y, del tema 6, el diagrama del cuerpo libre y la ley del rozamiento $F_r\\le\\mu N$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Prerrequisitos (explicación propia)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Sistema de puntos, sólido rígido, fuerzas interiores y exteriores",
+   "html": [
+    "<p>Un <b>sistema</b> es un conjunto (discreto o continuo) de puntos materiales. Es un <b>sólido rígido</b> si las distancias entre sus puntos no cambian nunca: $|\\overrightarrow{PQ}|=\\text{cte}$ para cualquier par $P$, $Q$.</p>",
+    "<p><b>Fuerzas interiores</b>: las que se hacen entre sí los puntos del sistema (son las que lo mantienen unido). <b>Exteriores</b>: las que vienen de fuera, aplicadas directamente (pesos, cargas) o a través de los apoyos (reacciones de ligadura).</p>",
+    "<p>Ejemplo: en una escalera apoyada en la pared, los esfuerzos dentro de la madera son interiores; el peso, la normal de la pared y la del suelo son exteriores.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.9, p. 166",
+    "txt": "U p.166"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "En un sólido la fuerza es un vector deslizante",
+   "html": [
+    "<p>Por el axioma de transmisibilidad, el efecto de una fuerza sobre un sólido rígido no cambia si se traslada a lo largo de su recta soporte. Por eso en los dibujos se puede llevar una fuerza a donde convenga <i>dentro de su recta</i> (por ejemplo, al punto de corte con otra).</p>",
+    "<p>Ojo: en un sólido real no es así. Una barra de la que tiran por los dos extremos trabaja a tracción; si las mismas fuerzas se deslizan y la empujan, trabaja a compresión. Para el equilibrio del sólido rígido da igual; para lo que le pasa por dentro, no.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.9, p. 166",
+    "txt": "U p.166"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Ecuaciones cardinales de la Estática [4.5]",
+   "html": [
+    "<p>Cada punto $P_i$ está en equilibrio si la fuerza exterior que recibe, $\\vec F_i$, más las interiores que le hacen los demás suman cero:</p>",
+    "$$\\vec F_i+\\sum_{k=1}^{n}\\vec f_{ki}=0\\qquad(i=1,\\dots,n)\\quad\\text{[4.4]}$$",
+    "<p>Al sumar para todos los puntos, las interiores se cancelan por pares ($\\vec f_{ki}=-\\vec f_{ik}$, acción y reacción). Quedan las <b>ecuaciones cardinales</b>:</p>",
+    "$$\\vec F=\\sum_{i=1}^{n}\\vec F_i=0,\\qquad \\vec M=\\sum_{i=1}^{n}\\overrightarrow{OP_i}\\times\\vec F_i=0\\quad\\text{[4.5]}$$",
+    "<p>Para un sistema cualquiera son <b>necesarias pero no suficientes</b>: además cada punto debe estar en equilibrio por separado. Ejemplo: dos patinadores que se empujan cumplen $\\vec F=0$ y $\\vec M=0$ (las fuerzas entre ellos son interiores), y aun así se separan.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.9, pp. 166-167",
+    "txt": "U p.166"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: «si $\\vec F=0$ y $\\vec M=0$, todo está en equilibrio»",
+   "html": "<p>Solo es cierto para un <b>sólido rígido</b> (sección 2). Para un sistema que se puede deformar (dos cuerpos unidos por un muelle, un mecanismo) hay que imponer el equilibrio a cada parte.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Por qué las fuerzas interiores no aparecen en las ecuaciones cardinales?",
+     "a": "Porque por el principio de acción y reacción van por pares iguales y opuestos sobre la misma recta: su suma y la suma de sus momentos son nulas."
+    },
+    {
+     "q": "Un muelle comprimido entre dos bloques sobre una mesa lisa: ¿cumple el sistema $\\vec F=0$ y $\\vec M=0$? ¿Está en equilibrio?",
+     "a": "Sí cumple las dos (las fuerzas exteriores, pesos y normales, se anulan; la del muelle es interior), pero no está en equilibrio: cada bloque recibe una fuerza neta y se separan. Las cardinales no bastan para un sistema deformable."
+    },
+    {
+     "q": "En un sólido rígido, ¿puedo mover una fuerza a cualquier punto del cuerpo?",
+     "a": "No: solo a lo largo de su recta de acción (vector deslizante). Si la llevas a otra recta paralela cambia su momento."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s2",
+   "n": "2",
+   "titulo": "Equilibrio del sólido rígido libre y ligado",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.10, pp. 167-169",
+    "txt": "U p.167"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s2.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Las fuerzas interiores de un sólido suman cero",
+   "html": [
+    "<p>Corta idealmente el sólido en dos partes $A$ y $B$ (fig. 4.9 del libro). Cada parte está en equilibrio con sus exteriores $\\vec F_A$, $\\vec F_B$ y con las interiores que le hace la otra, $\\vec f_A$, $\\vec f_B$:</p>",
+    "$$\\vec F_A+\\vec f_A=0,\\quad \\vec F_B+\\vec f_B=0\\ \\Rightarrow\\ \\vec F_A+\\vec F_B+\\vec f_A+\\vec f_B=0$$",
+    "<p>y como en el equilibrio $\\vec F_A+\\vec F_B=0$, queda $\\vec f_A+\\vec f_B=0$: <b>la resultante de las fuerzas interiores de un sólido rígido es nula</b>. Para el equilibrio del conjunto solo cuentan las exteriores.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.10, pp. 167-168",
+    "txt": "U p.167"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Seis grados de libertad, seis ecuaciones [4.6]",
+   "html": [
+    "<p>Tres puntos de un sólido necesitan 9 coordenadas, pero hay 3 distancias fijas entre ellos: quedan <b>6 grados de libertad</b> (3 de traslación y 3 de giro). Las condiciones de equilibrio son las cardinales en forma escalar:</p>",
+    "$$\\sum F_{xi}=0;\\quad\\sum F_{yi}=0;\\quad\\sum F_{zi}=0;\\qquad \\sum M_{xi}=0;\\quad\\sum M_{yi}=0;\\quad\\sum M_{zi}=0\\quad\\text{[4.6]}$$",
+    "<p>Para el sólido rígido son <b>necesarias y suficientes</b>. En un problema <b>plano</b> (todas las fuerzas en el plano $xy$) quedan tres: $\\sum F_x=0$, $\\sum F_y=0$ y $\\sum M_O=0$ respecto a cualquier punto $O$ del plano.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.10, p. 168",
+    "txt": "U p.168"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Isostático, hiperestático, hipostático",
+   "html": [
+    "<p>Según el número de incógnitas (reacciones) frente al de ecuaciones (6 en el espacio, 3 en el plano):</p>",
+    "<ul><li><b>Isostático</b>: tantas incógnitas como ecuaciones; se resuelve.</li><li><b>Hiperestático</b> de orden $n$: $n$ incógnitas de más; la estática sola no da todas las reacciones (hace falta estudiar la deformación).</li><li><b>Hipostático</b>: menos incógnitas que ecuaciones; en general el sólido se mueve (solo hay equilibrio para cargas especiales).</li></ul>",
+    "<p>Ejemplo plano: una viga con un apoyo fijo (2 incógnitas) y uno móvil (1) es isostática; con dos apoyos fijos (4 incógnitas) es hiperestática de primer orden.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.10, pp. 168-169",
+    "txt": "U p.168"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Reacciones a la vista [4.7] y diagrama del cuerpo libre",
+   "html": [
+    "<p>Separando las fuerzas exteriores en <b>activas</b> (pesos, cargas: conocidas) y <b>reacciones de ligadura</b> (desconocidas):</p>",
+    "$$\\sum\\vec F_{\\text{act}\\,i}+\\sum\\vec R_{\\text{lig}\\,j}=0,\\qquad \\sum\\vec M_{\\text{act}\\,i}+\\sum\\vec M_{\\text{lig}\\,j}=0\\quad\\text{[4.7]}$$",
+    "<p>Es la forma de trabajo. Se aplica el <b>postulado de liberación</b> del tema 6: se quitan los apoyos y se ponen sus reacciones, y el sólido se trata como libre. El dibujo resultante es el <b>diagrama del cuerpo libre</b> (DCL). Qué reacción da cada apoyo:</p>",
+    "<ul><li>Contacto <b>liso</b>: una fuerza normal a la superficie que es lisa en el contacto (1 incógnita).</li><li><b>Articulación</b> o apoyo fijo: fuerza de dirección desconocida (2 incógnitas en el plano).</li><li><b>Empotramiento</b>: fuerza y momento (3 en el plano).</li><li>Contacto <b>rugoso</b>: normal y rozamiento tangente (sección 7).</li></ul>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.10, p. 169",
+    "txt": "U p.169"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "dcl-solido"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Truco: momentos donde se cortan más incógnitas",
+   "html": "<p>La ecuación de momentos se puede tomar respecto a <b>cualquier</b> punto. Elige el punto por el que pasan más reacciones desconocidas: desaparecen y te queda una ecuación con una sola incógnita. En la figura, momentos en $A$ dan $N_C$ directamente; después $R_{Ax}$ y $R_{Ay}$ salen de las dos ecuaciones de fuerzas.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Errores típicos",
+   "html": "<ul><li>Contar 6 ecuaciones en un problema plano: son 3.</li><li>Dar a una articulación una sola incógnita «a lo largo de la barra» (solo vale si la barra tiene únicamente dos fuerzas, sección 3).</li><li>Dibujar en el DCL fuerzas que el cuerpo hace sobre los apoyos en lugar de las que los apoyos hacen sobre el cuerpo.</li></ul>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Una barra está articulada en $A$ y apoyada sin rozamiento en un punto $C$. ¿Cuántas incógnitas hay? ¿Es isostática?",
+     "a": "Articulación: 2 ($R_{Ax}$, $R_{Ay}$); apoyo liso: 1 ($N_C$). Tres incógnitas y tres ecuaciones en el plano: isostática."
+    },
+    {
+     "q": "La estantería sujeta con cuatro tornillos de la pregunta previa, ¿se puede resolver solo con estática?",
+     "a": "No: cada tornillo aporta varias incógnitas y hay muchas más que ecuaciones. Es hiperestática; el reparto real depende de las deformaciones."
+    },
+    {
+     "q": "¿Las ecuaciones [4.6] dependen del punto respecto al que se toman momentos?",
+     "a": "No: si la resultante es nula, el momento resultante es el mismo respecto a cualquier punto. Por eso se elige el punto que más simplifica."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s3",
+   "n": "3",
+   "titulo": "Sólido sometido a dos o tres fuerzas",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.11, pp. 169-170",
+    "txt": "U p.169"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s3.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Dos fuerzas: iguales, opuestas y colineales",
+   "html": [
+    "<p>$\\vec F_1+\\vec F_2=0$ da igual módulo y sentidos opuestos. Tomando momentos en un punto $A$ de la recta de $\\vec F_1$ y en un punto $B$ de la de $\\vec F_2$:</p>",
+    "$$\\overrightarrow{AB}\\times\\vec F_2=0,\\qquad \\overrightarrow{BA}\\times\\vec F_1=0$$",
+    "<p>luego las dos fuerzas están <b>en la misma recta</b> (la que une sus puntos de aplicación). Ejemplo clave: una barra sin peso articulada en sus dos extremos (una «biela», o cada barra de un entramado) solo puede recibir fuerzas <b>a lo largo de la barra</b>.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.11, pp. 169-170",
+    "txt": "U p.169"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Tres fuerzas: coplanarias, y concurrentes o paralelas",
+   "html": [
+    "<p>Tomando momentos respecto a un punto $O$ de la recta de $\\vec F_1$, los momentos de $\\vec F_2$ y $\\vec F_3$ tienen que ser opuestos: los planos que forman $O$ con cada una coinciden, y las tres fuerzas están <b>en un mismo plano</b>. Entonces hay dos casos:</p>",
+    "<ul><li><b>a) Dos son concurrentes</b>: la tercera es igual y opuesta a su resultante, así que <b>pasa por el mismo punto</b>. Las tres rectas se cortan en un punto.</li><li><b>b) Las tres son paralelas</b>: dos van en un sentido y la tercera en el contrario, con módulo igual a la suma de las otras dos; está <b>entre</b> ellas, a distancias inversamente proporcionales a sus módulos: $F_1d_1=F_2d_2$.</li></ul>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.11, p. 170",
+    "txt": "U p.170"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "tres-fuerzas"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Para qué sirve: la dirección de la tercera fuerza sale gratis",
+   "html": "<p>Si conoces la recta de dos fuerzas (por ejemplo, el peso, vertical, y la tensión de un cable), la tercera pasa por el punto donde se cortan. Así sabes hacia dónde apunta una reacción de articulación sin hacer cuentas, o puedes escribir la condición de equilibrio como una condición geométrica. Lo usan <a href=\"#p1\">P1</a> (dirección de la reacción) y <a href=\"#e1\">E1</a> (el ángulo de equilibrio de la barra).</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: «la articulación empuja según la barra»",
+   "html": "<p>Solo si la barra tiene <b>dos</b> fuerzas, en sus extremos. Si además tiene su peso o una carga intermedia, son tres o más fuerzas y la reacción sale inclinada respecto a la barra (en P1, $16{,}10^\\circ$ con la horizontal, aunque la barra es horizontal).</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Una barra sin peso está articulada en $A$ a la pared y en $B$ a otra pieza. ¿Qué dirección tienen las fuerzas en $A$ y $B$?",
+     "a": "La de la barra $AB$: solo tiene dos fuerzas, que deben ser iguales, opuestas y colineales."
+    },
+    {
+     "q": "Una viga horizontal de 3 m apoyada en sus extremos soporta 300 N a 1 m del extremo $A$ (peso propio despreciable). ¿Reacciones?",
+     "a": "Tres fuerzas paralelas: $R_A+R_B=300$ y $R_A\\cdot1=R_B\\cdot2$ (momentos respecto al punto de la carga) $\\Rightarrow R_A=200$ N, $R_B=100$ N. La reacción mayor es la del apoyo más cercano."
+    },
+    {
+     "q": "Una escalera se apoya en una pared lisa y un suelo rugoso. Contando el peso, ¿cuántas fuerzas hay? ¿Se puede usar el teorema de las tres fuerzas?",
+     "a": "Peso, normal de la pared y reacción total del suelo (normal + rozamiento, que se pueden tomar como una sola fuerza): tres. Sí: las tres rectas se cortan en un punto (lo verás en el interactivo de la sección 7)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s4",
+   "n": "4",
+   "titulo": "Sólido con un punto fijo o con una recta fija",
+   "prio": 3,
+   "src": {
+    "l": "U",
+    "ref": "U §4.12-4.13, pp. 171-173",
+    "txt": "U p.171"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s4.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Por qué es ⚪",
+   "html": "<p>Son casos particulares de las ecuaciones de la sección 2 y el libro no tiene ejercicios de ellos. Pero la idea de la recta fija (solo cuenta el momento respecto al eje) es la misma de las máquinas simples (sección 9) y de una puerta, y es una buena pregunta corta de teoría.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Punto fijo (articulación esférica) [4.8]",
+   "html": [
+    "<p>Sólido con un punto fijo $O$, fuerzas activas $\\vec F_1,\\dots,\\vec F_n$ y reacción $\\vec R$ en $O$. Tomando momentos respecto a $O$, el de $\\vec R$ es nulo:</p>",
+    "$$\\sum_{i=1}^{n}\\vec F_i+\\vec R=0,\\qquad \\sum_{i=1}^{n}\\vec M_i=0\\quad\\text{[4.8]}$$",
+    "<p>La primera da la reacción, $\\vec R=-\\sum\\vec F_i$; la segunda (tres escalares) son las condiciones que deben cumplir las fuerzas activas: su <b>eje central tiene que pasar por $O$</b>. El equilibrio es estable si la resultante de las activas hace trabajar al sólido a tracción (tira de él alejándolo de $O$) e inestable si lo comprime.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.12, pp. 171-172",
+    "txt": "U p.171"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Recta fija: momento áxico nulo",
+   "html": [
+    "<p>Con dos puntos fijos $A$ y $B$ el sólido solo puede girar alrededor de $AB$. Multiplicando la ecuación de momentos (respecto a un punto $O$ de $AB$) por el unitario $\\vec u$ de la recta, los términos de $\\vec R_A$ y $\\vec R_B$ se anulan (productos mixtos con dos vectores colineales) y queda la condición necesaria y suficiente:</p>",
+    "$$\\sum_{i=1}^{n}(\\overrightarrow{OP_i},\\vec F_i,\\vec u)=0$$",
+    "<p>es decir, el <b>momento áxico</b> de las fuerzas exteriores respecto a $AB$ es nulo. Para las reacciones quedan 5 ecuaciones útiles (con $AB$ sobre $OX$, la de $\\sum M_x$ no contiene reacciones) y 6 incógnitas: el problema es <b>hiperestático de primer grado</b>. Se hace isostático con una condición más, por ejemplo un cojinete radial en uno de los puntos (su reacción no tiene componente según la recta).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.13, pp. 172-173",
+    "txt": "U p.172"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "recta-fija"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": "<p>Intentar calcular por separado la fuerza vertical de cada bisagra de una puerta: con dos bisagras normales es imposible (hiperestático); la estática solo da la suma de las componentes verticales y los pares horizontales que forman.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Por qué una puerta en equilibrio no se cierra sola por su peso?",
+     "a": "Porque el peso es paralelo al eje de las bisagras: su momento áxico respecto a ese eje es cero en cualquier apertura. (Si el eje está algo inclinado, ya no lo es y la puerta se cierra o se abre sola.)"
+    },
+    {
+     "q": "Sólido con un punto fijo $O$: ¿qué tiene que cumplir el sistema de fuerzas activas para que haya equilibrio?",
+     "a": "Que su momento resultante respecto a $O$ sea nulo: su eje central pasa por $O$. La reacción es entonces $\\vec R=-\\sum\\vec F_i$."
+    },
+    {
+     "q": "Con una recta fija, ¿cuántas ecuaciones hay para las reacciones y cuántas incógnitas?",
+     "a": "Cinco ecuaciones (la sexta, momento respecto a la recta, no contiene reacciones) y seis incógnitas: hiperestático de primer grado."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s5",
+   "n": "5",
+   "titulo": "Sólido apoyado en un plano horizontal liso: recinto de apoyo y vuelco",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.14, pp. 174-176",
+    "txt": "U p.174"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s5.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Apoyo en puntos aislados [4.9]",
+   "html": [
+    "<p>Sin rozamiento, cada apoyo da una normal $N_i$ vertical hacia arriba en $(x_i,y_i)$, y el peso $P$ actúa en $G$. Fuerza vertical y momentos respecto al origen (en el plano de apoyo):</p>",
+    "$$P=\\sum_{i=1}^{n}N_i,\\qquad -P\\,y_G+\\sum_{i=1}^{n}N_iy_i=0,\\qquad -P\\,x_G+\\sum_{i=1}^{n}N_ix_i=0\\quad\\text{[4.9]}$$",
+    "<p>De ahí $x_G=\\dfrac{\\sum N_ix_i}{\\sum N_i}$, $y_G=\\dfrac{\\sum N_iy_i}{\\sum N_i}$: $G$ es la <b>media ponderada</b> de los apoyos con pesos $N_i\\ge0$. Por eso la condición necesaria y suficiente de equilibrio es que el pie de la perpendicular desde $G$ al plano caiga <b>dentro del mínimo recinto convexo</b> que contiene los apoyos.</p>",
+    "<p>Son tres ecuaciones: el problema es <b>isostático con tres apoyos</b> (no alineados).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.14, pp. 174-175",
+    "txt": "U p.174"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "apoyo-plano-poligono"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Vuelco = una normal llega a cero",
+   "html": "<p>Al añadir una carga fuera del recinto, la normal del apoyo más alejado disminuye. El vuelco empieza justo cuando se anula ($N_i=0$): con más carga saldría negativa, cosa imposible (el suelo no tira). Es exactamente lo mismo que decir que el centro de gravedad del conjunto llega al borde del recinto. Ejemplo completo: <a href=\"#p3\">P3</a>.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Apoyo en toda una superficie",
+   "html": [
+    "<p>Infinitos puntos de apoyo: el problema es hiperestático de grado infinito. Se puede resolver el problema inverso: si se conoce la ley de presiones $p(x,y)$ (fuerza por unidad de superficie), las ecuaciones de equilibrio dan el peso y la posición de $G$:</p>",
+    "$$P=\\iint p\\,dS,\\qquad P\\,x_G=\\iint p\\,x\\,dS,\\qquad P\\,y_G=\\iint p\\,y\\,dS$$"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.14, p. 176",
+    "txt": "U p.176"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Errores típicos",
+   "html": "<ul><li>Aceptar una solución con alguna $N_i\\lt0$: significa que vuelca, no que el suelo tire.</li><li>Querer calcular las cuatro reacciones de una mesa de cuatro patas: es hiperestática (por eso cojea si el suelo no es perfecto; con tres patas siempre apoyan las tres).</li></ul>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un taburete de tres patas en los vértices de un triángulo equilátero, con $G$ en el centro y peso 90 N. ¿Reacción de cada pata?",
+     "a": "$30$ N cada una: por simetría son iguales y suman 90 N."
+    },
+    {
+     "q": "¿Por qué una mesa de cuatro patas puede cojear y una de tres no?",
+     "a": "Tres puntos siempre determinan un plano: las tres patas tocan el suelo. Con cuatro, si el suelo no es plano, una queda en el aire; además el reparto de reacciones con cuatro apoyos es hiperestático."
+    },
+    {
+     "q": "En la mesa de P3 (sin carga, $N_i=100$ N), pones $200$ N justo encima de la pata $A_2$. ¿Vuelca? ¿Cuánto vale $N_2$?",
+     "a": "No vuelca: la carga está sobre un apoyo, dentro del recinto. Toda la carga la recibe esa pata: $N_2=100+200=300$ N y las otras siguen en 100 N (compruébalo con las tres ecuaciones)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s6",
+   "n": "6",
+   "titulo": "Cuerpo suspendido de uno o más puntos",
+   "prio": 3,
+   "src": {
+    "l": "U",
+    "ref": "U §4.15, pp. 176-178",
+    "txt": "U p.176"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s6.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Suspendido de un punto: la vertical pasa por $G$",
+   "html": [
+    "<p>Actúan el peso $\\vec P$ (en $G$) y la reacción $\\vec R$ del punto de suspensión $O$: dos fuerzas, así que $\\vec R=-\\vec P$ y además colineales: <b>la vertical de $O$ tiene que pasar por $G$</b>.</p>",
+    "<p>Naturaleza del equilibrio (el peso deriva de un potencial, $\\vec P=-\\operatorname{grad}U$): <b>estable</b> si $O$ está por encima de $G$ ($U$ mínimo), <b>inestable</b> si está por debajo ($U$ máximo) e <b>indiferente</b> si $O$ coincide con $G$. Si $O$ y $G$ no están en la misma vertical, no hay equilibrio: el cuerpo gira.</p>",
+    "<p>Aplicación práctica: cuelga una placa de dos puntos distintos y traza cada vez la vertical; se cortan en $G$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.15, pp. 176-177",
+    "txt": "U p.176"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Suspendido de dos o más puntos",
+   "html": "<p>Con dos puntos de suspensión actúan tres fuerzas (peso y dos reacciones): deben ser coplanarias, estar en el plano de $G$ y los dos puntos, y ser concurrentes o paralelas (sección 3). El equilibrio es estable, inestable o indiferente según $G$ esté por debajo, por encima o sobre la recta que une los puntos. Con tres o más puntos se razona igual.</p>",
+   "src": {
+    "l": "U",
+    "ref": "U §4.15, p. 178",
+    "txt": "U p.178"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Cuelgas un cuadro de un clavo por un punto del marco. ¿Dónde queda $G$?",
+     "a": "En la vertical del clavo y por debajo de él (equilibrio estable)."
+    },
+    {
+     "q": "Una regla atravesada por un clavo en su centro de gravedad: ¿qué tipo de equilibrio tiene?",
+     "a": "Indiferente: queda en reposo en cualquier orientación."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s7",
+   "n": "7",
+   "titulo": "Rozamiento en el sólido: cono de rozamiento y deslizamiento",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.6, pp. 160-162",
+    "txt": "U p.160"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s7.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Leyes del rozamiento (repaso del tema 6)",
+   "html": [
+    "<p>En un contacto rugoso la reacción tiene dos partes: la <b>normal</b> $N$ y la <b>fuerza de rozamiento</b> $F_r$, tangente a las superficies y opuesta al deslizamiento que se produciría. Leyes de Coulomb y Morin:</p>",
+    "$$F_r\\le\\mu N$$",
+    "<p>con $\\mu$ el coeficiente estático, que no depende del área de contacto. Mientras no desliza, $F_r$ vale <b>lo que haga falta</b> para el equilibrio; solo en el límite vale $\\mu N$. Cuando ya desliza se usa el coeficiente dinámico, menor que $\\mu$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.6, pp. 160-162",
+    "txt": "U p.160"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cono de rozamiento",
+   "html": [
+    "<p>La reacción total $\\vec R=\\vec N+\\vec F_r$ forma con la normal un ángulo cuya tangente es $F_r/N\\le\\mu$. Llamando $\\varphi$ al ángulo con $\\operatorname{tg}\\varphi=\\mu$:</p>",
+    "$$\\text{no desliza}\\iff\\vec R\\ \\text{cae dentro del cono de eje la normal y semiángulo}\\ \\varphi,\\quad\\operatorname{tg}\\varphi=\\mu$$",
+    "<p>En el borde del cono el deslizamiento es inminente. Ejemplo: con $\\mu=0{,}5$, $\\varphi\\approx26{,}6^\\circ$; una reacción inclinada $20^\\circ$ respecto a la normal no desliza.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.6, p. 161",
+    "txt": "U p.161"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "cono-rozamiento"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Receta «¿hasta dónde aguanta sin deslizar?»",
+   "html": [
+    "<ol><li>Pon el rozamiento como una incógnita más, con el sentido que se opone a la tendencia a deslizar.</li><li>Resuelve el equilibrio normal (momentos donde haya más incógnitas): obtienes el $F_r$ <b>necesario</b>.</li><li>Exige $F_r\\le\\mu N$. La igualdad da el ángulo, la carga o la posición críticos.</li></ol>",
+    "<p>En la escalera de <a href=\"#e2\">E2</a>: $R_B=\\dfrac{Pb}{(a+b)\\operatorname{tg}\\alpha}\\le\\mu P\\ \\Rightarrow\\ \\operatorname{tg}\\alpha\\ge\\dfrac{b}{\\mu(a+b)}$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia (aplica U §4.6, p. 162, y U Ejercicio 4.6, p. 188)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "interactivo-escalera.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: $F_r=\\mu N$ desde el principio",
+   "html": "<p>Escribir $F_r=\\mu N$ en un problema donde no se dice que el deslizamiento sea inminente da una fuerza falsa (ver «Encuentra el error», 1). Además, en un problema con dos contactos rugosos el deslizamiento puede empezar en uno solo: hay que estudiar cada posibilidad.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un bloque en una rampa de $20^\\circ$ con $\\mu=0{,}5$. ¿Desliza?",
+     "a": "No: $\\operatorname{tg}20^\\circ\\approx0{,}36\\lt0{,}5$. El rozamiento necesario, $P\\operatorname{sen}20^\\circ$, es menor que el máximo $\\mu P\\cos20^\\circ$; equivale a que la reacción quede dentro del cono ($\\varphi\\approx26{,}6^\\circ$)."
+    },
+    {
+     "q": "En la escalera de E2, si alguien sube por ella, ¿el ángulo mínimo aumenta o disminuye?",
+     "a": "Aumenta: subir desplaza el centro de gravedad del conjunto hacia la pared (mayor $b$ relativo), y $\\operatorname{tg}\\alpha_{\\min}=b/(\\mu(a+b))$ crece. Por eso una escalera que aguanta vacía puede resbalar con alguien arriba."
+    },
+    {
+     "q": "¿Por qué en E2 la normal del suelo vale exactamente $P$?",
+     "a": "Porque las otras fuerzas (normal de la pared y rozamiento) son horizontales: solo $N_B$ equilibra al peso en vertical."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s8",
+   "n": "8",
+   "titulo": "Resistencia a la rodadura y al pivotamiento",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.16, pp. 178-180",
+    "txt": "U p.178"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s8.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Rodadura y pivotamiento: dos momentos resistentes",
+   "html": [
+    "<p>Un cuerpo que se mueve sobre una superficie con contacto puntual gira con una $\\vec\\Omega$ que se descompone en una rotación de <b>pivotamiento</b> $\\vec\\Omega_p$, normal al plano tangente (girar como una peonza sobre el punto), y otra de <b>rodadura</b> $\\vec\\Omega_r$, contenida en él. A cada una se opone un momento:</p>",
+    "$$M_r=h\\,F_n,\\qquad M_p=k\\,F_n$$",
+    "<p>con $F_n$ la fuerza normal. Los coeficientes $h$ (rodadura) y $k$ (pivotamiento) tienen <b>dimensiones de longitud</b>, a diferencia de $\\mu$, que es un número.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.16, p. 178",
+    "txt": "U p.178"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "De dónde sale $h$: la normal se adelanta",
+   "html": [
+    "<p>Los sólidos reales se deforman en el contacto. En una rueda que avanza, la reacción normal no pasa por la vertical del centro: está desplazada <b>una distancia $h$ hacia delante</b> (fig. 4.16 del libro), y con el peso forma el par que frena el giro. $h$ es justo esa distancia.</p>",
+    "<p>Con una fuerza horizontal $F$ en el eje de un rodillo de radio $r$, momentos respecto al punto por el que pasa la normal: empieza a rodar cuando $F\\,r=h\\,F_n$. Ejemplo (<a href=\"#p2\">P2</a>): $P=500$ N, $r=0{,}25$ m, $h=0{,}5$ mm dan $F=1$ N, frente a los 150 N que haría falta para arrastrarlo con $\\mu=0{,}3$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.16, p. 179",
+    "txt": "U p.179"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "rodadura"
+  },
+  {
+   "t": "h3",
+   "titulo": "Pivotamiento",
+   "prio": 3
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cálculo de $k$",
+   "html": [
+    "<p>Si el contacto es un pequeño círculo de radio $R$ con presión $P(r)$, el anillo de radio $r$ y área $dS=2\\pi r\\,dr$ da un rozamiento $\\mu P(r)\\,dS$ con brazo $r$:</p>",
+    "$$dM=r\\,\\mu P(r)\\,dS=2\\pi\\mu P(r)\\,r^2dr\\ \\Rightarrow\\ M=2\\pi\\mu\\int_0^Rr^2P(r)\\,dr\\quad\\text{[4.10]}$$",
+    "<p>Igualando con $M=kF_n=k\\displaystyle\\int_0^RP(r)\\,2\\pi r\\,dr$ [4.11]:</p>",
+    "$$k=\\mu\\,\\frac{\\displaystyle\\int_0^Rr^2P(r)\\,dr}{\\displaystyle\\int_0^RrP(r)\\,dr}$$",
+    "<p>Una longitud proporcional a $\\mu$. Ejemplo: presión uniforme, $k=\\mu\\dfrac{R^3/3}{R^2/2}=\\dfrac23\\mu R$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.16, pp. 179-180",
+    "txt": "U p.179"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: tratar $h$ como un número",
+   "html": "<p>$hF_n$ es un momento (N·m), no una fuerza. Escribir $F=hP$ «como con el rozamiento» es un error de unidades (ver «Encuentra el error», 3). En una rampa, además, $F_n=P\\cos\\theta$, no $P$.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un rodillo de radio $0{,}2$ m con $h=1$ mm: ¿a partir de qué pendiente rueda solo?",
+     "a": "$\\operatorname{tg}\\theta=h/r=0{,}005$, $\\theta\\approx0{,}29^\\circ$."
+    },
+    {
+     "q": "¿Qué unidades tienen $\\mu$, $h$ y $k$?",
+     "a": "$\\mu$ es adimensional; $h$ y $k$ son longitudes (m o mm)."
+    },
+    {
+     "q": "Con presión uniforme en un círculo de radio $1$ cm y $\\mu=0{,}3$, ¿cuánto vale $k$?",
+     "a": "$k=\\tfrac23\\mu R=\\tfrac23\\cdot0{,}3\\cdot1=0{,}2$ cm $=2$ mm."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s9",
+   "n": "9",
+   "titulo": "Otros problemas: máquinas simples, vigas y entramados",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.17, pp. 181-186",
+    "txt": "U p.181"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s9.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Varios sólidos: cada uno en equilibrio por separado",
+   "html": "<p>Un conjunto de sólidos puede deformarse aunque cada pieza sea rígida (un mecanismo, un entramado). Para que esté en equilibrio, <b>cada sólido</b> debe estarlo bajo sus fuerzas activas y las reacciones que le hacen los demás. Se aísla cada pieza, con las fuerzas entre piezas iguales y opuestas (acción y reacción).</p>",
+   "src": {
+    "l": "U",
+    "ref": "U §4.17, p. 181",
+    "txt": "U p.181"
+   }
+  },
+  {
+   "t": "h3",
+   "titulo": "Máquinas simples",
+   "prio": 3
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Palanca, torno, polea y tornillo",
+   "html": [
+    "<p>Palanca, torno y polea son sólidos con un <b>eje fijo</b>: el equilibrio es el momento áxico nulo (sección 4). Con la fuerza de <b>potencia</b> $F_p$ (la que mueve) a brazo $a$ y la de <b>resistencia</b> $F_r$ (la que hay que vencer) a brazo $b$:</p>",
+    "$$F_p\\,a-F_r\\,b=0\\quad\\Rightarrow\\quad F_p\\,a=F_r\\,b$$",
+    "<p><b>Tornillo</b>: subir por la hélice es como subir por un plano inclinado de ángulo $\\operatorname{tg}\\alpha=\\dfrac{h}{2\\pi r}$ ($h$ paso, $r$ radio). Sin rozamiento, $F_p=F_r\\operatorname{sen}\\alpha$; con $\\alpha$ pequeño, $\\operatorname{sen}\\alpha\\approx\\operatorname{tg}\\alpha$ y queda la <b>ley del tornillo</b>:</p>",
+    "$$F_p=F_r\\,\\frac{h}{2\\pi r}$$",
+    "<p>Ejemplo: paso $4$ mm, radio $2$ cm, carga $1000$ N: $F_p=1000\\cdot\\dfrac{0{,}004}{2\\pi\\cdot0{,}02}\\approx31{,}8$ N.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.17.1, pp. 181-183",
+    "txt": "U p.181"
+   }
+  },
+  {
+   "t": "h3",
+   "titulo": "Vigas",
+   "prio": 2
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Tipos de apoyo de una viga",
+   "html": "<p><b>Apoyo móvil</b> (rodillos): reacción normal al apoyo, sin momento (1 incógnita). <b>Apoyo fijo</b> (articulación): reacción de cualquier dirección, sin momento; el extremo no se desplaza pero puede girar (2 incógnitas). <b>Empotramiento</b>: reacción de cualquier dirección y además un momento; el extremo ni se desplaza ni gira (3 incógnitas). Con las tres ecuaciones del plano, la viga es hipostática, isostática o hiperestática según sume menos, igual o más de 3.</p>",
+   "src": {
+    "l": "U",
+    "ref": "U §4.17.2, pp. 183-184",
+    "txt": "U p.183"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "tipos-de-apoyo"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Viga con un apoyo fijo y otro móvil",
+   "html": [
+    "<p>Viga de luz $L$, apoyo móvil en $A$ (reacción vertical $R_{AV}$) y fijo en $B$ ($R_{BV}$, $R_{BH}$), con cargas de componentes $V_i$ (vertical) y $H_i$ (horizontal). Tres ecuaciones, tres incógnitas: <b>isostática</b>. Tomando momentos en $B$, la ecuación de momentos da $R_{AV}$ directamente; las de fuerzas dan $R_{BV}$ y $R_{BH}$.</p>",
+    "<p>Con una <b>carga continua</b> vertical $p(x)$ (fuerza por unidad de longitud) las dos reacciones son verticales:</p>",
+    "$$R_A+R_B=\\int_0^Lp(x)\\,dx,\\qquad R_B\\,L=\\int_0^Lp(x)\\,x\\,dx\\quad(x\\ \\text{medido desde}\\ A)$$",
+    "<p>Ejemplo: viga de $4$ m, carga de $600$ N a $1$ m de $A$: momentos en $B$, $R_A\\cdot4=600\\cdot3\\Rightarrow R_A=450$ N y $R_B=150$ N. Una carga uniforme $q$ en toda la viga equivale a $qL$ en el centro: $R_A=R_B=qL/2$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.17.2, pp. 184-185",
+    "txt": "U p.184"
+   }
+  },
+  {
+   "t": "h3",
+   "titulo": "Entramados planos",
+   "prio": 2
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Método de los nudos",
+   "html": [
+    "<p>Un <b>entramado</b> es un conjunto plano de barras rectas unidas por articulaciones (<b>nudos</b>), con las cargas aplicadas en los nudos. Cada barra solo recibe fuerzas en sus extremos, así que es una barra de dos fuerzas: su esfuerzo (la <b>tensión</b>) va según la barra. Se resuelve en dos etapas:</p>",
+    "<ol><li><b>Reacciones</b>: el entramado entero como un sólido rígido con las fuerzas activas y de apoyo.</li><li><b>Tensiones</b>: equilibrio de cada nudo $i$ con su fuerza exterior y las de las barras que llegan a él:</li></ol>",
+    "$$\\vec T_{i,i-1}+\\vec F_i+\\vec T_{i,i+1}=0,\\qquad \\vec T_{i,i+1}=-\\vec T_{i+1,i}$$",
+    "<p>(una barra ejerce fuerzas iguales y opuestas en sus dos extremos). En los nudos extremos, $\\vec F_0+\\vec T_{0,1}=0$ y $-\\vec T_{n-1,n}+\\vec F_n=0$, con la reacción del apoyo dentro de $\\vec F$. La barra trabaja a <b>tracción</b> si tira del nudo (la fuerza sobre el nudo se aleja de él) y a <b>compresión</b> si lo empuja. También hay métodos gráficos (Cremona, Culman).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.17.3, pp. 185-186",
+    "txt": "U p.185"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "entramado-nudos"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Truco: supón todas a tracción",
+   "html": "<p>Dibuja en cada nudo todas las tensiones «saliendo» del nudo (tracción) y empieza por un nudo con solo dos barras desconocidas. Si una tensión sale negativa, esa barra está comprimida; no cambies el dibujo, arrastra el signo al siguiente nudo. Ejemplo completo: <a href=\"#p4\">P4</a>.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Una viga empotrada en un extremo y libre en el otro (voladizo), ¿es isostática?",
+     "a": "Sí: el empotramiento da 3 incógnitas ($R_H$, $R_V$ y el momento), las mismas que ecuaciones en el plano."
+    },
+    {
+     "q": "Con una palanca de brazos $a=1{,}2$ m (potencia) y $b=0{,}3$ m (resistencia), ¿qué fuerza levanta 800 N?",
+     "a": "$F_p=F_rb/a=800\\cdot0{,}3/1{,}2=200$ N."
+    },
+    {
+     "q": "En un nudo, una barra da una tensión de $-500$ N con el convenio de «saliendo del nudo». ¿Qué significa?",
+     "a": "Que la barra empuja al nudo: trabaja a compresión con 500 N."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "ejercicios",
+   "n": "10",
+   "titulo": "Ejercicios resueltos",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "ejercicios-intro.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-nucleo.html"
+  },
+  {
+   "t": "metodos"
+  },
+  {
+   "t": "ej",
+   "ref": "p1"
+  },
+  {
+   "t": "ej",
+   "ref": "e2"
+  },
+  {
+   "t": "ej",
+   "ref": "x1"
+  },
+  {
+   "t": "ej",
+   "ref": "x2"
+  },
+  {
+   "t": "ej",
+   "ref": "e1"
+  },
+  {
+   "t": "ej",
+   "ref": "p3"
+  },
+  {
+   "t": "ej",
+   "ref": "p4"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-practica.html"
+  },
+  {
+   "t": "ej",
+   "ref": "p2"
+  },
+  {
+   "t": "parte",
+   "archivo": "encuentra-error.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-teoria.html"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Si te toca una pregunta de teoría: «Condiciones de equilibrio del sólido rígido» o «Sólido apoyado en un plano horizontal»",
+   "html": [
+    "<p>Guion propio (en los exámenes catalogados de este tema no ha caído teoría; han salido solo problemas). Estructura que funciona para cualquier pregunta de estática:</p>",
+    "<ol><li>Qué sistema es y qué fuerzas actúan (activas y reacciones, con un dibujo).</li><li>Ecuaciones de equilibrio, diciendo de dónde salen y por qué bastan.</li><li>Consecuencias: grado (iso/hiperestático), condición geométrica (concurrencia, recinto convexo, momento áxico).</li><li>Un ejemplo corto con números o un caso límite (vuelco, deslizamiento).</li></ol>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Guion propio basado en U §4.9-4.14",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "respuesta-modelo.html"
+  },
+  {
+   "t": "h2",
+   "id": "chuleta",
+   "n": "11",
+   "titulo": "Chuleta, errores frecuentes y lista de comprobación",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "chuleta-tabla.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Otros errores frecuentes de este tema",
+   "html": [
+    "<ul>",
+    "    <li>Olvidar una reacción al aislar el sólido, o dibujar la que el cuerpo hace sobre el apoyo.</li>",
+    "    <li>Poner la reacción de un apoyo liso perpendicular al cuerpo cuando lo liso es la otra superficie (y al revés).</li>",
+    "    <li>Tomar como brazo la distancia entre puntos en lugar de la distancia del punto a la <i>recta</i> de la fuerza.</li>",
+    "    <li>Escribir $F_r=\\mu N$ sin estar en el límite del deslizamiento.</li>",
+    "    <li>Aceptar normales negativas (vuelco) o rozamientos mayores que $\\mu N$ (deslizamiento).</li>",
+    "    <li>Usar $h$ (rodadura) como si fuera adimensional.</li>",
+    "    <li>En entramados, cambiar el convenio de signo de una barra de un nudo al otro.</li>",
+    "</ul>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "lista-comprobacion.html"
+  },
+  {
+   "t": "h2",
+   "id": "fuentes",
+   "n": "★",
+   "titulo": "Fuentes de este tema",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "panel-fuentes.html"
+  }
+ ]
+}

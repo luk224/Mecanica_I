@@ -98,6 +98,41 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <p class="form-bloque">Bloque 2. Cinemática del movimiento relativo · Tema 3</p>
 <p class="form-bloque">Bloque 3. Movimiento plano y esférico · Temas 4-5</p>
 <p class="form-bloque">Bloque 4. Estática del punto y de los sistemas · Temas 6-7</p>
+<section class="form-tema" id="f7">
+<h2 id="f7-t"><span class="n">7</span> Estática de los sistemas</h2>
+<p class="lema">Estática de los sistemas</p>
+<h3>Lo imprescindible y cuándo se usa</h3>
+<table>
+<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
+<tr><td>$\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\;\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$</td><td>Siempre: equilibrio del sólido con las reacciones a la vista [4.7]. En el plano: $\sum F_x=\sum F_y=\sum M_O=0$.</td></tr>
+<tr><td>Tres fuerzas no paralelas en equilibrio $\Rightarrow$ coplanarias y concurrentes</td><td>Barra con peso y dos apoyos; te da la dirección de una reacción sin cuentas.</td></tr>
+<tr><td>$F_r\le\mu N$ $\iff$ $\vec R$ dentro del cono $\operatorname{tg}\varphi=\mu$</td><td>Contactos rugosos: escaleras, bloques que pueden deslizar, ángulos mínimos.</td></tr>
+<tr><td>$\sum N_i=P$, $\;\sum N_ix_i=Px_G$, $\;\sum N_iy_i=Py_G$</td><td>Sólido apoyado en un plano horizontal liso (mesas, vehículos). Vuelca si alguna $N_i$ llega a $0$.</td></tr>
+<tr><td>$M_r=hF_n$, $\;M_p=kF_n$</td><td>Resistencia a la rodadura y al pivotamiento ($h$ y $k$ son longitudes).</td></tr>
+<tr><td>Nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$</td><td>Entramados: primero las reacciones con el conjunto, luego nudo a nudo.</td></tr>
+</table>
+<details class="chul" open><summary>Chuleta completa del tema 7</summary>
+<table>
+<tr><th>Situación</th><th>Ecuaciones clave</th></tr>
+<tr><td>Sistema de puntos</td><td>Ecuaciones cardinales $\vec F=\sum\vec F_i=0$, $\vec M=\sum\overrightarrow{OP_i}\times\vec F_i=0$ [4.5]: necesarias, no suficientes</td></tr>
+<tr><td>Sólido rígido</td><td>6 ecuaciones [4.6] (3 en el plano), necesarias y suficientes; con reacciones: $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td></tr>
+<tr><td>Grado del problema</td><td>incógnitas $=$ ecuaciones: isostático; más: hiperestático; menos: hipostático</td></tr>
+<tr><td>Dos fuerzas</td><td>iguales, opuestas y colineales</td></tr>
+<tr><td>Tres fuerzas</td><td>coplanarias; concurrentes o paralelas (la central $=$ suma, $F_1d_1=F_2d_2$)</td></tr>
+<tr><td>Punto fijo $O$</td><td>$\sum\vec F_i+\vec R=0$, $\sum\vec M_{O,i}=0$ [4.8]; $\vec R=-\sum\vec F_i$</td></tr>
+<tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>momento áxico $\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$; 5 ecuaciones y 6 incógnitas: hiperestático de 1.er grado</td></tr>
+<tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]; $G$ dentro del recinto convexo; isostático con 3 apoyos</td></tr>
+<tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$: la vertical del punto pasa por $G$; estable si $G$ está debajo</td></tr>
+<tr><td>Rozamiento</td><td>$F_r\le\mu N$; cono $\operatorname{tg}\varphi=\mu$; límite $F_r=\mu N$</td></tr>
+<tr><td>Rodadura y pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes); $k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$</td></tr>
+<tr><td>Máquinas simples</td><td>$F_pa=F_rb$ (palanca, torno, polea); tornillo $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$, $F_p=F_r\dfrac{h}{2\pi r}$</td></tr>
+<tr><td>Vigas</td><td>móvil: 1 incógnita; fijo: 2; empotramiento: 3 (con momento). Carga continua: $R_A+R_B=\int_0^Lp\,dx$</td></tr>
+<tr><td>Entramados</td><td>nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$; $\vec T_{i,i+1}=-\vec T_{i+1,i}$; tracción si la barra tira del nudo</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec F_i$ fuerza exterior sobre el punto $P_i$; $\vec M$ momento; $\vec R$, $\vec R_{\text{lig}}$ reacciones; $N$, $N_i$, $F_n$ fuerzas normales; $F_r$ rozamiento (o fuerza de resistencia en máquinas); $\mu$ coeficiente de rozamiento; $\varphi$ semiángulo del cono; $P$ peso; $x_G,y_G$ coordenadas de $G$; $h$ coeficiente de rodadura (o paso del tornillo); $k$ coeficiente de pivotamiento; $P(r)$ presión en el contacto; $F_p$ fuerza de potencia; $a$, $b$ brazos; $r$ radio; $p(x)$ carga por unidad de longitud; $\vec T$ tensión de barra.</p>
+</details>
+<p class="ir"><a href="tema_07_estatica_sistemas.html">→ Abrir el tema 7 completo</a></p>
+</section>
 <p class="form-bloque">Bloque 5. Estática de hilos · Tema 8</p>
 <p class="form-bloque">Bloque 6. Dinámica del punto · Temas 9-12</p>
 <h2 id="resumen">Resumen de los 12 temas</h2>
@@ -106,6 +141,9 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <div class="rcard"><h3><a href="tema_01_cinematica_punto.html"><span>1</span>Cinemática del punto</a></h3>
 <p>Derivar la posición da la velocidad ($\vec v=v\vec\tau$, tangente) y la aceleración; en polares los unitarios giran y aparecen $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$; en intrínsecas $\vec a=\dot v\,\vec\tau+(v^2/\rho)\,\vec\nu$.</p>
 <p class="ojo"><b>Ojo:</b> $a_t=dv/dt$ es la derivada del módulo, no $|\vec a|$; el radio de curvatura no es la coordenada $\rho$; la hodógrafa usa $(\dot x,\dot y)$, no $(x,y)$.</p></div>
+<div class="rcard"><h3><a href="tema_07_estatica_sistemas.html"><span>7</span>Estática de los sistemas</a></h3>
+<p>Sólido rígido en equilibrio: $\sum\vec F=0$ y $\sum\vec M=0$ (tres ecuaciones en el plano), con cada apoyo sustituido por su reacción; momentos donde se cortan más incógnitas; tres fuerzas no paralelas son concurrentes; rozamiento $F_r\le\mu N$ (cono $\operatorname{tg}\varphi=\mu$) y vuelco cuando una normal llega a cero.</p>
+<p class="ojo"><b>Ojo:</b> $F_r=\mu N$ solo en el límite de deslizar; una normal negativa significa vuelco; la reacción de una articulación solo va según la barra si esta tiene dos fuerzas; $h$ y $k$ (rodadura, pivotamiento) son longitudes.</p></div>
 </div>
 
 <footer>Fórmulas tomadas de la chuleta de cada tema (fuente principal: U, Artés, Mecánica 2.ª ed.). Página generada: se edita en cada tema.</footer>

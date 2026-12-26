@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "Jun 2023",
+  "tipo": "Estabilidad de un sólido que rueda sobre una superficie esférica",
+  "metodo": "$z_G$ del conjunto (masas ∝ volúmenes) respecto al centro $O$ de la esfera; estable si $G$ queda por debajo de $O$"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Semiesfera con un cubo encima: condición de equilibrio estable",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2023 (1ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "El centro de la esfera $O$ está siempre a la misma altura sobre el plano. ¿Qué condición debe cumplir $G$ respecto a $O$ para que sea un mínimo de energía?",
+  "Masas proporcionales a volúmenes: cubo $L^3$ (centro a $L/2$ sobre $O$), semiesfera $\\tfrac23\\pi R^3$ (centro a $3R/8$ bajo $O$)."
+ ]
+}

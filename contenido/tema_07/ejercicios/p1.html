@@ -1,0 +1,25 @@
+<p class="enun">Una barra homogénea $AB$ de longitud $L=2$ m y peso $P=200$ N está articulada en su extremo $A$ a una pared vertical y se mantiene horizontal mediante un cable sujeto en $B$ y en un punto $C$ de la pared situado encima de $A$; el cable forma $30^\circ$ con la barra. Del extremo $B$ cuelga una carga $Q=100$ N. Calcular la tensión $T$ del cable y la reacción $\vec R_A$ de la articulación (módulo y dirección), usando que tres fuerzas en equilibrio son concurrentes.</p>
+  {{fig:p1-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Fuerzas paralelas del mismo sentido: resultante igual a la suma, aplicada entre ellas a distancias inversamente proporcionales a sus módulos</li>
+      <li>Tres fuerzas no paralelas en equilibrio: coplanarias y concurrentes</li>
+      <li>Equilibrio del sólido: $\sum\vec F=0$, $\sum M_A=0$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $x$ distancia horizontal medida desde $A$; $W$ resultante de $P$ y $Q$; $D$ punto de concurrencia; $\beta$ ángulo de $\vec R_A$ con la horizontal.</p></div>
+  <ol class="steps">
+    <li><b>Reducir a tres fuerzas.</b> $P$ (en $x=1$ m) y $Q$ (en $x=2$ m) son paralelas: las sustituimos por $W=P+Q=300$ N aplicada en
+      $$x_W=\frac{P\cdot1+Q\cdot2}{P+Q}=\frac{200+200}{300}=\frac43\approx\mathbf{1{,}333\ m}$$</li>
+    <li><b>Punto de concurrencia.</b> El cable pasa por $B(2,0)$ y sube hacia la pared con pendiente $\operatorname{tg}30^\circ$: $y=(2-x)\operatorname{tg}30^\circ$. Corta a la vertical de $W$ en
+      $$y_D=\tfrac23\operatorname{tg}30^\circ\approx\mathbf{0{,}385\ m}$$
+      <span class="por">$\vec R_A$ tiene que pasar por $D$: su dirección ya está, $\operatorname{tg}\beta=y_D/x_W=\tfrac12\operatorname{tg}30^\circ$.</span></li>
+    <li><b>Tensión</b> (momentos respecto a $A$; $\vec R_A$ no da momento, y del cable solo da momento la componente vertical, con brazo $L$):
+      $$T\operatorname{sen}30^\circ\cdot L=W\,x_W\ \Rightarrow\ T\cdot\tfrac12\cdot2=300\cdot\tfrac43\ \Rightarrow\ \mathbf{T=400\ N}$$</li>
+    <li><b>Reacción en $A$</b> (fuerzas horizontales y verticales):
+      $$R_{Ax}=T\cos30^\circ\approx\mathbf{346{,}4\ N}\ \text{(saliendo de la pared)},\qquad R_{Ay}=W-T\operatorname{sen}30^\circ=300-200=\mathbf{100\ N}$$</li>
+    <li><b>Módulo y dirección:</b>
+      $$|\vec R_A|=\sqrt{346{,}4^2+100^2}=100\sqrt{13}\approx\mathbf{360{,}6\ N},\qquad \operatorname{tg}\beta=\frac{100}{346{,}4}\ \Rightarrow\ \mathbf{\beta\approx16{,}10^\circ}$$
+      <span class="por">La misma dirección que dio la concurrencia en el paso 2: la comprobación cuadra.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> si sobre un sólido actúan (o se pueden reducir a) tres fuerzas y conoces la recta de dos, la tercera pasa por el punto donde se cortan: te da su dirección sin ecuaciones. Los módulos salen de una ecuación de momentos y de las de fuerzas.</div>
+  <div class="recipe"><b>Error típico:</b> suponer que la reacción de la articulación va según la barra. Eso solo pasa si la barra tiene únicamente dos fuerzas, en sus extremos (barra sin peso y sin cargas intermedias). Aquí sale inclinada $16{,}10^\circ$.</div>

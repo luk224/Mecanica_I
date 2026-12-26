@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Apoyo en plano horizontal, vuelco",
+  "metodo": "$\\sum N_i=P$ + dos de momentos; vuelca cuando una $N_i$ llega a 0"
+ },
+ "id": "p3",
+ "etiqueta": "P3",
+ "titulo": "Mesa de tres patas: reacciones y carga de vuelco",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §4.14, pp. 174-175)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Toma momentos respecto al eje $y$ (pasa por $A_1$ y $A_3$): solo queda $N_2$. Igual con el eje $x$ para $N_3$.",
+  "Escribe $N_1$ en función de $Q$. ¿Qué no puede pasarle a una normal?"
+ ]
+}

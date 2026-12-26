@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%232f5bd8%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2240%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3EF%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mecánica I · Tema 7 Estática de los sistemas</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/resumen.css">
+<script defer src="../assets/katex/katex.min.js"></script>
+<script defer src="../assets/katex/auto-render.min.js"></script>
+<script defer src="../assets/resumen.js"></script>
+<script defer src="../assets/figuras.js"></script>
+<script defer src="../assets/busqueda.js"></script>
+<link rel="stylesheet" href="../assets/interactivos.css">
+<link rel="stylesheet" href="../assets/estudio.css">
+<script defer src="../assets/estudio.js"></script>
+<script defer src="../assets/interactivos.js"></script>
+</head>
+<body>
+<div class="topbar"><div class="in">
+  <a href="../index.html">← Índice de temas</a>
+  <span><button id="btn-sol" type="button">Mostrar soluciones</button> <button id="btn-tema" type="button">Claro / oscuro</button></span>
+</div></div>
+
+<div class="layout">
+<nav class="side-toc" aria-label="Índice del tema"><b>En esta página</b></nav>
+<main>
+
+<header class="hero">
+  <div class="kick">Bloque 4 · Tema 7</div>
+  <h1>Estática de los sistemas</h1>
+  <p>Cuándo está en equilibrio un sólido rígido y cuánto valen las reacciones de sus apoyos: seis ecuaciones (tres en el plano), el atajo de las tres fuerzas, apoyos con y sin rozamiento, vuelco, rodadura, vigas y entramados.</p>
+  <div class="chips"><span>Libro oficial: Artés, Mecánica, cap. 4, §4.9-4.17 (pp. 166-186)</span><span>Ejercicios de examen real: 3 problemas (4 convocatorias); ninguna pregunta de teoría</span><span>Ejercicios del libro (fin de capítulo): 2 (4.5 y 4.6)</span><span>Ejemplos propios: 4</span><span>⏱ ruta rápida ~2,5 h · completa ~5 h</span></div>
+<div class="legend">
+    <span class="src" data-l="U" data-ref="Artés Gómez, Mecánica (2.ª ed., UNED) — libro oficial, teoría">U</span> libro oficial
+    <span class="src" data-l="E" data-ref="Artés Gómez, Mecánica — Ejercicios y Soluciones de los ejercicios al final de cada capítulo">E</span> ejercicio del libro
+    <span class="src" data-l="X" data-ref="Ejercicio de examen real, ver fuentes_txt/examenes_por_tema.md">X</span> examen real
+    <span class="src" data-l="P" data-ref="Explicación o ejemplo propio, sin página en los libros">P</span> propio
+    — pasa el ratón (o toca) por cada etiqueta para ver la fuente exacta; en pantallas anchas aparecen en el margen derecho.
+  </div>
+</header>
+
+
+<section class="en5" id="en5" aria-labelledby="en5-t">
+<h2 id="en5-t" style="display:block">El tema en 5 minutos <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §4.9-4.17 y en los ejercicios de este tema">P</span></h2>
+<p><b>Un sólido rígido está en equilibrio cuando ni se traslada ni gira.</b> Eso son dos condiciones vectoriales: la suma de las fuerzas exteriores es cero y la suma de sus momentos (respecto a cualquier punto) es cero. En el espacio salen seis ecuaciones escalares; en un problema plano, <b>tres</b>: $\sum F_x=0$, $\sum F_y=0$, $\sum M=0$. Todo el tema consiste en dibujar bien las fuerzas (sobre todo las <b>reacciones</b> de los apoyos) y elegir bien dónde tomar momentos.</p>
+
+<p><b>Viene del tema 6</b> (equilibrio del punto, ligaduras, diagrama del cuerpo libre, leyes del rozamiento) y añade lo que un punto no tiene: <b>tamaño</b>, y por tanto momentos y giro. Lo usarás en estática de hilos (T8) y en todos los problemas de dinámica con sólidos apoyados.</p>
+
+<p><b>Necesitas:</b> momento de una fuerza ($\vec M_O=\overrightarrow{OP}\times\vec F$; en el plano, fuerza por brazo con signo), descomponer fuerzas con senos y cosenos, el centro de gravedad como media ponderada y la ley del rozamiento $F_r\le\mu N$ del tema 6.</p>
+
+<h3>El método en 4 pasos (úsalo siempre, en este orden)</h3>
+<div class="dcev">
+  <div><b>1 · Aísla el sólido</b>Dibuja solo el cuerpo y sustituye cada apoyo por su reacción: apoyo liso → normal; articulación → dos componentes; empotramiento → dos componentes y un momento; contacto rugoso → normal y rozamiento.</div>
+  <div><b>2 · Cuenta</b>Incógnitas frente a ecuaciones (3 en el plano). Si sobran incógnitas, es hiperestático: no insistas. Si solo hay tres fuerzas, deben cortarse en un punto: la geometría te da una dirección gratis.</div>
+  <div><b>3 · Momentos donde hay más incógnitas</b>Tomar momentos en el punto por el que pasan dos reacciones las elimina y deja una ecuación con una sola incógnita. Después, las dos de fuerzas.</div>
+  <div><b>4 · Comprueba las desigualdades</b>Las normales no pueden salir negativas (si no, vuelca o se despega) y el rozamiento necesario no puede pasar de $\mu N$ (si no, desliza). El caso límite da el valor crítico.</div>
+</div>
+
+<h3>Las 6 fórmulas que hay que saber</h3>
+<table>
+<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
+<tr><td>$\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\;\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$</td><td>Siempre: equilibrio del sólido con las reacciones a la vista [4.7]. En el plano: $\sum F_x=\sum F_y=\sum M_O=0$.</td></tr>
+<tr><td>Tres fuerzas no paralelas en equilibrio $\Rightarrow$ coplanarias y concurrentes</td><td>Barra con peso y dos apoyos; te da la dirección de una reacción sin cuentas.</td></tr>
+<tr><td>$F_r\le\mu N$ $\iff$ $\vec R$ dentro del cono $\operatorname{tg}\varphi=\mu$</td><td>Contactos rugosos: escaleras, bloques que pueden deslizar, ángulos mínimos.</td></tr>
+<tr><td>$\sum N_i=P$, $\;\sum N_ix_i=Px_G$, $\;\sum N_iy_i=Py_G$</td><td>Sólido apoyado en un plano horizontal liso (mesas, vehículos). Vuelca si alguna $N_i$ llega a $0$.</td></tr>
+<tr><td>$M_r=hF_n$, $\;M_p=kF_n$</td><td>Resistencia a la rodadura y al pivotamiento ($h$ y $k$ son longitudes).</td></tr>
+<tr><td>Nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$</td><td>Entramados: primero las reacciones con el conjunto, luego nudo a nudo.</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec F_{\text{act}}$ fuerzas activas (pesos, cargas); $\vec R_{\text{lig}}$ reacciones de ligadura; $\vec M$ momentos respecto al punto elegido; $N$ fuerza normal; $F_r$ fuerza de rozamiento; $\mu$ coeficiente de rozamiento; $\varphi$ semiángulo del cono de rozamiento; $P$ peso; $x_G,y_G$ coordenadas del centro de gravedad; $h$, $k$ coeficientes de rodadura y pivotamiento; $\vec T$ tensión de una barra.</p>
+
+<h3>Qué cae en examen</h3>
+<p><b>Sí hay exámenes catalogados, y son todos problemas</b> (P-3, 3,5 puntos): <b>(1)</b> la <b>escalera con pared lisa y suelo rugoso</b> (ángulo mínimo, caída dos veces con el mismo enunciado: es el E2) <span class="src" data-l="X" data-ref="Examen Junio 2019 (2ª semana) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2026 (ordinaria) P-3">X</span>; <b>(2)</b> un <b>bloque con un disco encima</b> en un plano inclinado, con rozamiento en los dos contactos (X1) <span class="src" data-l="X" data-ref="Examen Junio 2025 (1ª semana) P-3">X</span>; <b>(3)</b> <b>estabilidad</b> de un sólido compuesto (semiesfera con un cubo) apoyado en un plano con rozamiento (X2) <span class="src" data-l="X" data-ref="Examen Junio 2023 (1ª semana) P-3">X</span>. La teoría (condiciones de equilibrio, casos de dos y tres fuerzas) no ha salido, pero sigue siendo la base de las ecuaciones que se plantean.</p>
+
+<h3>Elige tu ruta</h3>
+<div class="rutas">
+  <div><b>Ruta rápida</b><br>Esta página + lo marcado <span class="prio p2">🟡 conveniente</span> (secciones 1-3, 5, 7-9) + ejercicios del bloque «Núcleo».</div>
+  <div><b>Ruta completa</b><br>Todo lo anterior + <span class="prio p3">⚪ extra</span> (punto y recta fijos, cuerpo suspendido, pivotamiento, máquinas simples) + «Práctica» + «Encuentra el error».</div>
+  <div><b>Repaso final</b><br>Chuleta, errores frecuentes, lista de comprobación y los ejercicios del Núcleo sin mirar la solución.</div>
+</div>
+<div class="leyprio"><span><span class="prio p1">🔴 imprescindible</span> cae o hace falta para resolver lo que cae</span><span><span class="prio p2">🟡 conveniente</span> refuerza, aparece en el libro</span><span><span class="prio p3">⚪ extra</span> cultura, no suele pedirse</span></div>
+<p>Este bloque (estática, temas 6-7) no está entre los que la guía destaca, por eso aquí no hay nada 🔴. Lo 🟡 es lo que hace falta para resolver cualquier problema de sólidos en equilibrio, y lo volverás a usar en T8 y en dinámica.</p>
+</section>
+<section id="decide" aria-labelledby="decide-t">
+<h2 id="decide-t" style="margin-top:1.4em"><span class="n">¿?</span>¿Qué tipo de problema es? <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §4.9-4.17 y en los ejercicios de este tema">P</span></h2>
+<p>Lee el enunciado, busca la pista en la primera columna y ve directo al método y al ejercicio modelo.</p>
+<table class="decide">
+<tr><th>Si el enunciado dice…</th><th>Haz esto</th><th>Ejercicio modelo</th></tr>
+<tr><td>Barra o placa con su peso y <b>dos</b> apoyos o un apoyo y un cable; piden una dirección o una reacción</td><td>Tres fuerzas: sus rectas se cortan en un punto. Halla el punto de corte y, con él, la dirección que falta; los módulos, con momentos.</td><td><a href="#p1">P1</a></td></tr>
+<tr><td>«Rugoso», «coeficiente de rozamiento», «ángulo mínimo para que no deslice», escalera</td><td>Equilibrio con el rozamiento como incógnita; luego exige $F_r\le\mu N$. El límite $F_r=\mu N$ da el ángulo crítico.</td><td><a href="#e2">E2</a></td></tr>
+<tr><td>Apoyos lisos sobre superficies curvas, «posición de equilibrio», «ángulo con la horizontal»</td><td>Cada reacción normal a la superficie lisa del contacto; momentos respecto al apoyo con más incógnitas; ecuación en el ángulo.</td><td><a href="#e1">E1</a></td></tr>
+<tr><td>Mesa, vehículo o cuerpo «apoyado en un plano horizontal», «volcar», «carga máxima»</td><td>$\sum N_i=P$ y dos ecuaciones de momentos; vuelca cuando una normal se anula.</td><td><a href="#p3">P3</a></td></tr>
+<tr><td>Entramado, celosía, «barras articuladas», «tracción o compresión»</td><td>Reacciones con el conjunto; después nudo a nudo empezando por uno con dos barras desconocidas.</td><td><a href="#p4">P4</a></td></tr>
+<tr><td>Rodillo, rueda, «resistencia a la rodadura», coeficiente $h$ en mm</td><td>Momentos respecto al contacto con $M_r=hF_n$ (la normal se adelanta $h$); comprueba que no desliza.</td><td><a href="#p2">P2</a></td></tr>
+</table>
+</section>
+<h2 id="s1"><span class="n">1</span>Sistemas de puntos y sólido rígido: fuerzas interiores y ecuaciones cardinales <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §4.9, pp. 166-167">U p.166</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> dos patinadores en reposo sobre hielo se empujan con las manos. La suma de las fuerzas que se hacen entre ellos es cero. ¿Quedan en reposo? ¿Qué dice eso de las «ecuaciones cardinales» para un sistema que no es rígido? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Antes de empezar: las matemáticas que vas a usar</span>
+<p><b>Momento de una fuerza</b> respecto a un punto $O$: $\vec M_O=\overrightarrow{OP}\times\vec F$, con $P$ cualquier punto de la recta de la fuerza. En un problema plano basta su valor con signo: $M_O=\pm F\,d$, con $d$ la distancia de $O$ a la recta de la fuerza (el <b>brazo</b>) y signo $+$ si hace girar en sentido antihorario. Si la recta pasa por $O$, el momento es cero: por eso se eligen bien los puntos.</p>
+<p><b>Momento respecto a un eje</b> (momento áxico) de unitario $\vec u$ que pasa por $O$: $(\overrightarrow{OP},\vec F,\vec u)=(\overrightarrow{OP}\times\vec F)\cdot\vec u$, un producto mixto. Además: descomponer fuerzas con $\operatorname{sen}$ y $\cos$, el centro de gravedad como media ponderada ($x_G=\sum m_ix_i/\sum m_i$) y, del tema 6, el diagrama del cuerpo libre y la ley del rozamiento $F_r\le\mu N$.</p>
+  <span class="src" data-l="P" data-ref="Prerrequisitos (explicación propia)">P</span></div>
+<div class="box def"><span class="h">Sistema de puntos, sólido rígido, fuerzas interiores y exteriores</span>
+<p>Un <b>sistema</b> es un conjunto (discreto o continuo) de puntos materiales. Es un <b>sólido rígido</b> si las distancias entre sus puntos no cambian nunca: $|\overrightarrow{PQ}|=\text{cte}$ para cualquier par $P$, $Q$.</p>
+<p><b>Fuerzas interiores</b>: las que se hacen entre sí los puntos del sistema (son las que lo mantienen unido). <b>Exteriores</b>: las que vienen de fuera, aplicadas directamente (pesos, cargas) o a través de los apoyos (reacciones de ligadura).</p>
+<p>Ejemplo: en una escalera apoyada en la pared, los esfuerzos dentro de la madera son interiores; el peso, la normal de la pared y la del suelo son exteriores.</p>
+  <span class="src" data-l="U" data-ref="U §4.9, p. 166">U p.166</span></div>
+<div class="box thm"><span class="h">En un sólido la fuerza es un vector deslizante</span>
+<p>Por el axioma de transmisibilidad, el efecto de una fuerza sobre un sólido rígido no cambia si se traslada a lo largo de su recta soporte. Por eso en los dibujos se puede llevar una fuerza a donde convenga <i>dentro de su recta</i> (por ejemplo, al punto de corte con otra).</p>
+<p>Ojo: en un sólido real no es así. Una barra de la que tiran por los dos extremos trabaja a tracción; si las mismas fuerzas se deslizan y la empujan, trabaja a compresión. Para el equilibrio del sólido rígido da igual; para lo que le pasa por dentro, no.</p>
+  <span class="src" data-l="U" data-ref="U §4.9, p. 166">U p.166</span></div>
+<div class="box thm"><span class="h">Ecuaciones cardinales de la Estática [4.5]</span>
+<p>Cada punto $P_i$ está en equilibrio si la fuerza exterior que recibe, $\vec F_i$, más las interiores que le hacen los demás suman cero:</p>
+$$\vec F_i+\sum_{k=1}^{n}\vec f_{ki}=0\qquad(i=1,\dots,n)\quad\text{[4.4]}$$
+<p>Al sumar para todos los puntos, las interiores se cancelan por pares ($\vec f_{ki}=-\vec f_{ik}$, acción y reacción). Quedan las <b>ecuaciones cardinales</b>:</p>
+$$\vec F=\sum_{i=1}^{n}\vec F_i=0,\qquad \vec M=\sum_{i=1}^{n}\overrightarrow{OP_i}\times\vec F_i=0\quad\text{[4.5]}$$
+<p>Para un sistema cualquiera son <b>necesarias pero no suficientes</b>: además cada punto debe estar en equilibrio por separado. Ejemplo: dos patinadores que se empujan cumplen $\vec F=0$ y $\vec M=0$ (las fuerzas entre ellos son interiores), y aun así se separan.</p>
+  <span class="src" data-l="U" data-ref="U §4.9, pp. 166-167">U p.166</span></div>
+<div class="box warn"><span class="h">Error típico: «si $\vec F=0$ y $\vec M=0$, todo está en equilibrio»</span>
+<p>Solo es cierto para un <b>sólido rígido</b> (sección 2). Para un sistema que se puede deformar (dos cuerpos unidos por un muelle, un mecanismo) hay que imponer el equilibrio a cada parte.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Por qué las fuerzas interiores no aparecen en las ecuaciones cardinales?<details><summary>Ver respuesta</summary>Porque por el principio de acción y reacción van por pares iguales y opuestos sobre la misma recta: su suma y la suma de sus momentos son nulas.</details></li>
+<li>Un muelle comprimido entre dos bloques sobre una mesa lisa: ¿cumple el sistema $\vec F=0$ y $\vec M=0$? ¿Está en equilibrio?<details><summary>Ver respuesta</summary>Sí cumple las dos (las fuerzas exteriores, pesos y normales, se anulan; la del muelle es interior), pero no está en equilibrio: cada bloque recibe una fuerza neta y se separan. Las cardinales no bastan para un sistema deformable.</details></li>
+<li>En un sólido rígido, ¿puedo mover una fuerza a cualquier punto del cuerpo?<details><summary>Ver respuesta</summary>No: solo a lo largo de su recta de acción (vector deslizante). Si la llevas a otra recta paralela cambia su momento.</details></li>
+</ol>
+</details>
+
+<h2 id="s2"><span class="n">2</span>Equilibrio del sólido rígido libre y ligado <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §4.10, pp. 167-169">U p.167</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> una estantería está atornillada a la pared con cuatro tornillos. ¿Puedes calcular la fuerza que hace cada tornillo solo con las ecuaciones de equilibrio? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Las fuerzas interiores de un sólido suman cero</span>
+<p>Corta idealmente el sólido en dos partes $A$ y $B$ (fig. 4.9 del libro). Cada parte está en equilibrio con sus exteriores $\vec F_A$, $\vec F_B$ y con las interiores que le hace la otra, $\vec f_A$, $\vec f_B$:</p>
+$$\vec F_A+\vec f_A=0,\quad \vec F_B+\vec f_B=0\ \Rightarrow\ \vec F_A+\vec F_B+\vec f_A+\vec f_B=0$$
+<p>y como en el equilibrio $\vec F_A+\vec F_B=0$, queda $\vec f_A+\vec f_B=0$: <b>la resultante de las fuerzas interiores de un sólido rígido es nula</b>. Para el equilibrio del conjunto solo cuentan las exteriores.</p>
+  <span class="src" data-l="U" data-ref="U §4.10, pp. 167-168">U p.167</span></div>
+<div class="box thm"><span class="h">Seis grados de libertad, seis ecuaciones [4.6]</span>
+<p>Tres puntos de un sólido necesitan 9 coordenadas, pero hay 3 distancias fijas entre ellos: quedan <b>6 grados de libertad</b> (3 de traslación y 3 de giro). Las condiciones de equilibrio son las cardinales en forma escalar:</p>
+$$\sum F_{xi}=0;\quad\sum F_{yi}=0;\quad\sum F_{zi}=0;\qquad \sum M_{xi}=0;\quad\sum M_{yi}=0;\quad\sum M_{zi}=0\quad\text{[4.6]}$$
+<p>Para el sólido rígido son <b>necesarias y suficientes</b>. En un problema <b>plano</b> (todas las fuerzas en el plano $xy$) quedan tres: $\sum F_x=0$, $\sum F_y=0$ y $\sum M_O=0$ respecto a cualquier punto $O$ del plano.</p>
+  <span class="src" data-l="U" data-ref="U §4.10, p. 168">U p.168</span></div>
+<div class="box def"><span class="h">Isostático, hiperestático, hipostático</span>
+<p>Según el número de incógnitas (reacciones) frente al de ecuaciones (6 en el espacio, 3 en el plano):</p>
+<ul><li><b>Isostático</b>: tantas incógnitas como ecuaciones; se resuelve.</li><li><b>Hiperestático</b> de orden $n$: $n$ incógnitas de más; la estática sola no da todas las reacciones (hace falta estudiar la deformación).</li><li><b>Hipostático</b>: menos incógnitas que ecuaciones; en general el sólido se mueve (solo hay equilibrio para cargas especiales).</li></ul>
+<p>Ejemplo plano: una viga con un apoyo fijo (2 incógnitas) y uno móvil (1) es isostática; con dos apoyos fijos (4 incógnitas) es hiperestática de primer orden.</p>
+  <span class="src" data-l="U" data-ref="U §4.10, pp. 168-169">U p.168</span></div>
+<div class="box thm"><span class="h">Reacciones a la vista [4.7] y diagrama del cuerpo libre</span>
+<p>Separando las fuerzas exteriores en <b>activas</b> (pesos, cargas: conocidas) y <b>reacciones de ligadura</b> (desconocidas):</p>
+$$\sum\vec F_{\text{act}\,i}+\sum\vec R_{\text{lig}\,j}=0,\qquad \sum\vec M_{\text{act}\,i}+\sum\vec M_{\text{lig}\,j}=0\quad\text{[4.7]}$$
+<p>Es la forma de trabajo. Se aplica el <b>postulado de liberación</b> del tema 6: se quitan los apoyos y se ponen sus reacciones, y el sólido se trata como libre. El dibujo resultante es el <b>diagrama del cuerpo libre</b> (DCL). Qué reacción da cada apoyo:</p>
+<ul><li>Contacto <b>liso</b>: una fuerza normal a la superficie que es lisa en el contacto (1 incógnita).</li><li><b>Articulación</b> o apoyo fijo: fuerza de dirección desconocida (2 incógnitas en el plano).</li><li><b>Empotramiento</b>: fuerza y momento (3 en el plano).</li><li>Contacto <b>rugoso</b>: normal y rozamiento tangente (sección 7).</li></ul>
+  <span class="src" data-l="U" data-ref="U §4.10, p. 169">U p.169</span></div>
+<figure class="fig" data-svg="../assets/figs/t07/dcl-solido.svg">
+<div class="figph" role="img" aria-label="Barra articulada en una pared y apoyada en un tetón liso, y su diagrama del cuerpo libre" style="aspect-ratio:330/205"></div>
+<figcaption>Izquierda: barra articulada en $A$ y apoyada en un tetón liso $C$. Derecha: su <b>diagrama del cuerpo libre</b>: se quitan la pared y el tetón y se ponen sus reacciones. La articulación da una reacción de dirección desconocida (dos componentes $R_{Ax}$, $R_{Ay}$); el apoyo liso, una normal $N_C$ perpendicular a la barra. Tres incógnitas y tres ecuaciones en el plano: isostático. <span class="src" data-l="P" data-ref="Diagrama propio (postulado de liberación, U §4.2, p. 151, y equilibrio del sólido, U §4.10, pp. 168-169)">P</span></figcaption>
+</figure>
+<div class="box tip"><span class="h">Truco: momentos donde se cortan más incógnitas</span>
+<p>La ecuación de momentos se puede tomar respecto a <b>cualquier</b> punto. Elige el punto por el que pasan más reacciones desconocidas: desaparecen y te queda una ecuación con una sola incógnita. En la figura, momentos en $A$ dan $N_C$ directamente; después $R_{Ax}$ y $R_{Ay}$ salen de las dos ecuaciones de fuerzas.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<div class="box warn"><span class="h">Errores típicos</span>
+<ul><li>Contar 6 ecuaciones en un problema plano: son 3.</li><li>Dar a una articulación una sola incógnita «a lo largo de la barra» (solo vale si la barra tiene únicamente dos fuerzas, sección 3).</li><li>Dibujar en el DCL fuerzas que el cuerpo hace sobre los apoyos en lugar de las que los apoyos hacen sobre el cuerpo.</li></ul>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Una barra está articulada en $A$ y apoyada sin rozamiento en un punto $C$. ¿Cuántas incógnitas hay? ¿Es isostática?<details><summary>Ver respuesta</summary>Articulación: 2 ($R_{Ax}$, $R_{Ay}$); apoyo liso: 1 ($N_C$). Tres incógnitas y tres ecuaciones en el plano: isostática.</details></li>
+<li>La estantería sujeta con cuatro tornillos de la pregunta previa, ¿se puede resolver solo con estática?<details><summary>Ver respuesta</summary>No: cada tornillo aporta varias incógnitas y hay muchas más que ecuaciones. Es hiperestática; el reparto real depende de las deformaciones.</details></li>
+<li>¿Las ecuaciones [4.6] dependen del punto respecto al que se toman momentos?<details><summary>Ver respuesta</summary>No: si la resultante es nula, el momento resultante es el mismo respecto a cualquier punto. Por eso se elige el punto que más simplifica.</details></li>
+</ol>
+</details>
+
+<h2 id="s3"><span class="n">3</span>Sólido sometido a dos o tres fuerzas <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §4.11, pp. 169-170">U p.169</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> una barra con peso está articulada en la pared y sujeta por un cable. ¿La fuerza que hace la articulación va a lo largo de la barra? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Dos fuerzas: iguales, opuestas y colineales</span>
+<p>$\vec F_1+\vec F_2=0$ da igual módulo y sentidos opuestos. Tomando momentos en un punto $A$ de la recta de $\vec F_1$ y en un punto $B$ de la de $\vec F_2$:</p>
+$$\overrightarrow{AB}\times\vec F_2=0,\qquad \overrightarrow{BA}\times\vec F_1=0$$
+<p>luego las dos fuerzas están <b>en la misma recta</b> (la que une sus puntos de aplicación). Ejemplo clave: una barra sin peso articulada en sus dos extremos (una «biela», o cada barra de un entramado) solo puede recibir fuerzas <b>a lo largo de la barra</b>.</p>
+  <span class="src" data-l="U" data-ref="U §4.11, pp. 169-170">U p.169</span></div>
+<div class="box thm"><span class="h">Tres fuerzas: coplanarias, y concurrentes o paralelas</span>
+<p>Tomando momentos respecto a un punto $O$ de la recta de $\vec F_1$, los momentos de $\vec F_2$ y $\vec F_3$ tienen que ser opuestos: los planos que forman $O$ con cada una coinciden, y las tres fuerzas están <b>en un mismo plano</b>. Entonces hay dos casos:</p>
+<ul><li><b>a) Dos son concurrentes</b>: la tercera es igual y opuesta a su resultante, así que <b>pasa por el mismo punto</b>. Las tres rectas se cortan en un punto.</li><li><b>b) Las tres son paralelas</b>: dos van en un sentido y la tercera en el contrario, con módulo igual a la suma de las otras dos; está <b>entre</b> ellas, a distancias inversamente proporcionales a sus módulos: $F_1d_1=F_2d_2$.</li></ul>
+  <span class="src" data-l="U" data-ref="U §4.11, p. 170">U p.170</span></div>
+<figure class="fig" data-svg="../assets/figs/t07/tres-fuerzas.svg">
+<div class="figph" role="img" aria-label="Sólido con tres fuerzas: concurrentes o paralelas" style="aspect-ratio:330/212"></div>
+<figcaption>a) Cuerpo colgado de dos cuerdas: las rectas de $\vec T_1$, $\vec T_2$ y del peso $\vec P$ pasan por un mismo punto $O$ (en la vertical de $G$). Si no se cortaran en un punto, la tercera daría momento respecto al corte de las otras dos y el cuerpo giraría. b) Tres fuerzas paralelas: la del sentido contrario está <b>entre</b> las otras dos, vale su suma y sus distancias cumplen $F_1d_1=F_2d_2$ (no está a escala exacta). <span class="src" data-l="P" data-ref="Diagrama propio (U §4.11, pp. 169-170)">P</span></figcaption>
+</figure>
+<div class="box tip"><span class="h">Para qué sirve: la dirección de la tercera fuerza sale gratis</span>
+<p>Si conoces la recta de dos fuerzas (por ejemplo, el peso, vertical, y la tensión de un cable), la tercera pasa por el punto donde se cortan. Así sabes hacia dónde apunta una reacción de articulación sin hacer cuentas, o puedes escribir la condición de equilibrio como una condición geométrica. Lo usan <a href="#p1">P1</a> (dirección de la reacción) y <a href="#e1">E1</a> (el ángulo de equilibrio de la barra).</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<div class="box warn"><span class="h">Error típico: «la articulación empuja según la barra»</span>
+<p>Solo si la barra tiene <b>dos</b> fuerzas, en sus extremos. Si además tiene su peso o una carga intermedia, son tres o más fuerzas y la reacción sale inclinada respecto a la barra (en P1, $16{,}10^\circ$ con la horizontal, aunque la barra es horizontal).</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Una barra sin peso está articulada en $A$ a la pared y en $B$ a otra pieza. ¿Qué dirección tienen las fuerzas en $A$ y $B$?<details><summary>Ver respuesta</summary>La de la barra $AB$: solo tiene dos fuerzas, que deben ser iguales, opuestas y colineales.</details></li>
+<li>Una viga horizontal de 3 m apoyada en sus extremos soporta 300 N a 1 m del extremo $A$ (peso propio despreciable). ¿Reacciones?<details><summary>Ver respuesta</summary>Tres fuerzas paralelas: $R_A+R_B=300$ y $R_A\cdot1=R_B\cdot2$ (momentos respecto al punto de la carga) $\Rightarrow R_A=200$ N, $R_B=100$ N. La reacción mayor es la del apoyo más cercano.</details></li>
+<li>Una escalera se apoya en una pared lisa y un suelo rugoso. Contando el peso, ¿cuántas fuerzas hay? ¿Se puede usar el teorema de las tres fuerzas?<details><summary>Ver respuesta</summary>Peso, normal de la pared y reacción total del suelo (normal + rozamiento, que se pueden tomar como una sola fuerza): tres. Sí: las tres rectas se cortan en un punto (lo verás en el interactivo de la sección 7).</details></li>
+</ol>
+</details>
+
+<h2 id="s4"><span class="n">4</span>Sólido con un punto fijo o con una recta fija <span class="prio p3">⚪</span> <span class="src" data-l="U" data-ref="U §4.12-4.13, pp. 171-173">U p.171</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> abres una puerta bien montada hasta la mitad y la sueltas. ¿Se queda quieta? ¿Por qué el peso, que es enorme, no la cierra? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Por qué es ⚪</span>
+<p>Son casos particulares de las ecuaciones de la sección 2 y el libro no tiene ejercicios de ellos. Pero la idea de la recta fija (solo cuenta el momento respecto al eje) es la misma de las máquinas simples (sección 9) y de una puerta, y es una buena pregunta corta de teoría.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<div class="box thm"><span class="h">Punto fijo (articulación esférica) [4.8]</span>
+<p>Sólido con un punto fijo $O$, fuerzas activas $\vec F_1,\dots,\vec F_n$ y reacción $\vec R$ en $O$. Tomando momentos respecto a $O$, el de $\vec R$ es nulo:</p>
+$$\sum_{i=1}^{n}\vec F_i+\vec R=0,\qquad \sum_{i=1}^{n}\vec M_i=0\quad\text{[4.8]}$$
+<p>La primera da la reacción, $\vec R=-\sum\vec F_i$; la segunda (tres escalares) son las condiciones que deben cumplir las fuerzas activas: su <b>eje central tiene que pasar por $O$</b>. El equilibrio es estable si la resultante de las activas hace trabajar al sólido a tracción (tira de él alejándolo de $O$) e inestable si lo comprime.</p>
+  <span class="src" data-l="U" data-ref="U §4.12, pp. 171-172">U p.171</span></div>
+<div class="box thm"><span class="h">Recta fija: momento áxico nulo</span>
+<p>Con dos puntos fijos $A$ y $B$ el sólido solo puede girar alrededor de $AB$. Multiplicando la ecuación de momentos (respecto a un punto $O$ de $AB$) por el unitario $\vec u$ de la recta, los términos de $\vec R_A$ y $\vec R_B$ se anulan (productos mixtos con dos vectores colineales) y queda la condición necesaria y suficiente:</p>
+$$\sum_{i=1}^{n}(\overrightarrow{OP_i},\vec F_i,\vec u)=0$$
+<p>es decir, el <b>momento áxico</b> de las fuerzas exteriores respecto a $AB$ es nulo. Para las reacciones quedan 5 ecuaciones útiles (con $AB$ sobre $OX$, la de $\sum M_x$ no contiene reacciones) y 6 incógnitas: el problema es <b>hiperestático de primer grado</b>. Se hace isostático con una condición más, por ejemplo un cojinete radial en uno de los puntos (su reacción no tiene componente según la recta).</p>
+  <span class="src" data-l="U" data-ref="U §4.13, pp. 172-173">U p.172</span></div>
+<figure class="fig" data-svg="../assets/figs/t07/recta-fija.svg">
+<div class="figph" role="img" aria-label="Puerta con dos bisagras: sólido con una recta fija" style="aspect-ratio:330/210"></div>
+<figcaption>Puerta con bisagras en $A$ y $B$ (recta fija de unitario $\vec u$). Las reacciones $\vec R_A$, $\vec R_B$ cortan la recta, así que su momento respecto a ella es nulo: la única condición sobre las fuerzas activas es que su <b>momento áxico</b> respecto a $AB$ sea cero. El peso es paralelo a $AB$ y lo cumple: la puerta está en equilibrio en cualquier apertura. Las reacciones no se pueden hallar del todo (5 ecuaciones, 6 incógnitas). <span class="src" data-l="P" data-ref="Diagrama propio (U §4.13, pp. 172-173)">P</span></figcaption>
+</figure>
+<div class="box warn"><span class="h">Error típico</span>
+<p>Intentar calcular por separado la fuerza vertical de cada bisagra de una puerta: con dos bisagras normales es imposible (hiperestático); la estática solo da la suma de las componentes verticales y los pares horizontales que forman.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Por qué una puerta en equilibrio no se cierra sola por su peso?<details><summary>Ver respuesta</summary>Porque el peso es paralelo al eje de las bisagras: su momento áxico respecto a ese eje es cero en cualquier apertura. (Si el eje está algo inclinado, ya no lo es y la puerta se cierra o se abre sola.)</details></li>
+<li>Sólido con un punto fijo $O$: ¿qué tiene que cumplir el sistema de fuerzas activas para que haya equilibrio?<details><summary>Ver respuesta</summary>Que su momento resultante respecto a $O$ sea nulo: su eje central pasa por $O$. La reacción es entonces $\vec R=-\sum\vec F_i$.</details></li>
+<li>Con una recta fija, ¿cuántas ecuaciones hay para las reacciones y cuántas incógnitas?<details><summary>Ver respuesta</summary>Cinco ecuaciones (la sexta, momento respecto a la recta, no contiene reacciones) y seis incógnitas: hiperestático de primer grado.</details></li>
+</ol>
+</details>
+
+<h2 id="s5"><span class="n">5</span>Sólido apoyado en un plano horizontal liso: recinto de apoyo y vuelco <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §4.14, pp. 174-176">U p.174</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> ¿por qué una mesa de tres patas nunca cojea y una de cuatro sí? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Apoyo en puntos aislados [4.9]</span>
+<p>Sin rozamiento, cada apoyo da una normal $N_i$ vertical hacia arriba en $(x_i,y_i)$, y el peso $P$ actúa en $G$. Fuerza vertical y momentos respecto al origen (en el plano de apoyo):</p>
+$$P=\sum_{i=1}^{n}N_i,\qquad -P\,y_G+\sum_{i=1}^{n}N_iy_i=0,\qquad -P\,x_G+\sum_{i=1}^{n}N_ix_i=0\quad\text{[4.9]}$$
+<p>De ahí $x_G=\dfrac{\sum N_ix_i}{\sum N_i}$, $y_G=\dfrac{\sum N_iy_i}{\sum N_i}$: $G$ es la <b>media ponderada</b> de los apoyos con pesos $N_i\ge0$. Por eso la condición necesaria y suficiente de equilibrio es que el pie de la perpendicular desde $G$ al plano caiga <b>dentro del mínimo recinto convexo</b> que contiene los apoyos.</p>
+<p>Son tres ecuaciones: el problema es <b>isostático con tres apoyos</b> (no alineados).</p>
+  <span class="src" data-l="U" data-ref="U §4.14, pp. 174-175">U p.174</span></div>
+<figure class="fig" data-svg="../assets/figs/t07/apoyo-plano-poligono.svg">
+<div class="figph" role="img" aria-label="Sólido apoyado en un plano horizontal liso: reacciones verticales y recinto de apoyo" style="aspect-ratio:330/200"></div>
+<figcaption>Sólido apoyado en un plano horizontal sin rozamiento: todas las reacciones $N_i$ son verticales y hacia arriba. En planta, el <b>mínimo recinto convexo</b> que contiene los apoyos (aquí el triángulo $A_1A_2A_3$). Hay equilibrio si la proyección $G'$ del centro de gravedad cae dentro; si cae fuera, el sólido vuelca alrededor del lado más próximo. En planta, apoyos del ejemplo P3 (escala 1 m = 100 px). <span class="src" data-l="P" data-ref="Diagrama propio (U §4.14, pp. 174-175)">P</span></figcaption>
+</figure>
+<div class="box tip"><span class="h">Vuelco = una normal llega a cero</span>
+<p>Al añadir una carga fuera del recinto, la normal del apoyo más alejado disminuye. El vuelco empieza justo cuando se anula ($N_i=0$): con más carga saldría negativa, cosa imposible (el suelo no tira). Es exactamente lo mismo que decir que el centro de gravedad del conjunto llega al borde del recinto. Ejemplo completo: <a href="#p3">P3</a>.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<div class="box def"><span class="h">Apoyo en toda una superficie</span>
+<p>Infinitos puntos de apoyo: el problema es hiperestático de grado infinito. Se puede resolver el problema inverso: si se conoce la ley de presiones $p(x,y)$ (fuerza por unidad de superficie), las ecuaciones de equilibrio dan el peso y la posición de $G$:</p>
+$$P=\iint p\,dS,\qquad P\,x_G=\iint p\,x\,dS,\qquad P\,y_G=\iint p\,y\,dS$$
+  <span class="src" data-l="U" data-ref="U §4.14, p. 176">U p.176</span></div>
+<div class="box warn"><span class="h">Errores típicos</span>
+<ul><li>Aceptar una solución con alguna $N_i\lt0$: significa que vuelca, no que el suelo tire.</li><li>Querer calcular las cuatro reacciones de una mesa de cuatro patas: es hiperestática (por eso cojea si el suelo no es perfecto; con tres patas siempre apoyan las tres).</li></ul>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Un taburete de tres patas en los vértices de un triángulo equilátero, con $G$ en el centro y peso 90 N. ¿Reacción de cada pata?<details><summary>Ver respuesta</summary>$30$ N cada una: por simetría son iguales y suman 90 N.</details></li>
+<li>¿Por qué una mesa de cuatro patas puede cojear y una de tres no?<details><summary>Ver respuesta</summary>Tres puntos siempre determinan un plano: las tres patas tocan el suelo. Con cuatro, si el suelo no es plano, una queda en el aire; además el reparto de reacciones con cuatro apoyos es hiperestático.</details></li>
+<li>En la mesa de P3 (sin carga, $N_i=100$ N), pones $200$ N justo encima de la pata $A_2$. ¿Vuelca? ¿Cuánto vale $N_2$?<details><summary>Ver respuesta</summary>No vuelca: la carga está sobre un apoyo, dentro del recinto. Toda la carga la recibe esa pata: $N_2=100+200=300$ N y las otras siguen en 100 N (compruébalo con las tres ecuaciones).</details></li>
+</ol>
+</details>
+
+<h2 id="s6"><span class="n">6</span>Cuerpo suspendido de uno o más puntos <span class="prio p3">⚪</span> <span class="src" data-l="U" data-ref="U §4.15, pp. 176-178">U p.176</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> cuelgas un cuadro de un clavo. ¿Dónde queda el centro de gravedad respecto al clavo cuando el cuadro deja de oscilar? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Suspendido de un punto: la vertical pasa por $G$</span>
+<p>Actúan el peso $\vec P$ (en $G$) y la reacción $\vec R$ del punto de suspensión $O$: dos fuerzas, así que $\vec R=-\vec P$ y además colineales: <b>la vertical de $O$ tiene que pasar por $G$</b>.</p>
+<p>Naturaleza del equilibrio (el peso deriva de un potencial, $\vec P=-\operatorname{grad}U$): <b>estable</b> si $O$ está por encima de $G$ ($U$ mínimo), <b>inestable</b> si está por debajo ($U$ máximo) e <b>indiferente</b> si $O$ coincide con $G$. Si $O$ y $G$ no están en la misma vertical, no hay equilibrio: el cuerpo gira.</p>
+<p>Aplicación práctica: cuelga una placa de dos puntos distintos y traza cada vez la vertical; se cortan en $G$.</p>
+  <span class="src" data-l="U" data-ref="U §4.15, pp. 176-177">U p.176</span></div>
+<div class="box thm"><span class="h">Suspendido de dos o más puntos</span>
+<p>Con dos puntos de suspensión actúan tres fuerzas (peso y dos reacciones): deben ser coplanarias, estar en el plano de $G$ y los dos puntos, y ser concurrentes o paralelas (sección 3). El equilibrio es estable, inestable o indiferente según $G$ esté por debajo, por encima o sobre la recta que une los puntos. Con tres o más puntos se razona igual.</p>
+  <span class="src" data-l="U" data-ref="U §4.15, p. 178">U p.178</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Cuelgas un cuadro de un clavo por un punto del marco. ¿Dónde queda $G$?<details><summary>Ver respuesta</summary>En la vertical del clavo y por debajo de él (equilibrio estable).</details></li>
+<li>Una regla atravesada por un clavo en su centro de gravedad: ¿qué tipo de equilibrio tiene?<details><summary>Ver respuesta</summary>Indiferente: queda en reposo en cualquier orientación.</details></li>
+</ol>
+</details>
+
+<h2 id="s7"><span class="n">7</span>Rozamiento en el sólido: cono de rozamiento y deslizamiento <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §4.6, pp. 160-162">U p.160</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> apoyas una escalera en la pared. ¿Es más fácil que resbale muy tumbada o casi vertical? ¿Y si subes por ella? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box def"><span class="h">Leyes del rozamiento (repaso del tema 6)</span>
+<p>En un contacto rugoso la reacción tiene dos partes: la <b>normal</b> $N$ y la <b>fuerza de rozamiento</b> $F_r$, tangente a las superficies y opuesta al deslizamiento que se produciría. Leyes de Coulomb y Morin:</p>
+$$F_r\le\mu N$$
+<p>con $\mu$ el coeficiente estático, que no depende del área de contacto. Mientras no desliza, $F_r$ vale <b>lo que haga falta</b> para el equilibrio; solo en el límite vale $\mu N$. Cuando ya desliza se usa el coeficiente dinámico, menor que $\mu$.</p>
+  <span class="src" data-l="U" data-ref="U §4.6, pp. 160-162">U p.160</span></div>
+<div class="box thm"><span class="h">Cono de rozamiento</span>
+<p>La reacción total $\vec R=\vec N+\vec F_r$ forma con la normal un ángulo cuya tangente es $F_r/N\le\mu$. Llamando $\varphi$ al ángulo con $\operatorname{tg}\varphi=\mu$:</p>
+$$\text{no desliza}\iff\vec R\ \text{cae dentro del cono de eje la normal y semiángulo}\ \varphi,\quad\operatorname{tg}\varphi=\mu$$
+<p>En el borde del cono el deslizamiento es inminente. Ejemplo: con $\mu=0{,}5$, $\varphi\approx26{,}6^\circ$; una reacción inclinada $20^\circ$ respecto a la normal no desliza.</p>
+  <span class="src" data-l="U" data-ref="U §4.6, p. 161">U p.161</span></div>
+<figure class="fig" data-svg="../assets/figs/t07/cono-rozamiento.svg">
+<div class="figph" role="img" aria-label="Cono de rozamiento: la reacción total debe quedar dentro" style="aspect-ratio:330/200"></div>
+<figcaption>En un contacto rugoso la reacción total $\vec R$ tiene una parte normal $N$ y una tangencial $F_r$, opuesta a la tendencia a deslizar. Como $F_r\le\mu N$, el ángulo de $\vec R$ con la normal no puede pasar de $\varphi$, con $\operatorname{tg}\varphi=\mu$: $\vec R$ tiene que caer <b>dentro del cono de rozamiento</b>. Dibujado con $\mu=0{,}5$ ($\varphi\approx26{,}6^\circ$). <span class="src" data-l="P" data-ref="Diagrama propio (cono de rozamiento, U §4.6, p. 161)">P</span></figcaption>
+</figure>
+<div class="box tip"><span class="h">Receta «¿hasta dónde aguanta sin deslizar?»</span>
+<ol><li>Pon el rozamiento como una incógnita más, con el sentido que se opone a la tendencia a deslizar.</li><li>Resuelve el equilibrio normal (momentos donde haya más incógnitas): obtienes el $F_r$ <b>necesario</b>.</li><li>Exige $F_r\le\mu N$. La igualdad da el ángulo, la carga o la posición críticos.</li></ol>
+<p>En la escalera de <a href="#e2">E2</a>: $R_B=\dfrac{Pb}{(a+b)\operatorname{tg}\alpha}\le\mu P\ \Rightarrow\ \operatorname{tg}\alpha\ge\dfrac{b}{\mu(a+b)}$.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia (aplica U §4.6, p. 162, y U Ejercicio 4.6, p. 188)">P</span></div>
+<figure class="interactivo" data-escena="escalera-rozamiento" data-params='{"dim":2}' aria-label="Interactivo: escalera con pared lisa y suelo rugoso, cono de rozamiento en el pie">
+  <img class="int-static" src="../assets/img/int_escalera-rozamiento.png" alt="Interactivo: escalera con pared lisa y suelo rugoso, cono de rozamiento en el pie">
+  <figcaption><b>Pruébalo tú:</b> escalera de $4$ m y $400$ N con la pared lisa y el suelo rugoso (es el ejercicio <a href="#e2">E2</a>). Arrastra el extremo alto o mueve los deslizadores. Fíjate en tres cosas: $N_B=P$ no cambia nunca; al tumbar la escalera crece el rozamiento que hace falta, $R_B=N_A$, y la reacción total en el pie se inclina hasta salirse del <b>cono de rozamiento</b> (se pone roja: desliza); y las tres fuerzas ($P$, $N_A$ y la reacción total en $B$) pasan siempre por el mismo punto $D$. Con $a=2{,}5$ m, $b=1{,}5$ m y $\mu=0{,}4$, el ángulo mínimo es $43{,}15^\circ$. Baja $b$ (centro de gravedad más cerca del suelo) y verás que se puede tumbar más. <span class="src" data-l="P" data-ref="Interactivo propio (U Ejercicio 4.6, p. 188; cono de rozamiento, U §4.6, p. 161)">P</span></figcaption>
+</figure>
+<div class="box warn"><span class="h">Error típico: $F_r=\mu N$ desde el principio</span>
+<p>Escribir $F_r=\mu N$ en un problema donde no se dice que el deslizamiento sea inminente da una fuerza falsa (ver «Encuentra el error», 1). Además, en un problema con dos contactos rugosos el deslizamiento puede empezar en uno solo: hay que estudiar cada posibilidad.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Un bloque en una rampa de $20^\circ$ con $\mu=0{,}5$. ¿Desliza?<details><summary>Ver respuesta</summary>No: $\operatorname{tg}20^\circ\approx0{,}36\lt0{,}5$. El rozamiento necesario, $P\operatorname{sen}20^\circ$, es menor que el máximo $\mu P\cos20^\circ$; equivale a que la reacción quede dentro del cono ($\varphi\approx26{,}6^\circ$).</details></li>
+<li>En la escalera de E2, si alguien sube por ella, ¿el ángulo mínimo aumenta o disminuye?<details><summary>Ver respuesta</summary>Aumenta: subir desplaza el centro de gravedad del conjunto hacia la pared (mayor $b$ relativo), y $\operatorname{tg}\alpha_{\min}=b/(\mu(a+b))$ crece. Por eso una escalera que aguanta vacía puede resbalar con alguien arriba.</details></li>
+<li>¿Por qué en E2 la normal del suelo vale exactamente $P$?<details><summary>Ver respuesta</summary>Porque las otras fuerzas (normal de la pared y rozamiento) son horizontales: solo $N_B$ equilibra al peso en vertical.</details></li>
+</ol>
+</details>
+
+<h2 id="s8"><span class="n">8</span>Resistencia a la rodadura y al pivotamiento <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §4.16, pp. 178-180">U p.178</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> ¿por qué cuesta mucho menos empujar una caja sobre rodillos que arrastrarla? Si no hubiera ningún rozamiento, ¿haría falta alguna fuerza para que un cilindro rodara a velocidad constante? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box def"><span class="h">Rodadura y pivotamiento: dos momentos resistentes</span>
+<p>Un cuerpo que se mueve sobre una superficie con contacto puntual gira con una $\vec\Omega$ que se descompone en una rotación de <b>pivotamiento</b> $\vec\Omega_p$, normal al plano tangente (girar como una peonza sobre el punto), y otra de <b>rodadura</b> $\vec\Omega_r$, contenida en él. A cada una se opone un momento:</p>
+$$M_r=h\,F_n,\qquad M_p=k\,F_n$$
+<p>con $F_n$ la fuerza normal. Los coeficientes $h$ (rodadura) y $k$ (pivotamiento) tienen <b>dimensiones de longitud</b>, a diferencia de $\mu$, que es un número.</p>
+  <span class="src" data-l="U" data-ref="U §4.16, p. 178">U p.178</span></div>
+<div class="box thm"><span class="h">De dónde sale $h$: la normal se adelanta</span>
+<p>Los sólidos reales se deforman en el contacto. En una rueda que avanza, la reacción normal no pasa por la vertical del centro: está desplazada <b>una distancia $h$ hacia delante</b> (fig. 4.16 del libro), y con el peso forma el par que frena el giro. $h$ es justo esa distancia.</p>
+<p>Con una fuerza horizontal $F$ en el eje de un rodillo de radio $r$, momentos respecto al punto por el que pasa la normal: empieza a rodar cuando $F\,r=h\,F_n$. Ejemplo (<a href="#p2">P2</a>): $P=500$ N, $r=0{,}25$ m, $h=0{,}5$ mm dan $F=1$ N, frente a los 150 N que haría falta para arrastrarlo con $\mu=0{,}3$.</p>
+  <span class="src" data-l="U" data-ref="U §4.16, p. 179">U p.179</span></div>
+<figure class="fig" data-svg="../assets/figs/t07/rodadura.svg">
+<div class="figph" role="img" aria-label="Resistencia a la rodadura: la normal se adelanta una distancia h" style="aspect-ratio:330/200"></div>
+<figcaption>Rodillo empujado por $F$ en su eje. Por la deformación del contacto, la normal $F_n$ actúa una distancia $h$ <b>por delante</b> del punto más bajo, y el peso le da un momento $P\,h$ que frena el giro: es el momento de resistencia a la rodadura $M_r=hF_n$. Empieza a rodar cuando $F\,r=hF_n$. $h$ es una longitud (aquí muy exagerada). <span class="src" data-l="P" data-ref="Diagrama propio (U §4.16, pp. 178-179, fig. 4.16)">P</span></figcaption>
+</figure>
+<h3>Pivotamiento <span class="prio p3">⚪</span></h3>
+<div class="box thm"><span class="h">Cálculo de $k$</span>
+<p>Si el contacto es un pequeño círculo de radio $R$ con presión $P(r)$, el anillo de radio $r$ y área $dS=2\pi r\,dr$ da un rozamiento $\mu P(r)\,dS$ con brazo $r$:</p>
+$$dM=r\,\mu P(r)\,dS=2\pi\mu P(r)\,r^2dr\ \Rightarrow\ M=2\pi\mu\int_0^Rr^2P(r)\,dr\quad\text{[4.10]}$$
+<p>Igualando con $M=kF_n=k\displaystyle\int_0^RP(r)\,2\pi r\,dr$ [4.11]:</p>
+$$k=\mu\,\frac{\displaystyle\int_0^Rr^2P(r)\,dr}{\displaystyle\int_0^RrP(r)\,dr}$$
+<p>Una longitud proporcional a $\mu$. Ejemplo: presión uniforme, $k=\mu\dfrac{R^3/3}{R^2/2}=\dfrac23\mu R$.</p>
+  <span class="src" data-l="U" data-ref="U §4.16, pp. 179-180">U p.179</span></div>
+<div class="box warn"><span class="h">Error típico: tratar $h$ como un número</span>
+<p>$hF_n$ es un momento (N·m), no una fuerza. Escribir $F=hP$ «como con el rozamiento» es un error de unidades (ver «Encuentra el error», 3). En una rampa, además, $F_n=P\cos\theta$, no $P$.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Un rodillo de radio $0{,}2$ m con $h=1$ mm: ¿a partir de qué pendiente rueda solo?<details><summary>Ver respuesta</summary>$\operatorname{tg}\theta=h/r=0{,}005$, $\theta\approx0{,}29^\circ$.</details></li>
+<li>¿Qué unidades tienen $\mu$, $h$ y $k$?<details><summary>Ver respuesta</summary>$\mu$ es adimensional; $h$ y $k$ son longitudes (m o mm).</details></li>
+<li>Con presión uniforme en un círculo de radio $1$ cm y $\mu=0{,}3$, ¿cuánto vale $k$?<details><summary>Ver respuesta</summary>$k=\tfrac23\mu R=\tfrac23\cdot0{,}3\cdot1=0{,}2$ cm $=2$ mm.</details></li>
+</ol>
+</details>
+
+<h2 id="s9"><span class="n">9</span>Otros problemas: máquinas simples, vigas y entramados <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §4.17, pp. 181-186">U p.181</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> en un puente de celosía, ¿cómo sabes si una barra está estirada o comprimida sin medirla? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Varios sólidos: cada uno en equilibrio por separado</span>
+<p>Un conjunto de sólidos puede deformarse aunque cada pieza sea rígida (un mecanismo, un entramado). Para que esté en equilibrio, <b>cada sólido</b> debe estarlo bajo sus fuerzas activas y las reacciones que le hacen los demás. Se aísla cada pieza, con las fuerzas entre piezas iguales y opuestas (acción y reacción).</p>
+  <span class="src" data-l="U" data-ref="U §4.17, p. 181">U p.181</span></div>
+<h3>Máquinas simples <span class="prio p3">⚪</span></h3>
+<div class="box thm"><span class="h">Palanca, torno, polea y tornillo</span>
+<p>Palanca, torno y polea son sólidos con un <b>eje fijo</b>: el equilibrio es el momento áxico nulo (sección 4). Con la fuerza de <b>potencia</b> $F_p$ (la que mueve) a brazo $a$ y la de <b>resistencia</b> $F_r$ (la que hay que vencer) a brazo $b$:</p>
+$$F_p\,a-F_r\,b=0\quad\Rightarrow\quad F_p\,a=F_r\,b$$
+<p><b>Tornillo</b>: subir por la hélice es como subir por un plano inclinado de ángulo $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$ ($h$ paso, $r$ radio). Sin rozamiento, $F_p=F_r\operatorname{sen}\alpha$; con $\alpha$ pequeño, $\operatorname{sen}\alpha\approx\operatorname{tg}\alpha$ y queda la <b>ley del tornillo</b>:</p>
+$$F_p=F_r\,\frac{h}{2\pi r}$$
+<p>Ejemplo: paso $4$ mm, radio $2$ cm, carga $1000$ N: $F_p=1000\cdot\dfrac{0{,}004}{2\pi\cdot0{,}02}\approx31{,}8$ N.</p>
+  <span class="src" data-l="U" data-ref="U §4.17.1, pp. 181-183">U p.181</span></div>
+<h3>Vigas <span class="prio p2">🟡</span></h3>
+<div class="box def"><span class="h">Tipos de apoyo de una viga</span>
+<p><b>Apoyo móvil</b> (rodillos): reacción normal al apoyo, sin momento (1 incógnita). <b>Apoyo fijo</b> (articulación): reacción de cualquier dirección, sin momento; el extremo no se desplaza pero puede girar (2 incógnitas). <b>Empotramiento</b>: reacción de cualquier dirección y además un momento; el extremo ni se desplaza ni gira (3 incógnitas). Con las tres ecuaciones del plano, la viga es hipostática, isostática o hiperestática según sume menos, igual o más de 3.</p>
+  <span class="src" data-l="U" data-ref="U §4.17.2, pp. 183-184">U p.183</span></div>
+<figure class="fig" data-svg="../assets/figs/t07/tipos-de-apoyo.svg">
+<div class="figph" role="img" aria-label="Apoyo móvil, apoyo fijo y empotramiento con sus reacciones" style="aspect-ratio:330/150"></div>
+<figcaption>Cada tipo de apoyo de una viga aporta incógnitas distintas: el <b>móvil</b> (rodillos), solo la reacción normal; el <b>fijo</b> (articulación), las dos componentes; el <b>empotramiento</b>, las dos componentes y un momento. Con las tres ecuaciones del plano, una viga es isostática si suma 3 incógnitas (p. ej. un fijo y un móvil). <span class="src" data-l="P" data-ref="Diagrama propio de la fig. 4.19 de U (p. 183)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Viga con un apoyo fijo y otro móvil</span>
+<p>Viga de luz $L$, apoyo móvil en $A$ (reacción vertical $R_{AV}$) y fijo en $B$ ($R_{BV}$, $R_{BH}$), con cargas de componentes $V_i$ (vertical) y $H_i$ (horizontal). Tres ecuaciones, tres incógnitas: <b>isostática</b>. Tomando momentos en $B$, la ecuación de momentos da $R_{AV}$ directamente; las de fuerzas dan $R_{BV}$ y $R_{BH}$.</p>
+<p>Con una <b>carga continua</b> vertical $p(x)$ (fuerza por unidad de longitud) las dos reacciones son verticales:</p>
+$$R_A+R_B=\int_0^Lp(x)\,dx,\qquad R_B\,L=\int_0^Lp(x)\,x\,dx\quad(x\ \text{medido desde}\ A)$$
+<p>Ejemplo: viga de $4$ m, carga de $600$ N a $1$ m de $A$: momentos en $B$, $R_A\cdot4=600\cdot3\Rightarrow R_A=450$ N y $R_B=150$ N. Una carga uniforme $q$ en toda la viga equivale a $qL$ en el centro: $R_A=R_B=qL/2$.</p>
+  <span class="src" data-l="U" data-ref="U §4.17.2, pp. 184-185">U p.184</span></div>
+<h3>Entramados planos <span class="prio p2">🟡</span></h3>
+<div class="box thm"><span class="h">Método de los nudos</span>
+<p>Un <b>entramado</b> es un conjunto plano de barras rectas unidas por articulaciones (<b>nudos</b>), con las cargas aplicadas en los nudos. Cada barra solo recibe fuerzas en sus extremos, así que es una barra de dos fuerzas: su esfuerzo (la <b>tensión</b>) va según la barra. Se resuelve en dos etapas:</p>
+<ol><li><b>Reacciones</b>: el entramado entero como un sólido rígido con las fuerzas activas y de apoyo.</li><li><b>Tensiones</b>: equilibrio de cada nudo $i$ con su fuerza exterior y las de las barras que llegan a él:</li></ol>
+$$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}$$
+<p>(una barra ejerce fuerzas iguales y opuestas en sus dos extremos). En los nudos extremos, $\vec F_0+\vec T_{0,1}=0$ y $-\vec T_{n-1,n}+\vec F_n=0$, con la reacción del apoyo dentro de $\vec F$. La barra trabaja a <b>tracción</b> si tira del nudo (la fuerza sobre el nudo se aleja de él) y a <b>compresión</b> si lo empuja. También hay métodos gráficos (Cremona, Culman).</p>
+  <span class="src" data-l="U" data-ref="U §4.17.3, pp. 185-186">U p.185</span></div>
+<figure class="fig" data-svg="../assets/figs/t07/entramado-nudos.svg">
+<div class="figph" role="img" aria-label="Entramado triangular: reacciones del conjunto y equilibrio del nudo B" style="aspect-ratio:330/216"></div>
+<figcaption>Método de los nudos en dos etapas. 1) Con el entramado como un sólido rígido se calculan las reacciones (apoyo fijo en $A$: dos; móvil en $B$: una). 2) Se aísla cada nudo: las barras le aplican fuerzas según su propia dirección. Se dibujan todas «saliendo» del nudo (tracción); la que salga negativa trabaja a compresión. <span class="src" data-l="P" data-ref="Diagrama propio (U §4.17.3, pp. 185-186)">P</span></figcaption>
+</figure>
+<div class="box tip"><span class="h">Truco: supón todas a tracción</span>
+<p>Dibuja en cada nudo todas las tensiones «saliendo» del nudo (tracción) y empieza por un nudo con solo dos barras desconocidas. Si una tensión sale negativa, esa barra está comprimida; no cambies el dibujo, arrastra el signo al siguiente nudo. Ejemplo completo: <a href="#p4">P4</a>.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Una viga empotrada en un extremo y libre en el otro (voladizo), ¿es isostática?<details><summary>Ver respuesta</summary>Sí: el empotramiento da 3 incógnitas ($R_H$, $R_V$ y el momento), las mismas que ecuaciones en el plano.</details></li>
+<li>Con una palanca de brazos $a=1{,}2$ m (potencia) y $b=0{,}3$ m (resistencia), ¿qué fuerza levanta 800 N?<details><summary>Ver respuesta</summary>$F_p=F_rb/a=800\cdot0{,}3/1{,}2=200$ N.</details></li>
+<li>En un nudo, una barra da una tensión de $-500$ N con el convenio de «saliendo del nudo». ¿Qué significa?<details><summary>Ver respuesta</summary>Que la barra empuja al nudo: trabaja a compresión con 500 N.</details></li>
+</ol>
+</details>
+
+<h2 id="ejercicios"><span class="n">10</span>Ejercicios resueltos</h2>
+<p><b>Los ejercicios «X» y el E2 son de examen real.</b> Aquí están los dos problemas de examen nuevos (X1 y X2), el ejercicio del libro que cayó dos veces (E2 = Ejercicio 4.6 de U), el E1 (Ejercicio 4.5; los 4.1-4.4 son de equilibrio del punto y están en el tema 6) y cuatro ejemplos propios (P1-P4) para los métodos que el libro no trabaja con números: tres fuerzas concurrentes, rodadura, vuelco y entramados. Ordenados de fácil a difícil por método, no por fuente. <b>Intenta resolver tú antes de abrir la solución.</b> Cada ejercicio termina con su receta.</p>
+<div class="nivel"><b>🔴 Núcleo: 7 ejercicios (3 de examen real), un método distinto cada uno</b><span>Si solo haces esto, ya cubres los tipos de problema del tema.</span></div>
+<table class="metodos">
+<tr><th>Ejercicio</th><th>Qué tipo es</th><th>Método que te llevas</th></tr>
+<tr><td><a href="#p1">P1</a></td><td>Barra con peso, articulación y cable</td><td>Reducir a tres fuerzas; su punto de corte da la dirección de la reacción; módulos por momentos</td></tr>
+<tr><td><a href="#e2">E2</a> · U 4.6 · 2 convoc.</td><td>Rozamiento: ángulo límite de deslizamiento</td><td>Equilibrio con $F_r$ incógnita; exigir $F_r\le\mu N$; la igualdad da el valor crítico</td></tr>
+<tr><td><a href="#x1">X1</a> · Jun 2025</td><td>Sistema de dos cuerpos con rozamiento y momento</td><td>DCL de cada cuerpo con acción-reacción; $\sum F=0$ y $\sum M=0$; rozamiento necesario vs. $\mu N$ para saber quién desliza</td></tr>
+<tr><td><a href="#x2">X2</a> · Jun 2023</td><td>Estabilidad de un sólido que rueda sobre una superficie esférica</td><td>$z_G$ del conjunto (masas ∝ volúmenes) respecto al centro $O$ de la esfera; estable si $G$ queda por debajo de $O$</td></tr>
+<tr><td><a href="#e1">E1</a> · U 4.5</td><td>Apoyos lisos, posición de equilibrio</td><td>Reacciones normales a lo liso; momentos en un apoyo; combinar las de fuerzas para eliminar la otra reacción; comprobar por tres fuerzas</td></tr>
+<tr><td><a href="#p3">P3</a></td><td>Apoyo en plano horizontal, vuelco</td><td>$\sum N_i=P$ + dos de momentos; vuelca cuando una $N_i$ llega a 0</td></tr>
+<tr><td><a href="#p4">P4</a></td><td>Entramado: reacciones y tensiones</td><td>Reacciones con el conjunto; nudo a nudo suponiendo tracción; el último nudo comprueba</td></tr>
+<tr><td><a href="#p2">P2</a></td><td>Resistencia a la rodadura</td><td>Momentos respecto al contacto con $M_r=hF_n$; comprobar $F_r\le\mu F_n$</td></tr>
+</table>
+<details class="sol" id="p1"><summary>P1 — Barra con cable: tres fuerzas concurrentes <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §4.10, p. 168, y §4.11, pp. 169-170)">P</span></summary>
+<p class="enun">Una barra homogénea $AB$ de longitud $L=2$ m y peso $P=200$ N está articulada en su extremo $A$ a una pared vertical y se mantiene horizontal mediante un cable sujeto en $B$ y en un punto $C$ de la pared situado encima de $A$; el cable forma $30^\circ$ con la barra. Del extremo $B$ cuelga una carga $Q=100$ N. Calcular la tensión $T$ del cable y la reacción $\vec R_A$ de la articulación (módulo y dirección), usando que tres fuerzas en equilibrio son concurrentes.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Cambia $P$ y $Q$ por una sola fuerza. ¿Dónde está aplicada?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La vertical de esa resultante corta al cable en un punto. ¿Por dónde tiene que pasar entonces $\vec R_A$?</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t07/p1-planteamiento.svg">
+<div class="figph" role="img" aria-label="Barra horizontal articulada en una pared y sujeta por un cable, con la carga en el extremo" style="aspect-ratio:330/215"></div>
+<figcaption>Barra $AB$ ($L=2$ m) articulada en $A$ y sostenida por el cable $BC$ a $30^\circ$. El peso y la carga se sustituyen por su resultante $W$; la vertical de $W$ corta al cable en $D$. La reacción $\vec R_A$ (dirección desconocida) tiene que pasar por $D$. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (ejemplo P1)">P</span></figcaption>
+</figure>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Fuerzas paralelas del mismo sentido: resultante igual a la suma, aplicada entre ellas a distancias inversamente proporcionales a sus módulos</li>
+      <li>Tres fuerzas no paralelas en equilibrio: coplanarias y concurrentes</li>
+      <li>Equilibrio del sólido: $\sum\vec F=0$, $\sum M_A=0$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $x$ distancia horizontal medida desde $A$; $W$ resultante de $P$ y $Q$; $D$ punto de concurrencia; $\beta$ ángulo de $\vec R_A$ con la horizontal.</p></div>
+  <ol class="steps">
+    <li><b>Reducir a tres fuerzas.</b> $P$ (en $x=1$ m) y $Q$ (en $x=2$ m) son paralelas: las sustituimos por $W=P+Q=300$ N aplicada en
+      $$x_W=\frac{P\cdot1+Q\cdot2}{P+Q}=\frac{200+200}{300}=\frac43\approx\mathbf{1{,}333\ m}$$</li>
+    <li><b>Punto de concurrencia.</b> El cable pasa por $B(2,0)$ y sube hacia la pared con pendiente $\operatorname{tg}30^\circ$: $y=(2-x)\operatorname{tg}30^\circ$. Corta a la vertical de $W$ en
+      $$y_D=\tfrac23\operatorname{tg}30^\circ\approx\mathbf{0{,}385\ m}$$
+      <span class="por">$\vec R_A$ tiene que pasar por $D$: su dirección ya está, $\operatorname{tg}\beta=y_D/x_W=\tfrac12\operatorname{tg}30^\circ$.</span></li>
+    <li><b>Tensión</b> (momentos respecto a $A$; $\vec R_A$ no da momento, y del cable solo da momento la componente vertical, con brazo $L$):
+      $$T\operatorname{sen}30^\circ\cdot L=W\,x_W\ \Rightarrow\ T\cdot\tfrac12\cdot2=300\cdot\tfrac43\ \Rightarrow\ \mathbf{T=400\ N}$$</li>
+    <li><b>Reacción en $A$</b> (fuerzas horizontales y verticales):
+      $$R_{Ax}=T\cos30^\circ\approx\mathbf{346{,}4\ N}\ \text{(saliendo de la pared)},\qquad R_{Ay}=W-T\operatorname{sen}30^\circ=300-200=\mathbf{100\ N}$$</li>
+    <li><b>Módulo y dirección:</b>
+      $$|\vec R_A|=\sqrt{346{,}4^2+100^2}=100\sqrt{13}\approx\mathbf{360{,}6\ N},\qquad \operatorname{tg}\beta=\frac{100}{346{,}4}\ \Rightarrow\ \mathbf{\beta\approx16{,}10^\circ}$$
+      <span class="por">La misma dirección que dio la concurrencia en el paso 2: la comprobación cuadra.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> si sobre un sólido actúan (o se pueden reducir a) tres fuerzas y conoces la recta de dos, la tercera pasa por el punto donde se cortan: te da su dirección sin ecuaciones. Los módulos salen de una ecuación de momentos y de las de fuerzas.</div>
+  <div class="recipe"><b>Error típico:</b> suponer que la reacción de la articulación va según la barra. Eso solo pasa si la barra tiene únicamente dos fuerzas, en sus extremos (barra sin peso y sin cargas intermedias). Aquí sale inclinada $16{,}10^\circ$.</div>
+</details>
+</details>
+<details class="sol" id="e2"><summary>E2 — Escalera con pared lisa y suelo rugoso: ángulo mínimo <span class="prio p1">🔴 examen real</span> <span class="src" data-l="E" data-ref="U Ejercicio 4.6, p. 188 (sol. pp. 198-199)">E</span></summary>
+<p class="enun">Una escalera no homogénea está apoyada en una pared vertical lisa y en un suelo horizontal rugoso de coeficiente de rozamiento $\mu$. Su peso es $P$ y su centro de gravedad se encuentra a una distancia $a$ del extremo apoyado sobre la pared y a una distancia $b$ del extremo apoyado sobre el suelo. Determinar el menor ángulo para que la escalera permanezca en equilibrio.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Cuatro fuerzas: $N_A$ (horizontal), $P$, $N_B$ y el rozamiento $R_B$. ¿Hacia dónde tiende a irse el pie?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Momentos respecto a $B$ te dan $N_A$ en función de $\alpha$. ¿Qué condición tiene que cumplir $R_B=N_A$?</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t07/e2-planteamiento.svg">
+<div class="figph" role="img" aria-label="Escalera apoyada en una pared lisa y un suelo rugoso, con sus fuerzas" style="aspect-ratio:330/212"></div>
+<figcaption>Escalera $AB$ con el centro de gravedad $G$ a distancia $a$ de la pared ($A$) y $b$ del suelo ($B$), formando el ángulo $\alpha$ con el suelo. En $A$, pared lisa: solo la normal horizontal $N_A$. En $B$, suelo rugoso: normal $N_B$ y rozamiento $R_B$ hacia la pared. <span class="src" data-l="P" data-ref="Diagrama propio (U Ejercicio 4.6, p. 188, fig. 4.25 de la p. 198)">P</span></figcaption>
+</figure>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Equilibrio del sólido en el plano [4.6]: $\sum F_x=0$, $\sum F_y=0$, $\sum M_B=0$</li>
+      <li>Apoyo liso: solo reacción normal</li>
+      <li>Rozamiento (Coulomb): $R_B\le\mu N_B$; en el límite de deslizar, $R_B=\mu N_B$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $N_A$ normal de la pared; $N_B$ normal del suelo; $R_B$ fuerza de rozamiento en el pie; $\alpha$ ángulo de la escalera con el suelo; $a+b$ longitud de la escalera.</p></div>
+  <ol class="steps">
+    <li><b>Reacciones.</b> Pared lisa: en $A$ solo la normal $N_A$, horizontal. Suelo rugoso: en $B$ la normal $N_B$ y el rozamiento $R_B$, horizontal y <b>hacia la pared</b>.
+      <span class="por">Si no hubiera rozamiento, el pie se iría hacia fuera; el rozamiento se opone a ese deslizamiento.</span></li>
+    <li><b>Ecuaciones</b> (momentos respecto a $B$, donde concurren dos incógnitas):
+      $$N_A-R_B=0,\qquad N_B-P=0,\qquad P\,b\cos\alpha-N_A\,(a+b)\operatorname{sen}\alpha=0$$
+      <span class="por">$G$ está a $b$ de $B$ sobre la escalera: su distancia horizontal a $B$ es $b\cos\alpha$. $A$ está a una altura $(a+b)\operatorname{sen}\alpha$ y $N_A$ es horizontal.</span></li>
+    <li><b>Despejar:</b>
+      $$N_B=P,\qquad R_B=N_A=\frac{P\,b}{(a+b)\operatorname{tg}\alpha}$$
+      <span class="por">Este es el rozamiento que <i>hace falta</i> para el equilibrio con ese $\alpha$; todavía no sabemos si el suelo puede darlo.</span></li>
+    <li><b>Imponer la ley del rozamiento:</b>
+      $$R_B\le\mu N_B\ \iff\ \frac{P\,b}{(a+b)\operatorname{tg}\alpha}\le\mu P\ \iff\ \mathbf{\operatorname{tg}\alpha\ge\frac{b}{\mu\,(a+b)}},\qquad \mathbf{\alpha_{\min}=\operatorname{arctg}\frac{b}{\mu\,(a+b)}}$$
+      <span class="por">Cuanto más tumbada (menor $\alpha$), más rozamiento hace falta; el mínimo es el ángulo en que el necesario iguala al máximo $\mu N_B$.</span></li>
+    <li><b>Con números</b> ($a=2{,}5$ m, $b=1{,}5$ m, $\mu=0{,}4$):
+      $$\operatorname{tg}\alpha_{\min}=\frac{1{,}5}{0{,}4\cdot4}=0{,}9375\ \Rightarrow\ \mathbf{\alpha_{\min}\approx43{,}15^\circ}$$
+      Escalera homogénea ($a=b$) con el mismo $\mu$: $\operatorname{tg}\alpha_{\min}=\dfrac{1}{2\mu}=1{,}25$, $\alpha_{\min}\approx51{,}34^\circ$.
+      <span class="por">Con el centro de gravedad más bajo ($b$ pequeño) se puede tumbar más. Compruébalo en el interactivo de la sección 7.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> «¿hasta dónde aguanta sin deslizar?»: resuelve el equilibrio con el rozamiento como una incógnita más (momentos en el apoyo con más incógnitas), obtén el rozamiento <b>necesario</b> y exige $F_r\le\mu N$; la igualdad da el valor crítico.</div>
+  <div class="recipe"><b>Error típico:</b> escribir $R_B=\mu N_B$ desde el principio como si valiera siempre (solo vale en el límite); poner rozamiento en la pared lisa; o confundir el ángulo con el suelo con el ángulo con la pared (cambia $\operatorname{tg}$ por $\operatorname{cotg}$).</div>
+
+  <p class="tambien"><b>Este problema (con este mismo enunciado) ha caído también en examen:</b> Junio 2019 (2ª semana) P-3 <span class="src" data-l="X" data-ref="Examen Junio 2019 (2ª semana) P-3">X</span>, Septiembre 2026 (ordinaria) P-3 <span class="src" data-l="X" data-ref="Examen Septiembre 2026 (ordinaria) P-3">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) ecuaciones de equilibrio (1,5) · b) ángulo mínimo (2). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> dibujar la escalera con sus cuatro fuerzas ($N_A$ horizontal, $P$, $N_B$, $R_B$ hacia la pared) y elegir los momentos respecto a $B$.</li><li><b>Ecuaciones (≈40 %):</b> $N_A=R_B$, $N_B=P$ y $P\,b\cos\alpha=N_A(a+b)\sin\alpha$; imponer $R_B\le\mu N_B$.</li><li><b>Resultado y unidades (≈30 %):</b> $\tan\alpha_{\min}=b/[\mu(a+b)]$ y su interpretación (cuanto más bajo el centro de gravedad, menor ángulo).</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+</details>
+</details>
+<details class="sol" id="x1"><summary>X1 — Disco con cable sobre un bloque en un plano inclinado <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2025 (1ª semana) P-3">X</span></summary>
+<p class="enun">Un bloque rectangular de masa $M$ se encuentra sobre un plano inclinado que forma un ángulo $\alpha=37^\circ$ con la horizontal. Sobre este bloque se sitúa un disco, también de masa $M$, conectado a un cable horizontal, tangente al disco y anclado por el otro extremo a un punto fijo del plano inclinado. El coeficiente de rozamiento entre el disco y el bloque es $\mu_1$, y el coeficiente de rozamiento entre el bloque y el plano inclinado es $\mu_2$. Considere que el movimiento se realiza en el plano vertical. Determinar: a) las ecuaciones de equilibrio del sistema; b) el valor de la normal entre el bloque y el disco y entre el bloque y el plano inclinado en el equilibrio; c) las expresiones de $\mu_1$ y $\mu_2$ para que el disco deslice sobre el bloque sin que éste se mueva. Nota: $\sin37^\circ=0{,}6$, $\cos37^\circ=0{,}8$. (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Dibuja dos DCL, uno del disco y otro del bloque, con ejes $x$ (a lo largo del plano) e $y$ (normal).</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La tensión es horizontal: descomponla en $T\cos\alpha$ a lo largo del plano y $T\sin\alpha$ normal (hacia el plano).</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>En el disco hay momento: $T$ arriba y $f$ abajo, ambos a distancia $r$ del centro.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t07/x1-planteamiento.svg">
+<div class="figph" role="img" aria-label="Bloque con un disco sobre un plano inclinado, con el disco sujeto por un cable horizontal, y sus diagramas de cuerpo libre" style="aspect-ratio:330/478"></div>
+<figcaption>Esquema (arriba) y diagramas del cuerpo libre del disco y del bloque. El cable horizontal sale del punto más alto del disco y se ancla en un punto fijo del plano inclinado (el enunciado no trae figura: es la lectura habitual de «tangente al disco»). En el disco: peso, normal $N_1$, rozamiento $f$ con el bloque y tensión $T$. En el bloque: peso, las reacciones del disco ($-N_1$, $-f$) y las del plano ($N_2$, $F_2$). Ejes: $x$ a lo largo del plano, $y$ normal. Sentidos de $f$ y $F_2$ supuestos; el cálculo dirá si son los correctos. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y lectura del enunciado</span>
+    <ul>
+      <li>Masas: bloque $M$, disco $M$ (radio $r$); $\alpha=37^\circ$; $\sin\alpha=0{,}6$, $\cos\alpha=0{,}8$</li>
+      <li>Contactos: disco–bloque ($\mu_1$) y bloque–plano ($\mu_2$)</li>
+      <li>Sin figura, se toma el cable horizontal, <b>tangente al disco por su punto más alto</b>, y anclado en el plano cuesta arriba: tira del disco hacia el plano. Su tensión es $T$</li>
+      <li>Incógnitas: $T$, $N_1$, $N_2$, rozamientos $f$ (disco-bloque) y $F_2$ (bloque-plano), y las condiciones sobre $\mu_1$, $\mu_2$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Equilibrio de un sólido en el plano: $\sum F_x=0$, $\sum F_y=0$, $\sum M=0$ (U §4.10)</li>
+      <li>Rozamiento (Coulomb): $f\le\mu N$; si desliza, $f=\mu N$ (U §4.6)</li>
+      <li>Componentes de la tensión horizontal: a lo largo del plano $T\cos\alpha$; normal al plano $-T\sin\alpha$ (hacia el plano)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $x$ eje a lo largo del plano, hacia arriba; $y$ eje normal al plano, hacia fuera; $N_1$ normal del bloque sobre el disco; $N_2$ normal del plano sobre el bloque; $f$ y $F_2$ fuerzas de rozamiento (supuestas hacia arriba del plano sobre el disco y sobre el bloque).</p></div>
+  <ol class="steps">
+    <li><b>Disco.</b> Fuerzas: peso $Mg$, normal $N_1$, rozamiento $f$ y tensión $T$. La tensión está a distancia $r$ por encima del centro y $f$ en el contacto, a distancia $r$ por debajo:
+      $$\sum F_x:\ T\cos\alpha+f-Mg\sin\alpha=0\ (1),\qquad \sum F_y:\ N_1-T\sin\alpha-Mg\cos\alpha=0\ (2),\qquad \sum M_{\text{centro}}:\ Tr-fr=0\Rightarrow f=T\ (3)$$
+      <span class="por">El momento es lo que obliga a que el rozamiento valga justo $T$: sin él, el cable haría girar el disco.</span></li>
+    <li><b>Bloque.</b> Recibe del disco las reacciones $-N_1$ (hacia el plano) y $-f$ (hacia abajo del plano):
+      $$\sum F_x:\ F_2-f-Mg\sin\alpha=0\ (4),\qquad \sum F_y:\ N_2-N_1-Mg\cos\alpha=0\ (5)$$</li>
+    <li><b>a) Ecuaciones de equilibrio del sistema:</b> (1)-(5), con cinco incógnitas ($T$, $f$, $N_1$, $F_2$, $N_2$).</li>
+    <li><b>b) Normales</b> (de (1) y (3): $T(1+\cos\alpha)=Mg\sin\alpha$):
+      $$T=f=\frac{Mg\sin\alpha}{1+\cos\alpha}=\frac{Mg}{3},\qquad N_1=Mg\cos\alpha+T\sin\alpha=\mathbf{Mg}\ \Big(=Mg\,\tfrac{\cos\alpha+\cos^2\alpha+\sin^2\alpha}{1+\cos\alpha}\Big)$$
+      $$N_2=N_1+Mg\cos\alpha=\mathbf{\tfrac95\,Mg=1{,}8\,Mg},\qquad F_2=f+Mg\sin\alpha=\frac{14}{15}\,Mg$$
+      <span class="por">Que $N_1$ salga exactamente $Mg$ no es casualidad: es una identidad trigonométrica para cualquier $\alpha$.</span></li>
+    <li><b>c) El disco desliza.</b> Para estar en reposo hace falta $f=\frac{Mg}{3}\le\mu_1N_1=\mu_1Mg$, es decir $\mu_1\ge\frac13$. Luego el disco desliza si
+      $$\mathbf{\mu_1\lt\frac{\sin\alpha}{1+\cos\alpha}=\tan\frac\alpha2=\frac13}$$</li>
+    <li><b>c) El bloque no se mueve.</b> Con el disco deslizando, $f=\mu_1N_1$ (el centro del disco sigue quieto, sujeto por el cable, y gira). De (1) y (2):
+      $$T=Mg\,\frac{\sin\alpha-\mu_1\cos\alpha}{\cos\alpha+\mu_1\sin\alpha},\qquad N_1=\frac{Mg}{\cos\alpha+\mu_1\sin\alpha}$$
+      y el bloque está en reposo si $F_2=\mu_1N_1+Mg\sin\alpha\le\mu_2N_2=\mu_2(N_1+Mg\cos\alpha)$:
+      $$\mathbf{\mu_2\ge\frac{\mu_1+\sin\alpha\,(\cos\alpha+\mu_1\sin\alpha)}{1+\cos\alpha\,(\cos\alpha+\mu_1\sin\alpha)}}=\frac{12+34\,\mu_1}{41+12\,\mu_1}$$
+      <span class="por">Esta cota crece con $\mu_1$; en el límite $\mu_1\to\frac13$ vale $\dfrac{14}{27}\approx0{,}52$. Con $\mu_2\ge\frac{14}{27}$ el bloque se mantiene quieto para cualquier $\mu_1\lt\frac13$.</span></li>
+  </ol>
+  <p><b>Resultado:</b> $N_1=Mg$, $N_2=1{,}8\,Mg$ (con $T=f=Mg/3$, $F_2=\tfrac{14}{15}Mg$); el disco desliza si $\mu_1\lt\tfrac13$ y el bloque no se mueve si $\mu_2\ge\tfrac{12+34\mu_1}{41+12\mu_1}$ (basta $\mu_2\ge\tfrac{14}{27}$).</p>
+  <div class="recipe"><b>Receta:</b> separa el sistema en cuerpos y haz el DCL de cada uno; la acción y la reacción entre ellos (aquí $N_1$ y $f$) aparecen con signo opuesto. Usa los ejes del plano. Para saber quién desliza, calcula el rozamiento <b>necesario</b> para el equilibrio y compáralo con $\mu N$; si hay deslizamiento, sustituye $f=\mu N$.</div>
+  <div class="recipe"><b>Error típico:</b> olvidar el momento sobre el disco (y por tanto $f=T$), o poner la tensión horizontal como si fuera paralela al plano (falta $\cos\alpha$ y su componente normal $T\sin\alpha$, que cambia $N_1$ y $N_2$).</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) ecuaciones (1) · b) normales (1) · c) condiciones sobre $\mu_1$ y $\mu_2$ (1,5). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> DCL del disco y del bloque con los ejes del plano y los signos de acción-reacción.</li><li><b>Ecuaciones (≈40 %):</b> las cinco ecuaciones (2 fuerzas + 1 momento en el disco; 2 fuerzas en el bloque) y su resolución.</li><li><b>Resultado y unidades (≈30 %):</b> $N_1=Mg$, $N_2=1{,}8\,Mg$, $\mu_1\lt1/3$ y $\mu_2\ge14/27$ con su interpretación.</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+</details>
+</details>
+<details class="sol" id="x2"><summary>X2 — Semiesfera con un cubo encima: condición de equilibrio estable <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2023 (1ª semana) P-3">X</span></summary>
+<p class="enun">Un sólido homogéneo está formado por una semiesfera de radio $R$ sobre el que está colocado un cubo de lado $L$. El eje de revolución de la semiesfera coincide con uno de los ejes de simetría del cubo y la cara horizontal de la semiesfera coincide con una de las caras del cubo. Hallar la relación entre $R$ y $L$ para que la posición de equilibrio sobre un plano horizontal con rozamiento sea estable. Dato: centro de masas de la semiesfera: $3R/8$. (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>El centro de la esfera $O$ está siempre a la misma altura sobre el plano. ¿Qué condición debe cumplir $G$ respecto a $O$ para que sea un mínimo de energía?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Masas proporcionales a volúmenes: cubo $L^3$ (centro a $L/2$ sobre $O$), semiesfera $\tfrac23\pi R^3$ (centro a $3R/8$ bajo $O$).</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t07/x2-planteamiento.svg">
+<div class="figph" role="img" aria-label="Semiesfera de radio R con un cubo de lado L encima, apoyada sobre un plano horizontal" style="aspect-ratio:330/262"></div>
+<figcaption>Semiesfera homogénea de radio $R$ apoyada por su parte esférica en el plano horizontal (contacto $C$ en la vertical de $O$, centro de la cara plana) con un cubo de lado $L$ pegado a su cara plana. $G_1$ (cubo) está a $L/2$ por encima de $O$; $G_2$ (semiesfera) a $3R/8$ por debajo. No está a escala. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Semiesfera de radio $R$ (volumen $\tfrac23\pi R^3$), con su centro de masas $G_2$ a $\tfrac38R$ de la cara plana, hacia el lado esférico</li>
+      <li>Cubo de lado $L$ (volumen $L^3$), con $G_1$ en su centro, a $\tfrac L2$ de la cara común</li>
+      <li>Mismo material: las masas son proporcionales a los volúmenes. Apoyo con rozamiento: la semiesfera <b>rueda sin deslizar</b></li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Centro de masas de un conjunto: $z_G=\dfrac{\sum m_iz_i}{\sum m_i}$ (U §4.15)</li>
+      <li>Cuerpo apoyado por una superficie esférica de radio $R$ en un plano horizontal: el centro $O$ de la esfera está siempre a altura $R$, y la altura de $G$ al rodar un ángulo $\theta$ es $h(\theta)=R-s\cos\theta$, con $s$ la distancia de $G$ a $O$ medida hacia abajo. El equilibrio es estable si la energía potencial $Mg\,h$ tiene un mínimo: $h''(0)=s\gt0$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $O$ centro de la cara plana (centro de la esfera completa); $z$ eje vertical hacia arriba con origen en $O$; $s=-z_G$.</p></div>
+  <ol class="steps">
+    <li><b>Posición de equilibrio.</b> Con el eje del sólido vertical, el peso (en $G$) y la reacción (en el contacto $C$, en la vertical de $O$) son colineales: es una posición de equilibrio. Falta ver si es estable.
+      <span class="por">El rozamiento hace que la semiesfera ruede sin deslizar al desplazarla; sin rozamiento resbalaría y el razonamiento sería otro.</span></li>
+    <li><b>Altura del centro de masas del conjunto</b> (origen en $O$, $z$ hacia arriba; el cubo está arriba, la semiesfera abajo):
+      $$z_G=\frac{L^3\cdot\frac L2-\frac23\pi R^3\cdot\frac{3R}{8}}{L^3+\frac23\pi R^3}=\frac{\frac{L^4}{2}-\frac{\pi R^4}{4}}{L^3+\frac23\pi R^3}$$</li>
+    <li><b>Condición de estabilidad.</b> Al rodar $\theta$ sobre el suelo, $O$ no cambia de altura y $G$ pasa a $h(\theta)=R-s\cos\theta$ con $s=-z_G$. Es un mínimo ($h$ crece al separarnos de $\theta=0$) si $s\gt0$, es decir, si $G$ queda <b>por debajo de $O$</b>:
+      $$z_G\lt0\ \Longleftrightarrow\ \frac{L^4}{2}\lt\frac{\pi R^4}{4}\ \Longleftrightarrow\ L^4\lt\frac\pi2\,R^4$$</li>
+    <li><b>Relación pedida:</b>
+      $$\mathbf{\frac RL\gt\Big(\frac2\pi\Big)^{1/4}\approx0{,}893}\qquad\Big(\text{es decir, }L\lt\Big(\frac\pi2\Big)^{1/4}R\approx1{,}12\,R\Big)$$
+      <span class="por">Si $L=(\pi/2)^{1/4}R$, $G$ coincide con $O$: equilibrio indiferente. Con $L$ mayor, $G$ queda por encima de $O$ y el sólido vuelca. Además, para que el cubo quepa sobre la cara plana hace falta $L\sqrt2\le2R$, que se cumple en todo el intervalo.</span></li>
+  </ol>
+  <p><b>Resultado:</b> equilibrio estable si $R\gt(2/\pi)^{1/4}\,L\approx0{,}893\,L$ (equivalentemente $L\lt1{,}12\,R$); en $R=0{,}893\,L$ es indiferente.</p>
+  <div class="recipe"><b>Receta:</b> para un cuerpo que rueda sobre una superficie curva de radio $R$, la estabilidad se decide comparando la posición de $G$ con el centro de curvatura $O$: estable si $G$ está por debajo de $O$, inestable por encima. Calcula $z_G$ del conjunto con masas proporcionales a los volúmenes.</div>
+  <div class="recipe"><b>Error típico:</b> comparar $G$ con el punto de contacto (en vez de con $O$) o con el centro del cubo, o sumar las alturas del cubo y la semiesfera sin ponderar por las masas (volúmenes) y sin el signo de la semiesfera.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento y centro de masas (1,5) · condición de estabilidad (1,5) · relación $R/L$ (0,5). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> elegir el eje con origen en $O$, colocar $G_1$ y $G_2$ y justificar que $G$ debe quedar bajo $O$.</li><li><b>Ecuaciones (≈40 %):</b> $z_G=\sum m_iz_i/\sum m_i$ con $m\propto V$ y la condición $z_G\lt0$.</li><li><b>Resultado y unidades (≈30 %):</b> $R/L\gt(2/\pi)^{1/4}\approx0{,}893$.</li></ul>
+    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+</details>
+</details>
+<details class="sol" id="e1"><summary>E1 — Barra apoyada en una semicircunferencia lisa <span class="prio p2">🟡</span> <span class="src" data-l="E" data-ref="U Ejercicio 4.5, p. 188 (sol. pp. 196-198)">E</span></summary>
+<p class="enun">Una barra homogénea $AC$, de peso $P$ y longitud $L$ ($L\gt2R$), está apoyada en una semicircunferencia fija de radio $R$, cuya parte cóncava está dirigida hacia arriba, de modo que su extremo $A$ se apoya en uno de los puntos de la circunferencia por la parte cóncava, y un punto intermedio $B$ de la barra se apoya en uno de los dos extremos de la semicircunferencia (que están a igual altura), quedando el extremo $C$ libre. Sin rozamiento, determinar: a) el ángulo que forma la barra con la horizontal en la posición de equilibrio; b) las reacciones en $A$ y $B$.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>¿Qué superficie es lisa en $A$? ¿Y en $B$? La reacción en $B$ no es según el radio.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>El triángulo $OAB$ es isósceles: la reacción en $A$ forma $2\alpha$ con la horizontal. Toma momentos respecto a $A$ y saldrá $R_B$ sin más.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t07/e1-planteamiento.svg">
+<div class="figph" role="img" aria-label="Barra apoyada dentro de una semicircunferencia lisa y en su borde, con su diagrama de fuerzas" style="aspect-ratio:330/205"></div>
+<figcaption>Semicircunferencia de centro $O$ y radio $R$ con la concavidad hacia arriba. La barra $AC$ toca el arco en $A$ y el borde en $B$. Fuerzas: peso $\vec P$ en $G$ (mitad de la barra), $\vec R_A$ según el radio (hacia $O$) y $\vec R_B$ perpendicular a la barra. A trazos, las tres rectas de acción, que se cortan en $A'$, el punto diametralmente opuesto a $A$. Dibujado con $L=3R$. <span class="src" data-l="P" data-ref="Diagrama propio (U Ejercicio 4.5, p. 188, fig. 4.24 de la p. 196)">P</span></figcaption>
+</figure>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Equilibrio del sólido en el plano [4.6]-[4.7]: $\sum F_x=0$, $\sum F_y=0$, $\sum M_A=0$</li>
+      <li>Apoyo liso: la reacción es normal a la superficie de contacto</li>
+      <li>Cuerda que sale del extremo de un diámetro formando el ángulo $\alpha$ con él: $\overline{AB}=2R\cos\alpha$</li>
+      <li>Comprobación: tres fuerzas no paralelas en equilibrio son concurrentes</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $P$ peso de la barra; $L$ su longitud; $R$ radio; $\alpha$ ángulo de la barra con la horizontal; $R_A$, $R_B$ módulos de las reacciones; $G$ centro de la barra ($\overline{AG}=L/2$).</p></div>
+  <ol class="steps">
+    <li><b>Direcciones de las reacciones.</b> En $A$ la barra toca la circunferencia por dentro: la normal es el radio, así que $\vec R_A$ apunta de $A$ hacia el centro $O$. En $B$ el borde es un punto y la superficie lisa es la <i>barra</i>: $\vec R_B$ es perpendicular a la barra.
+      <span class="por">Postulado de liberación: quitamos los apoyos y ponemos sus reacciones, cada una normal a la superficie lisa del contacto.</span></li>
+    <li><b>Ángulos.</b> $OA=OB=R$: el triángulo $OAB$ es isósceles y $\angle OAB=\angle OBA=\alpha$, así que la recta $AO$ forma $2\alpha$ con la horizontal:
+      $$\vec R_A=R_A\,(\cos2\alpha,\ \operatorname{sen}2\alpha),\qquad \vec R_B=R_B\,(-\operatorname{sen}\alpha,\ \cos\alpha),\qquad \overline{AB}=2R\cos\alpha$$</li>
+    <li><b>Ecuaciones de equilibrio</b> (fuerzas en $x$ e $y$; momentos respecto a $A$, antihorario positivo):
+      $$R_A\cos2\alpha-R_B\operatorname{sen}\alpha=0$$
+      $$R_A\operatorname{sen}2\alpha+R_B\cos\alpha-P=0$$
+      $$R_B\,2R\cos\alpha-P\,\frac L2\cos\alpha=0$$
+      <span class="por">Momentos en $A$ porque ahí $\vec R_A$ no da momento. Brazo del peso: la distancia horizontal $\tfrac L2\cos\alpha$; brazo de $\vec R_B$ (perpendicular a la barra): $\overline{AB}$.</span></li>
+    <li><b>Reacción en $B$</b> (de la tercera, dividiendo por $\cos\alpha\neq0$):
+      $$\mathbf{R_B=\frac{PL}{4R}}\quad(\text{no depende de }\alpha)$$</li>
+    <li><b>Reacción en $A$.</b> Multiplica la primera por $\cos\alpha$, la segunda por $\operatorname{sen}\alpha$ y suma: $R_B$ desaparece y queda $R_A(\cos2\alpha\cos\alpha+\operatorname{sen}2\alpha\operatorname{sen}\alpha)=P\operatorname{sen}\alpha$, es decir, $R_A\cos\alpha=P\operatorname{sen}\alpha$:
+      $$\mathbf{R_A=P\operatorname{tg}\alpha}$$</li>
+    <li><b>Ecuación del ángulo.</b> Sustituye $R_A$ y $R_B$ en la segunda y divide por $P$:
+      $$\operatorname{tg}\alpha\cdot2\operatorname{sen}\alpha\cos\alpha+\frac{L}{4R}\cos\alpha=1\ \Rightarrow\ 2\operatorname{sen}^2\alpha+\frac{L}{4R}\cos\alpha=1\ \Rightarrow\ \cos^2\alpha-\frac{L}{8R}\cos\alpha-\frac12=0$$</li>
+    <li><b>Resolver en $\cos\alpha$:</b>
+      $$\cos\alpha=\frac12\left(\frac{L}{8R}+\sqrt{\left(\frac{L}{8R}\right)^2+2}\right)\ \Rightarrow\ \mathbf{\cos\alpha=\frac{L+\sqrt{L^2+128R^2}}{16R}}$$
+      <span class="por">La raíz con «−» da $\cos\alpha\lt0$ ($\alpha\gt90^\circ$): $A$ no estaría en el arco inferior. Además $\cos\alpha\le1$ exige $L\le4R$ (con $L=4R$ la barra queda horizontal): el equilibrio existe para $2R\lt L\lt4R$.</span></li>
+    <li><b>Con números</b> ($L=3R$):
+      $$\cos\alpha=\frac{3+\sqrt{137}}{16}\approx0{,}919\ \Rightarrow\ \mathbf{\alpha\approx23{,}21^\circ},\qquad R_A=P\operatorname{tg}\alpha\approx\mathbf{0{,}429\,P},\qquad R_B=\tfrac34P=\mathbf{0{,}75\,P}$$</li>
+    <li><b>Comprobación por tres fuerzas.</b> Solo actúan tres fuerzas no paralelas, así que deben ser concurrentes. La recta de $\vec R_A$ (el diámetro por $A$) y la de $\vec R_B$ (perpendicular a la cuerda en $B$) se cortan en $A'$, diametralmente opuesto a $A$ (el ángulo inscrito $ABA'$ es recto). La vertical de $G$ debe pasar por $A'$: con $O$ en el origen, $x_{A'}=R\cos2\alpha$ y $x_G=-R\cos2\alpha+\tfrac L2\cos\alpha$, luego
+      $$\frac L2\cos\alpha=2R\cos2\alpha\ \iff\ \cos^2\alpha-\frac{L}{8R}\cos\alpha-\frac12=0,$$
+      la misma ecuación del paso 6.</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> sólido apoyado sin rozamiento: dibuja cada reacción normal a la superficie que es lisa en ese contacto; toma momentos en el apoyo cuya reacción quieres quitar de en medio; combina las dos ecuaciones de fuerzas para eliminar la otra reacción y llegar a una ecuación en el ángulo. Si solo hay tres fuerzas, la concurrencia da esa misma ecuación por geometría.</div>
+  <div class="recipe"><b>Error típico:</b> poner $\vec R_B$ vertical o según el radio en el borde (en $B$ lo liso es la barra: la reacción es perpendicular a la barra), o tomar como brazo de $\vec R_B$ la longitud $L$ o $L/2$ en lugar de $\overline{AB}=2R\cos\alpha$.</div>
+</details>
+</details>
+<details class="sol" id="p3"><summary>P3 — Mesa de tres patas: reacciones y carga de vuelco <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §4.14, pp. 174-175)">P</span></summary>
+<p class="enun">El tablero de una mesa (peso total $P=300$ N) se apoya sin rozamiento en un suelo horizontal mediante tres patas en $A_1(0,0)$, $A_2(1{,}2;\,0)$ y $A_3(0;\,0{,}9)$ m. El centro de gravedad del conjunto está en la vertical de $(0{,}4;\,0{,}3)$ m. a) Reacciones de las patas. b) Se coloca un peso $Q$ sobre un voladizo del tablero, en la vertical de $E(1{,}0;\,0{,}6)$ m. ¿Qué valor máximo puede tener $Q$ sin que la mesa vuelque?</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Toma momentos respecto al eje $y$ (pasa por $A_1$ y $A_3$): solo queda $N_2$. Igual con el eje $x$ para $N_3$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Escribe $N_1$ en función de $Q$. ¿Qué no puede pasarle a una normal?</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t07/p3-planteamiento.svg">
+<div class="figph" role="img" aria-label="Planta de la mesa de tres patas con el centro de gravedad y el punto de la carga" style="aspect-ratio:330/200"></div>
+<figcaption>Vista en planta: patas $A_1,A_2,A_3$ (el triángulo sombreado es el recinto de apoyo), proyección de $G$ dentro y punto $E$ de la carga $Q$, fuera, más allá del lado $A_2A_3$. Todas las reacciones $N_1,N_2,N_3$ son verticales hacia arriba; $P$ y $Q$, hacia abajo. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (ejemplo P3)">P</span></figcaption>
+</figure>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Sólido apoyado en un plano horizontal liso [4.9]: $\sum N_i=P_{\text{tot}}$, $\;\sum N_ix_i=\sum P_jx_j$, $\;\sum N_iy_i=\sum P_jy_j$</li>
+      <li>Con tres apoyos es isostático; hay equilibrio si todas las $N_i\ge0$ (la proyección de $G$ dentro del recinto convexo de los apoyos)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $N_i$ reacción vertical de la pata $A_i$ de coordenadas $(x_i,y_i)$; $P_j$ cada peso, en la vertical de $(x_j,y_j)$.</p></div>
+  <ol class="steps">
+    <li><b>a) Ecuaciones</b> (fuerza vertical; momentos respecto al eje $y$ y al eje $x$):
+      $$N_1+N_2+N_3=300,\qquad 1{,}2\,N_2=300\cdot0{,}4,\qquad 0{,}9\,N_3=300\cdot0{,}3$$
+      $$\mathbf{N_1=N_2=N_3=100\ N}$$
+      <span class="por">Tiene sentido: $(0{,}4;\,0{,}3)$ es el baricentro del triángulo de las patas.</span></li>
+    <li><b>b) Con la carga $Q$ en $E$:</b>
+      $$N_1+N_2+N_3=300+Q,\qquad 1{,}2\,N_2=120+1{,}0\,Q,\qquad 0{,}9\,N_3=90+0{,}6\,Q$$
+      $$N_2=100+\tfrac56Q,\qquad N_3=100+\tfrac23Q,\qquad N_1=100-\tfrac12Q$$</li>
+    <li><b>Condición de no vuelco.</b> Un apoyo solo puede empujar: $N_i\ge0$. La que disminuye es $N_1$, la de la pata opuesta al lado por el que sale la carga:
+      $$N_1=100-\tfrac12Q\ge0\ \Rightarrow\ \mathbf{Q_{\max}=200\ N}$$
+      En ese límite $N_2\approx\mathbf{266{,}7\ N}$ y $N_3\approx\mathbf{233{,}3\ N}$ (suman $500$ N).</li>
+    <li><b>Comprobación con el recinto convexo.</b> Con $Q=200$ N el centro de gravedad conjunto está en
+      $$x=\frac{120+200}{500}=\mathbf{0{,}64\ m},\qquad y=\frac{90+120}{500}=\mathbf{0{,}42\ m},\qquad \frac{0{,}64}{1{,}2}+\frac{0{,}42}{0{,}9}=1:$$
+      justo sobre el lado $A_2A_3$. Con más carga saldría del triángulo y la mesa giraría alrededor de $A_2A_3$.</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> sólido sobre apoyos puntuales: $\sum N_i=P$ y dos ecuaciones de momentos respecto a ejes horizontales que pasen por apoyos; el vuelco empieza cuando se anula la reacción del apoyo más alejado de la carga (equivale a que el $G$ conjunto llegue al borde del recinto de apoyo).</div>
+  <div class="recipe"><b>Error típico:</b> dar por buena una solución con alguna $N_i\lt0$ (el suelo no tira de la pata), o creer que el límite lo marca la pata más cercana a la carga.</div>
+</details>
+</details>
+<details class="sol" id="p4"><summary>P4 — Entramado triangular por el método de los nudos <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §4.17.2-4.17.3, pp. 183-186)">P</span></summary>
+<p class="enun">El entramado plano de la figura está formado por tres barras articuladas $AB$, $AC$ y $BC$, de peso despreciable: $A(0,0)$ es un apoyo fijo, $B(3,0)$ m un apoyo móvil (reacción vertical) y $C(1{,}5;\,2)$ m el nudo superior. En $C$ actúan una carga vertical de 1200 N hacia abajo y una fuerza horizontal de 600 N hacia la derecha. Calcular las reacciones en los apoyos y las tensiones de las tres barras, indicando si trabajan a tracción o a compresión.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Primero olvídate de las barras: el entramado es un sólido con tres incógnitas de apoyo. ¿Dónde tomas momentos?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>En el nudo $B$ solo hay dos barras: dibuja $T_{BA}$ y $T_{BC}$ saliendo del nudo y plantea $\sum F_x=\sum F_y=0$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t07/p4-planteamiento.svg">
+<div class="figph" role="img" aria-label="Entramado triangular con apoyo fijo en A, móvil en B y dos cargas en C" style="aspect-ratio:330/220"></div>
+<figcaption>Entramado $ABC$ de barras sin peso: apoyo fijo en $A$ (dos incógnitas, $R_{AH}$ y $R_{AV}$, dibujadas en un sentido supuesto), apoyo móvil en $B$ (una, $R_B$ vertical) y, en el nudo $C$, la carga vertical de 1200 N y la horizontal de 600 N. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (ejemplo P4)">P</span></figcaption>
+</figure>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Etapa 1, el entramado como un sólido rígido: $\sum H=0$, $\sum V=0$, $\sum M_A=0$ (apoyo móvil: 1 incógnita; fijo: 2)</li>
+      <li>Etapa 2, cada nudo: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$, con las tensiones según la barra y $\vec T_{i,i+1}=-\vec T_{i+1,i}$</li>
+      <li>Tracción si la barra tira del nudo (alejándose); compresión si lo empuja</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $R_{AH}$, $R_{AV}$ componentes de la reacción en $A$; $R_B$ reacción vertical en $B$; $T_{AB}$, $T_{AC}$, $T_{BC}$ tensiones de las barras (positivas = tracción).</p></div>
+  <ol class="steps">
+    <li><b>Momentos respecto a $A$</b> (eliminan $R_{AH}$ y $R_{AV}$; antihorario positivo). La carga vertical tiene brazo 1,5 m; la horizontal, aplicada a 2 m de altura, también gira en sentido horario:
+      $$3R_B-1200\cdot1{,}5-600\cdot2=0\ \Rightarrow\ \mathbf{R_B=1000\ N}$$</li>
+    <li><b>Fuerzas:</b>
+      $$R_{AH}+600=0\Rightarrow R_{AH}=-600\ \text{N (es decir, }\mathbf{600\ N}\text{ hacia la izquierda)},\qquad R_{AV}+1000-1200=0\Rightarrow\mathbf{R_{AV}=200\ N}$$</li>
+    <li><b>Nudo $B$</b> (solo dos barras desconocidas). Unitarios desde $B$: hacia $A$, $(-1,0)$; hacia $C$, $\tfrac{(-1{,}5;\,2)}{2{,}5}=(-0{,}6;\,0{,}8)$. Con las tensiones supuestas a tracción (saliendo del nudo):
+      $$y:\ 1000+0{,}8\,T_{BC}=0\Rightarrow T_{BC}=-1250\ \text{N},\qquad x:\ -T_{AB}-0{,}6\,T_{BC}=0\Rightarrow T_{AB}=750\ \text{N}$$</li>
+    <li><b>Nudo $A$.</b> Unitarios desde $A$: hacia $B$, $(1,0)$; hacia $C$, $(0{,}6;\,0{,}8)$:
+      $$x:\ -600+750+0{,}6\,T_{AC}=0\Rightarrow T_{AC}=-250\ \text{N};\qquad y:\ 200+0{,}8\cdot(-250)=0\ \checkmark$$</li>
+    <li><b>Nudo $C$ (comprobación).</b> Hacia $A$: $(-0{,}6;\,-0{,}8)$; hacia $B$: $(0{,}6;\,-0{,}8)$:
+      $$x:\ 600+(-0{,}6)(-250)+0{,}6\,(-1250)=600+150-750=0,\qquad y:\ -1200+(-0{,}8)(-250)+(-0{,}8)(-1250)=-1200+200+1000=0$$</li>
+    <li><b>Resultado.</b> $T_{AB}=\mathbf{750\ N}$ (tracción); $T_{AC}=\mathbf{250\ N}$ (compresión); $T_{BC}=\mathbf{1250\ N}$ (compresión).
+      <span class="por">Las barras inclinadas sostienen la carga como un caballete (empujan); la horizontal impide que se abran (tira).</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> entramado: (1) reacciones con el conjunto como un sólido (momentos en el apoyo fijo); (2) recorre los nudos empezando por uno con solo dos barras desconocidas, suponiendo todas a tracción; un resultado negativo significa compresión; (3) el último nudo sirve de comprobación.</div>
+  <div class="recipe"><b>Error típico:</b> cambiar el sentido supuesto de una tensión de un nudo al otro (la barra ejerce fuerzas opuestas en sus extremos: $\vec T_{i,i+1}=-\vec T_{i+1,i}$), u olvidar el momento de la fuerza horizontal en la etapa 1.</div>
+</details>
+</details>
+<div class="nivel"><b>🟡 Práctica: 1 ejercicio propio más</b><span>Resistencia a la rodadura, con su comprobación de deslizamiento. Va sin dibujo: usa la figura de la sección 8 o hazlo tú antes de leer los pasos.</span></div>
+<details class="sol" id="p2"><summary>P2 — Resistencia a la rodadura de un rodillo <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §4.16, pp. 178-179, y §4.6, p. 162)">P</span></summary>
+<p class="enun">Un rodillo cilíndrico de peso $P=500$ N y radio $r=0{,}25$ m descansa sobre un suelo horizontal. El coeficiente de resistencia a la rodadura es $h=0{,}5$ mm y el de rozamiento al deslizamiento $\mu=0{,}3$. a) Fuerza horizontal $F$, aplicada en el eje, necesaria para que empiece a rodar. ¿Desliza? b) Inclinación $\theta$ de una rampa a partir de la cual el rodillo empieza a rodar por sí solo. Compárala con el ángulo al que deslizaría un bloque con el mismo $\mu$.</p>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Momento de resistencia a la rodadura: $M_r=hF_n$ ($h$ es una longitud)</li>
+      <li>Equivalente: la normal actúa una distancia $h$ por delante del punto más bajo</li>
+      <li>Rozamiento al deslizamiento: $F_r\le\mu F_n$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $F_n$ fuerza normal del suelo; $F_r$ fuerza de rozamiento en el contacto; $r$ radio; $\theta$ inclinación de la rampa.</p></div>
+  <ol class="steps">
+    <li><b>Normal:</b> $\sum F_y=0\Rightarrow F_n=P=500$ N.</li>
+    <li><b>Momentos respecto al punto por el que pasa $F_n$</b> (ahí ni $F_n$ ni $F_r$ dan momento): $F$ tiene brazo $r$ y $P$ tiene brazo $h$. En el límite de empezar a rodar:
+      $$F\,r=P\,h\ \Rightarrow\ F=\frac{P\,h}{r}=\frac{500\cdot0{,}0005}{0{,}25}=\mathbf{1\ N}$$
+      <span class="por">Es lo mismo que decir que el par de $F$ respecto al contacto vence al momento resistente $M_r=hF_n$.</span></li>
+    <li><b>¿Desliza?</b> $\sum F_x=0\Rightarrow F_r=F=1$ N, y el máximo que puede dar el suelo es $\mu F_n=0{,}3\cdot500=\mathbf{150\ N}$. Como $1\ll150$, <b>rueda sin deslizar</b>.</li>
+    <li><b>Rampa.</b> Ahora $F_n=P\cos\theta$ y la componente del peso según la rampa, $P\operatorname{sen}\theta$, actúa en el eje (brazo $r$ respecto al contacto). Empieza a rodar cuando
+      $$P\operatorname{sen}\theta\cdot r=h\,P\cos\theta\ \Rightarrow\ \operatorname{tg}\theta=\frac hr=\mathbf{0{,}002}\ \Rightarrow\ \mathbf{\theta\approx0{,}115^\circ}$$</li>
+    <li><b>Comparación.</b> Un bloque desliza cuando $\operatorname{tg}\theta=\mu$: $\theta=\operatorname{arctg}0{,}3\approx\mathbf{16{,}70^\circ}$.
+      <span class="por">Rodar cuesta muchísimo menos que deslizar porque $h/r\ll\mu$: por eso se inventó la rueda.</span></li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> rodadura en equilibrio límite: momentos respecto al punto de contacto con la condición $\sum M=M_r=hF_n$ (o, lo mismo, adelanta la normal una distancia $h$); después comprueba que el rozamiento necesario cumple $F_r\le\mu F_n$.</div>
+  <div class="recipe"><b>Error típico:</b> tratar $h$ como si fuera adimensional y escribir $F=hP$; o usar $M_r=hP$ en una rampa, cuando lo correcto es $hF_n=hP\cos\theta$.</div>
+</details>
+<div class="nivel"><b>🔎 Encuentra el error</b><span>Cuatro soluciones con un fallo típico. Localiza dónde se rompe antes de abrir la respuesta: es la mejor forma de que no te pase en el examen.</span></div>
+<details class="mas"><summary>1. Rozamiento «igual a $\mu N$» en una escalera que no desliza <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores">P</span></summary>
+<p class="enun">Escalera homogénea de $4$ m y $400$ N, pared lisa, suelo con $\mu=0{,}5$, inclinada $60^\circ$ sobre el suelo. Calcular la fuerza de rozamiento en el pie.</p>
+<p><b>Solución con fallo.</b> $N_B=P=400$ N, y el rozamiento es $R_B=\mu N_B=0{,}5\cdot400=200$ N.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>$\mu N_B$ es el <i>máximo</i> que puede dar el suelo, no lo que da. El rozamiento es el que pide el equilibrio: momentos respecto al pie, $P\,\tfrac L2\cos60^\circ=N_A\,L\sin60^\circ\Rightarrow N_A=200\cot60^\circ$, y $R_B=N_A\approx\mathbf{115{,}5\ N}$. Como $115{,}5\le200$, no desliza. Solo en el límite (aquí $\alpha=45^\circ$) vale $R_B=\mu N_B$.</p></details></details>
+<details class="mas"><summary>2. Una mesa «en equilibrio» con una normal negativa <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del ejemplo P3)">P</span></summary>
+<p class="enun">En la mesa del ejemplo P3 se pone $Q=300$ N en $E$. Calcular la reacción de la pata $A_1$.</p>
+<p><b>Solución con fallo.</b> Con las ecuaciones de P3, $N_1=100-\tfrac12Q=100-150=-50$ N. La pata $A_1$ tira del suelo con $50$ N y la mesa sigue en equilibrio.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>Un suelo solo puede <i>empujar</i>: $N_i\ge0$. Una normal negativa significa que esa solución no existe: la mesa <b>vuelca</b> alrededor del lado $A_2A_3$ (ya lo hace para $Q\gt200$ N). El centro de gravedad conjunto ha salido del triángulo de apoyo.</p></details></details>
+<details class="mas"><summary>3. El coeficiente de rodadura usado como si fuera $\mu$ <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del ejemplo P2)">P</span></summary>
+<p class="enun">Rodillo de $500$ N y radio $0{,}25$ m con $h=0{,}5$ mm. Fuerza horizontal en el eje para que empiece a rodar.</p>
+<p><b>Solución con fallo.</b> Igual que con el rozamiento, $F=hP=0{,}0005\cdot500=0{,}25$ N.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>$h$ es una <b>longitud</b>: $hP$ es un momento ($0{,}25$ N·m), no una fuerza. La condición es de momentos respecto al contacto: $F\,r=hP\Rightarrow F=hP/r=0{,}25/0{,}25=\mathbf{1\ N}$. Revisar unidades lo habría detectado.</p></details></details>
+<details class="mas"><summary>4. Momentos olvidando una fuerza horizontal <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del ejemplo P4)">P</span></summary>
+<p class="enun">En el entramado del ejemplo P4, calcular la reacción del apoyo móvil $B$.</p>
+<p><b>Solución con fallo.</b> Momentos respecto a $A$: la única fuerza con brazo es la vertical de $1200$ N, así que $3R_B=1200\cdot1{,}5\Rightarrow R_B=600$ N.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>La fuerza horizontal de $600$ N está aplicada en $C$, a $2$ m de altura: también tiene brazo respecto a $A$ (y gira en el mismo sentido que la carga vertical). $3R_B-1200\cdot1{,}5-600\cdot2=0\Rightarrow R_B=\mathbf{1000\ N}$. Una fuerza solo no da momento si su recta pasa por el punto elegido.</p></details></details>
+<div class="nivel"><b>📝 Pregunta de teoría</b><span>No ha caído teoría en los exámenes catalogados; estas son las preguntas que con más probabilidad te pedirán de este tema.</span></div>
+<div class="box tip"><span class="h">Si te toca una pregunta de teoría: «Condiciones de equilibrio del sólido rígido» o «Sólido apoyado en un plano horizontal»</span>
+<p>Guion propio (en los exámenes catalogados de este tema no ha caído teoría; han salido solo problemas). Estructura que funciona para cualquier pregunta de estática:</p>
+<ol><li>Qué sistema es y qué fuerzas actúan (activas y reacciones, con un dibujo).</li><li>Ecuaciones de equilibrio, diciendo de dónde salen y por qué bastan.</li><li>Consecuencias: grado (iso/hiperestático), condición geométrica (concurrencia, recinto convexo, momento áxico).</li><li>Un ejemplo corto con números o un caso límite (vuelco, deslizamiento).</li></ol>
+  <span class="src" data-l="P" data-ref="Guion propio basado en U §4.9-4.14">P</span></div>
+<details class="mas"><summary>Respuesta modelo de teoría: «Condiciones de equilibrio del sólido rígido. Casos de dos y tres fuerzas»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §4.9-4.11, pp. 166-170; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: ecuaciones y por qué bastan (40 %) · clasificación (20 %) · dos y tres fuerzas (30 %) · ejemplo (10 %). Escríbela en este orden, con frases cortas y nombrando cada fórmula que uses.</p>
+<ol>
+<li><b>Fuerzas interiores.</b> Si se corta idealmente el sólido en dos partes $A$ y $B$ y se impone el equilibrio de cada una, $\vec F_A+\vec f_A=0$ y $\vec F_B+\vec f_B=0$; sumando y usando que las exteriores suman cero, $\vec f_A+\vec f_B=0$: la resultante de las fuerzas interiores de un sólido rígido es nula (además se anulan por pares, por acción y reacción). Solo cuentan las exteriores.</li>
+<li><b>Ecuaciones.</b> Un sólido tiene 6 grados de libertad (3 puntos: 9 coordenadas menos 3 distancias fijas). Las condiciones necesarias y suficientes son las ecuaciones cardinales $\vec F=\sum\vec F_i=0$, $\vec M_O=\sum\overrightarrow{OP_i}\times\vec F_i=0$: seis escalares [4.6]. Separando activas y reacciones, $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]. (Para un sistema de puntos no rígido son necesarias pero no suficientes.)</li>
+<li><b>Clasificación.</b> Con 6 incógnitas, isostático; con más, hiperestático (de grado igual al exceso); con menos, hipostático.</li>
+<li><b>Dos fuerzas.</b> $\vec F_1+\vec F_2=0$ da igual módulo y sentidos opuestos; tomando momentos en un punto de la recta de cada una, $\overrightarrow{AB}\times\vec F_2=0$: son <b>colineales</b>.</li>
+<li><b>Tres fuerzas.</b> Momentos respecto a un punto de la recta de $\vec F_1$: los de $\vec F_2$ y $\vec F_3$ son opuestos, luego las tres son <b>coplanarias</b>. Si dos se cortan, la tercera pasa por ese punto (<b>concurrentes</b>); si son paralelas, la de sentido contrario vale la suma de las otras, está entre ellas y $F_1d_1=F_2d_2$.</li>
+<li><b>Ejemplo.</b> Barra con peso apoyada sin rozamiento en dos puntos: la vertical del centro de gravedad tiene que pasar por el punto donde se cortan las dos normales; eso da la posición de equilibrio.</li>
+</ol>
+<p><b>Error que más descuenta:</b> decir que $\vec F=0$ y $\vec M=0$ bastan para cualquier sistema (solo para el sólido rígido) o no justificar por qué se anulan las fuerzas interiores.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Sólido apoyado en un plano horizontal liso»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §4.14, pp. 174-176; el reparto de puntos es orientativo">P</span></span>
+<ol>
+<li><b>Fuerzas.</b> Peso $\vec P$ en $G$ y $n$ reacciones normales $\vec N_i$, verticales (plano liso), en los puntos de apoyo $(x_i,y_i)$ del plano $z=0$.</li>
+<li><b>Ecuaciones.</b> Fuerza vertical: $\sum N_i=P$. Momentos respecto al origen: $-Py_G+\sum N_iy_i=0$, $-Px_G+\sum N_ix_i=0$ [4.9]. Las otras tres ecuaciones se cumplen solas.</li>
+<li><b>Interpretación.</b> $x_G=\dfrac{\sum N_ix_i}{\sum N_i}$, $y_G=\dfrac{\sum N_iy_i}{\sum N_i}$: $G$ es la media ponderada de los apoyos con pesos $N_i\ge0$. Por eso la condición necesaria y suficiente de equilibrio es que el pie de la perpendicular desde $G$ caiga dentro del mínimo recinto convexo que contiene los apoyos.</li>
+<li><b>Grado.</b> Tres ecuaciones: isostático con tres apoyos (no alineados), hiperestático con más. Apoyo en toda una superficie: hiperestático de grado infinito; si se da la ley de presiones $p$, $P=\iint p\,dS$, $Px_G=\iint px\,dS$, $Py_G=\iint py\,dS$.</li>
+</ol></div>
+</details>
+<h2 id="chuleta"><span class="n">11</span>Chuleta, errores frecuentes y lista de comprobación</h2>
+<table>
+<tr><th>Situación</th><th>Ecuaciones clave</th></tr>
+<tr><td>Sistema de puntos</td><td>Ecuaciones cardinales $\vec F=\sum\vec F_i=0$, $\vec M=\sum\overrightarrow{OP_i}\times\vec F_i=0$ [4.5]: necesarias, no suficientes</td></tr>
+<tr><td>Sólido rígido</td><td>6 ecuaciones [4.6] (3 en el plano), necesarias y suficientes; con reacciones: $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td></tr>
+<tr><td>Grado del problema</td><td>incógnitas $=$ ecuaciones: isostático; más: hiperestático; menos: hipostático</td></tr>
+<tr><td>Dos fuerzas</td><td>iguales, opuestas y colineales</td></tr>
+<tr><td>Tres fuerzas</td><td>coplanarias; concurrentes o paralelas (la central $=$ suma, $F_1d_1=F_2d_2$)</td></tr>
+<tr><td>Punto fijo $O$</td><td>$\sum\vec F_i+\vec R=0$, $\sum\vec M_{O,i}=0$ [4.8]; $\vec R=-\sum\vec F_i$</td></tr>
+<tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>momento áxico $\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$; 5 ecuaciones y 6 incógnitas: hiperestático de 1.er grado</td></tr>
+<tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]; $G$ dentro del recinto convexo; isostático con 3 apoyos</td></tr>
+<tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$: la vertical del punto pasa por $G$; estable si $G$ está debajo</td></tr>
+<tr><td>Rozamiento</td><td>$F_r\le\mu N$; cono $\operatorname{tg}\varphi=\mu$; límite $F_r=\mu N$</td></tr>
+<tr><td>Rodadura y pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes); $k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$</td></tr>
+<tr><td>Máquinas simples</td><td>$F_pa=F_rb$ (palanca, torno, polea); tornillo $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$, $F_p=F_r\dfrac{h}{2\pi r}$</td></tr>
+<tr><td>Vigas</td><td>móvil: 1 incógnita; fijo: 2; empotramiento: 3 (con momento). Carga continua: $R_A+R_B=\int_0^Lp\,dx$</td></tr>
+<tr><td>Entramados</td><td>nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$; $\vec T_{i,i+1}=-\vec T_{i+1,i}$; tracción si la barra tira del nudo</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec F_i$ fuerza exterior sobre el punto $P_i$; $\vec M$ momento; $\vec R$, $\vec R_{\text{lig}}$ reacciones; $N$, $N_i$, $F_n$ fuerzas normales; $F_r$ rozamiento (o fuerza de resistencia en máquinas); $\mu$ coeficiente de rozamiento; $\varphi$ semiángulo del cono; $P$ peso; $x_G,y_G$ coordenadas de $G$; $h$ coeficiente de rodadura (o paso del tornillo); $k$ coeficiente de pivotamiento; $P(r)$ presión en el contacto; $F_p$ fuerza de potencia; $a$, $b$ brazos; $r$ radio; $p(x)$ carga por unidad de longitud; $\vec T$ tensión de barra.</p>
+<div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
+<ul>
+    <li>Olvidar una reacción al aislar el sólido, o dibujar la que el cuerpo hace sobre el apoyo.</li>
+    <li>Poner la reacción de un apoyo liso perpendicular al cuerpo cuando lo liso es la otra superficie (y al revés).</li>
+    <li>Tomar como brazo la distancia entre puntos en lugar de la distancia del punto a la <i>recta</i> de la fuerza.</li>
+    <li>Escribir $F_r=\mu N$ sin estar en el límite del deslizamiento.</li>
+    <li>Aceptar normales negativas (vuelco) o rozamientos mayores que $\mu N$ (deslizamiento).</li>
+    <li>Usar $h$ (rodadura) como si fuera adimensional.</li>
+    <li>En entramados, cambiar el convenio de signo de una barra de un nudo al otro.</li>
+</ul>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<ul class="checklist">
+  <li>Sé distinguir fuerzas interiores y exteriores y explicar por qué las interiores de un sólido rígido no intervienen.</li>
+  <li>Sé por qué $\vec F=0$, $\vec M=0$ basta para un sólido y no para un sistema deformable.</li>
+  <li>Sé dibujar el diagrama del cuerpo libre poniendo la reacción correcta en cada apoyo (liso, articulación, empotramiento, rugoso).</li>
+  <li>Sé contar incógnitas y ecuaciones y decir si un problema es isostático, hiperestático o hipostático.</li>
+  <li>Sé usar que tres fuerzas no paralelas en equilibrio son concurrentes para sacar una dirección sin cuentas.</li>
+  <li>Sé elegir el punto de momentos que elimina más incógnitas.</li>
+  <li>Sé plantear el equilibrio con rozamiento como desigualdad y hallar el ángulo o la fuerza límite.</li>
+  <li>Sé explicar el cono de rozamiento y comprobar si una reacción cae dentro.</li>
+  <li>Sé calcular las reacciones de un sólido apoyado en tres puntos y la carga que lo hace volcar.</li>
+  <li>Sé la condición de equilibrio con un punto fijo y con una recta fija (momento áxico nulo) y por qué la recta fija es hiperestática.</li>
+  <li>Sé aplicar $M_r=hF_n$ a un rodillo y comparar rodar con deslizar.</li>
+  <li>Sé calcular reacciones de una viga con un apoyo fijo y uno móvil y resolver un entramado por nudos, diciendo qué barras van a tracción y cuáles a compresión.</li>
+</ul>
+<h2 id="fuentes"><span class="n">★</span>Fuentes de este tema</h2>
+<details class="fuentes-toggle">
+<summary>Mostrar lista de fuentes</summary>
+<div id="panel-fuentes"></div>
+</details>
+
+<footer>Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U. Los ejercicios 4.1-4.4 del capítulo 4 (equilibrio del punto) están en el tema 6.</footer>
+</main>
+</div>
+</body>
+</html>

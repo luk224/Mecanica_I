@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "4 convoc.",
+  "tipo": "Parábola con condición sobre el extremo de $\\vec v$; hodógrafa",
+  "metodo": "Tangente en $P$ ∩ recta dada ⇒ $\\vec v=P_0-P$; integra $\\dot x,\\dot y$; hodógrafa eliminando $t$"
+ },
+ "id": "x1",
+ "etiqueta": "X1",
+ "titulo": "Parábola con el extremo de la velocidad en la tangente del vértice",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2010 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "¿Cuál es la tangente a $y^2=2px$ en el vértice? Es una recta vertical: $x=0$.",
+  "La tangente en $P$ es $y\\,Y'=p(x+X')$. Haz $X'=0$: ahí acaba $\\vec v$.",
+  "Te queda $\\dot x=-x$ y $\\dot y=-y/2$: integra y elimina $t$ para la hodógrafa."
+ ]
+}

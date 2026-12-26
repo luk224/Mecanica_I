@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Entramado: reacciones y tensiones",
+  "metodo": "Reacciones con el conjunto; nudo a nudo suponiendo tracción; el último nudo comprueba"
+ },
+ "id": "p4",
+ "etiqueta": "P4",
+ "titulo": "Entramado triangular por el método de los nudos",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §4.17.2-4.17.3, pp. 183-186)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Primero olvídate de las barras: el entramado es un sólido con tres incógnitas de apoyo. ¿Dónde tomas momentos?",
+  "En el nudo $B$ solo hay dos barras: dibuja $T_{BA}$ y $T_{BC}$ saliendo del nudo y plantea $\\sum F_x=\\sum F_y=0$."
+ ]
+}

@@ -89,9 +89,9 @@ class Contenido(unittest.TestCase):
                     m = re.match(r'Examen (\w+ \d{4})(?: \((.*?)\))? P-(\d+)', ref)
                     self.assertTrue(m, ref)
                     if md:
-                        linea = [l for l in md.split('\n') if (f'[{m.group(1)}, {m.group(2)}]' if m.group(2) else f'[{m.group(1)}]') in l and f'P-{m.group(3)}' in l]
-                        if not linea:   # preguntas cruzadas: basta que la convocatoria esté catalogada en el índice
-                            linea = [l for l in md.split('\n') if (f'[{m.group(1)}, {m.group(2)}]' if m.group(2) else f'[{m.group(1)}]') in l]
+                        sem = f' ({m.group(2)})' if m.group(2) else ''
+                        clave = f'{m.group(1)}{sem} P-{m.group(3)}'
+                        linea = [l for l in md.split('\n') if clave in l or (f'[{m.group(1)}, {m.group(2)}]' if m.group(2) else f'[{m.group(1)}]') in l and f'P-{m.group(3)}' in l]
                         self.assertTrue(linea, f'no está en examenes_por_tema.md: {ref}')
 
     def test_pagina_regenerada_igual_a_la_publicada(self):

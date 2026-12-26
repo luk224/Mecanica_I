@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "Sep 2010 R",
+  "tipo": "Aceleración dada en cilíndricas",
+  "metodo": "$a_\\theta=0\\Rightarrow\\rho^2\\dot\\theta=\\text{cte}$; llévala a la ecuación radial y resuelve con las condiciones iniciales"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Aceleración dada en cilíndricas: $\\theta(t)$ y ecuaciones horarias",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2010 (reserva) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "$a_\\theta=0$ equivale a $\\rho^2\\dot\\theta=\\text{cte}$. ¿Cuánto vale la constante con los datos iniciales?",
+  "Sustituye $\\dot\\theta=1/\\rho^2$ en $a_\\rho=\\ddot\\rho-\\rho\\dot\\theta^2=-1$. ¿Qué pasa con $\\rho=1$?"
+ ]
+}

@@ -1,0 +1,17 @@
+<div class="nivel"><b>🔎 Encuentra el error</b><span>Cuatro soluciones con un fallo típico. Localiza dónde se rompe antes de abrir la respuesta: es la mejor forma de que no te pase en el examen.</span></div>
+<details class="mas"><summary>1. Rozamiento «igual a $\mu N$» en una escalera que no desliza <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores">P</span></summary>
+<p class="enun">Escalera homogénea de $4$ m y $400$ N, pared lisa, suelo con $\mu=0{,}5$, inclinada $60^\circ$ sobre el suelo. Calcular la fuerza de rozamiento en el pie.</p>
+<p><b>Solución con fallo.</b> $N_B=P=400$ N, y el rozamiento es $R_B=\mu N_B=0{,}5\cdot400=200$ N.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>$\mu N_B$ es el <i>máximo</i> que puede dar el suelo, no lo que da. El rozamiento es el que pide el equilibrio: momentos respecto al pie, $P\,\tfrac L2\cos60^\circ=N_A\,L\sin60^\circ\Rightarrow N_A=200\cot60^\circ$, y $R_B=N_A\approx\mathbf{115{,}5\ N}$. Como $115{,}5\le200$, no desliza. Solo en el límite (aquí $\alpha=45^\circ$) vale $R_B=\mu N_B$.</p></details></details>
+<details class="mas"><summary>2. Una mesa «en equilibrio» con una normal negativa <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del ejemplo P3)">P</span></summary>
+<p class="enun">En la mesa del ejemplo P3 se pone $Q=300$ N en $E$. Calcular la reacción de la pata $A_1$.</p>
+<p><b>Solución con fallo.</b> Con las ecuaciones de P3, $N_1=100-\tfrac12Q=100-150=-50$ N. La pata $A_1$ tira del suelo con $50$ N y la mesa sigue en equilibrio.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>Un suelo solo puede <i>empujar</i>: $N_i\ge0$. Una normal negativa significa que esa solución no existe: la mesa <b>vuelca</b> alrededor del lado $A_2A_3$ (ya lo hace para $Q\gt200$ N). El centro de gravedad conjunto ha salido del triángulo de apoyo.</p></details></details>
+<details class="mas"><summary>3. El coeficiente de rodadura usado como si fuera $\mu$ <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del ejemplo P2)">P</span></summary>
+<p class="enun">Rodillo de $500$ N y radio $0{,}25$ m con $h=0{,}5$ mm. Fuerza horizontal en el eje para que empiece a rodar.</p>
+<p><b>Solución con fallo.</b> Igual que con el rozamiento, $F=hP=0{,}0005\cdot500=0{,}25$ N.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>$h$ es una <b>longitud</b>: $hP$ es un momento ($0{,}25$ N·m), no una fuerza. La condición es de momentos respecto al contacto: $F\,r=hP\Rightarrow F=hP/r=0{,}25/0{,}25=\mathbf{1\ N}$. Revisar unidades lo habría detectado.</p></details></details>
+<details class="mas"><summary>4. Momentos olvidando una fuerza horizontal <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del ejemplo P4)">P</span></summary>
+<p class="enun">En el entramado del ejemplo P4, calcular la reacción del apoyo móvil $B$.</p>
+<p><b>Solución con fallo.</b> Momentos respecto a $A$: la única fuerza con brazo es la vertical de $1200$ N, así que $3R_B=1200\cdot1{,}5\Rightarrow R_B=600$ N.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>La fuerza horizontal de $600$ N está aplicada en $C$, a $2$ m de altura: también tiene brazo respecto a $A$ (y gira en el mismo sentido que la carga vertical). $3R_B-1200\cdot1{,}5-600\cdot2=0\Rightarrow R_B=\mathbf{1000\ N}$. Una fuerza solo no da momento si su recta pasa por el punto elegido.</p></details></details>

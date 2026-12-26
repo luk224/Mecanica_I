@@ -34,7 +34,7 @@ Estructura: **6 bloques que agrupan 12 temas**, que corresponden a los **capítu
 | **2. Cinemática del movimiento relativo** | 3 | Cinemática del movimiento relativo | §2.1–2.5 | pp. 73–80 | cap. 2: p. 81, sol. pp. 83–92 |
 | **3. Movimiento plano y esférico** | 4 | Movimiento plano | §3.1–3.11 | pp. 97–124 | cap. 3: p. 134, sol. pp. 136–144 (compartidos con T5) |
 | | 5 | Movimiento esférico | §3.12–3.15 | pp. 125–133 | ídem |
-| **4. Estática del punto y de los sistemas** | 6 | Estática del punto | §4.1–4.8 | pp. 149–165 | cap. 4: p. 187, sol. pp. 189–200 (compartidos con T7) |
+| **4. Estática del punto y de los sistemas** | 6 | Estática del punto | §4.1–4.8 | pp. 149–165 | cap. 4: pp. 187–188, sol. pp. 189–199 (compartidos con T7; T7 = 4.5 y 4.6) |
 | | 7 | Estática de los sistemas | §4.9–4.17 | pp. 166–186 | ídem |
 | **5. Estática de hilos** | 8 | Estática de hilos | §5.1–5.9 | pp. 205–225 | cap. 5: p. 226, sol. pp. 227–238 |
 | **6. Dinámica del punto** | 9 | Dinámica del punto material libre | §6.1–6.11 | pp. 243–271 | cap. 6: p. 272, sol. pp. 273–280 |

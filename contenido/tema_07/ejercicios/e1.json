@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "U 4.5",
+  "tipo": "Apoyos lisos, posición de equilibrio",
+  "metodo": "Reacciones normales a lo liso; momentos en un apoyo; combinar las de fuerzas para eliminar la otra reacción; comprobar por tres fuerzas"
+ },
+ "id": "e1",
+ "etiqueta": "E1",
+ "titulo": "Barra apoyada en una semicircunferencia lisa",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 4.5, p. 188 (sol. pp. 196-198)",
+  "txt": "E"
+ },
+ "pistas": [
+  "¿Qué superficie es lisa en $A$? ¿Y en $B$? La reacción en $B$ no es según el radio.",
+  "El triángulo $OAB$ es isósceles: la reacción en $A$ forma $2\\alpha$ con la horizontal. Toma momentos respecto a $A$ y saldrá $R_B$ sin más."
+ ]
+}

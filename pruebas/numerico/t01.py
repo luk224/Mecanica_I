@@ -11,6 +11,8 @@ t = sp.symbols('t', nonnegative=True)
 
 
 def _cero(e):
+    if isinstance(e, sp.MatrixBase):
+        return all(sp.simplify(x) == 0 for x in e)
     return sp.simplify(e) == 0
 
 
@@ -330,3 +332,52 @@ def comprobaciones(c):
     assert _cero((a10 - (a10.dot(tau) * tau + a10.dot(nu) * nu)).norm())        # a en el plano (τ, ν)
     assert (r10.subs(X10, x10) + sp.sqrt(2) * nu) == sp.Matrix([-sp.Rational(1, 2), 0, sp.Rational(5, 4)])
     c('x10', 'a_n = 25√2 ≈ 35,4', an10, 1)
+
+    # ---- Regla 14: las fórmulas derivables salen de las base (líneas «Sale de» y cajas «Base: … ⇒ …»)
+    T = sp.Symbol('t')
+    ro, th, ze, rr, ph = (sp.Function(n)(T) for n in ('rho', 'theta', 'z', 'r', 'phi'))
+    i_, j_, k_ = sp.eye(3).col(0), sp.eye(3).col(1), sp.eye(3).col(2)
+    # unitarios cilíndricos y [1.11]
+    uro = sp.cos(th) * i_ + sp.sin(th) * j_; uth = -sp.sin(th) * i_ + sp.cos(th) * j_
+    assert _cero((sp.diff(uro, T) - sp.diff(th, T) * uth)) and _cero(sp.simplify(sp.diff(uth, T) + sp.diff(th, T) * uro))
+    # r = ρ u_ρ + z k  ->  v [1.6]  ->  a [1.12]
+    rc = ro * uro + ze * k_
+    vc = sp.diff(rc, T)
+    assert _cero(sp.simplify(vc - (sp.diff(ro, T) * uro + ro * sp.diff(th, T) * uth + sp.diff(ze, T) * k_)))
+    ac = sp.diff(vc, T)
+    a_rho = sp.diff(ro, T, 2) - ro * sp.diff(th, T)**2; a_th = ro * sp.diff(th, T, 2) + 2 * sp.diff(ro, T) * sp.diff(th, T)
+    assert _cero(sp.simplify(ac - (a_rho * uro + a_th * uth + sp.diff(ze, T, 2) * k_)))
+    assert _cero(sp.simplify(a_th - sp.diff(ro**2 * sp.diff(th, T), T) / ro))            # a_θ = (1/ρ) d(ρ²θ̇)/dt
+    # esféricas: r = r u_r  ->  v [1.7] y derivadas de los unitarios
+    ur = sp.cos(ph) * sp.cos(th) * i_ + sp.cos(ph) * sp.sin(th) * j_ + sp.sin(ph) * k_
+    ut = -sp.sin(th) * i_ + sp.cos(th) * j_
+    up = -sp.sin(ph) * sp.cos(th) * i_ - sp.sin(ph) * sp.sin(th) * j_ + sp.cos(ph) * k_
+    ur_dot = sp.diff(th, T) * sp.cos(ph) * ut + sp.diff(ph, T) * up
+    assert _cero(sp.simplify(sp.diff(ur, T) - ur_dot))
+    ve = sp.diff(rr * ur, T)
+    assert _cero(sp.simplify(ve - (sp.diff(rr, T) * ur + rr * sp.diff(th, T) * sp.cos(ph) * ut + rr * sp.diff(ph, T) * up)))
+    # intrínsecas: v = vτ, a = v̇τ + (v²/ρ)ν  ->  a_t = v·a/v, a_n = |v×a|/v, ρ = v²/a_n = v³/|v×a|
+    s_, v_, at_, an_ = sp.symbols('s v a_t a_n', positive=True)
+    tau_ = sp.Matrix([1, 0, 0]); nu_ = sp.Matrix([0, 1, 0])
+    va = v_ * tau_; aa = at_ * tau_ + an_ * nu_
+    assert _cero(va.dot(aa) / v_ - at_) and _cero(va.cross(aa).norm() / v_ - an_)
+    assert _cero(sp.sqrt((aa.dot(aa)) - at_**2) - an_)                                   # a_n = √(a² − a_t²)
+    assert _cero(((aa - at_ * tau_) / an_ - nu_).norm())                                  # ν = (a − a_t τ)/a_n
+    S = sp.Function('s')(T)
+    # a_t = v dv/ds  (regla de la cadena)
+    f_ = sp.Function('f'); sx = sp.Symbol('s')
+    vs = f_(sx)
+    assert _cero(sp.diff(vs.subs(sx, S), T) - sp.diff(S, T) * sp.diff(vs, sx).subs(sx, S))
+    # curvatura de z = f(x): 1/ρ = dφ/ds con tanφ = f'  ->  |f''|/(1+f'^2)^{3/2}
+    xx = sp.Symbol('x'); ff = sp.Function('F')(xx)
+    dphi = sp.diff(sp.atan(sp.diff(ff, xx)), xx); dsx = sp.sqrt(1 + sp.diff(ff, xx)**2)
+    assert _cero(sp.simplify(dphi / dsx - sp.diff(ff, xx, 2) / (1 + sp.diff(ff, xx)**2)**sp.Rational(3, 2)))
+    # velocidad areolar: |v_a| = ½ρ²θ̇ ; v_a' = ½ r×a ; v² = ṙ² + r²θ̇² (polares)
+    rp = ro * uro; vp = sp.diff(rp, T)
+    assert _cero(sp.simplify((rp.cross(vp) / 2)[2] - ro**2 * sp.diff(th, T) / 2))
+    ap = sp.diff(vp, T)
+    assert _cero(sp.simplify(sp.diff(rp.cross(vp) / 2, T) - rp.cross(ap) / 2))
+    assert _cero(sp.simplify(vp.dot(vp) - sp.diff(ro, T)**2 - ro**2 * sp.diff(th, T)**2))
+    # cartesianas: v = ẋi + ẏj + żk (derivar con base fija)
+    xf, yf, zf = (sp.Function(n)(T) for n in 'xyz')
+    assert sp.diff(xf * i_ + yf * j_ + zf * k_, T) == sp.diff(xf, T) * i_ + sp.diff(yf, T) * j_ + sp.diff(zf, T) * k_

@@ -58,15 +58,20 @@
   <div><b>4 · Comprueba</b>Unidades ($\rho\dot\theta$ en m/s, no rad/s), un caso conocido (movimiento circular uniforme, recta) y $a_t^2+a_n^2=a^2$.</div>
 </div>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las 6 fórmulas que hay que saber (el resto se deduce de ellas)</h3>
 <table>
-<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
+<tr><th colspan="2">Fórmulas base (los conceptos del Esquema-resumen del capítulo de U, pp. 21-22)</th></tr>
 <tr><td>$\vec v=\dfrac{d\vec r}{dt}=v\,\vec\tau$, $\;v=\dot s$</td><td>Siempre: la velocidad es tangente a la trayectoria y su módulo es la rapidez con que se recorre el arco.</td></tr>
-<tr><td>$\vec a=\dfrac{d\vec v}{dt}=\dfrac{d^2\vec r}{dt^2}$</td><td>Siempre; en cartesianas basta derivar cada componente: $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$.</td></tr>
-<tr><td>$\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$</td><td>Polares o cilíndricas: giros, espirales, curvas dadas como $\rho(\theta)$, hélices.</td></tr>
-<tr><td>$\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</td><td>Ídem para la aceleración. Los términos $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$ son los que se olvidan.</td></tr>
-<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$</td><td>Cuando el enunciado habla de aceleración tangencial o normal, de curvatura o de frenar en una curva.</td></tr>
-<tr><td>$a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\;\rho=\dfrac{v^2}{a_n}$</td><td>Te dan $\vec r(t)$ en cartesianas y piden componentes intrínsecas o el radio de curvatura.</td></tr>
+<tr><td>$\vec a=\dfrac{d\vec v}{dt}=\dfrac{d^2\vec r}{dt^2}$</td><td>Siempre; en cartesianas basta derivar cada componente.</td></tr>
+<tr><td>$\vec r=x\vec\imath+y\vec\jmath+z\vec k$ (base fija)</td><td>Se deriva componente a componente: $\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$.</td></tr>
+<tr><td>$\dot{\vec u}_\rho=\dot\theta\,\vec u_\theta$, $\;\dot{\vec u}_\theta=-\dot\theta\,\vec u_\rho$</td><td>Cuando la base gira (polares, cilíndricas): hay que derivar también los unitarios.</td></tr>
+<tr><td>$\dfrac{d\vec\tau}{ds}=\dfrac{\vec\nu}{\rho}$, $\;\rho=\dfrac{ds}{d\varphi}$</td><td>Curvatura: cuánto gira la tangente por unidad de arco (intrínsecas).</td></tr>
+<tr><td>$\vec v_a=\tfrac12\,\vec r\times\vec v$</td><td>Área barrida por unidad de tiempo; es la clave de las fuerzas centrales.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$</td><td>Se deriva $\vec r=\rho\vec u_\rho+z\vec k$ con la regla del producto y $\dot{\vec u}_\rho$.</td></tr>
+<tr><td>$\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</td><td>Se deriva la velocidad anterior con la misma regla; los términos $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$ vienen de $\dot{\vec u}_\theta$ y $\dot{\vec u}_\rho$.</td></tr>
+<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$</td><td>Se deriva $v\vec\tau$: $\dot v\vec\tau+v\,(d\vec\tau/ds)\,\dot s$, con Frenet y $\dot s=v$.</td></tr>
+<tr><td>$a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\;\rho=\dfrac{v^2}{a_n}$</td><td>Se multiplica la fórmula anterior por $\vec\tau$ (escalar) o por $\vec v=v\vec\tau$ (vectorial; $\vec\tau\times\vec\tau=\vec0$).</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\vec r$ vector de posición; $\vec v$ velocidad; $v$ su módulo (rapidez); $s$ arco recorrido; $\vec\tau$ unitario tangente; $\vec\nu$ unitario normal principal (hacia el centro de curvatura); $\vec a$ aceleración; $a_t$, $a_n$ aceleración tangencial y normal; $\rho$ radio de curvatura (en intrínsecas) o distancia al eje $z$ (en cilíndricas); $\theta$ ángulo polar; $\vec u_\rho,\vec u_\theta,\vec u_z$ unitarios cilíndricos.</p>
 
@@ -162,6 +167,7 @@ $$\vec v_m=\frac{\Delta\vec r}{\Delta t},\qquad \vec v=\lim_{\Delta t\to0}\frac{
 <p>Cuando $\Delta t\to0$, la cuerda $\Delta\vec r$ se confunde con el arco $\Delta s$ y su dirección con la tangente. Por eso</p>
 $$\vec v=\lim_{\Delta t\to0}\frac{\Delta s}{\Delta t}\,\vec\tau=\frac{ds}{dt}\,\vec\tau=v\,\vec\tau\quad\text{[1.4]}$$
 <p>Tres datos en una fórmula: <b>módulo</b> $v=\dot s$ (la rapidez con que se recorre el arco), <b>dirección</b> tangente a la trayectoria y <b>sentido</b> el del movimiento. A la función escalar $v=\dot s(t)$ el libro la llama <b>función cinemática</b>; derivándola otra vez, $a=\ddot s(t)$. Las gráficas $s(t)$, $v(t)$ y $a(t)$ son los <b>diagramas cinemáticos</b> (fig. 1.2 del libro): cada una es la pendiente de la anterior.</p>
+<p class="sale"><b>Sale de:</b> $d\vec r=ds\,\vec\tau$ (el desplazamiento elemental es tangente y de longitud $ds$), luego $d\vec r/dt=(ds/dt)\,\vec\tau$.</p>
   <span class="src" data-l="U" data-ref="U §1.2, pp. 26-27">U p.26</span></div>
 <div class="box warn"><span class="h">Error típico: velocidad media ≠ rapidez media</span>
 <p>$\vec v_m$ usa el desplazamiento (cuerda), no el camino. Tras una vuelta completa a una pista, $\Delta\vec r=\vec 0$ y $\vec v_m=\vec 0$, aunque hayas recorrido $2\pi R$. Solo coinciden en un movimiento rectilíneo sin retroceso.</p>
@@ -189,11 +195,13 @@ $$X=\dot x(t),\qquad Y=\dot y(t),\qquad Z=\dot z(t)$$
 <div class="box thm"><span class="h">Cartesianas</span>
 <p>El elemento de arco es $d\vec s=dx\,\vec\imath+dy\,\vec\jmath+dz\,\vec k$; dividiendo entre $dt$:</p>
 $$\vec v=\frac{d\vec s}{dt}=\frac{dx}{dt}\,\vec\imath+\frac{dy}{dt}\,\vec\jmath+\frac{dz}{dt}\,\vec k=\dot x\,\vec\imath+\dot y\,\vec\jmath+\dot z\,\vec k\quad\text{[1.5]}$$
+<p class="sale"><b>Sale de:</b> [1.3] con $\vec r=x\vec\imath+y\vec\jmath+z\vec k$: la base es fija, así que se deriva cada componente.</p>
   <span class="src" data-l="U" data-ref="U §1.3, p. 28">U p.28</span></div>
 <div class="box def"><span class="h">Cilíndricas $(\rho,\theta,z)$ y polares</span>
 <p>$\rho$ es la distancia al eje $z$, $\theta$ el ángulo con $OX$ de la proyección sobre $xOy$, y $z$ la altura: $x=\rho\cos\theta$, $y=\rho\sin\theta$. En el punto se usa el triedro móvil $\vec u_\rho,\vec u_\theta,\vec u_z$. Un desplazamiento elemental tiene tres partes: alejarse del eje ($d\rho$), girar (un arco $\rho\,d\theta$) y subir ($dz$):</p>
 $$d\vec s=d\rho\,\vec u_\rho+\rho\,d\theta\,\vec u_\theta+dz\,\vec u_z\ \Rightarrow\ \vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z\quad\text{[1.6]}$$
 <p>Con $z=0$ son las <b>polares</b> del plano. Ejemplo: circunferencia de radio $R$ con $\dot\theta=\omega$: $\dot\rho=0$ y $\vec v=R\omega\,\vec u_\theta$, tangente y de módulo $R\omega$.</p>
+<p class="sale"><b>Sale de:</b> [1.3] con $\vec r=\rho\vec u_\rho+z\vec k$: $\dot{\vec r}=\dot\rho\vec u_\rho+\rho\,\dot{\vec u}_\rho+\dot z\vec k$, y $\dot{\vec u}_\rho=\dot\theta\vec u_\theta$ [1.11].</p>
   <span class="src" data-l="U" data-ref="U §1.3, pp. 28-29">U p.28</span></div>
 <figure class="fig" data-svg="../assets/figs/t01/coordenadas-cilindricas.svg">
 <div class="figph" role="img" aria-label="Coordenadas cilíndricas y su triedro móvil" style="aspect-ratio:320/228"></div>
@@ -208,6 +216,7 @@ $$d\vec s=d\rho\,\vec u_\rho+\rho\,d\theta\,\vec u_\theta+dz\,\vec u_z\ \Rightar
 $$x=r\cos\varphi\cos\theta,\quad y=r\cos\varphi\sin\theta,\quad z=r\sin\varphi$$
 <p>El punto está en un «paralelo» de radio $r\cos\varphi$ y en un «meridiano» de radio $r$. Por eso girar $d\theta$ recorre $r\cos\varphi\,d\theta$ y girar $d\varphi$ recorre $r\,d\varphi$:</p>
 $$d\vec s=dr\,\vec u_r+r\cos\varphi\,d\theta\,\vec u_\theta+r\,d\varphi\,\vec u_\varphi\ \Rightarrow\ \vec v=\dot r\,\vec u_r+r\dot\theta\cos\varphi\,\vec u_\theta+r\dot\varphi\,\vec u_\varphi\quad\text{[1.7]}$$
+<p class="sale"><b>Sale de:</b> [1.3] con $\vec r=r\vec u_r$: $\dot{\vec r}=\dot r\vec u_r+r\dot{\vec u}_r$, y $\dot{\vec u}_r=\dot\theta\cos\varphi\,\vec u_\theta+\dot\varphi\,\vec u_\varphi$ (derivar $\vec u_r$ escrito en la base fija).</p>
   <span class="src" data-l="U" data-ref="U §1.3, pp. 29-30">U p.29</span></div>
 <figure class="fig" data-svg="../assets/figs/t01/coordenadas-esfericas.svg">
 <div class="figph" role="img" aria-label="Coordenadas esféricas con φ medido desde el plano xOy" style="aspect-ratio:320/228"></div>
@@ -242,6 +251,7 @@ $$\vec a_m=\frac{\Delta\vec v}{\Delta t},\qquad \vec a=\lim_{\Delta t\to0}\frac{
 <p>Las derivadas sucesivas de la aceleración se llaman sobreaceleraciones de orden $n$:</p>
 $$\vec a^{(n)}=\frac{d^n\vec a}{dt^n}=\frac{d^{n+2}\vec r}{dt^{n+2}}$$
 <p>La de primer orden, $d\vec a/dt$, es la que notas como un tirón cuando un vehículo cambia bruscamente de aceleración; se limita en ascensores y trenes porque produce mareo e incomodidad.</p>
+<p class="sale"><b>Sale de:</b> [1.8] derivada $n$ veces: $\vec a=\ddot{\vec r}$, luego $\vec a^{(n)}=\vec r^{(n+2)}$.</p>
   <span class="src" data-l="U" data-ref="U §1.4, p. 31">U p.31</span></div>
 <details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
 <ol>
@@ -256,6 +266,7 @@ $$\vec a^{(n)}=\frac{d^n\vec a}{dt^n}=\frac{d^{n+2}\vec r}{dt^{n+2}}$$
 <div class="box thm"><span class="h">Cartesianas: derivar cada componente</span>
 $$\vec a=\ddot x\,\vec\imath+\ddot y\,\vec\jmath+\ddot z\,\vec k$$
 <p>Es tan sencillo porque $\vec\imath,\vec\jmath,\vec k$ son fijos. En las demás coordenadas no lo son.</p>
+<p class="sale"><b>Sale de:</b> [1.8] con [1.5]: se deriva otra vez cada componente.</p>
   <span class="src" data-l="U" data-ref="U §1.5, p. 31">U p.31</span></div>
 <div class="box thm"><span class="h">Los unitarios cilíndricos giran con el punto</span>
 <p>Escritos en la base fija, dependen de $\theta$:</p>
@@ -263,6 +274,7 @@ $$\vec u_\rho=\cos\theta\,\vec\imath+\sin\theta\,\vec\jmath,\qquad \vec u_\theta
 <p>Derivando (regla de la cadena, $\theta=\theta(t)$):</p>
 $$\frac{d\vec u_\rho}{dt}=\dot\theta\,\vec u_\theta,\qquad \frac{d\vec u_\theta}{dt}=-\dot\theta\,\vec u_\rho,\qquad \frac{d\vec u_z}{dt}=\vec 0\quad\text{[1.11]}$$
 <p>Regla para recordarlo: al girar, cada unitario «se inclina» hacia el siguiente, con velocidad $\dot\theta$.</p>
+<p class="sale"><b>Sale de:</b> derivar $\vec u_\rho=\cos\theta\,\vec\imath+\sin\theta\,\vec\jmath$ y $\vec u_\theta$ con $\vec\imath,\vec\jmath$ fijos: no hay que memorizar nada, se rehace en dos líneas.</p>
   <span class="src" data-l="U" data-ref="U §1.5, p. 32">U p.32</span></div>
 <figure class="fig" data-svg="../assets/figs/t01/unitarios-polares-giran.svg">
 <div class="figph" role="img" aria-label="Los unitarios polares giran con el punto" style="aspect-ratio:330/215"></div>
@@ -273,6 +285,7 @@ $$\frac{d\vec u_\rho}{dt}=\dot\theta\,\vec u_\theta,\qquad \frac{d\vec u_\theta}
 $$\vec a=\ddot\rho\,\vec u_\rho+\dot\rho\dot\theta\,\vec u_\theta+\dot\rho\dot\theta\,\vec u_\theta+\rho\ddot\theta\,\vec u_\theta-\rho\dot\theta^2\,\vec u_\rho+\ddot z\,\vec u_z$$
 $$\boxed{\ \vec a=\left(\ddot\rho-\rho\dot\theta^{2}\right)\vec u_\rho+\left(\rho\ddot\theta+2\dot\rho\dot\theta\right)\vec u_\theta+\ddot z\,\vec u_z\ }\quad\text{[1.12]}$$
 <p>$-\rho\dot\theta^2$ es el término <b>centrípeto</b>; $2\dot\rho\dot\theta$ aparece al alejarse del eje mientras se gira (es el mismo término que en el tema 3 se llamará de Coriolis). Ejemplo: circular uniforme ($\rho=R$, $\dot\theta=\omega$): $\vec a=-R\omega^2\,\vec u_\rho$, hacia el centro.</p>
+<p class="sale"><b>Sale de:</b> [1.8] aplicada a [1.6] con [1.11]; si se olvida el resultado, se rehace derivando $\rho\vec u_\rho$ dos veces.</p>
   <span class="src" data-l="U" data-ref="U §1.5, pp. 32-33">U p.33</span></div>
 <div class="box tip"><span class="h">Truco: $a_\theta=\dfrac1\rho\dfrac{d}{dt}\left(\rho^2\dot\theta\right)$</span>
 <p>Desarrollando la derivada sale exactamente $\rho\ddot\theta+2\dot\rho\dot\theta$. Así se ve de un vistazo que si $a_\theta=0$ (aceleración radial, central) entonces $\rho^2\dot\theta$ es constante: es la velocidad areolar de la sección 7 y la clave del tema 10.</p>
@@ -288,6 +301,7 @@ $$\dot{\vec u}_r=\dot\theta\cos\varphi\,\vec u_\theta+\dot\varphi\,\vec u_\varph
 <p>y el resultado es</p>
 $$\begin{aligned}\vec a=&\left(\ddot r-r\dot\theta^{2}\cos^{2}\varphi-r\dot\varphi^{2}\right)\vec u_r\\ &+\left(2\dot r\dot\theta\cos\varphi+r\ddot\theta\cos\varphi-2r\dot\theta\dot\varphi\sin\varphi\right)\vec u_\theta\\ &+\left(2\dot r\dot\varphi+r\dot\theta^{2}\sin\varphi\cos\varphi+r\ddot\varphi\right)\vec u_\varphi\end{aligned}\quad\text{[1.16]}$$
 <p><b>No la memorices a ciegas: compruébala.</b> Si el punto se mueve en el plano $xOy$ ($\varphi=0$ constante), queda $a_r=\ddot r-r\dot\theta^2$, $a_\theta=r\ddot\theta+2\dot r\dot\theta$, $a_\varphi=0$: las polares.</p>
+<p class="sale"><b>Sale de:</b> [1.8] aplicada a [1.7] con las derivadas de los unitarios; en el examen basta saber el método y comprobar que con $\varphi=0$ salen las polares.</p>
   <span class="src" data-l="U" data-ref="U §1.5, pp. 33-35">U p.34</span></div>
 <details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
 <ol>
@@ -311,6 +325,7 @@ $$\vec a=\frac{d}{dt}(v\,\vec\tau)=\frac{dv}{dt}\,\vec\tau+v\,\frac{d\vec\tau}{d
 <p>y con $d\vec\tau/ds=\vec\nu/\rho$, $ds/dt=v$:</p>
 $$\boxed{\ \vec a=\frac{dv}{dt}\,\vec\tau+\frac{v^{2}}{\rho}\,\vec\nu\ }\quad\text{[1.18]}$$
 <p>$\vec\nu$ es el unitario normal principal (apunta hacia el centro de curvatura) y $\rho$ el radio de curvatura en ese punto. La aceleración está siempre en el <b>plano osculador</b> ($\vec\tau,\vec\nu$): no tiene componente binormal.</p>
+<p class="sale"><b>Sale de:</b> [1.8] con $\vec v=v\vec\tau$ [1.4]: regla del producto, regla de la cadena ($d\vec\tau/dt=(d\vec\tau/ds)\,v$) y Frenet. Si no te acuerdas, se rehace en una línea.</p>
   <span class="src" data-l="U" data-ref="U §1.6, p. 35">U p.35</span></div>
 <figure class="fig" data-svg="../assets/figs/t01/triedro-intrinseco-at-an.svg">
 <div class="figph" role="img" aria-label="Componentes intrínsecas de la aceleración" style="aspect-ratio:320/210"></div>
@@ -329,6 +344,7 @@ $$\boxed{\ \vec a=\frac{dv}{dt}\,\vec\tau+\frac{v^{2}}{\rho}\,\vec\nu\ }\quad\te
 <p>No hace falta conocer la curva: con $\vec v$ y $\vec a$ en cartesianas,</p>
 $$a_t=\frac{\vec v\cdot\vec a}{v},\qquad a_n=\frac{|\vec v\times\vec a|}{v}=\sqrt{a^2-a_t^2},\qquad \rho=\frac{v^2}{a_n}=\frac{v^3}{|\vec v\times\vec a|}$$
 <p>y los unitarios $\vec\tau=\vec v/v$, $\vec\nu=(\vec a-a_t\vec\tau)/a_n$. Ejemplo completo en <a href="#p1">P1</a>.</p>
+<p class="sale"><b>Sale de:</b> [1.18]: multiplicar escalarmente por $\vec\tau=\vec v/v$ da $a_t=\vec v\cdot\vec a/v$; multiplicar vectorialmente por $\vec v=v\vec\tau$ da $\vec v\times\vec a=v\,a_n\,\vec\tau\times\vec\nu$, de módulo $v\,a_n$; y $\rho=v^2/a_n$ es [1.18].</p>
   <span class="src" data-l="P" data-ref="Explicación propia (consecuencia de U §1.6, [1.18])">P</span></div>
 <div class="box intu"><span class="h">Clasificación de movimientos con $a_t$ y $a_n$</span>
 <table><tr><th></th><th>$a_n=0$</th><th>$a_n\neq0$</th></tr>
@@ -357,6 +373,7 @@ $$\vec v_a=\frac{d\vec S}{dt}=\frac12\left(\vec r\times\vec v\right)\quad\text{[
 <p>Es perpendicular al plano que forman $\vec r$ y $\vec v$. En un movimiento plano, en polares ($\vec r=\rho\,\vec u_\rho$, $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta$):</p>
 $$|\vec v_a|=\tfrac12\,\rho^{2}\,|\dot\theta|\quad\text{[1.20]}$$
 <p>Unidades: m²/s.</p>
+<p class="sale"><b>Sale de:</b> $\vec r\times\Delta\vec r$ es el doble del área del triángulo; dividir entre $\Delta t$ y pasar al límite. En el plano, [1.20] sale de $\vec r=\rho\vec u_\rho$ y [1.6]: $\vec r\times\vec v=\rho^2\dot\theta\,\vec u_\rho\times\vec u_\theta$.</p>
   <span class="src" data-l="U" data-ref="U §1.7, pp. 36-37">U p.36</span></div>
 <figure class="fig" data-svg="../assets/figs/t01/velocidad-areolar.svg">
 <div class="figph" role="img" aria-label="Área barrida por el vector de posición" style="aspect-ratio:320/205"></div>
@@ -366,6 +383,7 @@ $$|\vec v_a|=\tfrac12\,\rho^{2}\,|\dot\theta|\quad\text{[1.20]}$$
 <p>Derivando con la regla del producto, y como $\vec v\times\vec v=\vec 0$:</p>
 $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right)=\tfrac12\,\vec r\times\vec a$$
 <p>Si la aceleración es <b>central</b> (paralela a $\vec r$, dirigida hacia $O$ o desde $O$), $\vec r\times\vec a=\vec 0$ y $\vec v_a$ es constante: el movimiento es plano y barre áreas iguales en tiempos iguales (segunda ley de Kepler). En polares, $\rho^2\dot\theta=\text{cte}$: cuanto más cerca de $O$, más deprisa gira. Ejemplo con números en <a href="#p3">P3</a>.</p>
+<p class="sale"><b>Sale de:</b> derivar [1.19] ($\vec v\times\vec v=\vec0$); si $\vec a\parallel\vec r$, $\vec r\times\vec a=\vec0$.</p>
   <span class="src" data-l="P" data-ref="Explicación propia (consecuencia de U §1.7, [1.19])">P</span></div>
 <div class="box warn"><span class="h">Error típico</span>
 <p>Confundir la velocidad areolar (m²/s) con la velocidad angular $\dot\theta$ (rad/s) o con la rapidez (m/s); o suponer $\dot\theta$ constante en un movimiento central: lo constante es $\rho^2\dot\theta$, no $\dot\theta$.</p>
@@ -408,9 +426,9 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
 <details class="mas pasos"><summary>Solución completa</summary>
 <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Cartesianas: $\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\;\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</li>
-      <li>Intrínsecas: $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}=\sqrt{a^2-a_t^2}$, $\;\rho=\dfrac{v^2}{a_n}$</li>
-      <li>Unitarios: $\vec\tau=\vec v/v$, $\;\vec\nu=(\vec a-a_t\vec\tau)/a_n$</li>
+      <li>Base: $\vec v=d\vec r/dt$, $\vec a=d\vec v/dt$ $\Rightarrow$ cartesianas: $\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\;\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</li>
+      <li>Base: $\vec v=v\vec\tau$ y $\vec a=\dot v\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ $\Rightarrow$ $a_t=\dfrac{\vec v\cdot\vec a}{v}$ (producto escalar por $\vec\tau$), $\;a_n=\dfrac{|\vec v\times\vec a|}{v}=\sqrt{a^2-a_t^2}$ (producto vectorial por $\vec v$), $\;\rho=\dfrac{v^2}{a_n}$</li>
+      <li>Unitarios: $\vec\tau=\vec v/v$, $\;\vec\nu=(\vec a-a_t\vec\tau)/a_n$ (de $\vec a=a_t\vec\tau+a_n\vec\nu$)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $\vec v$ velocidad; $v$ su módulo; $\vec a$ aceleración; $a_t$, $a_n$ aceleración tangencial y normal; $\rho$ radio de curvatura; $\vec\tau$, $\vec\nu$ unitarios tangente y normal principal.</p></div>
   <ol class="steps">
@@ -448,7 +466,7 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>La velocidad es tangente a la trayectoria (U §1.2)</li>
+      <li>Base: $\vec v=d\vec r/dt=v\,\vec\tau$ [1.3]-[1.4] $\Rightarrow$ la velocidad es tangente a la trayectoria (U §1.2)</li>
       <li>Recta tangente a $y=f(x)$ en $P$: $\;y-y_P=f'(x_P)\,(x-x_P)$</li>
       <li>Hodógrafa: curva de puntos $X=\dot x$, $Y=\dot y$</li>
     </ul>
@@ -492,8 +510,8 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$; $\ \vec a=(\ddot\rho-\rho\dot\theta^2)\,\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\,\vec u_\theta+\ddot z\,\vec u_z$</li>
-      <li>Intrínsecas: $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\ a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\ \rho_c=\dfrac{v^2}{a_n}$ (U §1.6)</li>
+      <li>Base: $\vec v=d\vec r/dt$, $\vec a=d\vec v/dt$ y [1.11] $\Rightarrow$ cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$; $\ \vec a=(\ddot\rho-\rho\dot\theta^2)\,\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\,\vec u_\theta+\ddot z\,\vec u_z$</li>
+      <li>Base: $\vec a=\dot v\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ $\Rightarrow$ $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\ a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\ \rho_c=\dfrac{v^2}{a_n}$ (U §1.6)</li>
     </ul></div>
   <ol class="steps">
     <li><b>Velocidad</b> ($\dot\rho=0$, $\dot\theta=\omega$):
@@ -540,7 +558,7 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$a_\rho=\ddot\rho-\rho\dot\theta^2$, $\quad a_\theta=\rho\ddot\theta+2\dot\rho\dot\theta=\dfrac1\rho\dfrac{d}{dt}\big(\rho^2\dot\theta\big)$, $\quad a_z=\ddot z$ (U §1.5)</li>
+      <li>Base: $\vec a=d\vec v/dt$, [1.11] $\Rightarrow$ $a_\rho=\ddot\rho-\rho\dot\theta^2$, $\quad a_\theta=\rho\ddot\theta+2\dot\rho\dot\theta=\dfrac1\rho\dfrac{d}{dt}\big(\rho^2\dot\theta\big)$, $\quad a_z=\ddot z$ (U §1.5; se rehace derivando $\dot\rho\vec u_\rho+\rho\dot\theta\vec u_\theta+\dot z\vec k$; la forma con $d(\rho^2\dot\theta)/dt$ sale de desarrollar la derivada)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $\rho$ distancia al eje $z$; $\theta$ ángulo polar; $z$ altura; $\dot\theta$ velocidad angular.</p></div>
   <ol class="steps">
@@ -585,8 +603,9 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>La velocidad es tangente a la trayectoria: $\vec\tau=\vec v/|\vec v|$ (U §1.6)</li>
-      <li>Curva plana $z=f(x)$: $\ \dot z=f'(x)\,\dot x$, $\quad\dfrac1{\rho}=\dfrac{|f''|}{(1+f'^2)^{3/2}}$</li>
+      <li>Base: $\vec v=v\vec\tau$ $\Rightarrow$ $\vec\tau=\vec v/|\vec v|$ (la velocidad es tangente a la trayectoria, U §1.6)</li>
+      <li>Curva plana $z=f(x)$: $\ \dot z=f'(x)\,\dot x$ (regla de la cadena)</li>
+      <li>Base: $\rho=ds/d\varphi$ con $\tan\varphi=f'$ $\Rightarrow$ $\dfrac1{\rho}=\dfrac{|f''|}{(1+f'^2)^{3/2}}$ (porque $d\varphi=\frac{f''}{1+f'^2}dx$ y $ds=\sqrt{1+f'^2}\,dx$)</li>
       <li>Triedro: $\vec\nu$ hacia el centro de curvatura (lado cóncavo), $\vec\beta=\vec\tau\times\vec\nu$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $\vec\tau$ tangente; $\vec\nu$ normal principal; $\vec\beta$ binormal; $\rho$ radio de curvatura.</p></div>
@@ -640,7 +659,7 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Condición de ligadura: $x^2+y^2=R^2$ (derivada: $x\dot x+y\dot y=0$)</li>
-      <li>$\vec v=\dot x\,\vec\imath+\dot y\,\vec\jmath$, $\quad\vec a=\ddot x\,\vec\imath+\ddot y\,\vec\jmath$</li>
+      <li>Base: $\vec v=d\vec r/dt$, $\vec a=d\vec v/dt$ $\Rightarrow$ $\vec v=\dot x\,\vec\imath+\dot y\,\vec\jmath$, $\quad\vec a=\ddot x\,\vec\imath+\ddot y\,\vec\jmath$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $(x,y)$ posición de $P$; $v_d$ velocidad de la proyección; $\theta$ ángulo de $\overrightarrow{OP}$ con $OX$ ($x=R\cos\theta$, $y=R\sin\theta$).</p></div>
   <ol class="steps">
@@ -686,8 +705,8 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>La velocidad es tangente a la trayectoria (U §1.2); tangente a $y^2=2px$ en $(x,y)$: $\;y\,Y'=p\,(x+X')$</li>
-      <li>$\vec v=\overrightarrow{PP_0}$ y $\vec v=\dot x\,\vec\imath+\dot y\,\vec\jmath$</li>
+      <li>Base: $\vec v=d\vec r/dt=v\vec\tau$ $\Rightarrow$ la velocidad es tangente a la trayectoria (U §1.2); tangente a $y^2=2px$ en $(x,y)$: $\;y\,Y'=p\,(x+X')$</li>
+      <li>Base: $\vec v=\dot x\,\vec\imath+\dot y\,\vec\jmath$ (derivar $\vec r$ con base fija); $\vec v=\overrightarrow{PP_0}$ (la velocidad se dibuja con origen en $P$)</li>
       <li>Hodógrafa: curva de puntos $(X,Y)=(\dot x,\dot y)$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $p$ parámetro de la parábola; $P(x,y)$ posición del punto; $P_0$ extremo del vector velocidad dibujado en $P$; $(X',Y')$ punto cualquiera de la recta tangente; $X,Y$ coordenadas en el plano de la hodógrafa.</p></div>
@@ -738,7 +757,7 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$ (U §1.3)</li>
+      <li>Base: $\vec v=d\vec r/dt$ y [1.11] $\Rightarrow$ cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$ (U §1.3; derivar $\rho\vec u_\rho+z\vec k$)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $\rho$ distancia al eje $OZ$; $\theta$ ángulo polar; $z$ altura; $\vec u_\rho,\vec u_\theta,\vec u_z$ unitarios cilíndricos.</p></div>
   <ol class="steps">
@@ -790,7 +809,7 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Polares: $a_r=\ddot r-r\dot\theta^2$, $\quad a_\theta=r\ddot\theta+2\dot r\dot\theta$ (U §1.5)</li>
+      <li>Base: $\vec a=d\vec v/dt$, [1.11] $\Rightarrow$ polares: $a_r=\ddot r-r\dot\theta^2$, $\quad a_\theta=r\ddot\theta+2\dot r\dot\theta$ (U §1.5; se rehace derivando $\dot r\vec u_r+r\dot\theta\vec u_\theta$)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $r$ distancia a $O$ (coordenada polar); $\theta$ ángulo polar; $a_r,a_\theta$ componentes radial y transversal de la aceleración.</p></div>
   <ol class="steps">
@@ -839,8 +858,8 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Polares: $x=r\cos\theta$, $y=r\sin\theta$, $r^2=x^2+y^2$</li>
-      <li>Velocidad areolar: $\dfrac{dA}{dt}=\dfrac12\,r^2\dot\theta$ (U §1.7)</li>
-      <li>Velocidad en polares: $v^2=\dot r^2+r^2\dot\theta^2$</li>
+      <li>Base: $\vec v_a=\tfrac12\vec r\times\vec v$ [1.19] $\Rightarrow$ $\dfrac{dA}{dt}=\dfrac12\,r^2\dot\theta$ (U §1.7)</li>
+      <li>Base: $\vec v=d\vec r/dt$ y [1.11] $\Rightarrow$ $v^2=\dot r^2+r^2\dot\theta^2$ (módulo de $\dot r\vec u_r+r\dot\theta\vec u_\theta$)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $r$ distancia al origen; $\theta$ ángulo polar; $A$ área barrida por el vector de posición; $\omega=\dot\theta$.</p></div>
   <ol class="steps">
@@ -887,7 +906,7 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Trayectoria: $\dfrac{dy}{dx}=\dfrac{\dot y}{\dot x}$ (variables separables)</li>
+      <li>Base: $\vec v=d\vec r/dt$ $\Rightarrow$ $\dot x$, $\dot y$ son las componentes de $\vec v$; trayectoria: $\dfrac{dy}{dx}=\dfrac{\dot y}{\dot x}$ (regla de la cadena; variables separables)</li>
       <li>Ecuación lineal $\ddot x=k^2x$: solución con $\cosh kt$ y $\sinh kt$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $k=\sqrt{ab}$ (con $ab\gt0$); si $ab\lt0$, $\Omega=\sqrt{-ab}$ y las soluciones son trigonométricas.</p></div>
@@ -933,7 +952,7 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Misil: $\dot x=kv\cos\varphi$, $\ \dot y=kv\sin\varphi$ (la velocidad apunta al avión)</li>
+      <li>Base: $\vec v=v\vec\tau$ $\Rightarrow$ misil: $\dot x=kv\cos\varphi$, $\ \dot y=kv\sin\varphi$ (la velocidad apunta al avión)</li>
       <li>Geometría: $D\cos\varphi=vt-x$, $\ D\sin\varphi=h-y$</li>
       <li>Tangente del ángulo mitad: $u=\tan\dfrac\varphi2$, $\ \sin\varphi=\dfrac{2u}{1+u^2}$, $\ \cos\varphi=\dfrac{1-u^2}{1+u^2}$</li>
     </ul></div>
@@ -979,8 +998,8 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Polares: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta$, $\;\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta$</li>
-      <li>Intrínsecas: $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\sqrt{a^2-a_t^2}$, $\;R_c=\dfrac{v^2}{a_n}$</li>
+      <li>Base: $\vec v=d\vec r/dt$, $\vec a=d\vec v/dt$, $\dot{\vec u}_\rho=\dot\theta\vec u_\theta$, $\dot{\vec u}_\theta=-\dot\theta\vec u_\rho$ $\Rightarrow$ polares: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta$, $\;\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta$ (derivar $\rho\vec u_\rho$ dos veces)</li>
+      <li>Base: $\vec a=a_t\vec\tau+a_n\vec\nu$ $\Rightarrow$ $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\sqrt{a^2-a_t^2}$, $\;R_c=\dfrac{v^2}{a_n}$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $\rho$ distancia al polo (coordenada polar); $\theta$ ángulo polar; $\omega$ velocidad angular; $b$ parámetro de la cardioide; $R_c$ radio de curvatura (lo llamamos así para no confundirlo con la coordenada $\rho$).</p></div>
   <ol class="steps">
@@ -1018,7 +1037,7 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Cartesianas: $\vec v=\dot x\vec\imath+\dot y\vec\jmath$, $\;\vec a=\ddot x\vec\imath+\ddot y\vec\jmath$</li>
+      <li>Base: $\vec v=d\vec r/dt$ [1.3] y $\vec a=d\vec v/dt$ [1.8] $\Rightarrow$ cartesianas: $\vec v=\dot x\vec\imath+\dot y\vec\jmath$, $\;\vec a=\ddot x\vec\imath+\ddot y\vec\jmath$ (base fija: se deriva cada componente)</li>
       <li>Vector paralelo a la recta $y=ax$ $\iff$ su componente $y$ es $a$ veces la $x$</li>
       <li>Derivar la trayectoria (regla de la cadena): $\dfrac{d}{dt}(y^2)=2y\dot y$</li>
       <li>Variables separables: $\dfrac{dy}{dt}=f(y)\Rightarrow\displaystyle\int\frac{dy}{f(y)}=\int dt$</li>
@@ -1062,9 +1081,9 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Velocidad areolar: $\vec v_a=\tfrac12(\vec r\times\vec v)$; en el plano, $|\vec v_a|=\tfrac12\rho^2\dot\theta$</li>
-      <li>Su derivada: $\dfrac{d\vec v_a}{dt}=\tfrac12(\vec v\times\vec v+\vec r\times\vec a)=\tfrac12\,\vec r\times\vec a$</li>
-      <li>Área barrida en un periodo $T$, si $\vec v_a$ es constante: $S=|\vec v_a|\,T$</li>
+      <li>Base: velocidad areolar $\vec v_a=\tfrac12(\vec r\times\vec v)$ [1.19] $\Rightarrow$ en el plano, $|\vec v_a|=\tfrac12\rho^2\dot\theta$ (con $\vec r=\rho\vec u_\rho$ y $\vec v$ en polares)</li>
+      <li>Base: $\vec v_a=\tfrac12(\vec r\times\vec v)$ $\Rightarrow$ $\dfrac{d\vec v_a}{dt}=\tfrac12(\vec v\times\vec v+\vec r\times\vec a)=\tfrac12\,\vec r\times\vec a$ (derivar el producto)</li>
+      <li>Área barrida en un periodo $T$, si $\vec v_a$ es constante: $S=|\vec v_a|\,T$ (integrar $dS/dt=|\vec v_a|$)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $A,B$ semiejes de la elipse; $\omega$ pulsación; $\vec v_a$ velocidad areolar; $\rho,\theta$ coordenadas polares del punto; $T$ periodo; $S$ área.</p></div>
   <ol class="steps">
@@ -1104,9 +1123,9 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Intrínsecas: $a_t=\dfrac{dv}{dt}$, $\;a_n=\dfrac{v^2}{\rho}$</li>
+      <li>Base: $\vec v=v\,\vec\tau$ y $d\vec\tau/ds=\vec\nu/\rho$ $\Rightarrow$ $\vec a=\dot v\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$ $\Rightarrow$ $a_t=\dfrac{dv}{dt}$, $\;a_n=\dfrac{v^2}{\rho}$ (derivar $v\vec\tau$)</li>
       <li>Regla de la cadena: $\dfrac{dv}{dt}=\dfrac{dv}{ds}\dfrac{ds}{dt}=v\dfrac{dv}{ds}$</li>
-      <li>Curva plana: $\rho=\dfrac{ds}{d\varphi}$; $\;dx=ds\cos\varphi$, $\;dy=ds\sin\varphi$</li>
+      <li>Base: $\rho=\dfrac{ds}{d\varphi}$ $\Rightarrow$ curva plana: $dx=ds\cos\varphi$, $\;dy=ds\sin\varphi$ (se proyecta $d\vec r=ds\,\vec\tau$)</li>
       <li>$\displaystyle\int e^{m\varphi}\cos\varphi\,d\varphi=\frac{e^{m\varphi}(m\cos\varphi+\sin\varphi)}{1+m^2}$, $\;\displaystyle\int e^{m\varphi}\sin\varphi\,d\varphi=\frac{e^{m\varphi}(m\sin\varphi-\cos\varphi)}{1+m^2}$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $a,b$ aceleraciones tangencial y normal (constantes); $v$ rapidez; $s$ arco recorrido desde el punto inicial; $\rho$ radio de curvatura; $\varphi$ ángulo de la tangente con $OX$; $v_0$ rapidez inicial.</p></div>
@@ -1144,8 +1163,8 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
 <p class="enun">Un punto describe una hélice: $\rho=R$, $\theta=\omega t$, $z=c\,t$, con $R=2$ m, $\omega=3$ rad/s y $c=4$ m/s. Calcular la velocidad, la aceleración, sus componentes intrínsecas y el radio de curvatura de la trayectoria.</p>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$, $\;\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</li>
-      <li>Intrínsecas: $a_t=dv/dt$, $\;a_n=\sqrt{a^2-a_t^2}$, $\;R_c=v^2/a_n$</li>
+      <li>Base: $\vec v=d\vec r/dt$, $\vec a=d\vec v/dt$ y [1.11] $\Rightarrow$ cilíndricas: $\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$, $\;\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$ (derivar $\rho\vec u_\rho+z\vec k$)</li>
+      <li>Base: $\vec v=v\vec\tau$, $\vec a=\dot v\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ $\Rightarrow$ $a_t=dv/dt$, $\;a_n=\sqrt{a^2-a_t^2}$, $\;R_c=v^2/a_n$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $R$ radio del cilindro; $\omega$ velocidad angular; $c$ velocidad de avance según $z$; $R_c$ radio de curvatura.</p></div>
   <ol class="steps">
@@ -1166,9 +1185,9 @@ $$\frac{d\vec v_a}{dt}=\tfrac12\left(\vec v\times\vec v+\vec r\times\vec a\right
 <p class="enun">Un punto recorre una circunferencia de radio $R=4$ m partiendo del reposo, con ley horaria $s(t)=t^3$ (SI). En $t=2$ s calcular la rapidez, $a_t$, $a_n$, el módulo de la aceleración y el ángulo que forma con la velocidad. ¿En qué instante son iguales $a_t$ y $a_n$?</p>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Función cinemática: $v=\dot s$, $\;a_t=\dot v=\ddot s$</li>
-      <li>Aceleración normal en una circunferencia: $a_n=v^2/R$</li>
-      <li>$a=\sqrt{a_t^2+a_n^2}$; ángulo con la velocidad: $\tan\beta=a_n/a_t$</li>
+      <li>Base: $\vec v=v\vec\tau$ con $v=\dot s$ $\Rightarrow$ función cinemática: $v=\dot s$, $\;a_t=\dot v=\ddot s$</li>
+      <li>Base: $d\vec\tau/ds=\vec\nu/\rho$ $\Rightarrow$ $\vec a=\dot v\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ $\Rightarrow$ en una circunferencia ($\rho=R$): $a_n=v^2/R$</li>
+      <li>$a=\sqrt{a_t^2+a_n^2}$ (componentes perpendiculares); ángulo con la velocidad: $\tan\beta=a_n/a_t$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $s$ arco recorrido; $v$ rapidez; $R$ radio; $\beta$ ángulo entre $\vec a$ y $\vec v$.</p></div>
   <ol class="steps">
@@ -1234,20 +1253,23 @@ La aceleración está siempre en el plano osculador (el de $\vec\tau$ y $\vec\nu
 </details>
 <h2 id="chuleta"><span class="n">9</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Situación</th><th>Ecuaciones clave</th></tr>
-<tr><td>Posición, velocidad, aceleración</td><td>$\vec r(t)=\overrightarrow{OP}$; $\vec v=d\vec r/dt=v\vec\tau$ [1.3]-[1.4]; $\vec a=d\vec v/dt=d^2\vec r/dt^2$ [1.8]</td></tr>
-<tr><td>Valores medios</td><td>$\vec v_m=\Delta\vec r/\Delta t$; $\vec a_m=\Delta\vec v/\Delta t$</td></tr>
-<tr><td>Arco y rapidez</td><td>$ds=\sqrt{dx^2+dy^2+dz^2}$; $v=\dot s$; $a_t=\ddot s$</td></tr>
-<tr><td>Cartesianas</td><td>$\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$ [1.5]; $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</td></tr>
-<tr><td>Cilíndricas (polares si $z=0$)</td><td>$\vec v=\dot\rho\vec u_\rho+\rho\dot\theta\vec u_\theta+\dot z\vec u_z$ [1.6]; $\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\vec u_z$ [1.12]</td></tr>
-<tr><td>Unitarios polares</td><td>$\dot{\vec u}_\rho=\dot\theta\vec u_\theta$, $\dot{\vec u}_\theta=-\dot\theta\vec u_\rho$ [1.11]</td></tr>
-<tr><td>Esféricas ($\varphi$ desde el plano $xOy$)</td><td>$\vec v=\dot r\vec u_r+r\dot\theta\cos\varphi\,\vec u_\theta+r\dot\varphi\,\vec u_\varphi$ [1.7]; $\vec a$: fórmula [1.16]</td></tr>
-<tr><td>Intrínsecas</td><td>$\vec a=\dfrac{dv}{dt}\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ [1.18]; Frenet $d\vec\tau/ds=\vec\nu/\rho$</td></tr>
-<tr><td>Intrínsecas desde $\vec r(t)$</td><td>$a_t=\vec v\cdot\vec a/v$; $a_n=|\vec v\times\vec a|/v=\sqrt{a^2-a_t^2}$; $\rho=v^2/a_n$; $\vec\nu=(\vec a-a_t\vec\tau)/a_n$</td></tr>
-<tr><td>Datos intrínsecos ($a_t$, $a_n$)</td><td>$a_t=v\,dv/ds$; curva plana: $\rho=ds/d\varphi$, $dx=ds\cos\varphi$, $dy=ds\sin\varphi$</td></tr>
-<tr><td>Hodógrafa</td><td>curva $(\dot x,\dot y,\dot z)$: extremo de $\vec v$ llevado a un origen fijo</td></tr>
-<tr><td>Sobreaceleración</td><td>$\vec a^{(n)}=d^n\vec a/dt^n=d^{n+2}\vec r/dt^{n+2}$</td></tr>
-<tr><td>Velocidad areolar</td><td>$\vec v_a=\tfrac12\vec r\times\vec v$ [1.19]; plano: $|\vec v_a|=\tfrac12\rho^2\dot\theta$ [1.20]; constante si $\vec a\parallel\vec r$</td></tr>
+<tr><th colspan="2">Fórmulas base (los conceptos del Esquema-resumen del capítulo de U, pp. 21-22)</th></tr>
+<tr><td>Velocidad</td><td>$\vec v=d\vec r/dt$ [1.3]; $\vec v=v\vec\tau$ con $v=\dot s$ [1.4] (el desplazamiento $d\vec r=ds\,\vec\tau$ es tangente)</td></tr>
+<tr><td>Aceleración</td><td>$\vec a=d\vec v/dt=d^2\vec r/dt^2$ [1.8]</td></tr>
+<tr><td>Unitarios polares móviles</td><td>$\dot{\vec u}_\rho=\dot\theta\vec u_\theta$, $\dot{\vec u}_\theta=-\dot\theta\vec u_\rho$ [1.11] (un unitario solo gira)</td></tr>
+<tr><td>Curvatura y Frenet</td><td>$\rho=ds/d\varphi$ ($\varphi$ ángulo de la tangente); $d\vec\tau/ds=\vec\nu/\rho$</td></tr>
+<tr><td>Velocidad areolar</td><td>$\vec v_a=\tfrac12\vec r\times\vec v$ [1.19]</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Valores medios y arco</td><td>$\vec v_m=\Delta\vec r/\Delta t$, $\vec a_m=\Delta\vec v/\Delta t$ son las definiciones antes del límite; $ds=\sqrt{dx^2+dy^2+dz^2}$ es el módulo de $d\vec r$</td></tr>
+<tr><td>Cartesianas</td><td>$\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$ [1.5]; $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$: derivar cada componente (base fija)</td></tr>
+<tr><td>Cilíndricas (polares si $z=0$)</td><td>$\vec v=\dot\rho\vec u_\rho+\rho\dot\theta\vec u_\theta+\dot z\vec u_z$ [1.6]: derivar $\vec r=\rho\vec u_\rho+z\vec k$ con [1.11]. $\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\vec u_z$ [1.12]: derivar $\vec v$ con [1.11]</td></tr>
+<tr><td>Esféricas ($\varphi$ desde el plano $xOy$)</td><td>$\vec v=\dot r\vec u_r+r\dot\theta\cos\varphi\,\vec u_\theta+r\dot\varphi\,\vec u_\varphi$ [1.7]: derivar $\vec r=r\vec u_r$; $\vec a$ [1.16]: derivar otra vez (o comprobar que con $\varphi=0$ salen las polares)</td></tr>
+<tr><td>Intrínsecas</td><td>$\vec a=\dfrac{dv}{dt}\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ [1.18]: derivar $v\vec\tau$ y usar Frenet con $ds/dt=v$; $a_t=dv/dt$, $a_n=v^2/\rho$</td></tr>
+<tr><td>Intrínsecas desde $\vec r(t)$</td><td>$a_t=\vec v\cdot\vec a/v$ (multiplicar [1.18] escalarmente por $\vec\tau$); $a_n=|\vec v\times\vec a|/v=\sqrt{a^2-a_t^2}$ ($\vec\tau\times\vec\tau=\vec0$); $\rho=v^2/a_n$; $\vec\nu=(\vec a-a_t\vec\tau)/a_n$</td></tr>
+<tr><td>Datos intrínsecos</td><td>$a_t=v\,dv/ds$ (regla de la cadena); $dx=ds\cos\varphi$, $dy=ds\sin\varphi$ (proyectar $d\vec r=ds\,\vec\tau$); curva $z=f(x)$: $1/\rho=|f''|/(1+f'^2)^{3/2}$ (de $\rho=ds/d\varphi$ con $\tan\varphi=f'$)</td></tr>
+<tr><td>Hodógrafa</td><td>curva $(\dot x,\dot y,\dot z)$: extremo de $\vec v$ llevado a un origen fijo (definición)</td></tr>
+<tr><td>Sobreaceleración</td><td>$\vec a^{(n)}=d^n\vec a/dt^n=d^{n+2}\vec r/dt^{n+2}$: derivar [1.8] $n$ veces</td></tr>
+<tr><td>Areolar en el plano; central</td><td>$|\vec v_a|=\tfrac12\rho^2\dot\theta$ [1.20]: $\vec r=\rho\vec u_\rho$ y $\vec v$ en [1.19]; $d\vec v_a/dt=\tfrac12\vec r\times\vec a$, luego constante si $\vec a\parallel\vec r$</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\vec r$ vector de posición; $\vec v$ velocidad; $v$ rapidez; $s$ arco recorrido; $\vec\tau$ unitario tangente; $\vec\nu$ unitario normal principal; $\vec a$ aceleración; $a_t$ aceleración tangencial; $a_n$ aceleración normal; $\rho$ radio de curvatura (intrínsecas) o distancia al eje $z$ (cilíndricas); $\theta$ ángulo polar (acimut); $z$ altura; $r$ distancia al origen (esféricas); $\varphi$ ángulo con el plano $xOy$ (esféricas) o ángulo de la tangente con $OX$ (curva plana); $\vec u_\rho,\vec u_\theta,\vec u_z,\vec u_r,\vec u_\varphi$ unitarios de cada sistema; $\vec v_a$ velocidad areolar.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>

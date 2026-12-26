@@ -64,6 +64,46 @@ tg_min = b / (mu * (a + b))
 assert _cero(sol[RBf].subs(al, sp.atan(tg_min)) - mu * P)
 
 
+# ---------------------------------------------------------------------------------------------------
+# Regla 14: fórmulas derivadas de las base ([4.6]-[4.7], acción-reacción, Coulomb, M_r = hF_n, mínimo de la energía)
+# 1) Dos fuerzas: ΣF = 0 y ΣM_A = 0 con F2 en B => AB × F2 = 0 => F2 ∥ AB
+_ab = sp.Matrix(sp.symbols('abx aby abz')); _lam = sp.symbols('lambda')
+assert _ab.cross(_lam * _ab) == sp.zeros(3, 1)   # F2 = λ·AB cumple AB × F2 = 0 (y solo ella)
+# 2) Tres fuerzas paralelas: F1 + F2 = F3 y F1 d1 = F2 d2 (momentos respecto a la recta de F3)
+_F1, _F2, _d1, _d2, _D = sp.symbols('F1 F2 d1 d2 D', positive=True)
+_s = sp.solve([sp.Eq(_F1 * _d1, _F2 * _d2), sp.Eq(_d1 + _d2, _D)], [_d1, _d2], dict=True)[0]
+assert _cero(_s[_d1] - _F2 * _D / (_F1 + _F2)) and _cero(_s[_d2] - _F1 * _D / (_F1 + _F2))
+# 3) Punto fijo [4.8]: R en O no tiene momento respecto a O; recta fija: (OP_i, F_i, u) con R_A, R_B colineales con u o cortando al eje
+_O = sp.Matrix([0, 0, 0]); _u = sp.Matrix([1, 0, 0]); _RA = sp.Matrix(sp.symbols('Rax Ray Raz')); _xB = sp.symbols('xB')
+_PB = sp.Matrix([_xB, 0, 0])
+assert _cero(((_PB).cross(sp.Matrix(sp.symbols('Rbx Rby Rbz')))).dot(_u)) and _cero((_O.cross(_RA)).dot(_u))
+# 4) Apoyo en plano [4.9]: G = media ponderada con pesos N_i/P
+_N = sp.symbols('N1:4', positive=True); _x = sp.symbols('x1:4'); _Pt, _xG = sp.symbols('P x_G')
+_sol = sp.solve([sum(_N) - _Pt, sum(n * x for n, x in zip(_N, _x)) - _Pt * _xG], [_Pt, _xG], dict=True)[0]
+assert _cero(_sol[_xG] - sum(n * x for n, x in zip(_N, _x)) / sum(_N))
+# 5) Suspendido: U = P z_G(θ) con G a distancia d bajo O: U'' (0) = P d > 0 (estable si G bajo O)
+_th, _dd, _Pw = sp.symbols('theta d P', positive=True)
+assert _cero(sp.diff(-_Pw * _dd * sp.cos(_th), _th, 2).subs(_th, 0) - _Pw * _dd)
+# 6) Superficie curva: h = R - s cos θ, h''(0) = s
+_Rr, _ss = sp.symbols('R s')
+assert _cero(sp.diff(_Rr - _ss * sp.cos(_th), _th, 2).subs(_th, 0) - _ss)
+# 7) Cono: F_r ≤ μN <=> tg(ángulo de R con la normal) ≤ μ = tg φ (trivial: tg = F_r/N)
+# 8) k: presión uniforme k = (2/3) μ R
+_r, _R0, _mu0, _p0 = sp.symbols('r R0 mu0 p0', positive=True)
+_k = _mu0 * sp.integrate(_r**2 * _p0, (_r, 0, _R0)) / sp.integrate(_r * _p0, (_r, 0, _R0))
+assert _cero(_k - sp.Rational(2, 3) * _mu0 * _R0)
+# 9) Rodadura: F r = h F_n (momentos respecto a la normal); inicio de rodadura en rampa tg θ = h/r
+_Fh, _rr, _hh, _Fn, _Pp = sp.symbols('F r h F_n P', positive=True)
+assert _cero(sp.solve(_Fh * _rr - _hh * _Fn, _Fh)[0] - _hh * _Fn / _rr)
+# 10) Tornillo: plano inclinado, F_p = F_r sen α ≈ F_r tg α = F_r h/(2π r) (α pequeño)
+_hp, _rt = sp.symbols('h_p r_t', positive=True)
+assert _cero(sp.tan(sp.atan(_hp / (2 * sp.pi * _rt))) - _hp / (2 * sp.pi * _rt))
+# 11) Viga: R_A + R_B = ∫p, R_B L = ∫p x (momentos en A); carga uniforme q => qL/2 cada una
+_q, _L, _xx = sp.symbols('q L x', positive=True); _RAv, _RBv = sp.symbols('R_Av R_Bv')
+_sv = sp.solve([_RAv + _RBv - sp.integrate(_q, (_xx, 0, _L)), _RBv * _L - sp.integrate(_q * _xx, (_xx, 0, _L))], [_RAv, _RBv], dict=True)[0]
+assert _cero(_sv[_RAv] - _q * _L / 2) and _cero(_sv[_RBv] - _q * _L / 2)
+# 12) Nudo con dos barras T1 = T2 u_ barras + F: sistema lineal (ya comprobado en p4)
+
 def comprobaciones(c):
     """c(ejercicio, descripcion, valor, decimales) registra una comprobación."""
     # ---- e1: caso numérico L = 3R

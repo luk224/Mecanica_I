@@ -14,15 +14,20 @@
   <div><b>4 · Comprueba</b>Unidades ($\rho\dot\theta$ en m/s, no rad/s), un caso conocido (movimiento circular uniforme, recta) y $a_t^2+a_n^2=a^2$.</div>
 </div>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las 6 fórmulas que hay que saber (el resto se deduce de ellas)</h3>
 <table>
-<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
+<tr><th colspan="2">Fórmulas base (los conceptos del Esquema-resumen del capítulo de U, pp. 21-22)</th></tr>
 <tr><td>$\vec v=\dfrac{d\vec r}{dt}=v\,\vec\tau$, $\;v=\dot s$</td><td>Siempre: la velocidad es tangente a la trayectoria y su módulo es la rapidez con que se recorre el arco.</td></tr>
-<tr><td>$\vec a=\dfrac{d\vec v}{dt}=\dfrac{d^2\vec r}{dt^2}$</td><td>Siempre; en cartesianas basta derivar cada componente: $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$.</td></tr>
-<tr><td>$\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$</td><td>Polares o cilíndricas: giros, espirales, curvas dadas como $\rho(\theta)$, hélices.</td></tr>
-<tr><td>$\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</td><td>Ídem para la aceleración. Los términos $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$ son los que se olvidan.</td></tr>
-<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$</td><td>Cuando el enunciado habla de aceleración tangencial o normal, de curvatura o de frenar en una curva.</td></tr>
-<tr><td>$a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\;\rho=\dfrac{v^2}{a_n}$</td><td>Te dan $\vec r(t)$ en cartesianas y piden componentes intrínsecas o el radio de curvatura.</td></tr>
+<tr><td>$\vec a=\dfrac{d\vec v}{dt}=\dfrac{d^2\vec r}{dt^2}$</td><td>Siempre; en cartesianas basta derivar cada componente.</td></tr>
+<tr><td>$\vec r=x\vec\imath+y\vec\jmath+z\vec k$ (base fija)</td><td>Se deriva componente a componente: $\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$.</td></tr>
+<tr><td>$\dot{\vec u}_\rho=\dot\theta\,\vec u_\theta$, $\;\dot{\vec u}_\theta=-\dot\theta\,\vec u_\rho$</td><td>Cuando la base gira (polares, cilíndricas): hay que derivar también los unitarios.</td></tr>
+<tr><td>$\dfrac{d\vec\tau}{ds}=\dfrac{\vec\nu}{\rho}$, $\;\rho=\dfrac{ds}{d\varphi}$</td><td>Curvatura: cuánto gira la tangente por unidad de arco (intrínsecas).</td></tr>
+<tr><td>$\vec v_a=\tfrac12\,\vec r\times\vec v$</td><td>Área barrida por unidad de tiempo; es la clave de las fuerzas centrales.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$</td><td>Se deriva $\vec r=\rho\vec u_\rho+z\vec k$ con la regla del producto y $\dot{\vec u}_\rho$.</td></tr>
+<tr><td>$\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</td><td>Se deriva la velocidad anterior con la misma regla; los términos $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$ vienen de $\dot{\vec u}_\theta$ y $\dot{\vec u}_\rho$.</td></tr>
+<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$</td><td>Se deriva $v\vec\tau$: $\dot v\vec\tau+v\,(d\vec\tau/ds)\,\dot s$, con Frenet y $\dot s=v$.</td></tr>
+<tr><td>$a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\;\rho=\dfrac{v^2}{a_n}$</td><td>Se multiplica la fórmula anterior por $\vec\tau$ (escalar) o por $\vec v=v\vec\tau$ (vectorial; $\vec\tau\times\vec\tau=\vec0$).</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\vec r$ vector de posición; $\vec v$ velocidad; $v$ su módulo (rapidez); $s$ arco recorrido; $\vec\tau$ unitario tangente; $\vec\nu$ unitario normal principal (hacia el centro de curvatura); $\vec a$ aceleración; $a_t$, $a_n$ aceleración tangencial y normal; $\rho$ radio de curvatura (en intrínsecas) o distancia al eje $z$ (en cilíndricas); $\theta$ ángulo polar; $\vec u_\rho,\vec u_\theta,\vec u_z$ unitarios cilíndricos.</p>
 

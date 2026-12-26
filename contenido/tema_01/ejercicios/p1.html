@@ -1,9 +1,9 @@
 <p class="enun">Un punto se mueve según $\vec r(t)=2t\,\vec\imath+t^2\,\vec\jmath+\dfrac{t^3}{3}\,\vec k$ (unidades SI). Para $t=1$ s, calcular $\vec v$, $\vec a$, las componentes intrínsecas $a_t$ y $a_n$, el radio de curvatura $\rho$ y los unitarios $\vec\tau$ y $\vec\nu$.</p>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Cartesianas: $\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\;\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</li>
-      <li>Intrínsecas: $a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}=\sqrt{a^2-a_t^2}$, $\;\rho=\dfrac{v^2}{a_n}$</li>
-      <li>Unitarios: $\vec\tau=\vec v/v$, $\;\vec\nu=(\vec a-a_t\vec\tau)/a_n$</li>
+      <li>Base: $\vec v=d\vec r/dt$, $\vec a=d\vec v/dt$ $\Rightarrow$ cartesianas: $\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\;\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</li>
+      <li>Base: $\vec v=v\vec\tau$ y $\vec a=\dot v\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ $\Rightarrow$ $a_t=\dfrac{\vec v\cdot\vec a}{v}$ (producto escalar por $\vec\tau$), $\;a_n=\dfrac{|\vec v\times\vec a|}{v}=\sqrt{a^2-a_t^2}$ (producto vectorial por $\vec v$), $\;\rho=\dfrac{v^2}{a_n}$</li>
+      <li>Unitarios: $\vec\tau=\vec v/v$, $\;\vec\nu=(\vec a-a_t\vec\tau)/a_n$ (de $\vec a=a_t\vec\tau+a_n\vec\nu$)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $\vec v$ velocidad; $v$ su módulo; $\vec a$ aceleración; $a_t$, $a_n$ aceleración tangencial y normal; $\rho$ radio de curvatura; $\vec\tau$, $\vec\nu$ unitarios tangente y normal principal.</p></div>
   <ol class="steps">

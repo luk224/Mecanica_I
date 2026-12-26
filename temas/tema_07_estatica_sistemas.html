@@ -58,15 +58,20 @@
   <div><b>4 · Comprueba las desigualdades</b>Las normales no pueden salir negativas (si no, vuelca o se despega) y el rozamiento necesario no puede pasar de $\mu N$ (si no, desliza). El caso límite da el valor crítico.</div>
 </div>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las 6 fórmulas que hay que saber (el resto se deduce de ellas)</h3>
 <table>
-<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\;\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$</td><td>Siempre: equilibrio del sólido con las reacciones a la vista [4.7]. En el plano: $\sum F_x=\sum F_y=\sum M_O=0$.</td></tr>
-<tr><td>Tres fuerzas no paralelas en equilibrio $\Rightarrow$ coplanarias y concurrentes</td><td>Barra con peso y dos apoyos; te da la dirección de una reacción sin cuentas.</td></tr>
-<tr><td>$F_r\le\mu N$ $\iff$ $\vec R$ dentro del cono $\operatorname{tg}\varphi=\mu$</td><td>Contactos rugosos: escaleras, bloques que pueden deslizar, ángulos mínimos.</td></tr>
-<tr><td>$\sum N_i=P$, $\;\sum N_ix_i=Px_G$, $\;\sum N_iy_i=Py_G$</td><td>Sólido apoyado en un plano horizontal liso (mesas, vehículos). Vuelca si alguna $N_i$ llega a $0$.</td></tr>
+<tr><th colspan="2">Fórmulas base (las del Esquema-resumen del capítulo de U, pp. 147-148)</th></tr>
+<tr><td>$\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\;\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td><td>Siempre: equilibrio del sólido con las reacciones a la vista (forma de [4.5]-[4.6]). En el plano: $\sum F_x=\sum F_y=\sum M_O=0$.</td></tr>
+<tr><td>Fuerzas interiores por pares: $\vec f_{ki}=-\vec f_{ik}$</td><td>Acción y reacción: por eso solo cuentan las fuerzas exteriores y las barras de dos fuerzas dan fuerzas iguales y opuestas.</td></tr>
+<tr><td>$F_r\le\mu N$ (en el límite $F_r=\mu N$)</td><td>Contactos rugosos: escaleras, bloques que pueden deslizar, ángulos mínimos.</td></tr>
 <tr><td>$M_r=hF_n$, $\;M_p=kF_n$</td><td>Resistencia a la rodadura y al pivotamiento ($h$ y $k$ son longitudes).</td></tr>
-<tr><td>Nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$</td><td>Entramados: primero las reacciones con el conjunto, luego nudo a nudo.</td></tr>
+<tr><td>Reacciones: liso, normal; articulación, 2 incógnitas; empotramiento, 3</td><td>Al dibujar el diagrama del cuerpo libre (postulado de liberación).</td></tr>
+<tr><td>El peso actúa en $G$ y deriva de un potencial: estable si $U$ es mínimo</td><td>Estabilidad de cuerpos suspendidos o apoyados en superficie curva.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Tres fuerzas no paralelas en equilibrio $\Rightarrow$ coplanarias y concurrentes</td><td>Momentos en un punto de la recta de $\vec F_1$ en [4.7]: los de $\vec F_2$ y $\vec F_3$ son opuestos. Da la dirección de una reacción sin cuentas.</td></tr>
+<tr><td>$F_r\le\mu N$ $\iff$ $\vec R$ dentro del cono $\operatorname{tg}\varphi=\mu$</td><td>$\operatorname{tg}$ del ángulo de $\vec R$ con la normal es $F_r/N$.</td></tr>
+<tr><td>$\sum N_i=P$, $\;\sum N_ix_i=Px_G$, $\;\sum N_iy_i=Py_G$</td><td>[4.7] con normales verticales: $G$ es media ponderada de los apoyos; vuelca si alguna $N_i$ llega a $0$.</td></tr>
+<tr><td>Nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$</td><td>Equilibrio de un punto, con cada barra como sólido de dos fuerzas: primero las reacciones con el conjunto, luego nudo a nudo.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\vec F_{\text{act}}$ fuerzas activas (pesos, cargas); $\vec R_{\text{lig}}$ reacciones de ligadura; $\vec M$ momentos respecto al punto elegido; $N$ fuerza normal; $F_r$ fuerza de rozamiento; $\mu$ coeficiente de rozamiento; $\varphi$ semiángulo del cono de rozamiento; $P$ peso; $x_G,y_G$ coordenadas del centro de gravedad; $h$, $k$ coeficientes de rodadura y pivotamiento; $\vec T$ tensión de una barra.</p>
 
@@ -177,10 +182,12 @@ $$\sum\vec F_{\text{act}\,i}+\sum\vec R_{\text{lig}\,j}=0,\qquad \sum\vec M_{\te
 <p>$\vec F_1+\vec F_2=0$ da igual módulo y sentidos opuestos. Tomando momentos en un punto $A$ de la recta de $\vec F_1$ y en un punto $B$ de la de $\vec F_2$:</p>
 $$\overrightarrow{AB}\times\vec F_2=0,\qquad \overrightarrow{BA}\times\vec F_1=0$$
 <p>luego las dos fuerzas están <b>en la misma recta</b> (la que une sus puntos de aplicación). Ejemplo clave: una barra sin peso articulada en sus dos extremos (una «biela», o cada barra de un entramado) solo puede recibir fuerzas <b>a lo largo de la barra</b>.</p>
+<p class="sale"><b>Sale de:</b> [4.6]: $\sum\vec F=0$ da $\vec F_2=-\vec F_1$; los momentos respecto a $A$ y $B$ dan $\overrightarrow{AB}\times\vec F_2=0$, es decir $\vec F_2\parallel\overrightarrow{AB}$.</p>
   <span class="src" data-l="U" data-ref="U §4.11, pp. 169-170">U p.169</span></div>
 <div class="box thm"><span class="h">Tres fuerzas: coplanarias, y concurrentes o paralelas</span>
 <p>Tomando momentos respecto a un punto $O$ de la recta de $\vec F_1$, los momentos de $\vec F_2$ y $\vec F_3$ tienen que ser opuestos: los planos que forman $O$ con cada una coinciden, y las tres fuerzas están <b>en un mismo plano</b>. Entonces hay dos casos:</p>
 <ul><li><b>a) Dos son concurrentes</b>: la tercera es igual y opuesta a su resultante, así que <b>pasa por el mismo punto</b>. Las tres rectas se cortan en un punto.</li><li><b>b) Las tres son paralelas</b>: dos van en un sentido y la tercera en el contrario, con módulo igual a la suma de las otras dos; está <b>entre</b> ellas, a distancias inversamente proporcionales a sus módulos: $F_1d_1=F_2d_2$.</li></ul>
+<p class="sale"><b>Sale de:</b> [4.6]: momentos respecto a un punto de la recta de $\vec F_1$ (su momento es nulo) obligan a que $\vec M_2=-\vec M_3$; y $\sum\vec F=0$ da $\vec F_3=-(\vec F_1+\vec F_2)$. En el caso paralelo, los momentos respecto a la recta de $\vec F_3$ dan $F_1d_1=F_2d_2$.</p>
   <span class="src" data-l="U" data-ref="U §4.11, p. 170">U p.170</span></div>
 <figure class="fig" data-svg="../assets/figs/t07/tres-fuerzas.svg">
 <div class="figph" role="img" aria-label="Sólido con tres fuerzas: concurrentes o paralelas" style="aspect-ratio:330/212"></div>
@@ -209,11 +216,13 @@ $$\overrightarrow{AB}\times\vec F_2=0,\qquad \overrightarrow{BA}\times\vec F_1=0
 <p>Sólido con un punto fijo $O$, fuerzas activas $\vec F_1,\dots,\vec F_n$ y reacción $\vec R$ en $O$. Tomando momentos respecto a $O$, el de $\vec R$ es nulo:</p>
 $$\sum_{i=1}^{n}\vec F_i+\vec R=0,\qquad \sum_{i=1}^{n}\vec M_i=0\quad\text{[4.8]}$$
 <p>La primera da la reacción, $\vec R=-\sum\vec F_i$; la segunda (tres escalares) son las condiciones que deben cumplir las fuerzas activas: su <b>eje central tiene que pasar por $O$</b>. El equilibrio es estable si la resultante de las activas hace trabajar al sólido a tracción (tira de él alejándolo de $O$) e inestable si lo comprime.</p>
+<p class="sale"><b>Sale de:</b> [4.6] con momentos respecto a $O$: la reacción $\vec R$ pasa por $O$ y no da momento; la suma de fuerzas da $\vec R$.</p>
   <span class="src" data-l="U" data-ref="U §4.12, pp. 171-172">U p.171</span></div>
 <div class="box thm"><span class="h">Recta fija: momento áxico nulo</span>
 <p>Con dos puntos fijos $A$ y $B$ el sólido solo puede girar alrededor de $AB$. Multiplicando la ecuación de momentos (respecto a un punto $O$ de $AB$) por el unitario $\vec u$ de la recta, los términos de $\vec R_A$ y $\vec R_B$ se anulan (productos mixtos con dos vectores colineales) y queda la condición necesaria y suficiente:</p>
 $$\sum_{i=1}^{n}(\overrightarrow{OP_i},\vec F_i,\vec u)=0$$
 <p>es decir, el <b>momento áxico</b> de las fuerzas exteriores respecto a $AB$ es nulo. Para las reacciones quedan 5 ecuaciones útiles (con $AB$ sobre $OX$, la de $\sum M_x$ no contiene reacciones) y 6 incógnitas: el problema es <b>hiperestático de primer grado</b>. Se hace isostático con una condición más, por ejemplo un cojinete radial en uno de los puntos (su reacción no tiene componente según la recta).</p>
+<p class="sale"><b>Sale de:</b> [4.6]: $\vec u\cdot\sum\vec M_O=0$. Los momentos de $\vec R_A$ y $\vec R_B$ tienen un factor sobre $\vec u$ en el producto mixto y se anulan (dos vectores coplanares o iguales dan producto mixto nulo).</p>
   <span class="src" data-l="U" data-ref="U §4.13, pp. 172-173">U p.172</span></div>
 <figure class="fig" data-svg="../assets/figs/t07/recta-fija.svg">
 <div class="figph" role="img" aria-label="Puerta con dos bisagras: sólido con una recta fija" style="aspect-ratio:330/210"></div>
@@ -237,6 +246,7 @@ $$\sum_{i=1}^{n}(\overrightarrow{OP_i},\vec F_i,\vec u)=0$$
 $$P=\sum_{i=1}^{n}N_i,\qquad -P\,y_G+\sum_{i=1}^{n}N_iy_i=0,\qquad -P\,x_G+\sum_{i=1}^{n}N_ix_i=0\quad\text{[4.9]}$$
 <p>De ahí $x_G=\dfrac{\sum N_ix_i}{\sum N_i}$, $y_G=\dfrac{\sum N_iy_i}{\sum N_i}$: $G$ es la <b>media ponderada</b> de los apoyos con pesos $N_i\ge0$. Por eso la condición necesaria y suficiente de equilibrio es que el pie de la perpendicular desde $G$ al plano caiga <b>dentro del mínimo recinto convexo</b> que contiene los apoyos.</p>
 <p>Son tres ecuaciones: el problema es <b>isostático con tres apoyos</b> (no alineados).</p>
+<p class="sale"><b>Sale de:</b> [4.6] con normales verticales: la suma de fuerzas da $\sum N_i=P$ y los momentos respecto a los ejes $x$ e $y$ dan las otras dos; despejando, $x_G=\sum N_ix_i/\sum N_i$.</p>
   <span class="src" data-l="U" data-ref="U §4.14, pp. 174-175">U p.174</span></div>
 <figure class="fig" data-svg="../assets/figs/t07/apoyo-plano-poligono.svg">
 <div class="figph" role="img" aria-label="Sólido apoyado en un plano horizontal liso: reacciones verticales y recinto de apoyo" style="aspect-ratio:330/200"></div>
@@ -266,14 +276,17 @@ $$P=\iint p\,dS,\qquad P\,x_G=\iint p\,x\,dS,\qquad P\,y_G=\iint p\,y\,dS$$
 <p>Actúan el peso $\vec P$ (en $G$) y la reacción $\vec R$ del punto de suspensión $O$: dos fuerzas, así que $\vec R=-\vec P$ y además colineales: <b>la vertical de $O$ tiene que pasar por $G$</b>.</p>
 <p>Naturaleza del equilibrio (el peso deriva de un potencial, $\vec P=-\operatorname{grad}U$): <b>estable</b> si $O$ está por encima de $G$ ($U$ mínimo), <b>inestable</b> si está por debajo ($U$ máximo) e <b>indiferente</b> si $O$ coincide con $G$. Si $O$ y $G$ no están en la misma vertical, no hay equilibrio: el cuerpo gira.</p>
 <p>Aplicación práctica: cuelga una placa de dos puntos distintos y traza cada vez la vertical; se cortan en $G$.</p>
+<p class="sale"><b>Sale de:</b> [4.6] con dos fuerzas (sección 3): $\vec R=-\vec P$ y colineales. Estabilidad: $U=Pz_G$ es mínimo cuando $G$ está debajo de $O$.</p>
   <span class="src" data-l="U" data-ref="U §4.15, pp. 176-177">U p.176</span></div>
 <div class="box thm"><span class="h">Suspendido de dos o más puntos</span>
 <p>Con dos puntos de suspensión actúan tres fuerzas (peso y dos reacciones): deben ser coplanarias, estar en el plano de $G$ y los dos puntos, y ser concurrentes o paralelas (sección 3). El equilibrio es estable, inestable o indiferente según $G$ esté por debajo, por encima o sobre la recta que une los puntos. Con tres o más puntos se razona igual.</p>
+<p class="sale"><b>Sale de:</b> [4.6] con tres fuerzas (sección 3): coplanarias y concurrentes o paralelas, como el peso y las dos reacciones.</p>
   <span class="src" data-l="U" data-ref="U §4.15, p. 178">U p.178</span></div>
 <div class="box thm"><span class="h">Sólido apoyado en una superficie curva: estable si $G$ queda por debajo del centro de curvatura</span>
 <p>Un cuerpo que <b>rueda sin deslizar</b> sobre un plano horizontal con una superficie esférica de radio $R$ (centro $O$) tiene $O$ siempre a la misma altura $R$ sobre el plano. Si $G$ está a una distancia $s$ por debajo de $O$, al girar un ángulo $\theta$ su altura es $h=R-s\cos\theta$.</p>
 $$h''(0)=s:\quad s\gt0\ (G\ \text{bajo}\ O)\Rightarrow\text{estable};\quad s\lt0\Rightarrow\text{inestable};\quad s=0\Rightarrow\text{indiferente}$$
 <p><b>Ejemplo mínimo:</b> la «tentetieso» (semiesfera pesada con una peana ligera) vuelve siempre a la vertical porque $G$ está bajo $O$. Se aplica en el ejercicio X2 (semiesfera con un cubo encima). <b>Error típico:</b> comparar $G$ con el punto de contacto en vez de con $O$.</p>
+<p class="sale"><b>Sale de:</b> Energía potencial: $U=Mg\,h(\theta)$ y $h(\theta)=R-s\cos\theta$ (el centro $O$ está a altura constante); $U$ es mínimo si $h''(0)=s\gt0$.</p>
   <span class="src" data-l="U" data-ref="U §4.15, p. 177">U p.177</span></div>
 <details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
 <ol>
@@ -293,6 +306,7 @@ $$F_r\le\mu N$$
 <p>La reacción total $\vec R=\vec N+\vec F_r$ forma con la normal un ángulo cuya tangente es $F_r/N\le\mu$. Llamando $\varphi$ al ángulo con $\operatorname{tg}\varphi=\mu$:</p>
 $$\text{no desliza}\iff\vec R\ \text{cae dentro del cono de eje la normal y semiángulo}\ \varphi,\quad\operatorname{tg}\varphi=\mu$$
 <p>En el borde del cono el deslizamiento es inminente. Ejemplo: con $\mu=0{,}5$, $\varphi\approx26{,}6^\circ$; una reacción inclinada $20^\circ$ respecto a la normal no desliza.</p>
+<p class="sale"><b>Sale de:</b> $\operatorname{tg}$ del ángulo de $\vec R$ con la normal es $F_r/N$; la condición $F_r\le\mu N$ equivale a $\operatorname{tg}\le\mu=\operatorname{tg}\varphi$.</p>
   <span class="src" data-l="U" data-ref="U §4.6, p. 161">U p.161</span></div>
 <figure class="fig" data-svg="../assets/figs/t07/cono-rozamiento.svg">
 <div class="figph" role="img" aria-label="Cono de rozamiento: la reacción total debe quedar dentro" style="aspect-ratio:330/200"></div>
@@ -327,6 +341,7 @@ $$M_r=h\,F_n,\qquad M_p=k\,F_n$$
 <div class="box thm"><span class="h">De dónde sale $h$: la normal se adelanta</span>
 <p>Los sólidos reales se deforman en el contacto. En una rueda que avanza, la reacción normal no pasa por la vertical del centro: está desplazada <b>una distancia $h$ hacia delante</b> (fig. 4.16 del libro), y con el peso forma el par que frena el giro. $h$ es justo esa distancia.</p>
 <p>Con una fuerza horizontal $F$ en el eje de un rodillo de radio $r$, momentos respecto al punto por el que pasa la normal: empieza a rodar cuando $F\,r=h\,F_n$. Ejemplo (<a href="#p2">P2</a>): $P=500$ N, $r=0{,}25$ m, $h=0{,}5$ mm dan $F=1$ N, frente a los 150 N que haría falta para arrastrarlo con $\mu=0{,}3$.</p>
+<p class="sale"><b>Sale de:</b> [4.7] con momentos respecto al punto de paso de la normal: $Fr=hF_n$ (el peso y $F_n$ forman el par cuyo momento es $M_r=hF_n$).</p>
   <span class="src" data-l="U" data-ref="U §4.16, p. 179">U p.179</span></div>
 <figure class="fig" data-svg="../assets/figs/t07/rodadura.svg">
 <div class="figph" role="img" aria-label="Resistencia a la rodadura: la normal se adelanta una distancia h" style="aspect-ratio:330/200"></div>
@@ -339,6 +354,7 @@ $$dM=r\,\mu P(r)\,dS=2\pi\mu P(r)\,r^2dr\ \Rightarrow\ M=2\pi\mu\int_0^Rr^2P(r)\
 <p>Igualando con $M=kF_n=k\displaystyle\int_0^RP(r)\,2\pi r\,dr$ [4.11]:</p>
 $$k=\mu\,\frac{\displaystyle\int_0^Rr^2P(r)\,dr}{\displaystyle\int_0^RrP(r)\,dr}$$
 <p>Una longitud proporcional a $\mu$. Ejemplo: presión uniforme, $k=\mu\dfrac{R^3/3}{R^2/2}=\dfrac23\mu R$.</p>
+<p class="sale"><b>Sale de:</b> $M_p=kF_n$ con $M$ obtenido integrando sobre los anillos el momento del rozamiento de Coulomb.</p>
   <span class="src" data-l="U" data-ref="U §4.16, pp. 179-180">U p.179</span></div>
 <div class="box warn"><span class="h">Error típico: tratar $h$ como un número</span>
 <p>$hF_n$ es un momento (N·m), no una fuerza. Escribir $F=hP$ «como con el rozamiento» es un error de unidades (ver «Encuentra el error», 3). En una rampa, además, $F_n=P\cos\theta$, no $P$.</p>
@@ -363,6 +379,7 @@ $$F_p\,a-F_r\,b=0\quad\Rightarrow\quad F_p\,a=F_r\,b$$
 <p><b>Tornillo</b>: subir por la hélice es como subir por un plano inclinado de ángulo $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$ ($h$ paso, $r$ radio). Sin rozamiento, $F_p=F_r\operatorname{sen}\alpha$; con $\alpha$ pequeño, $\operatorname{sen}\alpha\approx\operatorname{tg}\alpha$ y queda la <b>ley del tornillo</b>:</p>
 $$F_p=F_r\,\frac{h}{2\pi r}$$
 <p>Ejemplo: paso $4$ mm, radio $2$ cm, carga $1000$ N: $F_p=1000\cdot\dfrac{0{,}004}{2\pi\cdot0{,}02}\approx31{,}8$ N.</p>
+<p class="sale"><b>Sale de:</b> [4.6]: palanca, torno y polea, momentos respecto al eje fijo; tornillo, equilibrio sobre un plano inclinado de ángulo $\alpha$ (hélice desarrollada) con $\operatorname{sen}\alpha\approx\operatorname{tg}\alpha$.</p>
   <span class="src" data-l="U" data-ref="U §4.17.1, pp. 181-183">U p.181</span></div>
 <h3>Vigas <span class="prio p2">🟡</span></h3>
 <div class="box def"><span class="h">Tipos de apoyo de una viga</span>
@@ -377,6 +394,7 @@ $$F_p=F_r\,\frac{h}{2\pi r}$$
 <p>Con una <b>carga continua</b> vertical $p(x)$ (fuerza por unidad de longitud) las dos reacciones son verticales:</p>
 $$R_A+R_B=\int_0^Lp(x)\,dx,\qquad R_B\,L=\int_0^Lp(x)\,x\,dx\quad(x\ \text{medido desde}\ A)$$
 <p>Ejemplo: viga de $4$ m, carga de $600$ N a $1$ m de $A$: momentos en $B$, $R_A\cdot4=600\cdot3\Rightarrow R_A=450$ N y $R_B=150$ N. Una carga uniforme $q$ en toda la viga equivale a $qL$ en el centro: $R_A=R_B=qL/2$.</p>
+<p class="sale"><b>Sale de:</b> [4.6] con la carga continua: $\sum F_y=0$ da $R_A+R_B=\int p\,dx$ y los momentos respecto a $A$ dan $R_BL=\int px\,dx$.</p>
   <span class="src" data-l="U" data-ref="U §4.17.2, pp. 184-185">U p.184</span></div>
 <h3>Entramados planos <span class="prio p2">🟡</span></h3>
 <div class="box thm"><span class="h">Método de los nudos</span>
@@ -384,6 +402,7 @@ $$R_A+R_B=\int_0^Lp(x)\,dx,\qquad R_B\,L=\int_0^Lp(x)\,x\,dx\quad(x\ \text{medid
 <ol><li><b>Reacciones</b>: el entramado entero como un sólido rígido con las fuerzas activas y de apoyo.</li><li><b>Tensiones</b>: equilibrio de cada nudo $i$ con su fuerza exterior y las de las barras que llegan a él:</li></ol>
 $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}$$
 <p>(una barra ejerce fuerzas iguales y opuestas en sus dos extremos). En los nudos extremos, $\vec F_0+\vec T_{0,1}=0$ y $-\vec T_{n-1,n}+\vec F_n=0$, con la reacción del apoyo dentro de $\vec F$. La barra trabaja a <b>tracción</b> si tira del nudo (la fuerza sobre el nudo se aleja de él) y a <b>compresión</b> si lo empuja. También hay métodos gráficos (Cremona, Culman).</p>
+<p class="sale"><b>Sale de:</b> [4.7] con el entramado entero (reacciones) y equilibrio de cada nudo (un punto): cada barra es de dos fuerzas, luego sus tensiones en los extremos son opuestas.</p>
   <span class="src" data-l="U" data-ref="U §4.17.3, pp. 185-186">U p.185</span></div>
 <figure class="fig" data-svg="../assets/figs/t07/entramado-nudos.svg">
 <div class="figph" role="img" aria-label="Entramado triangular: reacciones del conjunto y equilibrio del nudo B" style="aspect-ratio:330/216"></div>
@@ -426,9 +445,9 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Fuerzas paralelas del mismo sentido: resultante igual a la suma, aplicada entre ellas a distancias inversamente proporcionales a sus módulos</li>
-      <li>Tres fuerzas no paralelas en equilibrio: coplanarias y concurrentes</li>
-      <li>Equilibrio del sólido: $\sum\vec F=0$, $\sum M_A=0$</li>
+      <li>Base: [4.7] $\Rightarrow$ tres fuerzas no paralelas en equilibrio: coplanarias y concurrentes (momentos en un punto de una de ellas)</li>
+      <li>Base: [4.7] $\Rightarrow$ fuerzas paralelas del mismo sentido: resultante igual a la suma, a distancias inversamente proporcionales a sus módulos ($F_1d_1=F_2d_2$, momentos respecto a la resultante)</li>
+      <li>Base: equilibrio del sólido [4.7]: $\sum\vec F=0$, $\sum M_A=0$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $x$ distancia horizontal medida desde $A$; $W$ resultante de $P$ y $Q$; $D$ punto de concurrencia; $\beta$ ángulo de $\vec R_A$ con la horizontal.</p></div>
   <ol class="steps">
@@ -461,9 +480,9 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Equilibrio del sólido en el plano [4.6]: $\sum F_x=0$, $\sum F_y=0$, $\sum M_B=0$</li>
-      <li>Apoyo liso: solo reacción normal</li>
-      <li>Rozamiento (Coulomb): $R_B\le\mu N_B$; en el límite de deslizar, $R_B=\mu N_B$</li>
+      <li>Base: equilibrio del sólido en el plano [4.6]: $\sum F_x=0$, $\sum F_y=0$, $\sum M_B=0$</li>
+      <li>Base: reacciones de ligadura; apoyo liso $\Rightarrow$ solo reacción normal</li>
+      <li>Base: rozamiento de Coulomb $R_B\le\mu N_B$; en el límite de deslizar, $R_B=\mu N_B$</li>
     </ul>
     <p class="donde"><b>Donde:</b> $N_A$ normal de la pared; $N_B$ normal del suelo; $R_B$ fuerza de rozamiento en el pie; $\alpha$ ángulo de la escalera con el suelo; $a+b$ longitud de la escalera.</p></div>
   <ol class="steps">
@@ -514,9 +533,9 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Equilibrio de un sólido en el plano: $\sum F_x=0$, $\sum F_y=0$, $\sum M=0$ (U §4.10, pp. 167-169)</li>
-      <li>Rozamiento (Coulomb): $f\le\mu N$; si desliza, $f=\mu N$ (U §4.6, pp. 160-162)</li>
-      <li>Componentes de la tensión horizontal: a lo largo del plano $T\cos\alpha$; normal al plano $-T\operatorname{sen}\alpha$ (hacia el plano)</li>
+      <li>Base: equilibrio de un sólido en el plano [4.6]: $\sum F_x=0$, $\sum F_y=0$, $\sum M=0$ (U §4.10, pp. 167-169)</li>
+      <li>Base: rozamiento de Coulomb $f\le\mu N$; si desliza, $f=\mu N$ (U §4.6, pp. 160-162)</li>
+      <li>Descomposición de la tensión horizontal: a lo largo del plano $T\cos\alpha$; normal al plano $-T\operatorname{sen}\alpha$ (hacia el plano)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $x$ eje a lo largo del plano, hacia arriba; $y$ eje normal al plano, hacia fuera; $N_1$ normal del bloque sobre el disco; $N_2$ normal del plano sobre el bloque; $f$ y $F_2$ fuerzas de rozamiento (supuestas hacia arriba del plano sobre el disco y sobre el bloque).</p></div>
   <ol class="steps">
@@ -566,8 +585,8 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Centro de masas de un conjunto: $z_G=\dfrac{\sum m_iz_i}{\sum m_i}$ (media ponderada)</li>
-      <li>Cuerpo apoyado por una superficie esférica de radio $R$ en un plano horizontal: el centro $O$ de la esfera está siempre a altura $R$, y la altura de $G$ al rodar un ángulo $\theta$ es $h(\theta)=R-s\cos\theta$, con $s$ la distancia de $G$ a $O$ medida hacia abajo. El equilibrio es estable si la energía potencial $Mg\,h$ tiene un mínimo: $h''(0)=s\gt0$ (U §4.15, p. 177)</li>
+      <li>Base: el peso actúa en el centro de masas, $z_G=\dfrac{\sum m_iz_i}{\sum m_i}$ (media ponderada)</li>
+      <li>Base: equilibrio estable si la energía potencial $Mg\,h$ es mínima $\Rightarrow$ cuerpo con superficie esférica de radio $R$ sobre un plano horizontal: $O$ está siempre a altura $R$, $h(\theta)=R-s\cos\theta$ ($s$ distancia de $G$ a $O$ hacia abajo), $h''(0)=s\gt0$ (U §4.15, p. 177)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $O$ centro de la cara plana (centro de la esfera completa); $z$ eje vertical hacia arriba con origen en $O$; $s=-z_G$.</p></div>
   <ol class="steps">
@@ -603,10 +622,10 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Equilibrio del sólido en el plano [4.6]-[4.7]: $\sum F_x=0$, $\sum F_y=0$, $\sum M_A=0$</li>
-      <li>Apoyo liso: la reacción es normal a la superficie de contacto</li>
-      <li>Cuerda que sale del extremo de un diámetro formando el ángulo $\alpha$ con él: $\overline{AB}=2R\cos\alpha$</li>
-      <li>Comprobación: tres fuerzas no paralelas en equilibrio son concurrentes</li>
+      <li>Base: equilibrio del sólido en el plano [4.6]-[4.7]: $\sum F_x=0$, $\sum F_y=0$, $\sum M_A=0$</li>
+      <li>Base: reacciones de ligadura; apoyo liso $\Rightarrow$ reacción normal a la superficie de contacto</li>
+      <li>Geometría: cuerda que sale del extremo de un diámetro formando el ángulo $\alpha$ con él: $\overline{AB}=2R\cos\alpha$</li>
+      <li>Base: [4.6] $\Rightarrow$ tres fuerzas no paralelas en equilibrio son concurrentes (comprobación)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $P$ peso de la barra; $L$ su longitud; $R$ radio; $\alpha$ ángulo de la barra con la horizontal; $R_A$, $R_B$ módulos de las reacciones; $G$ centro de la barra ($\overline{AG}=L/2$).</p></div>
   <ol class="steps">
@@ -650,8 +669,8 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Sólido apoyado en un plano horizontal liso [4.9]: $\sum N_i=P_{\text{tot}}$, $\;\sum N_ix_i=\sum P_jx_j$, $\;\sum N_iy_i=\sum P_jy_j$</li>
-      <li>Con tres apoyos es isostático; hay equilibrio si todas las $N_i\ge0$ (la proyección de $G$ dentro del recinto convexo de los apoyos)</li>
+      <li>Base: [4.7] con normales verticales $\Rightarrow$ [4.9]: $\sum N_i=P_{\text{tot}}$, $\;\sum N_ix_i=\sum P_jx_j$, $\;\sum N_iy_i=\sum P_jy_j$ (suma de fuerzas y momentos respecto a los ejes)</li>
+      <li>Base: reacción de un apoyo liso, $N_i\ge0$ $\Rightarrow$ con tres apoyos es isostático, y hay equilibrio si todas las $N_i\ge0$ (la proyección de $G$ dentro del recinto convexo de los apoyos, por ser $G$ media ponderada)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $N_i$ reacción vertical de la pata $A_i$ de coordenadas $(x_i,y_i)$; $P_j$ cada peso, en la vertical de $(x_j,y_j)$.</p></div>
   <ol class="steps">
@@ -685,9 +704,9 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
 </figure>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Etapa 1, el entramado como un sólido rígido: $\sum H=0$, $\sum V=0$, $\sum M_A=0$ (apoyo móvil: 1 incógnita; fijo: 2)</li>
-      <li>Etapa 2, cada nudo: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$, con las tensiones según la barra y $\vec T_{i,i+1}=-\vec T_{i+1,i}$</li>
-      <li>Tracción si la barra tira del nudo (alejándose); compresión si lo empuja</li>
+      <li>Base: [4.7] con todo el entramado como un sólido: $\sum H=0$, $\sum V=0$, $\sum M_A=0$ (apoyo móvil: 1 incógnita; fijo: 2)</li>
+      <li>Base: equilibrio de un punto, nudo $i$ $\Rightarrow$ $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$; cada barra es de dos fuerzas, luego $\vec T_{i,i+1}=-\vec T_{i+1,i}$</li>
+      <li>Convenio: tracción si la barra tira del nudo (alejándose); compresión si lo empuja</li>
     </ul>
     <p class="donde"><b>Donde:</b> $R_{AH}$, $R_{AV}$ componentes de la reacción en $A$; $R_B$ reacción vertical en $B$; $T_{AB}$, $T_{AC}$, $T_{BC}$ tensiones de las barras (positivas = tracción).</p></div>
   <ol class="steps">
@@ -713,9 +732,9 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
 <p class="enun">Un rodillo cilíndrico de peso $P=500$ N y radio $r=0{,}25$ m descansa sobre un suelo horizontal. El coeficiente de resistencia a la rodadura es $h=0{,}5$ mm y el de rozamiento al deslizamiento $\mu=0{,}3$. a) Fuerza horizontal $F$, aplicada en el eje, necesaria para que empiece a rodar. ¿Desliza? b) Inclinación $\theta$ de una rampa a partir de la cual el rodillo empieza a rodar por sí solo. Compárala con el ángulo al que deslizaría un bloque con el mismo $\mu$.</p>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Momento de resistencia a la rodadura: $M_r=hF_n$ ($h$ es una longitud)</li>
-      <li>Equivalente: la normal actúa una distancia $h$ por delante del punto más bajo</li>
-      <li>Rozamiento al deslizamiento: $F_r\le\mu F_n$</li>
+      <li>Base: resistencia a la rodadura $M_r=hF_n$ ($h$ es una longitud) $\Rightarrow$ la normal actúa una distancia $h$ por delante del punto más bajo</li>
+      <li>Base: rozamiento al deslizamiento $F_r\le\mu F_n$</li>
+      <li>Base: [4.7] con momentos respecto al punto de paso de la normal $\Rightarrow$ $Fr=hF_n$ ($F$ fuerza en el eje)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $F_n$ fuerza normal del suelo; $F_r$ fuerza de rozamiento en el contacto; $r$ radio; $\theta$ inclinación de la rampa.</p></div>
   <ol class="steps">
@@ -778,22 +797,29 @@ $$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0,\qquad \vec T_{i,i+1}=-\vec T_{i+1,i}
 </details>
 <h2 id="chuleta"><span class="n">11</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Situación</th><th>Ecuaciones clave</th></tr>
-<tr><td>Sistema de puntos</td><td>Ecuaciones cardinales $\vec F=\sum\vec F_i=0$, $\vec M=\sum\overrightarrow{OP_i}\times\vec F_i=0$ [4.5]: necesarias, no suficientes</td></tr>
-<tr><td>Sólido rígido</td><td>6 ecuaciones [4.6] (3 en el plano), necesarias y suficientes; con reacciones: $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td></tr>
-<tr><td>Grado del problema</td><td>incógnitas $=$ ecuaciones: isostático; más: hiperestático; menos: hipostático</td></tr>
-<tr><td>Dos fuerzas</td><td>iguales, opuestas y colineales</td></tr>
-<tr><td>Tres fuerzas</td><td>coplanarias; concurrentes o paralelas (la central $=$ suma, $F_1d_1=F_2d_2$)</td></tr>
-<tr><td>Punto fijo $O$</td><td>$\sum\vec F_i+\vec R=0$, $\sum\vec M_{O,i}=0$ [4.8]; $\vec R=-\sum\vec F_i$</td></tr>
-<tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>momento áxico $\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$; 5 ecuaciones y 6 incógnitas: hiperestático de 1.er grado</td></tr>
-<tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]; $G$ dentro del recinto convexo; isostático con 3 apoyos</td></tr>
-<tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$: la vertical del punto pasa por $G$; estable si $G$ está debajo</td></tr>
-<tr><td>Sólido sobre superficie esférica (rueda sin deslizar)</td><td>$h=R-s\cos\theta$: estable si $G$ está por debajo del centro $O$ ($s\gt0$), inestable por encima</td></tr>
-<tr><td>Rozamiento</td><td>$F_r\le\mu N$; cono $\operatorname{tg}\varphi=\mu$; límite $F_r=\mu N$</td></tr>
-<tr><td>Rodadura y pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes); $k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$</td></tr>
-<tr><td>Máquinas simples</td><td>$F_pa=F_rb$ (palanca, torno, polea); tornillo $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$, $F_p=F_r\dfrac{h}{2\pi r}$</td></tr>
-<tr><td>Vigas</td><td>móvil: 1 incógnita; fijo: 2; empotramiento: 3 (con momento). Carga continua: $R_A+R_B=\int_0^Lp\,dx$</td></tr>
-<tr><td>Entramados</td><td>nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$; $\vec T_{i,i+1}=-\vec T_{i+1,i}$; tracción si la barra tira del nudo</td></tr>
+<tr><th colspan="2">Fórmulas base (las del Esquema-resumen del capítulo de U, pp. 147-148: equilibrio, ligaduras y rozamiento)</th></tr>
+<tr><td>Equilibrio del sólido rígido</td><td>$\sum\vec F=0$, $\sum\vec M_O=0$ [4.5]-[4.6]: 6 ecuaciones (3 en el plano), necesarias y suficientes; con reacciones, $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td></tr>
+<tr><td>Acción y reacción</td><td>las fuerzas interiores van por pares iguales y opuestos: $\vec f_{ki}=-\vec f_{ik}$</td></tr>
+<tr><td>Reacciones de ligadura</td><td>liso: normal (1 incógnita); articulación: 2 en el plano; empotramiento: 3 (con momento); rugoso: normal más rozamiento</td></tr>
+<tr><td>Rozamiento de Coulomb</td><td>$F_r\le\mu N$; en el límite, $F_r=\mu N$</td></tr>
+<tr><td>Resistencia a la rodadura y al pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes)</td></tr>
+<tr><td>Peso y energía potencial</td><td>el peso actúa en $G$ y deriva de un potencial: equilibrio estable si $U=Mgz_G$ es mínimo</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Grado del problema</td><td>incógnitas frente a ecuaciones: igual, isostático; más, hiperestático; menos, hipostático</td></tr>
+<tr><td>Fuerzas interiores de un sólido suman cero</td><td>cortar el sólido en dos partes y sumar las dos ecuaciones de equilibrio (acción y reacción)</td></tr>
+<tr><td>Dos fuerzas</td><td>iguales y opuestas, colineales: de $\sum\vec F=0$ y $\overrightarrow{AB}\times\vec F_2=0$ en [4.6]</td></tr>
+<tr><td>Tres fuerzas</td><td>coplanarias, concurrentes o paralelas, con $F_1d_1=F_2d_2$: momentos en un punto de la recta de $\vec F_1$ en [4.6]; la tercera es opuesta a la resultante de las otras dos</td></tr>
+<tr><td>Punto fijo $O$</td><td>$\sum\vec F_i+\vec R=0$, $\sum\vec M_{O,i}=0$ [4.8]: [4.6] con momentos en $O$ (la reacción no da momento); $\vec R=-\sum\vec F_i$</td></tr>
+<tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>$\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$: producto escalar por $\vec u$ de $\sum\vec M_O=0$; los términos de las reacciones sobre el eje se anulan; 5 ecuaciones y 6 incógnitas</td></tr>
+<tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]: [4.6] con normales verticales; $G$ es media ponderada con $N_i\ge0$, luego dentro del recinto convexo</td></tr>
+<tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$ y colineales (caso de dos fuerzas): la vertical pasa por $G$; estable si $G$ está debajo ($U$ mínimo)</td></tr>
+<tr><td>Superficie esférica que rueda</td><td>$h=R-s\cos\theta$, $h''(0)=s$: altura de $G$ y mínimo de $U=Mgh$; estable si $G$ está bajo el centro $O$</td></tr>
+<tr><td>Cono de rozamiento</td><td>$\operatorname{tg}\varphi=\mu$: $F_r/N\le\mu$ es lo mismo que decir que $\vec R$ forma con la normal un ángulo $\le\varphi$</td></tr>
+<tr><td>Cálculo de $k$</td><td>$k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$: integrar el momento del rozamiento de cada anillo y dividir entre $F_n$ en $M_p=kF_n$</td></tr>
+<tr><td>Palanca, torno y polea</td><td>$F_pa=F_rb$: momentos respecto al eje fijo en [4.6]</td></tr>
+<tr><td>Tornillo</td><td>$F_p=F_r\operatorname{sen}\alpha\approx F_r\dfrac{h}{2\pi r}$: equilibrio en el plano inclinado de $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$ (hélice desarrollada)</td></tr>
+<tr><td>Vigas</td><td>móvil: 1 incógnita; fijo: 2; empotramiento: 3; $R_A+R_B=\int_0^Lp\,dx$ y $R_BL=\int_0^Lpx\,dx$: [4.6] con la carga continua como suma de fuerzas</td></tr>
+<tr><td>Entramados</td><td>$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$: equilibrio del punto (nudo) y barra como caso de dos fuerzas, $\vec T_{i,i+1}=-\vec T_{i+1,i}$</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\vec F_i$ fuerza exterior sobre el punto $P_i$; $\vec M$ momento; $\vec R$, $\vec R_{\text{lig}}$ reacciones; $N$, $N_i$, $F_n$ fuerzas normales; $F_r$ rozamiento (o fuerza de resistencia en máquinas); $\mu$ coeficiente de rozamiento; $\varphi$ semiángulo del cono; $P$ peso; $x_G,y_G$ coordenadas de $G$; $h$ coeficiente de rodadura (o paso del tornillo); $k$ coeficiente de pivotamiento; $P(r)$ presión en el contacto; $F_p$ fuerza de potencia; $a$, $b$ brazos; $r$ radio; $p(x)$ carga por unidad de longitud; $\vec T$ tensión de barra.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>

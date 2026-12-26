@@ -1,19 +1,21 @@
 #separator:tab
 #html:true
 #tags column:3
-Posición, velocidad, aceleración	\(\vec r(t)=\overrightarrow{OP}\); \(\vec v=d\vec r/dt=v\vec\tau\) [1.3]-[1.4]; \(\vec a=d\vec v/dt=d^2\vec r/dt^2\) [1.8]	Mecanica1 Tema01 chuleta
-Valores medios	\(\vec v_m=\Delta\vec r/\Delta t\); \(\vec a_m=\Delta\vec v/\Delta t\)	Mecanica1 Tema01 chuleta
-Arco y rapidez	\(ds=\sqrt{dx^2+dy^2+dz^2}\); \(v=\dot s\); \(a_t=\ddot s\)	Mecanica1 Tema01 chuleta
-Cartesianas	\(\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k\) [1.5]; \(\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k\)	Mecanica1 Tema01 chuleta
-Cilíndricas (polares si \(z=0\))	\(\vec v=\dot\rho\vec u_\rho+\rho\dot\theta\vec u_\theta+\dot z\vec u_z\) [1.6]; \(\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\vec u_z\) [1.12]	Mecanica1 Tema01 chuleta
-Unitarios polares	\(\dot{\vec u}_\rho=\dot\theta\vec u_\theta\), \(\dot{\vec u}_\theta=-\dot\theta\vec u_\rho\) [1.11]	Mecanica1 Tema01 chuleta
-Esféricas (\(\varphi\) desde el plano \(xOy\))	\(\vec v=\dot r\vec u_r+r\dot\theta\cos\varphi\,\vec u_\theta+r\dot\varphi\,\vec u_\varphi\) [1.7]; \(\vec a\): fórmula [1.16]	Mecanica1 Tema01 chuleta
-Intrínsecas	\(\vec a=\dfrac{dv}{dt}\vec\tau+\dfrac{v^2}{\rho}\vec\nu\) [1.18]; Frenet \(d\vec\tau/ds=\vec\nu/\rho\)	Mecanica1 Tema01 chuleta
-Intrínsecas desde \(\vec r(t)\)	\(a_t=\vec v\cdot\vec a/v\); \(a_n=|\vec v\times\vec a|/v=\sqrt{a^2-a_t^2}\); \(\rho=v^2/a_n\); \(\vec\nu=(\vec a-a_t\vec\tau)/a_n\)	Mecanica1 Tema01 chuleta
-Datos intrínsecos (\(a_t\), \(a_n\))	\(a_t=v\,dv/ds\); curva plana: \(\rho=ds/d\varphi\), \(dx=ds\cos\varphi\), \(dy=ds\sin\varphi\)	Mecanica1 Tema01 chuleta
-Hodógrafa	curva \((\dot x,\dot y,\dot z)\): extremo de \(\vec v\) llevado a un origen fijo	Mecanica1 Tema01 chuleta
-Sobreaceleración	\(\vec a^{(n)}=d^n\vec a/dt^n=d^{n+2}\vec r/dt^{n+2}\)	Mecanica1 Tema01 chuleta
-Velocidad areolar	\(\vec v_a=\tfrac12\vec r\times\vec v\) [1.19]; plano: \(|\vec v_a|=\tfrac12\rho^2\dot\theta\) [1.20]; constante si \(\vec a\parallel\vec r\)	Mecanica1 Tema01 chuleta
+Velocidad	\(\vec v=d\vec r/dt\) [1.3]; \(\vec v=v\vec\tau\) con \(v=\dot s\) [1.4] (el desplazamiento \(d\vec r=ds\,\vec\tau\) es tangente)	Mecanica1 Tema01 chuleta
+Aceleración	\(\vec a=d\vec v/dt=d^2\vec r/dt^2\) [1.8]	Mecanica1 Tema01 chuleta
+Unitarios polares móviles	\(\dot{\vec u}_\rho=\dot\theta\vec u_\theta\), \(\dot{\vec u}_\theta=-\dot\theta\vec u_\rho\) [1.11] (un unitario solo gira)	Mecanica1 Tema01 chuleta
+Curvatura y Frenet	\(\rho=ds/d\varphi\) (\(\varphi\) ángulo de la tangente); \(d\vec\tau/ds=\vec\nu/\rho\)	Mecanica1 Tema01 chuleta
+Velocidad areolar	\(\vec v_a=\tfrac12\vec r\times\vec v\) [1.19]	Mecanica1 Tema01 chuleta
+Valores medios y arco	\(\vec v_m=\Delta\vec r/\Delta t\), \(\vec a_m=\Delta\vec v/\Delta t\) son las definiciones antes del límite; \(ds=\sqrt{dx^2+dy^2+dz^2}\) es el módulo de \(d\vec r\)	Mecanica1 Tema01 chuleta
+Cartesianas	\(\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k\) [1.5]; \(\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k\): derivar cada componente (base fija)	Mecanica1 Tema01 chuleta
+Cilíndricas (polares si \(z=0\))	\(\vec v=\dot\rho\vec u_\rho+\rho\dot\theta\vec u_\theta+\dot z\vec u_z\) [1.6]: derivar \(\vec r=\rho\vec u_\rho+z\vec k\) con [1.11]. \(\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\vec u_z\) [1.12]: derivar \(\vec v\) con [1.11]	Mecanica1 Tema01 chuleta
+Esféricas (\(\varphi\) desde el plano \(xOy\))	\(\vec v=\dot r\vec u_r+r\dot\theta\cos\varphi\,\vec u_\theta+r\dot\varphi\,\vec u_\varphi\) [1.7]: derivar \(\vec r=r\vec u_r\); \(\vec a\) [1.16]: derivar otra vez (o comprobar que con \(\varphi=0\) salen las polares)	Mecanica1 Tema01 chuleta
+Intrínsecas	\(\vec a=\dfrac{dv}{dt}\vec\tau+\dfrac{v^2}{\rho}\vec\nu\) [1.18]: derivar \(v\vec\tau\) y usar Frenet con \(ds/dt=v\); \(a_t=dv/dt\), \(a_n=v^2/\rho\)	Mecanica1 Tema01 chuleta
+Intrínsecas desde \(\vec r(t)\)	\(a_t=\vec v\cdot\vec a/v\) (multiplicar [1.18] escalarmente por \(\vec\tau\)); \(a_n=|\vec v\times\vec a|/v=\sqrt{a^2-a_t^2}\) (\(\vec\tau\times\vec\tau=\vec0\)); \(\rho=v^2/a_n\); \(\vec\nu=(\vec a-a_t\vec\tau)/a_n\)	Mecanica1 Tema01 chuleta
+Datos intrínsecos	\(a_t=v\,dv/ds\) (regla de la cadena); \(dx=ds\cos\varphi\), \(dy=ds\sin\varphi\) (proyectar \(d\vec r=ds\,\vec\tau\)); curva \(z=f(x)\): \(1/\rho=|f''|/(1+f'^2)^{3/2}\) (de \(\rho=ds/d\varphi\) con \(\tan\varphi=f'\))	Mecanica1 Tema01 chuleta
+Hodógrafa	curva \((\dot x,\dot y,\dot z)\): extremo de \(\vec v\) llevado a un origen fijo (definición)	Mecanica1 Tema01 chuleta
+Sobreaceleración	\(\vec a^{(n)}=d^n\vec a/dt^n=d^{n+2}\vec r/dt^{n+2}\): derivar [1.8] \(n\) veces	Mecanica1 Tema01 chuleta
+Areolar en el plano; central	\(|\vec v_a|=\tfrac12\rho^2\dot\theta\) [1.20]: \(\vec r=\rho\vec u_\rho\) y \(\vec v\) en [1.19]; \(d\vec v_a/dt=\tfrac12\vec r\times\vec a\), luego constante si \(\vec a\parallel\vec r\)	Mecanica1 Tema01 chuleta
 Enunciado: Te dan \(\vec r(t)\) o \(x(t),y(t),z(t)\) y piden \(\vec v\), \(\vec a\), \(a_t\), \(a_n\) o el radio de curvatura. ¿Qué método?	Deriva dos veces; \(a_t=\vec v\cdot\vec a/v\), \(a_n=|\vec v\times\vec a|/v\), \(\rho=v^2/a_n\).	Mecanica1 Tema01 decide
 Enunciado: Curva dada en polares \(\rho=\rho(\theta)\), o «gira», «se aleja del centro», «brazo que rota». ¿Qué método?	Calcula \(\rho,\dot\rho,\ddot\rho,\dot\theta,\ddot\theta\) y sustituye en \(\vec v\) y \(\vec a\) polares.	Mecanica1 Tema01 decide
 Enunciado: Trayectoria conocida + condición sobre \(\vec a\) («paralela a…», «dirigida hacia…»). ¿Qué método?	Traduce la condición a una relación entre componentes e intégrala; deriva la ecuación de la trayectoria; separa variables para la ley horaria.	Mecanica1 Tema01 decide
@@ -71,21 +73,27 @@ Error típico en «Reducción del movimiento general a rotaciones. Par de rotaci
 Error típico: exigir velocidad nula en el eje	Solo vale si no hay deslizamiento (\(v_d=0\)). En el caso general, sobre el eje la velocidad es <b>paralela a \(\vec\Omega\) y no nula</b>. Otro error: tomar el módulo \(|\vec v_O|\) como deslizamiento (hay que proyectar) o dar la ecuación del eje sin comprobar un punto.	Mecanica1 Tema02 error
 Error típico en «Superficies en contacto: rodadura y pivotamiento»: ¿cuál es y cómo se evita?	Creer que «rodar sin deslizar» (\(\vec v_O=\vec0\)) implica que no pivota. Son condiciones distintas: puede haber \(\vec\Omega_p\ne\vec0\) con \(\vec v_O=\vec0\) (un disco que rueda y además gira alrededor de la vertical). Otra confusión: \(\vec\Omega_r\) y \(\vec\Omega_p\) son componentes de la <b>misma</b> rotación \(\vec\Omega\), no dos movimientos independientes.	Mecanica1 Tema02 error
 Otros errores frecuentes	<ul><li>Escribir \(\vec r\times\vec\omega\) en vez de \(\vec\omega\times\vec r\).</li><li>Tomar \(v_d=|\vec v_O|\) sin proyectar sobre \(\vec\omega\).</li><li>Olvidar el término centrípeto \(\vec\omega\times(\vec\omega\times\vec r)\) en las aceleraciones.</li><li>Usar \(\overrightarrow{OA}\) en vez de \(\overrightarrow{AO}\) al reducir rotaciones aplicadas en \(A\).</li><li>Exigir velocidad nula en el eje cuando hay deslizamiento.</li><li>Confundir el axoide fijo con el móvil, o rodar sin deslizar con no pivotar.</li><li>Pensar que un par de rotaciones no tiene efecto: equivale a una traslación.</li></ul>	Mecanica1 Tema02 error
-Sistema de puntos	Ecuaciones cardinales \(\vec F=\sum\vec F_i=0\), \(\vec M=\sum\overrightarrow{OP_i}\times\vec F_i=0\) [4.5]: necesarias, no suficientes	Mecanica1 Tema07 chuleta
-Sólido rígido	6 ecuaciones [4.6] (3 en el plano), necesarias y suficientes; con reacciones: \(\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0\), \(\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0\) [4.7]	Mecanica1 Tema07 chuleta
-Grado del problema	incógnitas \(=\) ecuaciones: isostático; más: hiperestático; menos: hipostático	Mecanica1 Tema07 chuleta
-Dos fuerzas	iguales, opuestas y colineales	Mecanica1 Tema07 chuleta
-Tres fuerzas	coplanarias; concurrentes o paralelas (la central \(=\) suma, \(F_1d_1=F_2d_2\))	Mecanica1 Tema07 chuleta
-Punto fijo \(O\)	\(\sum\vec F_i+\vec R=0\), \(\sum\vec M_{O,i}=0\) [4.8]; \(\vec R=-\sum\vec F_i\)	Mecanica1 Tema07 chuleta
-Recta fija \(AB\) (unitario \(\vec u\))	momento áxico \(\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0\); 5 ecuaciones y 6 incógnitas: hiperestático de 1.er grado	Mecanica1 Tema07 chuleta
-Apoyo en plano horizontal liso	\(\sum N_i=P\), \(\sum N_ix_i=Px_G\), \(\sum N_iy_i=Py_G\) [4.9]; \(G\) dentro del recinto convexo; isostático con 3 apoyos	Mecanica1 Tema07 chuleta
-Cuerpo suspendido de un punto	\(\vec R=-\vec P\): la vertical del punto pasa por \(G\); estable si \(G\) está debajo	Mecanica1 Tema07 chuleta
-Sólido sobre superficie esférica (rueda sin deslizar)	\(h=R-s\cos\theta\): estable si \(G\) está por debajo del centro \(O\) (\(s\gt0\)), inestable por encima	Mecanica1 Tema07 chuleta
-Rozamiento	\(F_r\le\mu N\); cono \(\operatorname{tg}\varphi=\mu\); límite \(F_r=\mu N\)	Mecanica1 Tema07 chuleta
-Rodadura y pivotamiento	\(M_r=hF_n\), \(M_p=kF_n\) (\(h\), \(k\) longitudes); \(k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}\)	Mecanica1 Tema07 chuleta
-Máquinas simples	\(F_pa=F_rb\) (palanca, torno, polea); tornillo \(\operatorname{tg}\alpha=\dfrac{h}{2\pi r}\), \(F_p=F_r\dfrac{h}{2\pi r}\)	Mecanica1 Tema07 chuleta
-Vigas	móvil: 1 incógnita; fijo: 2; empotramiento: 3 (con momento). Carga continua: \(R_A+R_B=\int_0^Lp\,dx\)	Mecanica1 Tema07 chuleta
-Entramados	nudo \(i\): \(\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0\); \(\vec T_{i,i+1}=-\vec T_{i+1,i}\); tracción si la barra tira del nudo	Mecanica1 Tema07 chuleta
+Equilibrio del sólido rígido	\(\sum\vec F=0\), \(\sum\vec M_O=0\) [4.5]-[4.6]: 6 ecuaciones (3 en el plano), necesarias y suficientes; con reacciones, \(\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0\), \(\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0\) [4.7]	Mecanica1 Tema07 chuleta
+Acción y reacción	las fuerzas interiores van por pares iguales y opuestos: \(\vec f_{ki}=-\vec f_{ik}\)	Mecanica1 Tema07 chuleta
+Reacciones de ligadura	liso: normal (1 incógnita); articulación: 2 en el plano; empotramiento: 3 (con momento); rugoso: normal más rozamiento	Mecanica1 Tema07 chuleta
+Rozamiento de Coulomb	\(F_r\le\mu N\); en el límite, \(F_r=\mu N\)	Mecanica1 Tema07 chuleta
+Resistencia a la rodadura y al pivotamiento	\(M_r=hF_n\), \(M_p=kF_n\) (\(h\), \(k\) longitudes)	Mecanica1 Tema07 chuleta
+Peso y energía potencial	el peso actúa en \(G\) y deriva de un potencial: equilibrio estable si \(U=Mgz_G\) es mínimo	Mecanica1 Tema07 chuleta
+Grado del problema	incógnitas frente a ecuaciones: igual, isostático; más, hiperestático; menos, hipostático	Mecanica1 Tema07 chuleta
+Fuerzas interiores de un sólido suman cero	cortar el sólido en dos partes y sumar las dos ecuaciones de equilibrio (acción y reacción)	Mecanica1 Tema07 chuleta
+Dos fuerzas	iguales y opuestas, colineales: de \(\sum\vec F=0\) y \(\overrightarrow{AB}\times\vec F_2=0\) en [4.6]	Mecanica1 Tema07 chuleta
+Tres fuerzas	coplanarias, concurrentes o paralelas, con \(F_1d_1=F_2d_2\): momentos en un punto de la recta de \(\vec F_1\) en [4.6]; la tercera es opuesta a la resultante de las otras dos	Mecanica1 Tema07 chuleta
+Punto fijo \(O\)	\(\sum\vec F_i+\vec R=0\), \(\sum\vec M_{O,i}=0\) [4.8]: [4.6] con momentos en \(O\) (la reacción no da momento); \(\vec R=-\sum\vec F_i\)	Mecanica1 Tema07 chuleta
+Recta fija \(AB\) (unitario \(\vec u\))	\(\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0\): producto escalar por \(\vec u\) de \(\sum\vec M_O=0\); los términos de las reacciones sobre el eje se anulan; 5 ecuaciones y 6 incógnitas	Mecanica1 Tema07 chuleta
+Apoyo en plano horizontal liso	\(\sum N_i=P\), \(\sum N_ix_i=Px_G\), \(\sum N_iy_i=Py_G\) [4.9]: [4.6] con normales verticales; \(G\) es media ponderada con \(N_i\ge0\), luego dentro del recinto convexo	Mecanica1 Tema07 chuleta
+Cuerpo suspendido de un punto	\(\vec R=-\vec P\) y colineales (caso de dos fuerzas): la vertical pasa por \(G\); estable si \(G\) está debajo (\(U\) mínimo)	Mecanica1 Tema07 chuleta
+Superficie esférica que rueda	\(h=R-s\cos\theta\), \(h''(0)=s\): altura de \(G\) y mínimo de \(U=Mgh\); estable si \(G\) está bajo el centro \(O\)	Mecanica1 Tema07 chuleta
+Cono de rozamiento	\(\operatorname{tg}\varphi=\mu\): \(F_r/N\le\mu\) es lo mismo que decir que \(\vec R\) forma con la normal un ángulo \(\le\varphi\)	Mecanica1 Tema07 chuleta
+Cálculo de \(k\)	\(k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}\): integrar el momento del rozamiento de cada anillo y dividir entre \(F_n\) en \(M_p=kF_n\)	Mecanica1 Tema07 chuleta
+Palanca, torno y polea	\(F_pa=F_rb\): momentos respecto al eje fijo en [4.6]	Mecanica1 Tema07 chuleta
+Tornillo	\(F_p=F_r\operatorname{sen}\alpha\approx F_r\dfrac{h}{2\pi r}\): equilibrio en el plano inclinado de \(\operatorname{tg}\alpha=\dfrac{h}{2\pi r}\) (hélice desarrollada)	Mecanica1 Tema07 chuleta
+Vigas	móvil: 1 incógnita; fijo: 2; empotramiento: 3; \(R_A+R_B=\int_0^Lp\,dx\) y \(R_BL=\int_0^Lpx\,dx\): [4.6] con la carga continua como suma de fuerzas	Mecanica1 Tema07 chuleta
+Entramados	\(\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0\): equilibrio del punto (nudo) y barra como caso de dos fuerzas, \(\vec T_{i,i+1}=-\vec T_{i+1,i}\)	Mecanica1 Tema07 chuleta
 Enunciado: Barra o placa con su peso y <b>dos</b> apoyos o un apoyo y un cable; piden una dirección o una reacción. ¿Qué método?	Tres fuerzas: sus rectas se cortan en un punto. Halla el punto de corte y, con él, la dirección que falta; los módulos, con momentos.	Mecanica1 Tema07 decide
 Enunciado: «Rugoso», «coeficiente de rozamiento», «ángulo mínimo para que no deslice», escalera. ¿Qué método?	Equilibrio con el rozamiento como incógnita; luego exige \(F_r\le\mu N\). El límite \(F_r=\mu N\) da el ángulo crítico.	Mecanica1 Tema07 decide
 Enunciado: Apoyos lisos sobre superficies curvas, «posición de equilibrio», «ángulo con la horizontal». ¿Qué método?	Cada reacción normal a la superficie lisa del contacto; momentos respecto al apoyo con más incógnitas; ecuación en el ángulo.	Mecanica1 Tema07 decide

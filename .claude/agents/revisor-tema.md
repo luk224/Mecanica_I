@@ -24,3 +24,5 @@ No edites ningún archivo: devuelve solo el informe.
 - **Sin erratas ni comparativas entre fuentes** (CLAUDE.md regla 8 bis).
 
 **Formato estudio y pruebas:** ejecuta `python3 herramientas/construir.py --probar` y reporta fallos. Comprueba CLAUDE.md §8: resumen de 5 minutos, tabla «¿qué tipo de problema es?», prioridades 🔴🟡⚪ coherentes con el enfoque de la guía, teoría condensada, mini-tests, Núcleo/Práctica/Teoría con tabla «método que te llevas», extras (pistas, encuentra el error, previa, respuesta modelo), `pruebas/numerico/tNN.py` con los resultados de cada ejercicio, `lema/idea/ojo` en `contenido/formulario.json`, y que la página no se ha retocado a mano. Las correcciones se piden sobre `contenido/`, no sobre `temas/*.html`.
+
+- **Regla 14 (pocas fórmulas):** comprueba que lo derivable en 1-2 líneas va al bloque «Se deducen», que las cajas de ejercicios empiezan por `Base: … ⇒ …` y que las fórmulas base son las del Esquema-resumen del capítulo; marca como error las fórmulas derivables presentadas como «hay que saber».

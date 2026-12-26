@@ -483,7 +483,8 @@
    "html": [
     "<p>Cuando $\\Delta t\\to0$, la cuerda $\\Delta\\vec r$ se confunde con el arco $\\Delta s$ y su dirección con la tangente. Por eso</p>",
     "$$\\vec v=\\lim_{\\Delta t\\to0}\\frac{\\Delta s}{\\Delta t}\\,\\vec\\tau=\\frac{ds}{dt}\\,\\vec\\tau=v\\,\\vec\\tau\\quad\\text{[1.4]}$$",
-    "<p>Tres datos en una fórmula: <b>módulo</b> $v=\\dot s$ (la rapidez con que se recorre el arco), <b>dirección</b> tangente a la trayectoria y <b>sentido</b> el del movimiento. A la función escalar $v=\\dot s(t)$ el libro la llama <b>función cinemática</b>; derivándola otra vez, $a=\\ddot s(t)$. Las gráficas $s(t)$, $v(t)$ y $a(t)$ son los <b>diagramas cinemáticos</b> (fig. 1.2 del libro): cada una es la pendiente de la anterior.</p>"
+    "<p>Tres datos en una fórmula: <b>módulo</b> $v=\\dot s$ (la rapidez con que se recorre el arco), <b>dirección</b> tangente a la trayectoria y <b>sentido</b> el del movimiento. A la función escalar $v=\\dot s(t)$ el libro la llama <b>función cinemática</b>; derivándola otra vez, $a=\\ddot s(t)$. Las gráficas $s(t)$, $v(t)$ y $a(t)$ son los <b>diagramas cinemáticos</b> (fig. 1.2 del libro): cada una es la pendiente de la anterior.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $d\\vec r=ds\\,\\vec\\tau$ (el desplazamiento elemental es tangente y de longitud $ds$), luego $d\\vec r/dt=(ds/dt)\\,\\vec\\tau$.</p>"
    ],
    "src": {
     "l": "U",
@@ -566,7 +567,8 @@
    "h": "Cartesianas",
    "html": [
     "<p>El elemento de arco es $d\\vec s=dx\\,\\vec\\imath+dy\\,\\vec\\jmath+dz\\,\\vec k$; dividiendo entre $dt$:</p>",
-    "$$\\vec v=\\frac{d\\vec s}{dt}=\\frac{dx}{dt}\\,\\vec\\imath+\\frac{dy}{dt}\\,\\vec\\jmath+\\frac{dz}{dt}\\,\\vec k=\\dot x\\,\\vec\\imath+\\dot y\\,\\vec\\jmath+\\dot z\\,\\vec k\\quad\\text{[1.5]}$$"
+    "$$\\vec v=\\frac{d\\vec s}{dt}=\\frac{dx}{dt}\\,\\vec\\imath+\\frac{dy}{dt}\\,\\vec\\jmath+\\frac{dz}{dt}\\,\\vec k=\\dot x\\,\\vec\\imath+\\dot y\\,\\vec\\jmath+\\dot z\\,\\vec k\\quad\\text{[1.5]}$$",
+    "<p class=\"sale\"><b>Sale de:</b> [1.3] con $\\vec r=x\\vec\\imath+y\\vec\\jmath+z\\vec k$: la base es fija, así que se deriva cada componente.</p>"
    ],
    "src": {
     "l": "U",
@@ -581,7 +583,8 @@
    "html": [
     "<p>$\\rho$ es la distancia al eje $z$, $\\theta$ el ángulo con $OX$ de la proyección sobre $xOy$, y $z$ la altura: $x=\\rho\\cos\\theta$, $y=\\rho\\sin\\theta$. En el punto se usa el triedro móvil $\\vec u_\\rho,\\vec u_\\theta,\\vec u_z$. Un desplazamiento elemental tiene tres partes: alejarse del eje ($d\\rho$), girar (un arco $\\rho\\,d\\theta$) y subir ($dz$):</p>",
     "$$d\\vec s=d\\rho\\,\\vec u_\\rho+\\rho\\,d\\theta\\,\\vec u_\\theta+dz\\,\\vec u_z\\ \\Rightarrow\\ \\vec v=\\dot\\rho\\,\\vec u_\\rho+\\rho\\dot\\theta\\,\\vec u_\\theta+\\dot z\\,\\vec u_z\\quad\\text{[1.6]}$$",
-    "<p>Con $z=0$ son las <b>polares</b> del plano. Ejemplo: circunferencia de radio $R$ con $\\dot\\theta=\\omega$: $\\dot\\rho=0$ y $\\vec v=R\\omega\\,\\vec u_\\theta$, tangente y de módulo $R\\omega$.</p>"
+    "<p>Con $z=0$ son las <b>polares</b> del plano. Ejemplo: circunferencia de radio $R$ con $\\dot\\theta=\\omega$: $\\dot\\rho=0$ y $\\vec v=R\\omega\\,\\vec u_\\theta$, tangente y de módulo $R\\omega$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [1.3] con $\\vec r=\\rho\\vec u_\\rho+z\\vec k$: $\\dot{\\vec r}=\\dot\\rho\\vec u_\\rho+\\rho\\,\\dot{\\vec u}_\\rho+\\dot z\\vec k$, y $\\dot{\\vec u}_\\rho=\\dot\\theta\\vec u_\\theta$ [1.11].</p>"
    ],
    "src": {
     "l": "U",
@@ -617,7 +620,8 @@
     "<p>$r$ es la distancia a $O$, $\\theta$ el mismo ángulo que en cilíndricas y $\\varphi$ el ángulo que forma $\\overrightarrow{OP}$ con el plano $xOy$:</p>",
     "$$x=r\\cos\\varphi\\cos\\theta,\\quad y=r\\cos\\varphi\\sin\\theta,\\quad z=r\\sin\\varphi$$",
     "<p>El punto está en un «paralelo» de radio $r\\cos\\varphi$ y en un «meridiano» de radio $r$. Por eso girar $d\\theta$ recorre $r\\cos\\varphi\\,d\\theta$ y girar $d\\varphi$ recorre $r\\,d\\varphi$:</p>",
-    "$$d\\vec s=dr\\,\\vec u_r+r\\cos\\varphi\\,d\\theta\\,\\vec u_\\theta+r\\,d\\varphi\\,\\vec u_\\varphi\\ \\Rightarrow\\ \\vec v=\\dot r\\,\\vec u_r+r\\dot\\theta\\cos\\varphi\\,\\vec u_\\theta+r\\dot\\varphi\\,\\vec u_\\varphi\\quad\\text{[1.7]}$$"
+    "$$d\\vec s=dr\\,\\vec u_r+r\\cos\\varphi\\,d\\theta\\,\\vec u_\\theta+r\\,d\\varphi\\,\\vec u_\\varphi\\ \\Rightarrow\\ \\vec v=\\dot r\\,\\vec u_r+r\\dot\\theta\\cos\\varphi\\,\\vec u_\\theta+r\\dot\\varphi\\,\\vec u_\\varphi\\quad\\text{[1.7]}$$",
+    "<p class=\"sale\"><b>Sale de:</b> [1.3] con $\\vec r=r\\vec u_r$: $\\dot{\\vec r}=\\dot r\\vec u_r+r\\dot{\\vec u}_r$, y $\\dot{\\vec u}_r=\\dot\\theta\\cos\\varphi\\,\\vec u_\\theta+\\dot\\varphi\\,\\vec u_\\varphi$ (derivar $\\vec u_r$ escrito en la base fija).</p>"
    ],
    "src": {
     "l": "U",
@@ -723,7 +727,8 @@
    "html": [
     "<p>Las derivadas sucesivas de la aceleración se llaman sobreaceleraciones de orden $n$:</p>",
     "$$\\vec a^{(n)}=\\frac{d^n\\vec a}{dt^n}=\\frac{d^{n+2}\\vec r}{dt^{n+2}}$$",
-    "<p>La de primer orden, $d\\vec a/dt$, es la que notas como un tirón cuando un vehículo cambia bruscamente de aceleración; se limita en ascensores y trenes porque produce mareo e incomodidad.</p>"
+    "<p>La de primer orden, $d\\vec a/dt$, es la que notas como un tirón cuando un vehículo cambia bruscamente de aceleración; se limita en ascensores y trenes porque produce mareo e incomodidad.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [1.8] derivada $n$ veces: $\\vec a=\\ddot{\\vec r}$, luego $\\vec a^{(n)}=\\vec r^{(n+2)}$.</p>"
    ],
    "src": {
     "l": "U",
@@ -771,7 +776,8 @@
    "h": "Cartesianas: derivar cada componente",
    "html": [
     "$$\\vec a=\\ddot x\\,\\vec\\imath+\\ddot y\\,\\vec\\jmath+\\ddot z\\,\\vec k$$",
-    "<p>Es tan sencillo porque $\\vec\\imath,\\vec\\jmath,\\vec k$ son fijos. En las demás coordenadas no lo son.</p>"
+    "<p>Es tan sencillo porque $\\vec\\imath,\\vec\\jmath,\\vec k$ son fijos. En las demás coordenadas no lo son.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [1.8] con [1.5]: se deriva otra vez cada componente.</p>"
    ],
    "src": {
     "l": "U",
@@ -788,7 +794,8 @@
     "$$\\vec u_\\rho=\\cos\\theta\\,\\vec\\imath+\\sin\\theta\\,\\vec\\jmath,\\qquad \\vec u_\\theta=-\\sin\\theta\\,\\vec\\imath+\\cos\\theta\\,\\vec\\jmath,\\qquad \\vec u_z=\\vec k$$",
     "<p>Derivando (regla de la cadena, $\\theta=\\theta(t)$):</p>",
     "$$\\frac{d\\vec u_\\rho}{dt}=\\dot\\theta\\,\\vec u_\\theta,\\qquad \\frac{d\\vec u_\\theta}{dt}=-\\dot\\theta\\,\\vec u_\\rho,\\qquad \\frac{d\\vec u_z}{dt}=\\vec 0\\quad\\text{[1.11]}$$",
-    "<p>Regla para recordarlo: al girar, cada unitario «se inclina» hacia el siguiente, con velocidad $\\dot\\theta$.</p>"
+    "<p>Regla para recordarlo: al girar, cada unitario «se inclina» hacia el siguiente, con velocidad $\\dot\\theta$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> derivar $\\vec u_\\rho=\\cos\\theta\\,\\vec\\imath+\\sin\\theta\\,\\vec\\jmath$ y $\\vec u_\\theta$ con $\\vec\\imath,\\vec\\jmath$ fijos: no hay que memorizar nada, se rehace en dos líneas.</p>"
    ],
    "src": {
     "l": "U",
@@ -808,7 +815,8 @@
     "<p>Se deriva $\\vec v=\\dot\\rho\\,\\vec u_\\rho+\\rho\\dot\\theta\\,\\vec u_\\theta+\\dot z\\,\\vec u_z$ término a término con la regla del producto y [1.11]:</p>",
     "$$\\vec a=\\ddot\\rho\\,\\vec u_\\rho+\\dot\\rho\\dot\\theta\\,\\vec u_\\theta+\\dot\\rho\\dot\\theta\\,\\vec u_\\theta+\\rho\\ddot\\theta\\,\\vec u_\\theta-\\rho\\dot\\theta^2\\,\\vec u_\\rho+\\ddot z\\,\\vec u_z$$",
     "$$\\boxed{\\ \\vec a=\\left(\\ddot\\rho-\\rho\\dot\\theta^{2}\\right)\\vec u_\\rho+\\left(\\rho\\ddot\\theta+2\\dot\\rho\\dot\\theta\\right)\\vec u_\\theta+\\ddot z\\,\\vec u_z\\ }\\quad\\text{[1.12]}$$",
-    "<p>$-\\rho\\dot\\theta^2$ es el término <b>centrípeto</b>; $2\\dot\\rho\\dot\\theta$ aparece al alejarse del eje mientras se gira (es el mismo término que en el tema 3 se llamará de Coriolis). Ejemplo: circular uniforme ($\\rho=R$, $\\dot\\theta=\\omega$): $\\vec a=-R\\omega^2\\,\\vec u_\\rho$, hacia el centro.</p>"
+    "<p>$-\\rho\\dot\\theta^2$ es el término <b>centrípeto</b>; $2\\dot\\rho\\dot\\theta$ aparece al alejarse del eje mientras se gira (es el mismo término que en el tema 3 se llamará de Coriolis). Ejemplo: circular uniforme ($\\rho=R$, $\\dot\\theta=\\omega$): $\\vec a=-R\\omega^2\\,\\vec u_\\rho$, hacia el centro.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [1.8] aplicada a [1.6] con [1.11]; si se olvida el resultado, se rehace derivando $\\rho\\vec u_\\rho$ dos veces.</p>"
    ],
    "src": {
     "l": "U",
@@ -853,7 +861,8 @@
     "<p>(la segunda es la [1.14]; las otras dos están en la misma p. 34).</p>",
     "<p>y el resultado es</p>",
     "$$\\begin{aligned}\\vec a=&\\left(\\ddot r-r\\dot\\theta^{2}\\cos^{2}\\varphi-r\\dot\\varphi^{2}\\right)\\vec u_r\\\\ &+\\left(2\\dot r\\dot\\theta\\cos\\varphi+r\\ddot\\theta\\cos\\varphi-2r\\dot\\theta\\dot\\varphi\\sin\\varphi\\right)\\vec u_\\theta\\\\ &+\\left(2\\dot r\\dot\\varphi+r\\dot\\theta^{2}\\sin\\varphi\\cos\\varphi+r\\ddot\\varphi\\right)\\vec u_\\varphi\\end{aligned}\\quad\\text{[1.16]}$$",
-    "<p><b>No la memorices a ciegas: compruébala.</b> Si el punto se mueve en el plano $xOy$ ($\\varphi=0$ constante), queda $a_r=\\ddot r-r\\dot\\theta^2$, $a_\\theta=r\\ddot\\theta+2\\dot r\\dot\\theta$, $a_\\varphi=0$: las polares.</p>"
+    "<p><b>No la memorices a ciegas: compruébala.</b> Si el punto se mueve en el plano $xOy$ ($\\varphi=0$ constante), queda $a_r=\\ddot r-r\\dot\\theta^2$, $a_\\theta=r\\ddot\\theta+2\\dot r\\dot\\theta$, $a_\\varphi=0$: las polares.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [1.8] aplicada a [1.7] con las derivadas de los unitarios; en el examen basta saber el método y comprobar que con $\\varphi=0$ salen las polares.</p>"
    ],
    "src": {
     "l": "U",
@@ -920,7 +929,8 @@
     "$$\\vec a=\\frac{d}{dt}(v\\,\\vec\\tau)=\\frac{dv}{dt}\\,\\vec\\tau+v\\,\\frac{d\\vec\\tau}{ds}\\,\\frac{ds}{dt}\\quad\\text{[1.17]}$$",
     "<p>y con $d\\vec\\tau/ds=\\vec\\nu/\\rho$, $ds/dt=v$:</p>",
     "$$\\boxed{\\ \\vec a=\\frac{dv}{dt}\\,\\vec\\tau+\\frac{v^{2}}{\\rho}\\,\\vec\\nu\\ }\\quad\\text{[1.18]}$$",
-    "<p>$\\vec\\nu$ es el unitario normal principal (apunta hacia el centro de curvatura) y $\\rho$ el radio de curvatura en ese punto. La aceleración está siempre en el <b>plano osculador</b> ($\\vec\\tau,\\vec\\nu$): no tiene componente binormal.</p>"
+    "<p>$\\vec\\nu$ es el unitario normal principal (apunta hacia el centro de curvatura) y $\\rho$ el radio de curvatura en ese punto. La aceleración está siempre en el <b>plano osculador</b> ($\\vec\\tau,\\vec\\nu$): no tiene componente binormal.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [1.8] con $\\vec v=v\\vec\\tau$ [1.4]: regla del producto, regla de la cadena ($d\\vec\\tau/dt=(d\\vec\\tau/ds)\\,v$) y Frenet. Si no te acuerdas, se rehace en una línea.</p>"
    ],
    "src": {
     "l": "U",
@@ -958,7 +968,8 @@
    "html": [
     "<p>No hace falta conocer la curva: con $\\vec v$ y $\\vec a$ en cartesianas,</p>",
     "$$a_t=\\frac{\\vec v\\cdot\\vec a}{v},\\qquad a_n=\\frac{|\\vec v\\times\\vec a|}{v}=\\sqrt{a^2-a_t^2},\\qquad \\rho=\\frac{v^2}{a_n}=\\frac{v^3}{|\\vec v\\times\\vec a|}$$",
-    "<p>y los unitarios $\\vec\\tau=\\vec v/v$, $\\vec\\nu=(\\vec a-a_t\\vec\\tau)/a_n$. Ejemplo completo en <a href=\"#p1\">P1</a>.</p>"
+    "<p>y los unitarios $\\vec\\tau=\\vec v/v$, $\\vec\\nu=(\\vec a-a_t\\vec\\tau)/a_n$. Ejemplo completo en <a href=\"#p1\">P1</a>.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [1.18]: multiplicar escalarmente por $\\vec\\tau=\\vec v/v$ da $a_t=\\vec v\\cdot\\vec a/v$; multiplicar vectorialmente por $\\vec v=v\\vec\\tau$ da $\\vec v\\times\\vec a=v\\,a_n\\,\\vec\\tau\\times\\vec\\nu$, de módulo $v\\,a_n$; y $\\rho=v^2/a_n$ es [1.18].</p>"
    ],
    "src": {
     "l": "P",
@@ -1048,7 +1059,8 @@
     "$$\\vec v_a=\\frac{d\\vec S}{dt}=\\frac12\\left(\\vec r\\times\\vec v\\right)\\quad\\text{[1.19]}$$",
     "<p>Es perpendicular al plano que forman $\\vec r$ y $\\vec v$. En un movimiento plano, en polares ($\\vec r=\\rho\\,\\vec u_\\rho$, $\\vec v=\\dot\\rho\\,\\vec u_\\rho+\\rho\\dot\\theta\\,\\vec u_\\theta$):</p>",
     "$$|\\vec v_a|=\\tfrac12\\,\\rho^{2}\\,|\\dot\\theta|\\quad\\text{[1.20]}$$",
-    "<p>Unidades: m²/s.</p>"
+    "<p>Unidades: m²/s.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\vec r\\times\\Delta\\vec r$ es el doble del área del triángulo; dividir entre $\\Delta t$ y pasar al límite. En el plano, [1.20] sale de $\\vec r=\\rho\\vec u_\\rho$ y [1.6]: $\\vec r\\times\\vec v=\\rho^2\\dot\\theta\\,\\vec u_\\rho\\times\\vec u_\\theta$.</p>"
    ],
    "src": {
     "l": "U",
@@ -1067,7 +1079,8 @@
    "html": [
     "<p>Derivando con la regla del producto, y como $\\vec v\\times\\vec v=\\vec 0$:</p>",
     "$$\\frac{d\\vec v_a}{dt}=\\tfrac12\\left(\\vec v\\times\\vec v+\\vec r\\times\\vec a\\right)=\\tfrac12\\,\\vec r\\times\\vec a$$",
-    "<p>Si la aceleración es <b>central</b> (paralela a $\\vec r$, dirigida hacia $O$ o desde $O$), $\\vec r\\times\\vec a=\\vec 0$ y $\\vec v_a$ es constante: el movimiento es plano y barre áreas iguales en tiempos iguales (segunda ley de Kepler). En polares, $\\rho^2\\dot\\theta=\\text{cte}$: cuanto más cerca de $O$, más deprisa gira. Ejemplo con números en <a href=\"#p3\">P3</a>.</p>"
+    "<p>Si la aceleración es <b>central</b> (paralela a $\\vec r$, dirigida hacia $O$ o desde $O$), $\\vec r\\times\\vec a=\\vec 0$ y $\\vec v_a$ es constante: el movimiento es plano y barre áreas iguales en tiempos iguales (segunda ley de Kepler). En polares, $\\rho^2\\dot\\theta=\\text{cte}$: cuanto más cerca de $O$, más deprisa gira. Ejemplo con números en <a href=\"#p3\">P3</a>.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> derivar [1.19] ($\\vec v\\times\\vec v=\\vec0$); si $\\vec a\\parallel\\vec r$, $\\vec r\\times\\vec a=\\vec0$.</p>"
    ],
    "src": {
     "l": "P",

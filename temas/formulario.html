@@ -66,30 +66,38 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <p class="lema">Cinemática del punto</p>
 <h3>Lo imprescindible y cuándo se usa</h3>
 <table>
-<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
+<tr><th colspan="2">Fórmulas base (los conceptos del Esquema-resumen del capítulo de U, pp. 21-22)</th></tr>
 <tr><td>$\vec v=\dfrac{d\vec r}{dt}=v\,\vec\tau$, $\;v=\dot s$</td><td>Siempre: la velocidad es tangente a la trayectoria y su módulo es la rapidez con que se recorre el arco.</td></tr>
-<tr><td>$\vec a=\dfrac{d\vec v}{dt}=\dfrac{d^2\vec r}{dt^2}$</td><td>Siempre; en cartesianas basta derivar cada componente: $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$.</td></tr>
-<tr><td>$\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$</td><td>Polares o cilíndricas: giros, espirales, curvas dadas como $\rho(\theta)$, hélices.</td></tr>
-<tr><td>$\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</td><td>Ídem para la aceleración. Los términos $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$ son los que se olvidan.</td></tr>
-<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$</td><td>Cuando el enunciado habla de aceleración tangencial o normal, de curvatura o de frenar en una curva.</td></tr>
-<tr><td>$a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\;\rho=\dfrac{v^2}{a_n}$</td><td>Te dan $\vec r(t)$ en cartesianas y piden componentes intrínsecas o el radio de curvatura.</td></tr>
+<tr><td>$\vec a=\dfrac{d\vec v}{dt}=\dfrac{d^2\vec r}{dt^2}$</td><td>Siempre; en cartesianas basta derivar cada componente.</td></tr>
+<tr><td>$\vec r=x\vec\imath+y\vec\jmath+z\vec k$ (base fija)</td><td>Se deriva componente a componente: $\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$.</td></tr>
+<tr><td>$\dot{\vec u}_\rho=\dot\theta\,\vec u_\theta$, $\;\dot{\vec u}_\theta=-\dot\theta\,\vec u_\rho$</td><td>Cuando la base gira (polares, cilíndricas): hay que derivar también los unitarios.</td></tr>
+<tr><td>$\dfrac{d\vec\tau}{ds}=\dfrac{\vec\nu}{\rho}$, $\;\rho=\dfrac{ds}{d\varphi}$</td><td>Curvatura: cuánto gira la tangente por unidad de arco (intrínsecas).</td></tr>
+<tr><td>$\vec v_a=\tfrac12\,\vec r\times\vec v$</td><td>Área barrida por unidad de tiempo; es la clave de las fuerzas centrales.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$\vec v=\dot\rho\,\vec u_\rho+\rho\dot\theta\,\vec u_\theta+\dot z\,\vec u_z$</td><td>Se deriva $\vec r=\rho\vec u_\rho+z\vec k$ con la regla del producto y $\dot{\vec u}_\rho$.</td></tr>
+<tr><td>$\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\,\vec u_z$</td><td>Se deriva la velocidad anterior con la misma regla; los términos $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$ vienen de $\dot{\vec u}_\theta$ y $\dot{\vec u}_\rho$.</td></tr>
+<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec\tau+\dfrac{v^2}{\rho}\,\vec\nu$</td><td>Se deriva $v\vec\tau$: $\dot v\vec\tau+v\,(d\vec\tau/ds)\,\dot s$, con Frenet y $\dot s=v$.</td></tr>
+<tr><td>$a_t=\dfrac{\vec v\cdot\vec a}{v}$, $\;a_n=\dfrac{|\vec v\times\vec a|}{v}$, $\;\rho=\dfrac{v^2}{a_n}$</td><td>Se multiplica la fórmula anterior por $\vec\tau$ (escalar) o por $\vec v=v\vec\tau$ (vectorial; $\vec\tau\times\vec\tau=\vec0$).</td></tr>
 </table>
 <details class="chul" open><summary>Chuleta completa del tema 1</summary>
 <table>
-<tr><th>Situación</th><th>Ecuaciones clave</th></tr>
-<tr><td>Posición, velocidad, aceleración</td><td>$\vec r(t)=\overrightarrow{OP}$; $\vec v=d\vec r/dt=v\vec\tau$ [1.3]-[1.4]; $\vec a=d\vec v/dt=d^2\vec r/dt^2$ [1.8]</td></tr>
-<tr><td>Valores medios</td><td>$\vec v_m=\Delta\vec r/\Delta t$; $\vec a_m=\Delta\vec v/\Delta t$</td></tr>
-<tr><td>Arco y rapidez</td><td>$ds=\sqrt{dx^2+dy^2+dz^2}$; $v=\dot s$; $a_t=\ddot s$</td></tr>
-<tr><td>Cartesianas</td><td>$\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$ [1.5]; $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</td></tr>
-<tr><td>Cilíndricas (polares si $z=0$)</td><td>$\vec v=\dot\rho\vec u_\rho+\rho\dot\theta\vec u_\theta+\dot z\vec u_z$ [1.6]; $\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\vec u_z$ [1.12]</td></tr>
-<tr><td>Unitarios polares</td><td>$\dot{\vec u}_\rho=\dot\theta\vec u_\theta$, $\dot{\vec u}_\theta=-\dot\theta\vec u_\rho$ [1.11]</td></tr>
-<tr><td>Esféricas ($\varphi$ desde el plano $xOy$)</td><td>$\vec v=\dot r\vec u_r+r\dot\theta\cos\varphi\,\vec u_\theta+r\dot\varphi\,\vec u_\varphi$ [1.7]; $\vec a$: fórmula [1.16]</td></tr>
-<tr><td>Intrínsecas</td><td>$\vec a=\dfrac{dv}{dt}\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ [1.18]; Frenet $d\vec\tau/ds=\vec\nu/\rho$</td></tr>
-<tr><td>Intrínsecas desde $\vec r(t)$</td><td>$a_t=\vec v\cdot\vec a/v$; $a_n=|\vec v\times\vec a|/v=\sqrt{a^2-a_t^2}$; $\rho=v^2/a_n$; $\vec\nu=(\vec a-a_t\vec\tau)/a_n$</td></tr>
-<tr><td>Datos intrínsecos ($a_t$, $a_n$)</td><td>$a_t=v\,dv/ds$; curva plana: $\rho=ds/d\varphi$, $dx=ds\cos\varphi$, $dy=ds\sin\varphi$</td></tr>
-<tr><td>Hodógrafa</td><td>curva $(\dot x,\dot y,\dot z)$: extremo de $\vec v$ llevado a un origen fijo</td></tr>
-<tr><td>Sobreaceleración</td><td>$\vec a^{(n)}=d^n\vec a/dt^n=d^{n+2}\vec r/dt^{n+2}$</td></tr>
-<tr><td>Velocidad areolar</td><td>$\vec v_a=\tfrac12\vec r\times\vec v$ [1.19]; plano: $|\vec v_a|=\tfrac12\rho^2\dot\theta$ [1.20]; constante si $\vec a\parallel\vec r$</td></tr>
+<tr><th colspan="2">Fórmulas base (los conceptos del Esquema-resumen del capítulo de U, pp. 21-22)</th></tr>
+<tr><td>Velocidad</td><td>$\vec v=d\vec r/dt$ [1.3]; $\vec v=v\vec\tau$ con $v=\dot s$ [1.4] (el desplazamiento $d\vec r=ds\,\vec\tau$ es tangente)</td></tr>
+<tr><td>Aceleración</td><td>$\vec a=d\vec v/dt=d^2\vec r/dt^2$ [1.8]</td></tr>
+<tr><td>Unitarios polares móviles</td><td>$\dot{\vec u}_\rho=\dot\theta\vec u_\theta$, $\dot{\vec u}_\theta=-\dot\theta\vec u_\rho$ [1.11] (un unitario solo gira)</td></tr>
+<tr><td>Curvatura y Frenet</td><td>$\rho=ds/d\varphi$ ($\varphi$ ángulo de la tangente); $d\vec\tau/ds=\vec\nu/\rho$</td></tr>
+<tr><td>Velocidad areolar</td><td>$\vec v_a=\tfrac12\vec r\times\vec v$ [1.19]</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Valores medios y arco</td><td>$\vec v_m=\Delta\vec r/\Delta t$, $\vec a_m=\Delta\vec v/\Delta t$ son las definiciones antes del límite; $ds=\sqrt{dx^2+dy^2+dz^2}$ es el módulo de $d\vec r$</td></tr>
+<tr><td>Cartesianas</td><td>$\vec v=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$ [1.5]; $\vec a=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$: derivar cada componente (base fija)</td></tr>
+<tr><td>Cilíndricas (polares si $z=0$)</td><td>$\vec v=\dot\rho\vec u_\rho+\rho\dot\theta\vec u_\theta+\dot z\vec u_z$ [1.6]: derivar $\vec r=\rho\vec u_\rho+z\vec k$ con [1.11]. $\vec a=(\ddot\rho-\rho\dot\theta^2)\vec u_\rho+(\rho\ddot\theta+2\dot\rho\dot\theta)\vec u_\theta+\ddot z\vec u_z$ [1.12]: derivar $\vec v$ con [1.11]</td></tr>
+<tr><td>Esféricas ($\varphi$ desde el plano $xOy$)</td><td>$\vec v=\dot r\vec u_r+r\dot\theta\cos\varphi\,\vec u_\theta+r\dot\varphi\,\vec u_\varphi$ [1.7]: derivar $\vec r=r\vec u_r$; $\vec a$ [1.16]: derivar otra vez (o comprobar que con $\varphi=0$ salen las polares)</td></tr>
+<tr><td>Intrínsecas</td><td>$\vec a=\dfrac{dv}{dt}\vec\tau+\dfrac{v^2}{\rho}\vec\nu$ [1.18]: derivar $v\vec\tau$ y usar Frenet con $ds/dt=v$; $a_t=dv/dt$, $a_n=v^2/\rho$</td></tr>
+<tr><td>Intrínsecas desde $\vec r(t)$</td><td>$a_t=\vec v\cdot\vec a/v$ (multiplicar [1.18] escalarmente por $\vec\tau$); $a_n=|\vec v\times\vec a|/v=\sqrt{a^2-a_t^2}$ ($\vec\tau\times\vec\tau=\vec0$); $\rho=v^2/a_n$; $\vec\nu=(\vec a-a_t\vec\tau)/a_n$</td></tr>
+<tr><td>Datos intrínsecos</td><td>$a_t=v\,dv/ds$ (regla de la cadena); $dx=ds\cos\varphi$, $dy=ds\sin\varphi$ (proyectar $d\vec r=ds\,\vec\tau$); curva $z=f(x)$: $1/\rho=|f''|/(1+f'^2)^{3/2}$ (de $\rho=ds/d\varphi$ con $\tan\varphi=f'$)</td></tr>
+<tr><td>Hodógrafa</td><td>curva $(\dot x,\dot y,\dot z)$: extremo de $\vec v$ llevado a un origen fijo (definición)</td></tr>
+<tr><td>Sobreaceleración</td><td>$\vec a^{(n)}=d^n\vec a/dt^n=d^{n+2}\vec r/dt^{n+2}$: derivar [1.8] $n$ veces</td></tr>
+<tr><td>Areolar en el plano; central</td><td>$|\vec v_a|=\tfrac12\rho^2\dot\theta$ [1.20]: $\vec r=\rho\vec u_\rho$ y $\vec v$ en [1.19]; $d\vec v_a/dt=\tfrac12\vec r\times\vec a$, luego constante si $\vec a\parallel\vec r$</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\vec r$ vector de posición; $\vec v$ velocidad; $v$ rapidez; $s$ arco recorrido; $\vec\tau$ unitario tangente; $\vec\nu$ unitario normal principal; $\vec a$ aceleración; $a_t$ aceleración tangencial; $a_n$ aceleración normal; $\rho$ radio de curvatura (intrínsecas) o distancia al eje $z$ (cilíndricas); $\theta$ ángulo polar (acimut); $z$ altura; $r$ distancia al origen (esféricas); $\varphi$ ángulo con el plano $xOy$ (esféricas) o ángulo de la tangente con $OX$ (curva plana); $\vec u_\rho,\vec u_\theta,\vec u_z,\vec u_r,\vec u_\varphi$ unitarios de cada sistema; $\vec v_a$ velocidad areolar.</p>
 </details>
@@ -146,32 +154,44 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <p class="lema">Estática de los sistemas</p>
 <h3>Lo imprescindible y cuándo se usa</h3>
 <table>
-<tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\;\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$</td><td>Siempre: equilibrio del sólido con las reacciones a la vista [4.7]. En el plano: $\sum F_x=\sum F_y=\sum M_O=0$.</td></tr>
-<tr><td>Tres fuerzas no paralelas en equilibrio $\Rightarrow$ coplanarias y concurrentes</td><td>Barra con peso y dos apoyos; te da la dirección de una reacción sin cuentas.</td></tr>
-<tr><td>$F_r\le\mu N$ $\iff$ $\vec R$ dentro del cono $\operatorname{tg}\varphi=\mu$</td><td>Contactos rugosos: escaleras, bloques que pueden deslizar, ángulos mínimos.</td></tr>
-<tr><td>$\sum N_i=P$, $\;\sum N_ix_i=Px_G$, $\;\sum N_iy_i=Py_G$</td><td>Sólido apoyado en un plano horizontal liso (mesas, vehículos). Vuelca si alguna $N_i$ llega a $0$.</td></tr>
+<tr><th colspan="2">Fórmulas base (las del Esquema-resumen del capítulo de U, pp. 147-148)</th></tr>
+<tr><td>$\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\;\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td><td>Siempre: equilibrio del sólido con las reacciones a la vista (forma de [4.5]-[4.6]). En el plano: $\sum F_x=\sum F_y=\sum M_O=0$.</td></tr>
+<tr><td>Fuerzas interiores por pares: $\vec f_{ki}=-\vec f_{ik}$</td><td>Acción y reacción: por eso solo cuentan las fuerzas exteriores y las barras de dos fuerzas dan fuerzas iguales y opuestas.</td></tr>
+<tr><td>$F_r\le\mu N$ (en el límite $F_r=\mu N$)</td><td>Contactos rugosos: escaleras, bloques que pueden deslizar, ángulos mínimos.</td></tr>
 <tr><td>$M_r=hF_n$, $\;M_p=kF_n$</td><td>Resistencia a la rodadura y al pivotamiento ($h$ y $k$ son longitudes).</td></tr>
-<tr><td>Nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$</td><td>Entramados: primero las reacciones con el conjunto, luego nudo a nudo.</td></tr>
+<tr><td>Reacciones: liso, normal; articulación, 2 incógnitas; empotramiento, 3</td><td>Al dibujar el diagrama del cuerpo libre (postulado de liberación).</td></tr>
+<tr><td>El peso actúa en $G$ y deriva de un potencial: estable si $U$ es mínimo</td><td>Estabilidad de cuerpos suspendidos o apoyados en superficie curva.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Tres fuerzas no paralelas en equilibrio $\Rightarrow$ coplanarias y concurrentes</td><td>Momentos en un punto de la recta de $\vec F_1$ en [4.7]: los de $\vec F_2$ y $\vec F_3$ son opuestos. Da la dirección de una reacción sin cuentas.</td></tr>
+<tr><td>$F_r\le\mu N$ $\iff$ $\vec R$ dentro del cono $\operatorname{tg}\varphi=\mu$</td><td>$\operatorname{tg}$ del ángulo de $\vec R$ con la normal es $F_r/N$.</td></tr>
+<tr><td>$\sum N_i=P$, $\;\sum N_ix_i=Px_G$, $\;\sum N_iy_i=Py_G$</td><td>[4.7] con normales verticales: $G$ es media ponderada de los apoyos; vuelca si alguna $N_i$ llega a $0$.</td></tr>
+<tr><td>Nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$</td><td>Equilibrio de un punto, con cada barra como sólido de dos fuerzas: primero las reacciones con el conjunto, luego nudo a nudo.</td></tr>
 </table>
 <details class="chul" open><summary>Chuleta completa del tema 7</summary>
 <table>
-<tr><th>Situación</th><th>Ecuaciones clave</th></tr>
-<tr><td>Sistema de puntos</td><td>Ecuaciones cardinales $\vec F=\sum\vec F_i=0$, $\vec M=\sum\overrightarrow{OP_i}\times\vec F_i=0$ [4.5]: necesarias, no suficientes</td></tr>
-<tr><td>Sólido rígido</td><td>6 ecuaciones [4.6] (3 en el plano), necesarias y suficientes; con reacciones: $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td></tr>
-<tr><td>Grado del problema</td><td>incógnitas $=$ ecuaciones: isostático; más: hiperestático; menos: hipostático</td></tr>
-<tr><td>Dos fuerzas</td><td>iguales, opuestas y colineales</td></tr>
-<tr><td>Tres fuerzas</td><td>coplanarias; concurrentes o paralelas (la central $=$ suma, $F_1d_1=F_2d_2$)</td></tr>
-<tr><td>Punto fijo $O$</td><td>$\sum\vec F_i+\vec R=0$, $\sum\vec M_{O,i}=0$ [4.8]; $\vec R=-\sum\vec F_i$</td></tr>
-<tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>momento áxico $\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$; 5 ecuaciones y 6 incógnitas: hiperestático de 1.er grado</td></tr>
-<tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]; $G$ dentro del recinto convexo; isostático con 3 apoyos</td></tr>
-<tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$: la vertical del punto pasa por $G$; estable si $G$ está debajo</td></tr>
-<tr><td>Sólido sobre superficie esférica (rueda sin deslizar)</td><td>$h=R-s\cos\theta$: estable si $G$ está por debajo del centro $O$ ($s\gt0$), inestable por encima</td></tr>
-<tr><td>Rozamiento</td><td>$F_r\le\mu N$; cono $\operatorname{tg}\varphi=\mu$; límite $F_r=\mu N$</td></tr>
-<tr><td>Rodadura y pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes); $k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$</td></tr>
-<tr><td>Máquinas simples</td><td>$F_pa=F_rb$ (palanca, torno, polea); tornillo $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$, $F_p=F_r\dfrac{h}{2\pi r}$</td></tr>
-<tr><td>Vigas</td><td>móvil: 1 incógnita; fijo: 2; empotramiento: 3 (con momento). Carga continua: $R_A+R_B=\int_0^Lp\,dx$</td></tr>
-<tr><td>Entramados</td><td>nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$; $\vec T_{i,i+1}=-\vec T_{i+1,i}$; tracción si la barra tira del nudo</td></tr>
+<tr><th colspan="2">Fórmulas base (las del Esquema-resumen del capítulo de U, pp. 147-148: equilibrio, ligaduras y rozamiento)</th></tr>
+<tr><td>Equilibrio del sólido rígido</td><td>$\sum\vec F=0$, $\sum\vec M_O=0$ [4.5]-[4.6]: 6 ecuaciones (3 en el plano), necesarias y suficientes; con reacciones, $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td></tr>
+<tr><td>Acción y reacción</td><td>las fuerzas interiores van por pares iguales y opuestos: $\vec f_{ki}=-\vec f_{ik}$</td></tr>
+<tr><td>Reacciones de ligadura</td><td>liso: normal (1 incógnita); articulación: 2 en el plano; empotramiento: 3 (con momento); rugoso: normal más rozamiento</td></tr>
+<tr><td>Rozamiento de Coulomb</td><td>$F_r\le\mu N$; en el límite, $F_r=\mu N$</td></tr>
+<tr><td>Resistencia a la rodadura y al pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes)</td></tr>
+<tr><td>Peso y energía potencial</td><td>el peso actúa en $G$ y deriva de un potencial: equilibrio estable si $U=Mgz_G$ es mínimo</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Grado del problema</td><td>incógnitas frente a ecuaciones: igual, isostático; más, hiperestático; menos, hipostático</td></tr>
+<tr><td>Fuerzas interiores de un sólido suman cero</td><td>cortar el sólido en dos partes y sumar las dos ecuaciones de equilibrio (acción y reacción)</td></tr>
+<tr><td>Dos fuerzas</td><td>iguales y opuestas, colineales: de $\sum\vec F=0$ y $\overrightarrow{AB}\times\vec F_2=0$ en [4.6]</td></tr>
+<tr><td>Tres fuerzas</td><td>coplanarias, concurrentes o paralelas, con $F_1d_1=F_2d_2$: momentos en un punto de la recta de $\vec F_1$ en [4.6]; la tercera es opuesta a la resultante de las otras dos</td></tr>
+<tr><td>Punto fijo $O$</td><td>$\sum\vec F_i+\vec R=0$, $\sum\vec M_{O,i}=0$ [4.8]: [4.6] con momentos en $O$ (la reacción no da momento); $\vec R=-\sum\vec F_i$</td></tr>
+<tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>$\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$: producto escalar por $\vec u$ de $\sum\vec M_O=0$; los términos de las reacciones sobre el eje se anulan; 5 ecuaciones y 6 incógnitas</td></tr>
+<tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]: [4.6] con normales verticales; $G$ es media ponderada con $N_i\ge0$, luego dentro del recinto convexo</td></tr>
+<tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$ y colineales (caso de dos fuerzas): la vertical pasa por $G$; estable si $G$ está debajo ($U$ mínimo)</td></tr>
+<tr><td>Superficie esférica que rueda</td><td>$h=R-s\cos\theta$, $h''(0)=s$: altura de $G$ y mínimo de $U=Mgh$; estable si $G$ está bajo el centro $O$</td></tr>
+<tr><td>Cono de rozamiento</td><td>$\operatorname{tg}\varphi=\mu$: $F_r/N\le\mu$ es lo mismo que decir que $\vec R$ forma con la normal un ángulo $\le\varphi$</td></tr>
+<tr><td>Cálculo de $k$</td><td>$k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$: integrar el momento del rozamiento de cada anillo y dividir entre $F_n$ en $M_p=kF_n$</td></tr>
+<tr><td>Palanca, torno y polea</td><td>$F_pa=F_rb$: momentos respecto al eje fijo en [4.6]</td></tr>
+<tr><td>Tornillo</td><td>$F_p=F_r\operatorname{sen}\alpha\approx F_r\dfrac{h}{2\pi r}$: equilibrio en el plano inclinado de $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$ (hélice desarrollada)</td></tr>
+<tr><td>Vigas</td><td>móvil: 1 incógnita; fijo: 2; empotramiento: 3; $R_A+R_B=\int_0^Lp\,dx$ y $R_BL=\int_0^Lpx\,dx$: [4.6] con la carga continua como suma de fuerzas</td></tr>
+<tr><td>Entramados</td><td>$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$: equilibrio del punto (nudo) y barra como caso de dos fuerzas, $\vec T_{i,i+1}=-\vec T_{i+1,i}$</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\vec F_i$ fuerza exterior sobre el punto $P_i$; $\vec M$ momento; $\vec R$, $\vec R_{\text{lig}}$ reacciones; $N$, $N_i$, $F_n$ fuerzas normales; $F_r$ rozamiento (o fuerza de resistencia en máquinas); $\mu$ coeficiente de rozamiento; $\varphi$ semiángulo del cono; $P$ peso; $x_G,y_G$ coordenadas de $G$; $h$ coeficiente de rodadura (o paso del tornillo); $k$ coeficiente de pivotamiento; $P(r)$ presión en el contacto; $F_p$ fuerza de potencia; $a$, $b$ brazos; $r$ radio; $p(x)$ carga por unidad de longitud; $\vec T$ tensión de barra.</p>
 </details>

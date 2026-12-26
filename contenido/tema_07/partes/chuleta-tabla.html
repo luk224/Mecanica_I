@@ -1,19 +1,26 @@
 <table>
-<tr><th>Situación</th><th>Ecuaciones clave</th></tr>
-<tr><td>Sistema de puntos</td><td>Ecuaciones cardinales $\vec F=\sum\vec F_i=0$, $\vec M=\sum\overrightarrow{OP_i}\times\vec F_i=0$ [4.5]: necesarias, no suficientes</td></tr>
-<tr><td>Sólido rígido</td><td>6 ecuaciones [4.6] (3 en el plano), necesarias y suficientes; con reacciones: $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td></tr>
-<tr><td>Grado del problema</td><td>incógnitas $=$ ecuaciones: isostático; más: hiperestático; menos: hipostático</td></tr>
-<tr><td>Dos fuerzas</td><td>iguales, opuestas y colineales</td></tr>
-<tr><td>Tres fuerzas</td><td>coplanarias; concurrentes o paralelas (la central $=$ suma, $F_1d_1=F_2d_2$)</td></tr>
-<tr><td>Punto fijo $O$</td><td>$\sum\vec F_i+\vec R=0$, $\sum\vec M_{O,i}=0$ [4.8]; $\vec R=-\sum\vec F_i$</td></tr>
-<tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>momento áxico $\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$; 5 ecuaciones y 6 incógnitas: hiperestático de 1.er grado</td></tr>
-<tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]; $G$ dentro del recinto convexo; isostático con 3 apoyos</td></tr>
-<tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$: la vertical del punto pasa por $G$; estable si $G$ está debajo</td></tr>
-<tr><td>Sólido sobre superficie esférica (rueda sin deslizar)</td><td>$h=R-s\cos\theta$: estable si $G$ está por debajo del centro $O$ ($s\gt0$), inestable por encima</td></tr>
-<tr><td>Rozamiento</td><td>$F_r\le\mu N$; cono $\operatorname{tg}\varphi=\mu$; límite $F_r=\mu N$</td></tr>
-<tr><td>Rodadura y pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes); $k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$</td></tr>
-<tr><td>Máquinas simples</td><td>$F_pa=F_rb$ (palanca, torno, polea); tornillo $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$, $F_p=F_r\dfrac{h}{2\pi r}$</td></tr>
-<tr><td>Vigas</td><td>móvil: 1 incógnita; fijo: 2; empotramiento: 3 (con momento). Carga continua: $R_A+R_B=\int_0^Lp\,dx$</td></tr>
-<tr><td>Entramados</td><td>nudo $i$: $\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$; $\vec T_{i,i+1}=-\vec T_{i+1,i}$; tracción si la barra tira del nudo</td></tr>
+<tr><th colspan="2">Fórmulas base (las del Esquema-resumen del capítulo de U, pp. 147-148: equilibrio, ligaduras y rozamiento)</th></tr>
+<tr><td>Equilibrio del sólido rígido</td><td>$\sum\vec F=0$, $\sum\vec M_O=0$ [4.5]-[4.6]: 6 ecuaciones (3 en el plano), necesarias y suficientes; con reacciones, $\sum\vec F_{\text{act}}+\sum\vec R_{\text{lig}}=0$, $\sum\vec M_{\text{act}}+\sum\vec M_{\text{lig}}=0$ [4.7]</td></tr>
+<tr><td>Acción y reacción</td><td>las fuerzas interiores van por pares iguales y opuestos: $\vec f_{ki}=-\vec f_{ik}$</td></tr>
+<tr><td>Reacciones de ligadura</td><td>liso: normal (1 incógnita); articulación: 2 en el plano; empotramiento: 3 (con momento); rugoso: normal más rozamiento</td></tr>
+<tr><td>Rozamiento de Coulomb</td><td>$F_r\le\mu N$; en el límite, $F_r=\mu N$</td></tr>
+<tr><td>Resistencia a la rodadura y al pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes)</td></tr>
+<tr><td>Peso y energía potencial</td><td>el peso actúa en $G$ y deriva de un potencial: equilibrio estable si $U=Mgz_G$ es mínimo</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Grado del problema</td><td>incógnitas frente a ecuaciones: igual, isostático; más, hiperestático; menos, hipostático</td></tr>
+<tr><td>Fuerzas interiores de un sólido suman cero</td><td>cortar el sólido en dos partes y sumar las dos ecuaciones de equilibrio (acción y reacción)</td></tr>
+<tr><td>Dos fuerzas</td><td>iguales y opuestas, colineales: de $\sum\vec F=0$ y $\overrightarrow{AB}\times\vec F_2=0$ en [4.6]</td></tr>
+<tr><td>Tres fuerzas</td><td>coplanarias, concurrentes o paralelas, con $F_1d_1=F_2d_2$: momentos en un punto de la recta de $\vec F_1$ en [4.6]; la tercera es opuesta a la resultante de las otras dos</td></tr>
+<tr><td>Punto fijo $O$</td><td>$\sum\vec F_i+\vec R=0$, $\sum\vec M_{O,i}=0$ [4.8]: [4.6] con momentos en $O$ (la reacción no da momento); $\vec R=-\sum\vec F_i$</td></tr>
+<tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>$\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$: producto escalar por $\vec u$ de $\sum\vec M_O=0$; los términos de las reacciones sobre el eje se anulan; 5 ecuaciones y 6 incógnitas</td></tr>
+<tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]: [4.6] con normales verticales; $G$ es media ponderada con $N_i\ge0$, luego dentro del recinto convexo</td></tr>
+<tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$ y colineales (caso de dos fuerzas): la vertical pasa por $G$; estable si $G$ está debajo ($U$ mínimo)</td></tr>
+<tr><td>Superficie esférica que rueda</td><td>$h=R-s\cos\theta$, $h''(0)=s$: altura de $G$ y mínimo de $U=Mgh$; estable si $G$ está bajo el centro $O$</td></tr>
+<tr><td>Cono de rozamiento</td><td>$\operatorname{tg}\varphi=\mu$: $F_r/N\le\mu$ es lo mismo que decir que $\vec R$ forma con la normal un ángulo $\le\varphi$</td></tr>
+<tr><td>Cálculo de $k$</td><td>$k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$: integrar el momento del rozamiento de cada anillo y dividir entre $F_n$ en $M_p=kF_n$</td></tr>
+<tr><td>Palanca, torno y polea</td><td>$F_pa=F_rb$: momentos respecto al eje fijo en [4.6]</td></tr>
+<tr><td>Tornillo</td><td>$F_p=F_r\operatorname{sen}\alpha\approx F_r\dfrac{h}{2\pi r}$: equilibrio en el plano inclinado de $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$ (hélice desarrollada)</td></tr>
+<tr><td>Vigas</td><td>móvil: 1 incógnita; fijo: 2; empotramiento: 3; $R_A+R_B=\int_0^Lp\,dx$ y $R_BL=\int_0^Lpx\,dx$: [4.6] con la carga continua como suma de fuerzas</td></tr>
+<tr><td>Entramados</td><td>$\vec T_{i,i-1}+\vec F_i+\vec T_{i,i+1}=0$: equilibrio del punto (nudo) y barra como caso de dos fuerzas, $\vec T_{i,i+1}=-\vec T_{i+1,i}$</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\vec F_i$ fuerza exterior sobre el punto $P_i$; $\vec M$ momento; $\vec R$, $\vec R_{\text{lig}}$ reacciones; $N$, $N_i$, $F_n$ fuerzas normales; $F_r$ rozamiento (o fuerza de resistencia en máquinas); $\mu$ coeficiente de rozamiento; $\varphi$ semiángulo del cono; $P$ peso; $x_G,y_G$ coordenadas de $G$; $h$ coeficiente de rodadura (o paso del tornillo); $k$ coeficiente de pivotamiento; $P(r)$ presión en el contacto; $F_p$ fuerza de potencia; $a$, $b$ brazos; $r$ radio; $p(x)$ carga por unidad de longitud; $\vec T$ tensión de barra.</p>

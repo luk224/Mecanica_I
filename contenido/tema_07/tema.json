@@ -444,7 +444,8 @@
    "html": [
     "<p>$\\vec F_1+\\vec F_2=0$ da igual módulo y sentidos opuestos. Tomando momentos en un punto $A$ de la recta de $\\vec F_1$ y en un punto $B$ de la de $\\vec F_2$:</p>",
     "$$\\overrightarrow{AB}\\times\\vec F_2=0,\\qquad \\overrightarrow{BA}\\times\\vec F_1=0$$",
-    "<p>luego las dos fuerzas están <b>en la misma recta</b> (la que une sus puntos de aplicación). Ejemplo clave: una barra sin peso articulada en sus dos extremos (una «biela», o cada barra de un entramado) solo puede recibir fuerzas <b>a lo largo de la barra</b>.</p>"
+    "<p>luego las dos fuerzas están <b>en la misma recta</b> (la que une sus puntos de aplicación). Ejemplo clave: una barra sin peso articulada en sus dos extremos (una «biela», o cada barra de un entramado) solo puede recibir fuerzas <b>a lo largo de la barra</b>.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6]: $\\sum\\vec F=0$ da $\\vec F_2=-\\vec F_1$; los momentos respecto a $A$ y $B$ dan $\\overrightarrow{AB}\\times\\vec F_2=0$, es decir $\\vec F_2\\parallel\\overrightarrow{AB}$.</p>"
    ],
    "src": {
     "l": "U",
@@ -458,7 +459,8 @@
    "h": "Tres fuerzas: coplanarias, y concurrentes o paralelas",
    "html": [
     "<p>Tomando momentos respecto a un punto $O$ de la recta de $\\vec F_1$, los momentos de $\\vec F_2$ y $\\vec F_3$ tienen que ser opuestos: los planos que forman $O$ con cada una coinciden, y las tres fuerzas están <b>en un mismo plano</b>. Entonces hay dos casos:</p>",
-    "<ul><li><b>a) Dos son concurrentes</b>: la tercera es igual y opuesta a su resultante, así que <b>pasa por el mismo punto</b>. Las tres rectas se cortan en un punto.</li><li><b>b) Las tres son paralelas</b>: dos van en un sentido y la tercera en el contrario, con módulo igual a la suma de las otras dos; está <b>entre</b> ellas, a distancias inversamente proporcionales a sus módulos: $F_1d_1=F_2d_2$.</li></ul>"
+    "<ul><li><b>a) Dos son concurrentes</b>: la tercera es igual y opuesta a su resultante, así que <b>pasa por el mismo punto</b>. Las tres rectas se cortan en un punto.</li><li><b>b) Las tres son paralelas</b>: dos van en un sentido y la tercera en el contrario, con módulo igual a la suma de las otras dos; está <b>entre</b> ellas, a distancias inversamente proporcionales a sus módulos: $F_1d_1=F_2d_2$.</li></ul>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6]: momentos respecto a un punto de la recta de $\\vec F_1$ (su momento es nulo) obligan a que $\\vec M_2=-\\vec M_3$; y $\\sum\\vec F=0$ da $\\vec F_3=-(\\vec F_1+\\vec F_2)$. En el caso paralelo, los momentos respecto a la recta de $\\vec F_3$ dan $F_1d_1=F_2d_2$.</p>"
    ],
    "src": {
     "l": "U",
@@ -544,7 +546,8 @@
    "html": [
     "<p>Sólido con un punto fijo $O$, fuerzas activas $\\vec F_1,\\dots,\\vec F_n$ y reacción $\\vec R$ en $O$. Tomando momentos respecto a $O$, el de $\\vec R$ es nulo:</p>",
     "$$\\sum_{i=1}^{n}\\vec F_i+\\vec R=0,\\qquad \\sum_{i=1}^{n}\\vec M_i=0\\quad\\text{[4.8]}$$",
-    "<p>La primera da la reacción, $\\vec R=-\\sum\\vec F_i$; la segunda (tres escalares) son las condiciones que deben cumplir las fuerzas activas: su <b>eje central tiene que pasar por $O$</b>. El equilibrio es estable si la resultante de las activas hace trabajar al sólido a tracción (tira de él alejándolo de $O$) e inestable si lo comprime.</p>"
+    "<p>La primera da la reacción, $\\vec R=-\\sum\\vec F_i$; la segunda (tres escalares) son las condiciones que deben cumplir las fuerzas activas: su <b>eje central tiene que pasar por $O$</b>. El equilibrio es estable si la resultante de las activas hace trabajar al sólido a tracción (tira de él alejándolo de $O$) e inestable si lo comprime.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6] con momentos respecto a $O$: la reacción $\\vec R$ pasa por $O$ y no da momento; la suma de fuerzas da $\\vec R$.</p>"
    ],
    "src": {
     "l": "U",
@@ -559,7 +562,8 @@
    "html": [
     "<p>Con dos puntos fijos $A$ y $B$ el sólido solo puede girar alrededor de $AB$. Multiplicando la ecuación de momentos (respecto a un punto $O$ de $AB$) por el unitario $\\vec u$ de la recta, los términos de $\\vec R_A$ y $\\vec R_B$ se anulan (productos mixtos con dos vectores colineales) y queda la condición necesaria y suficiente:</p>",
     "$$\\sum_{i=1}^{n}(\\overrightarrow{OP_i},\\vec F_i,\\vec u)=0$$",
-    "<p>es decir, el <b>momento áxico</b> de las fuerzas exteriores respecto a $AB$ es nulo. Para las reacciones quedan 5 ecuaciones útiles (con $AB$ sobre $OX$, la de $\\sum M_x$ no contiene reacciones) y 6 incógnitas: el problema es <b>hiperestático de primer grado</b>. Se hace isostático con una condición más, por ejemplo un cojinete radial en uno de los puntos (su reacción no tiene componente según la recta).</p>"
+    "<p>es decir, el <b>momento áxico</b> de las fuerzas exteriores respecto a $AB$ es nulo. Para las reacciones quedan 5 ecuaciones útiles (con $AB$ sobre $OX$, la de $\\sum M_x$ no contiene reacciones) y 6 incógnitas: el problema es <b>hiperestático de primer grado</b>. Se hace isostático con una condición más, por ejemplo un cojinete radial en uno de los puntos (su reacción no tiene componente según la recta).</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6]: $\\vec u\\cdot\\sum\\vec M_O=0$. Los momentos de $\\vec R_A$ y $\\vec R_B$ tienen un factor sobre $\\vec u$ en el producto mixto y se anulan (dos vectores coplanares o iguales dan producto mixto nulo).</p>"
    ],
    "src": {
     "l": "U",
@@ -624,7 +628,8 @@
     "<p>Sin rozamiento, cada apoyo da una normal $N_i$ vertical hacia arriba en $(x_i,y_i)$, y el peso $P$ actúa en $G$. Fuerza vertical y momentos respecto al origen (en el plano de apoyo):</p>",
     "$$P=\\sum_{i=1}^{n}N_i,\\qquad -P\\,y_G+\\sum_{i=1}^{n}N_iy_i=0,\\qquad -P\\,x_G+\\sum_{i=1}^{n}N_ix_i=0\\quad\\text{[4.9]}$$",
     "<p>De ahí $x_G=\\dfrac{\\sum N_ix_i}{\\sum N_i}$, $y_G=\\dfrac{\\sum N_iy_i}{\\sum N_i}$: $G$ es la <b>media ponderada</b> de los apoyos con pesos $N_i\\ge0$. Por eso la condición necesaria y suficiente de equilibrio es que el pie de la perpendicular desde $G$ al plano caiga <b>dentro del mínimo recinto convexo</b> que contiene los apoyos.</p>",
-    "<p>Son tres ecuaciones: el problema es <b>isostático con tres apoyos</b> (no alineados).</p>"
+    "<p>Son tres ecuaciones: el problema es <b>isostático con tres apoyos</b> (no alineados).</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6] con normales verticales: la suma de fuerzas da $\\sum N_i=P$ y los momentos respecto a los ejes $x$ e $y$ dan las otras dos; despejando, $x_G=\\sum N_ix_i/\\sum N_i$.</p>"
    ],
    "src": {
     "l": "U",
@@ -713,7 +718,8 @@
    "html": [
     "<p>Actúan el peso $\\vec P$ (en $G$) y la reacción $\\vec R$ del punto de suspensión $O$: dos fuerzas, así que $\\vec R=-\\vec P$ y además colineales: <b>la vertical de $O$ tiene que pasar por $G$</b>.</p>",
     "<p>Naturaleza del equilibrio (el peso deriva de un potencial, $\\vec P=-\\operatorname{grad}U$): <b>estable</b> si $O$ está por encima de $G$ ($U$ mínimo), <b>inestable</b> si está por debajo ($U$ máximo) e <b>indiferente</b> si $O$ coincide con $G$. Si $O$ y $G$ no están en la misma vertical, no hay equilibrio: el cuerpo gira.</p>",
-    "<p>Aplicación práctica: cuelga una placa de dos puntos distintos y traza cada vez la vertical; se cortan en $G$.</p>"
+    "<p>Aplicación práctica: cuelga una placa de dos puntos distintos y traza cada vez la vertical; se cortan en $G$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6] con dos fuerzas (sección 3): $\\vec R=-\\vec P$ y colineales. Estabilidad: $U=Pz_G$ es mínimo cuando $G$ está debajo de $O$.</p>"
    ],
    "src": {
     "l": "U",
@@ -725,7 +731,10 @@
    "t": "caja",
    "k": "thm",
    "h": "Suspendido de dos o más puntos",
-   "html": "<p>Con dos puntos de suspensión actúan tres fuerzas (peso y dos reacciones): deben ser coplanarias, estar en el plano de $G$ y los dos puntos, y ser concurrentes o paralelas (sección 3). El equilibrio es estable, inestable o indiferente según $G$ esté por debajo, por encima o sobre la recta que une los puntos. Con tres o más puntos se razona igual.</p>",
+   "html": [
+    "<p>Con dos puntos de suspensión actúan tres fuerzas (peso y dos reacciones): deben ser coplanarias, estar en el plano de $G$ y los dos puntos, y ser concurrentes o paralelas (sección 3). El equilibrio es estable, inestable o indiferente según $G$ esté por debajo, por encima o sobre la recta que une los puntos. Con tres o más puntos se razona igual.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6] con tres fuerzas (sección 3): coplanarias y concurrentes o paralelas, como el peso y las dos reacciones.</p>"
+   ],
    "src": {
     "l": "U",
     "ref": "U §4.15, p. 178",
@@ -739,7 +748,8 @@
    "html": [
     "<p>Un cuerpo que <b>rueda sin deslizar</b> sobre un plano horizontal con una superficie esférica de radio $R$ (centro $O$) tiene $O$ siempre a la misma altura $R$ sobre el plano. Si $G$ está a una distancia $s$ por debajo de $O$, al girar un ángulo $\\theta$ su altura es $h=R-s\\cos\\theta$.</p>",
     "$$h''(0)=s:\\quad s\\gt0\\ (G\\ \\text{bajo}\\ O)\\Rightarrow\\text{estable};\\quad s\\lt0\\Rightarrow\\text{inestable};\\quad s=0\\Rightarrow\\text{indiferente}$$",
-    "<p><b>Ejemplo mínimo:</b> la «tentetieso» (semiesfera pesada con una peana ligera) vuelve siempre a la vertical porque $G$ está bajo $O$. Se aplica en el ejercicio X2 (semiesfera con un cubo encima). <b>Error típico:</b> comparar $G$ con el punto de contacto en vez de con $O$.</p>"
+    "<p><b>Ejemplo mínimo:</b> la «tentetieso» (semiesfera pesada con una peana ligera) vuelve siempre a la vertical porque $G$ está bajo $O$. Se aplica en el ejercicio X2 (semiesfera con un cubo encima). <b>Error típico:</b> comparar $G$ con el punto de contacto en vez de con $O$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> Energía potencial: $U=Mg\\,h(\\theta)$ y $h(\\theta)=R-s\\cos\\theta$ (el centro $O$ está a altura constante); $U$ es mínimo si $h''(0)=s\\gt0$.</p>"
    ],
    "src": {
     "l": "U",
@@ -799,7 +809,8 @@
    "html": [
     "<p>La reacción total $\\vec R=\\vec N+\\vec F_r$ forma con la normal un ángulo cuya tangente es $F_r/N\\le\\mu$. Llamando $\\varphi$ al ángulo con $\\operatorname{tg}\\varphi=\\mu$:</p>",
     "$$\\text{no desliza}\\iff\\vec R\\ \\text{cae dentro del cono de eje la normal y semiángulo}\\ \\varphi,\\quad\\operatorname{tg}\\varphi=\\mu$$",
-    "<p>En el borde del cono el deslizamiento es inminente. Ejemplo: con $\\mu=0{,}5$, $\\varphi\\approx26{,}6^\\circ$; una reacción inclinada $20^\\circ$ respecto a la normal no desliza.</p>"
+    "<p>En el borde del cono el deslizamiento es inminente. Ejemplo: con $\\mu=0{,}5$, $\\varphi\\approx26{,}6^\\circ$; una reacción inclinada $20^\\circ$ respecto a la normal no desliza.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\operatorname{tg}$ del ángulo de $\\vec R$ con la normal es $F_r/N$; la condición $F_r\\le\\mu N$ equivale a $\\operatorname{tg}\\le\\mu=\\operatorname{tg}\\varphi$.</p>"
    ],
    "src": {
     "l": "U",
@@ -895,7 +906,8 @@
    "h": "De dónde sale $h$: la normal se adelanta",
    "html": [
     "<p>Los sólidos reales se deforman en el contacto. En una rueda que avanza, la reacción normal no pasa por la vertical del centro: está desplazada <b>una distancia $h$ hacia delante</b> (fig. 4.16 del libro), y con el peso forma el par que frena el giro. $h$ es justo esa distancia.</p>",
-    "<p>Con una fuerza horizontal $F$ en el eje de un rodillo de radio $r$, momentos respecto al punto por el que pasa la normal: empieza a rodar cuando $F\\,r=h\\,F_n$. Ejemplo (<a href=\"#p2\">P2</a>): $P=500$ N, $r=0{,}25$ m, $h=0{,}5$ mm dan $F=1$ N, frente a los 150 N que haría falta para arrastrarlo con $\\mu=0{,}3$.</p>"
+    "<p>Con una fuerza horizontal $F$ en el eje de un rodillo de radio $r$, momentos respecto al punto por el que pasa la normal: empieza a rodar cuando $F\\,r=h\\,F_n$. Ejemplo (<a href=\"#p2\">P2</a>): $P=500$ N, $r=0{,}25$ m, $h=0{,}5$ mm dan $F=1$ N, frente a los 150 N que haría falta para arrastrarlo con $\\mu=0{,}3$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.7] con momentos respecto al punto de paso de la normal: $Fr=hF_n$ (el peso y $F_n$ forman el par cuyo momento es $M_r=hF_n$).</p>"
    ],
    "src": {
     "l": "U",
@@ -921,7 +933,8 @@
     "$$dM=r\\,\\mu P(r)\\,dS=2\\pi\\mu P(r)\\,r^2dr\\ \\Rightarrow\\ M=2\\pi\\mu\\int_0^Rr^2P(r)\\,dr\\quad\\text{[4.10]}$$",
     "<p>Igualando con $M=kF_n=k\\displaystyle\\int_0^RP(r)\\,2\\pi r\\,dr$ [4.11]:</p>",
     "$$k=\\mu\\,\\frac{\\displaystyle\\int_0^Rr^2P(r)\\,dr}{\\displaystyle\\int_0^RrP(r)\\,dr}$$",
-    "<p>Una longitud proporcional a $\\mu$. Ejemplo: presión uniforme, $k=\\mu\\dfrac{R^3/3}{R^2/2}=\\dfrac23\\mu R$.</p>"
+    "<p>Una longitud proporcional a $\\mu$. Ejemplo: presión uniforme, $k=\\mu\\dfrac{R^3/3}{R^2/2}=\\dfrac23\\mu R$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $M_p=kF_n$ con $M$ obtenido integrando sobre los anillos el momento del rozamiento de Coulomb.</p>"
    ],
    "src": {
     "l": "U",
@@ -999,7 +1012,8 @@
     "$$F_p\\,a-F_r\\,b=0\\quad\\Rightarrow\\quad F_p\\,a=F_r\\,b$$",
     "<p><b>Tornillo</b>: subir por la hélice es como subir por un plano inclinado de ángulo $\\operatorname{tg}\\alpha=\\dfrac{h}{2\\pi r}$ ($h$ paso, $r$ radio). Sin rozamiento, $F_p=F_r\\operatorname{sen}\\alpha$; con $\\alpha$ pequeño, $\\operatorname{sen}\\alpha\\approx\\operatorname{tg}\\alpha$ y queda la <b>ley del tornillo</b>:</p>",
     "$$F_p=F_r\\,\\frac{h}{2\\pi r}$$",
-    "<p>Ejemplo: paso $4$ mm, radio $2$ cm, carga $1000$ N: $F_p=1000\\cdot\\dfrac{0{,}004}{2\\pi\\cdot0{,}02}\\approx31{,}8$ N.</p>"
+    "<p>Ejemplo: paso $4$ mm, radio $2$ cm, carga $1000$ N: $F_p=1000\\cdot\\dfrac{0{,}004}{2\\pi\\cdot0{,}02}\\approx31{,}8$ N.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6]: palanca, torno y polea, momentos respecto al eje fijo; tornillo, equilibrio sobre un plano inclinado de ángulo $\\alpha$ (hélice desarrollada) con $\\operatorname{sen}\\alpha\\approx\\operatorname{tg}\\alpha$.</p>"
    ],
    "src": {
     "l": "U",
@@ -1035,7 +1049,8 @@
     "<p>Viga de luz $L$, apoyo móvil en $A$ (reacción vertical $R_{AV}$) y fijo en $B$ ($R_{BV}$, $R_{BH}$), con cargas de componentes $V_i$ (vertical) y $H_i$ (horizontal). Tres ecuaciones, tres incógnitas: <b>isostática</b>. Tomando momentos en $B$, la ecuación de momentos da $R_{AV}$ directamente; las de fuerzas dan $R_{BV}$ y $R_{BH}$.</p>",
     "<p>Con una <b>carga continua</b> vertical $p(x)$ (fuerza por unidad de longitud) las dos reacciones son verticales:</p>",
     "$$R_A+R_B=\\int_0^Lp(x)\\,dx,\\qquad R_B\\,L=\\int_0^Lp(x)\\,x\\,dx\\quad(x\\ \\text{medido desde}\\ A)$$",
-    "<p>Ejemplo: viga de $4$ m, carga de $600$ N a $1$ m de $A$: momentos en $B$, $R_A\\cdot4=600\\cdot3\\Rightarrow R_A=450$ N y $R_B=150$ N. Una carga uniforme $q$ en toda la viga equivale a $qL$ en el centro: $R_A=R_B=qL/2$.</p>"
+    "<p>Ejemplo: viga de $4$ m, carga de $600$ N a $1$ m de $A$: momentos en $B$, $R_A\\cdot4=600\\cdot3\\Rightarrow R_A=450$ N y $R_B=150$ N. Una carga uniforme $q$ en toda la viga equivale a $qL$ en el centro: $R_A=R_B=qL/2$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.6] con la carga continua: $\\sum F_y=0$ da $R_A+R_B=\\int p\\,dx$ y los momentos respecto a $A$ dan $R_BL=\\int px\\,dx$.</p>"
    ],
    "src": {
     "l": "U",
@@ -1056,7 +1071,8 @@
     "<p>Un <b>entramado</b> es un conjunto plano de barras rectas unidas por articulaciones (<b>nudos</b>), con las cargas aplicadas en los nudos. Cada barra solo recibe fuerzas en sus extremos, así que es una barra de dos fuerzas: su esfuerzo (la <b>tensión</b>) va según la barra. Se resuelve en dos etapas:</p>",
     "<ol><li><b>Reacciones</b>: el entramado entero como un sólido rígido con las fuerzas activas y de apoyo.</li><li><b>Tensiones</b>: equilibrio de cada nudo $i$ con su fuerza exterior y las de las barras que llegan a él:</li></ol>",
     "$$\\vec T_{i,i-1}+\\vec F_i+\\vec T_{i,i+1}=0,\\qquad \\vec T_{i,i+1}=-\\vec T_{i+1,i}$$",
-    "<p>(una barra ejerce fuerzas iguales y opuestas en sus dos extremos). En los nudos extremos, $\\vec F_0+\\vec T_{0,1}=0$ y $-\\vec T_{n-1,n}+\\vec F_n=0$, con la reacción del apoyo dentro de $\\vec F$. La barra trabaja a <b>tracción</b> si tira del nudo (la fuerza sobre el nudo se aleja de él) y a <b>compresión</b> si lo empuja. También hay métodos gráficos (Cremona, Culman).</p>"
+    "<p>(una barra ejerce fuerzas iguales y opuestas en sus dos extremos). En los nudos extremos, $\\vec F_0+\\vec T_{0,1}=0$ y $-\\vec T_{n-1,n}+\\vec F_n=0$, con la reacción del apoyo dentro de $\\vec F$. La barra trabaja a <b>tracción</b> si tira del nudo (la fuerza sobre el nudo se aleja de él) y a <b>compresión</b> si lo empuja. También hay métodos gráficos (Cremona, Culman).</p>",
+    "<p class=\"sale\"><b>Sale de:</b> [4.7] con el entramado entero (reacciones) y equilibrio de cada nudo (un punto): cada barra es de dos fuerzas, luego sus tensiones en los extremos son opuestas.</p>"
    ],
    "src": {
     "l": "U",

@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "U 1.6",
+  "tipo": "Un par de rotaciones y una rotación más",
+  "metodo": "Par = traslación $\\omega d$ ⟂ al plano; $\\vec v_O$ del par; eje: velocidad nula, paralelo a $\\vec\\Omega$ y desplazado"
+ },
+ "id": "e3",
+ "etiqueta": "E3",
+ "titulo": "Un par de rotaciones y una tercera rotación",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 1.6, p. 56 (sol. pp. 65-67)",
+  "txt": "E"
+ },
+ "pistas": [
+  "Dibuja las tres líneas de acción en un plano: $OY$ por una de las paralelas, $OX$ hacia la otra, $O$ en el corte con la tercera. Así $-\\omega\\vec\\jmath$ va en $O$ y $+\\omega\\vec\\jmath$ en $D(d,0,0)$.",
+  "La resultante es solo la tercera rotación (el par suma cero). Para $\\vec v_O$ solo cuenta la rotación aplicada en $D$.",
+  "En el eje la velocidad es nula (el deslizamiento es cero): anula las tres componentes de $\\vec v_P$."
+ ]
+}

@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%232f5bd8%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2240%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3EF%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mecánica I · Tema 2 Cinemática de los sistemas</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/resumen.css">
+<script defer src="../assets/katex/katex.min.js"></script>
+<script defer src="../assets/katex/auto-render.min.js"></script>
+<script defer src="../assets/resumen.js"></script>
+<script defer src="../assets/figuras.js"></script>
+<script defer src="../assets/busqueda.js"></script>
+<link rel="stylesheet" href="../assets/interactivos.css">
+<link rel="stylesheet" href="../assets/estudio.css">
+<script defer src="../assets/estudio.js"></script>
+<script defer src="../assets/interactivos.js"></script>
+</head>
+<body>
+<div class="topbar"><div class="in">
+  <a href="../index.html">← Índice de temas</a>
+  <span><button id="btn-sol" type="button">Mostrar soluciones</button> <button id="btn-tema" type="button">Claro / oscuro</button></span>
+</div></div>
+
+<div class="layout">
+<nav class="side-toc" aria-label="Índice del tema"><b>En esta página</b></nav>
+<main>
+
+<header class="hero">
+  <div class="kick">Bloque 1 · Tema 2</div>
+  <h1>Cinemática de los sistemas</h1>
+  <p>Describir cómo se mueve un sólido indeformable: traslación, rotación, grupo cinemático e invariantes, distribución de velocidades y aceleraciones, eje instantáneo de rotación y deslizamiento mínimo, axoides y rodadura. Es la herramienta del movimiento plano y esférico.</p>
+  <div class="chips"><span>Libro oficial: Artés, Mecánica, cap. 1, §1.8-1.16 (pp. 37-54)</span><span>Ejercicios de examen real: 4 problemas (7 convocatorias) y 5 preguntas de teoría</span><span>Ejercicios del libro (fin de capítulo): 3 (1.4-1.6)</span><span>Ejemplos propios: 3</span><span>⏱ ruta rápida ~3 h · completa ~6 h</span></div>
+<div class="legend">
+    <span class="src" data-l="U" data-ref="Artés Gómez, Mecánica (2.ª ed., UNED) — libro oficial, teoría">U</span> libro oficial
+    <span class="src" data-l="E" data-ref="Artés Gómez, Mecánica — Ejercicios y Soluciones de los ejercicios al final de cada capítulo">E</span> ejercicio del libro
+    <span class="src" data-l="X" data-ref="Ejercicio de examen real, ver fuentes_txt/examenes_por_tema.md">X</span> examen real
+    <span class="src" data-l="P" data-ref="Explicación o ejemplo propio, sin página en los libros">P</span> propio
+    — pasa el ratón (o toca) por cada etiqueta para ver la fuente exacta; en pantallas anchas aparecen en el margen derecho.
+  </div>
+</header>
+
+
+<section class="en5" id="en5" aria-labelledby="en5-t">
+<h2 id="en5-t" style="display:block">El tema en 5 minutos <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §1.8-1.16 y en los ejercicios de este tema">P</span></h2>
+<p><b>Un sólido indeformable se mueve, en cada instante, con solo dos vectores:</b> una rotación $\vec\omega$ y la velocidad $\vec v_O$ de un punto de referencia (el <i>grupo cinemático</i>). Con ellos se calcula la velocidad de <b>cualquier</b> punto, $\vec v_P=\vec v_O+\vec\omega\times\overrightarrow{OP}$, y también su aceleración. Además, en cada instante el movimiento es el de un <b>tornillo</b> alrededor de una recta, el <b>eje instantáneo de rotación y deslizamiento mínimo</b>; el lugar de esa recta a lo largo del tiempo forma los <b>axoides</b>. El tema es la herramienta para el movimiento plano (T4) y esférico (T5).</p>
+
+<p><b>Necesitas:</b> producto vectorial (con su signo y la regla de la mano derecha), producto escalar para proyectar, derivada de un vector (tema 1) y la ecuación de una recta en el espacio. Los problemas de examen son casi siempre cuentas con vectores: no hay trucos, hay un método.</p>
+
+<h3>El método en 4 pasos (úsalo siempre, en este orden)</h3>
+<div class="dcev">
+  <div><b>1 · Reduce a un punto</b>Suma las rotaciones, $\vec\Omega=\sum\vec\omega_i$, y calcula la velocidad de un punto $O$ cómodo: $\vec v_O=\sum\vec\omega_i\times\overrightarrow{A_iO}$. Ya tienes el grupo cinemático $(\vec v_O,\vec\Omega)$.</div>
+  <div><b>2 · Velocidad de un punto</b>$\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ con $P(x,y,z)$ genérico. Es el campo de velocidades: sale una expresión con $x,y,z$.</div>
+  <div><b>3 · Deslizamiento y eje</b>$v_d=\vec v_O\cdot\vec\Omega/|\vec\Omega|$. El eje es el lugar de los puntos con $\vec v_P\parallel\vec\Omega$ (o, en una rodadura, la recta de puntos de velocidad nula).</div>
+  <div><b>4 · Comprueba</b>Un punto del eje: su velocidad es $\vec v_d$, paralela a $\vec\Omega$. La proyección $\vec v\cdot\vec\Omega$ debe dar lo mismo en dos puntos distintos. Unidades.</div>
+</div>
+
+<h3>Las 6 fórmulas que hay que saber (el resto se deduce de ellas)</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (las del Esquema-resumen del capítulo de U, pp. 21-22)</th></tr>
+<tr><td>$\dfrac{d}{dt}|\overrightarrow{PQ}|=0$ [1.21]</td><td>Definición de sistema indeformable: de ella salen la equiproyectividad y las fórmulas de Poisson.</td></tr>
+<tr><td>$\vec v_P=\vec\omega\times\overrightarrow{OP}$ [1.23]</td><td>Velocidad de un punto de un sólido que gira alrededor de un eje (O en el eje).</td></tr>
+<tr><td>$\dfrac{d\vec\imath}{dt}=\vec\omega\times\vec\imath$ (y $\vec\jmath$, $\vec k$): Poisson</td><td>Derivada de cualquier vector ligado al sólido: $d\vec r/dt=\vec\omega\times\vec r$.</td></tr>
+<tr><td>$\vec v_P=\vec v_O+\vec\omega\times\overrightarrow{OP}$ [1.25]</td><td>Siempre: velocidad de cualquier punto con el grupo cinemático $(\vec v_O,\vec\omega)$.</td></tr>
+<tr><td>$\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$ [1.26]</td><td>Aceleración de un punto del sólido (teoría «distribución de aceleraciones»).</td></tr>
+<tr><td>$\vec\Omega=\sum\vec\omega_i$ (rotaciones aplicadas en $A_i$)</td><td>Varias rotaciones: la resultante es la suma de vectores deslizantes.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$\vec u\cdot\vec v_Q=\vec u\cdot\vec v_P$ (equiproyectividad)</td><td>Se deriva $|\overrightarrow{PQ}|^2=\text{cte}$ de [1.21].</td></tr>
+<tr><td>$\vec\omega$ y $\vec v\cdot\vec\omega$ invariantes</td><td>Se cambia de origen en [1.25] y se multiplica escalarmente por $\vec\omega$ (el producto mixto con dos factores iguales es nulo).</td></tr>
+<tr><td>$v_d=\dfrac{\vec v_O\cdot\vec\omega}{|\vec\omega|}$</td><td>Proyección de [1.25] sobre $\vec\omega$: la parte $\vec\omega\times\vec r$ es perpendicular a $\vec\omega$ y no aporta.</td></tr>
+<tr><td>$\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$</td><td>Se aplica [1.23] a cada rotación y se suma (superposición).</td></tr>
+<tr><td>Par de rotaciones $\pm\vec\omega$ a distancia $d$ = traslación $\omega d$</td><td>Con $\vec\Omega=\vec0$, la fórmula anterior da $\vec v_P$ constante, de módulo $\omega d$ y perpendicular al par.</td></tr>
+<tr><td>Eje: $\vec v_O+\vec\Omega\times\overrightarrow{OP}=\lambda\vec\Omega$</td><td>Es [1.25] pidiendo que $\vec v_P$ sea paralela a $\vec\Omega$ (velocidad mínima); su velocidad es $v_d$.</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec\omega$ rotación del sólido (vector deslizante sobre su eje); $\vec\Omega$ rotación resultante cuando se componen varias; $\vec v_O$ velocidad del punto de reducción; $\overrightarrow{OP}=\vec r$ posición de $P$ respecto a $O$; $\vec\omega_i$ rotación aplicada en el punto $A_i$; $v_d$ velocidad de deslizamiento; $\lambda$ parámetro de la recta; $\dot{\vec\omega}$ aceleración angular.</p>
+
+<h3>Qué cae en examen</h3>
+<p><b>Sí hay exámenes catalogados:</b> 12 preguntas (2010-2025) de este tema, más cuatro de rodadura de <b>conos</b> que se estudian en el tema 5. <b>Teoría (P-1, 3 puntos):</b> «Grupo cinemático e invariantes» (dos veces), «Eje instantáneo de rotación y deslizamiento mínimo. Axoides», «Distribución de aceleraciones» y «Reducción del movimiento general a rotaciones». <b>Problemas (3,5 puntos), cuatro enunciados distintos:</b> <b>(1)</b> $A(4,0,2)$ con el eje instantáneo conocido, eje $OX$ (X2, tres veces); <b>(2)</b> tres rotaciones aplicadas en $A$, $B$, $C$ (X1, también es el ejercicio 1.4 del libro); <b>(3)</b> disco que rueda sin deslizar sobre un carril circular, conos de Poinsot (X3, dos veces); <b>(4)</b> esfera con rodadura pura y axoides (X4). Los conos que ruedan sobre un plano (Sept. 2011, 2017, 2018 y Junio 2026) están en el tema 5. <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-2">X</span></p>
+
+<h3>Elige tu ruta</h3>
+<div class="rutas">
+  <div><b>Ruta rápida</b><br>Esta página + lo marcado <span class="prio p1">🔴 imprescindible</span> (secciones 2 y 4-8) + ejercicios del bloque «Núcleo» y las cinco preguntas de teoría.</div>
+  <div><b>Ruta completa</b><br>Todo lo anterior + <span class="prio p2">🟡 conveniente</span> (grados de libertad, equiproyectividad, contacto de superficies) + «Práctica» + «Encuentra el error».</div>
+  <div><b>Repaso final</b><br>Chuleta, errores frecuentes, lista de comprobación y los ejercicios del Núcleo sin mirar la solución.</div>
+</div>
+<div class="leyprio"><span><span class="prio p1">🔴 imprescindible</span> cae o hace falta para resolver lo que cae</span><span><span class="prio p2">🟡 conveniente</span> refuerza, aparece en el libro</span><span><span class="prio p3">⚪ extra</span> cultura, no suele pedirse</span></div>
+</section>
+<section id="decide" aria-labelledby="decide-t">
+<h2 id="decide-t" style="margin-top:1.4em"><span class="n">¿?</span>¿Qué tipo de problema es? <span class="prio p1">🔴</span> <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §1.8-1.16 y en los ejercicios de este tema">P</span></h2>
+<p>Lee el enunciado, busca la pista en la primera columna y ve directo al método y al ejercicio modelo.</p>
+<table class="decide">
+<tr><th>Si el enunciado dice…</th><th>Haz esto</th><th>Ejercicio modelo</th></tr>
+<tr><td>Dan el grupo cinemático $(\vec v_O,\vec\omega)$ y piden la velocidad de un punto, el deslizamiento o el eje</td><td>$\vec v_P=\vec v_O+\vec\omega\times\overrightarrow{OP}$; $v_d=\vec v_O\cdot\vec\omega/|\vec\omega|$; eje con $\vec v_P\parallel\vec\omega$.</td><td><a href="#p1">P1</a></td></tr>
+<tr><td>«El eje instantáneo es la recta…» y dan la velocidad de un punto; piden $\vec\Omega$, deslizamiento y un lugar geométrico</td><td>$\vec\Omega=\Omega\vec u$, $\vec v_O=v_d\vec u$; ajusta con el punto dado; impón componentes a $\vec v_P(x,y,z)$.</td><td><a href="#x2">X2</a></td></tr>
+<tr><td>Varias rotaciones aplicadas en puntos distintos; piden rotación instantánea, deslizamiento mínimo y eje</td><td>$\vec\Omega=\sum\vec\omega_i$; $\vec v_O=\sum\vec\omega_i\times\overrightarrow{A_iO}$; proyecta; $\vec v_P\parallel\vec\Omega$.</td><td><a href="#x1">X1</a></td></tr>
+<tr><td>Se impone que el eje sea una recta dada y falta una rotación por determinar</td><td>$\vec\Omega$ paralela al eje; $\vec v_P\parallel\vec\Omega$ en un punto del eje.</td><td><a href="#e2">E2</a></td></tr>
+<tr><td>Dos rotaciones iguales y opuestas (un par) más otra; «reducir a rotaciones»</td><td>El par es una traslación $\omega d$; sustitúyela y compon con las demás.</td><td><a href="#e3">E3</a></td></tr>
+<tr><td>Rueda o disco que rueda sin deslizar sobre un carril o una superficie fija; ejes, conos de Poinsot</td><td>Dos puntos de velocidad nula (contacto y punto fijo) dan el eje; descompón $\vec\Omega$ en dos giros; conos por ángulos.</td><td><a href="#x3">X3</a></td></tr>
+<tr><td>Un cuerpo con giro propio $\omega$ y el giro $\Omega$ de su centro, «rodadura pura», distancia del eje y axoides</td><td>$\vec\Omega_T=\vec\omega+\vec\Omega$; $d=v_C/|\vec\Omega_T|$; ejes que se cortan en el punto fijo; conos.</td><td><a href="#x4">X4</a></td></tr>
+<tr><td>Piden la aceleración de un punto de un sólido o «la distribución de aceleraciones»</td><td>[1.26]: $\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$.</td><td><a href="#p2">P2</a></td></tr>
+<tr><td>Rueda o esfera sobre una superficie; piden pivotamiento y rodadura</td><td>Descompón $\vec\Omega$ en la normal y en el plano tangente.</td><td><a href="#p3">P3</a></td></tr>
+<tr><td>Pregunta de teoría (3 puntos)</td><td>Sigue el guion de la sección «Pregunta de teoría».</td><td><a href="#ejercicios">Teoría (al final de los ejercicios)</a></td></tr>
+</table>
+</section>
+<h2 id="s1"><span class="n">1</span>Sistemas indeformables y grados de libertad <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §1.8, pp. 37-39">U p.37</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> un ladrillo está apoyado en la mesa y lo mueves con la mano. ¿Cuántos números necesitas para decir exactamente dónde está y cómo está orientado? ¿Y si pudiera volar? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Antes de empezar: las matemáticas que vas a usar</span>
+<p>Casi todo el tema es <b>producto vectorial</b>: $\vec a\times\vec b$ es perpendicular a ambos, de módulo $|\vec a||\vec b|\operatorname{sen}\varphi$, y su sentido es el del avance de un sacacorchos al girar de $\vec a$ a $\vec b$ (regla de la mano derecha). Se calcula con el determinante $\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\a_x&a_y&a_z\\b_x&b_y&b_z\end{vmatrix}$ y <b>no es conmutativo</b>: $\vec b\times\vec a=-\vec a\times\vec b$.</p>
+<p>Además: producto escalar ($\vec a\cdot\vec b$, sirve para proyectar y para ver si dos vectores son perpendiculares), derivada de un vector respecto al tiempo (tema 1) y la ecuación de una recta en el espacio ($\vec r=\vec r_0+\lambda\vec u$). Una <b>rotación</b> se representa con un vector $\vec\omega$ sobre su eje: su dirección es el eje, su módulo la velocidad angular y su sentido el de la mano derecha.</p>
+  <span class="src" data-l="P" data-ref="Prerrequisitos (explicación propia)">P</span></div>
+<div class="box intu"><span class="h">Qué es un sólido «indeformable»</span>
+<p>Piensa en un ladrillo: aunque lo lances y lo gires, la distancia entre dos puntos cualesquiera de él <b>no cambia</b>. Eso es un sistema indeformable. Una goma elástica o un líquido no lo son. Es una idealización muy útil porque un sistema así se mueve con muy pocos datos.</p>
+  <span class="src" data-l="U" data-ref="U §1.8, p. 37">U p.37</span></div>
+<div class="box def"><span class="h">Sistema indeformable</span>
+<p>Es un conjunto de puntos tal que, dados dos cualesquiera $P$ y $Q$, la distancia entre ellos es constante. Analíticamente, su derivada respecto al tiempo es nula:</p>
+$$\frac{d}{dt}\left|\overrightarrow{PQ}\right|=\frac{d}{dt}\left|\overrightarrow{OP}\right|=\frac{d}{dt}\left|\overrightarrow{OQ}\right|=0\qquad\text{[1.21]}$$
+<p>Consecuencias: se conservan los <b>ángulos</b>, las <b>alineaciones</b> (tres puntos de una recta siguen alineados), los planos y los diedros. El «sólido rígido» es el sólido geométrico ideal; el «cuerpo rígido», un conjunto de puntos materiales que cumple lo mismo.</p>
+  <span class="src" data-l="U" data-ref="U §1.8, pp. 38-39">U p.38</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/grados-de-libertad.svg">
+<div class="figph" role="img" aria-label="Tres puntos no alineados fijan la posición de un sólido indeformable" style="aspect-ratio:330/228"></div>
+<figcaption>Basta conocer la posición de tres puntos $A$, $B$, $C$ no alineados para situar el sólido: cualquier otro punto queda fijado por su distancia a ellos. Pero las nueve coordenadas no son independientes, porque las tres distancias $d_{AB}$, $d_{BC}$, $d_{AC}$ (naranja) no cambian: quedan $9-3=6$ parámetros libres. <span class="src" data-l="P" data-ref="Diagrama propio (conceptos de U §1.8, p. 39)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Un sólido libre tiene 6 grados de libertad</span>
+<p>La posición del sólido queda fijada si se conocen tres puntos suyos no alineados: son $3\times3=9$ coordenadas. Pero no son independientes, porque las tres distancias entre ellos son constantes (tres ecuaciones). Quedan $9-3=6$ <b>grados de libertad</b>: son las <b>coordenadas de posición</b> o generalizadas (por ejemplo, tres del origen y tres ángulos). Si el sólido tiene ligaduras, el número de grados de libertad es $6$ menos el número mínimo de ecuaciones que expresan las ligaduras.</p>
+<p>Ejemplos: un sólido con un punto fijo tiene 3 (movimiento esférico, tema 5); uno con un eje fijo, 1 (el ángulo de giro); uno que se mueve apoyado en un plano, 3 ($x$, $y$ y el ángulo: movimiento plano, tema 4).</p>
+  <span class="src" data-l="U" data-ref="U §1.8, p. 39">U p.39</span></div>
+<div class="box warn"><span class="h">Error típico: contar las nueve coordenadas</span>
+<p>Decir que un sólido tiene «9 grados de libertad» (tres puntos por tres coordenadas) olvida que las distancias entre esos puntos son fijas. Y no confundas grados de libertad con número de puntos: un sólido tiene infinitos puntos pero solo 6 parámetros.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Por qué basta con tres puntos no alineados para fijar la posición de un sólido?<details><summary>Ver respuesta</summary>Porque cualquier otro punto queda determinado por sus distancias (constantes) a esos tres. Con dos puntos aún podría girar alrededor de la recta que los une.</details></li>
+<li>Un sólido con un eje fijo, ¿cuántos grados de libertad tiene?<details><summary>Ver respuesta</summary>Uno: solo falta el ángulo que ha girado alrededor del eje (6 menos 5 ecuaciones de ligadura).</details></li>
+<li>Si $\overrightarrow{PQ}$ cambia de dirección pero su módulo no, ¿puede ser indeformable el sistema?<details><summary>Ver respuesta</summary>Sí: basta que $|PQ|$ sea constante. Girar es perfectamente compatible con ser indeformable.</details></li>
+</ol>
+</details>
+
+<h2 id="s2"><span class="n">2</span>Traslación y rotación. Velocidad angular <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §1.9, pp. 39-43">U p.39</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> en un tiovivo, ¿van a la misma velocidad el caballito de fuera y el de dentro? ¿Y giran lo mismo cada uno sobre sí mismo? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Dos movimientos básicos</span>
+<p><b>Traslación:</b> el sólido se mueve sin girar, como la cabina de una noria: todos sus puntos llevan la misma velocidad en cada instante. <b>Rotación:</b> dos puntos del sólido están quietos y el resto gira alrededor de la recta que los une, como una puerta. Cualquier movimiento del sólido es una combinación de ambos (se verá en la sección 4).</p>
+  <span class="src" data-l="U" data-ref="U §1.9, pp. 39-41">U p.39</span></div>
+<div class="box def"><span class="h">Movimiento de traslación</span>
+<p>Un sistema indeformable se traslada si, para dos puntos cualesquiera, el vector $\overrightarrow{PQ}$ permanece <b>equipolente</b> (misma dirección y módulo):</p>
+$$\frac{d\overrightarrow{PQ}}{dt}=\vec0$$
+<p>Entre dos instantes $P_1Q_1Q_2P_2$ es un paralelogramo, luego $\Delta\vec s_P=\Delta\vec s_Q$ y, dividiendo entre $\Delta t$ y pasando al límite, $\vec v_P=\vec v_Q$: el campo de velocidades es <b>uniforme</b> y el movimiento se representa por un único <b>vector traslación</b>. Derivando otra vez, $\vec a_P=\vec a_Q$. Las trayectorias son la misma curva trasladada y las hodógrafas coinciden.</p>
+  <span class="src" data-l="U" data-ref="U §1.9, pp. 39-41">U p.39</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/traslacion-paralelogramo.svg">
+<div class="figph" role="img" aria-label="Traslación: el vector PQ se mantiene equipolente y todos los puntos tienen la misma velocidad" style="aspect-ratio:330/190"></div>
+<figcaption>En una traslación, $\overrightarrow{PQ}$ no cambia ($P_1Q_1Q_2P_2$ es un paralelogramo): las trayectorias de $P$ y $Q$ (azul) son la misma curva desplazada, los desplazamientos $\Delta\vec s_P$ y $\Delta\vec s_Q$ coinciden y, al dividir entre $\Delta t$, $\vec v_P=\vec v_Q$ (verde). Las aceleraciones también son iguales. <span class="src" data-l="P" data-ref="Diagrama propio (fig. 1.10 de U, p. 40)">P</span></figcaption>
+</figure>
+<div class="box def"><span class="h">Movimiento de rotación y vector rotación</span>
+<p>Si dos puntos $A$ y $B$ del sólido permanecen fijos, todos los de la recta $AB$ lo están: es el <b>eje de rotación</b>. Cualquier otro punto $P$ cumple a la vez $\frac{d}{dt}|\overrightarrow{AP}|=0$ y $\frac{d}{dt}|\overrightarrow{BP}|=0$, es decir, describe una circunferencia con centro en el eje. La <b>velocidad angular</b> es la variación del ángulo $\alpha$ girado por unidad de tiempo:</p>
+$$\omega=\lim_{\Delta t\to0}\frac{\Delta\alpha}{\Delta t}=\frac{d\alpha}{dt}\qquad\text{[1.22]}$$
+<p>La velocidad de $P$ es tangente a su circunferencia y, con $\vec r=\overrightarrow{OP}$ desde cualquier punto $O$ del eje,</p>
+$$\vec v_P=\vec\omega\times\overrightarrow{OP},\qquad v_P=r\,\omega\operatorname{sen}\varphi\qquad\text{[1.23]}$$
+<p>El <b>vector rotación</b> $\vec\omega$ es un vector <i>deslizante</i>: su línea de acción es el eje, su módulo la velocidad angular y su sentido tal que $\vec\omega,\vec r,\vec v_P$ forman un triedro a derechas.</p>
+  <span class="src" data-l="U" data-ref="U §1.9, pp. 41-42">U p.41</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/rotacion-eje-omega.svg">
+<div class="figph" role="img" aria-label="Rotación alrededor de un eje: el vector rotación va sobre el eje y la velocidad es ω por r" style="aspect-ratio:330/206"></div>
+<figcaption>Un punto $P$ fuera del eje describe una circunferencia con centro en el eje. El <b>vector rotación</b> $\vec\omega$ (morado) va sobre el eje, con el sentido de la regla de la mano derecha; si $\vec r=\overrightarrow{OP}$ parte de un punto $O$ del eje, la velocidad $\vec v_P=\vec\omega\times\vec r$ (verde) es tangente a la circunferencia y vale $r\,\omega\operatorname{sen}\varphi$, donde $\varphi$ es el ángulo entre $\vec\omega$ y $\vec r$. <span class="src" data-l="P" data-ref="Diagrama propio (fig. 1.11 de U, p. 41, y [1.23], p. 42)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Aceleración angular y movimiento helicoidal</span>
+<p>El vector rotación es el mismo para todos los puntos, luego su variación también: la <b>aceleración angular</b> $\dot{\vec\omega}=d\vec\omega/dt$ es la misma en todo el sólido. Si actúan a la vez una rotación y una traslación <b>paralela al eje</b>, el movimiento es <b>helicoidal</b>, como el de un tornillo al avanzar: es el que aparecerá en cada instante en el caso general (sección 5).</p>
+  <span class="src" data-l="U" data-ref="U §1.9, p. 43">U p.43</span></div>
+<div class="box warn"><span class="h">Error típico: $v=r\omega$ sin mirar el ángulo</span>
+<p>$v_P=r\,\omega\operatorname{sen}\varphi$ solo se reduce a $\omega r$ si $r$ es la distancia <b>al eje</b> (es decir, si $\varphi=90^\circ$). Con un vector $\vec r$ que parte de otro punto del eje, la distancia al eje es $r\operatorname{sen}\varphi$. Y recuerda que la velocidad es <b>perpendicular</b> al eje, nunca paralela a $\vec\omega$.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Un sólido se traslada con $\vec v=(2,0,0)$ m/s. ¿Qué velocidad tiene un punto a 5 m del origen?<details><summary>Ver respuesta</summary>$(2,0,0)$ m/s: en una traslación todos los puntos tienen la misma velocidad, sea cual sea su posición.</details></li>
+<li>Un sólido gira con $\vec\omega=3\,\vec k$ rad/s alrededor del eje $z$. Calcula la velocidad de $P(2,0,5)$ (m).<details><summary>Ver respuesta</summary>$\vec v=\vec\omega\times\overrightarrow{OP}=3\vec k\times(2\vec\imath+5\vec k)=6\,\vec\jmath$ m/s. La cota $z=5$ no influye: solo cuenta la distancia al eje, 2 m ($3\cdot2=6$).</details></li>
+<li>¿Qué punto de un sólido que gira alrededor de un eje tiene velocidad nula?<details><summary>Ver respuesta</summary>Todos los del eje de rotación.</details></li>
+</ol>
+</details>
+
+<h2 id="s3"><span class="n">3</span>Equiproyectividad del campo de velocidades <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §1.10, pp. 43-44">U p.43</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> dos puntos de una varilla rígida se mueven. ¿Pueden acercarse entre sí? ¿Qué debe cumplirse entonces sobre sus velocidades a lo largo de la varilla? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Una barra no se alarga</span>
+<p>Si dos puntos de un mismo sólido se acercaran o se alejaran, el sólido se comprimiría o se estiraría. Por tanto, <b>a lo largo de la recta que une dos puntos, ambos avanzan lo mismo</b>. Lo que sí puede ser distinto es la componente perpendicular a esa recta (por ejemplo, la barra de un limpiaparabrisas: la punta va más rápido que la base, pero las dos «empujan» igual en la dirección de la barra).</p>
+  <span class="src" data-l="P" data-ref="Explicación propia (U §1.10, pp. 43-44)">P</span></div>
+<div class="box thm"><span class="h">Teorema de las velocidades proyectadas</span>
+<p>Un campo vectorial es <b>equiproyectivo</b> si sus vectores en dos puntos cualesquiera tienen igual proyección sobre la recta que los une. Se demuestra derivando $|\overrightarrow{PQ}|^2=\delta^2=\text{cte}$:</p>
+$$\overrightarrow{PQ}\cdot\left(\vec v_Q-\vec v_P\right)=0\ \Longrightarrow\ \vec u\cdot\vec v_Q=\vec u\cdot\vec v_P,\qquad\vec u=\frac{\overrightarrow{PQ}}{\delta}$$
+<p>«En el movimiento instantáneo de un sistema indeformable las velocidades de dos puntos cualesquiera tienen proyecciones iguales sobre la recta que los une.»</p>
+<p class="sale"><b>Sale de:</b> la definición de indeformable [1.21]: $|\overrightarrow{PQ}|^2$ es constante, se deriva y se divide entre $|PQ|$.</p>
+  <span class="src" data-l="U" data-ref="U §1.10, pp. 43-44">U p.43</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/equiproyectividad.svg">
+<div class="figph" role="img" aria-label="Las velocidades de dos puntos del sólido tienen la misma proyección sobre la recta que los une" style="aspect-ratio:330/170"></div>
+<figcaption>Teorema de las velocidades proyectadas: las proyecciones (naranja) de $\vec v_P$ y $\vec v_Q$ (verdes) sobre la recta $PQ$, de unitario $\vec u$, son iguales. Si no lo fueran, la distancia $PQ$ crecería o disminuiría y el sólido no sería indeformable. Las componentes perpendiculares sí pueden ser distintas. <span class="src" data-l="P" data-ref="Diagrama propio (fig. 1.12 de U, p. 43, y teorema de U §1.10, p. 44)">P</span></figcaption>
+</figure>
+<div class="box ex"><span class="h">Ejemplo mínimo: una escalera que resbala</span>
+<p>Los extremos de una barra de longitud $L$ se mueven por el suelo y por la pared. $A$ (suelo) avanza con $v_A=3$ m/s y la barra forma $\alpha=60^\circ$ con el suelo. Como $\vec v_B$ es vertical y $\vec v_A$ horizontal, proyectar sobre la barra da $v_A\cos\alpha=v_B\operatorname{sen}\alpha$:</p>
+$$v_B=\frac{v_A}{\operatorname{tg}\alpha}=\frac{3}{\operatorname{tg}60^\circ}\approx1{,}732\ \text{m/s}$$
+  <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §1.10, p. 44)">P</span></div>
+<div class="box warn"><span class="h">Error típico</span>
+<p>Equiproyectivo no significa que $\vec v_P=\vec v_Q$: solo coinciden las proyecciones <b>sobre $PQ$</b>. Y el teorema no da la rotación del sólido; por sí solo no permite hallar $\vec\omega$. Sirve para sacar el módulo de una velocidad cuando se conocen su dirección y la de otro punto.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Si $\vec v_P=(4,0,0)$ y $Q$ está en la dirección de $\vec\imath$ respecto de $P$, ¿cuánto vale la componente $x$ de $\vec v_Q$?<details><summary>Ver respuesta</summary>Vale 4: la proyección sobre $PQ$ (eje $x$) debe ser la misma que en $P$.</details></li>
+<li>¿Se cumple el teorema en un sólido que se está deformando?<details><summary>Ver respuesta</summary>No: la demostración usa que $|PQ|$ es constante.</details></li>
+</ol>
+</details>
+
+<h2 id="s4"><span class="n">4</span>Distribución de velocidades: fórmulas de Poisson <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §1.11, pp. 44-48">U p.44</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> si conoces la velocidad de un punto de un sólido y cómo gira, ¿puedes saber la velocidad de todos los demás? ¿Qué más necesitas? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Un punto de referencia dentro del sólido</span>
+<p>Para describir el movimiento de todo el sólido elegimos un punto $O$ <b>pegado a él</b> y le ponemos un triedro $Oxyz$ que viaja con el sólido. Las coordenadas $x,y,z$ de cualquier punto $P$ del sólido respecto a ese triedro <b>no cambian nunca</b>: lo único que cambia con el tiempo es la orientación de los tres ejes. Toda la velocidad de $P$ sale de dos efectos: lo que se mueve $O$ y cómo giran los ejes.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia (U §1.11, p. 44)">P</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/ejes-fijos-y-moviles.svg">
+<div class="figph" role="img" aria-label="Ejes fijos y ejes móviles ligados al sólido, con los vectores de posición" style="aspect-ratio:330/196"></div>
+<figcaption>Se usan dos referencias: unos ejes fijos $O_1x_1y_1z_1$ y otros $Oxyz$ ligados al sólido (con origen en uno de sus puntos). Un punto $P$ del sólido tiene coordenadas $x,y,z$ <b>constantes</b> en los ejes móviles; su posición respecto a los fijos es $\vec r_1=\overrightarrow{O_1O}+\vec r$, y solo cambian los vectores unitarios del triedro móvil. <span class="src" data-l="P" data-ref="Diagrama propio (fig. 1.13 de U, p. 45)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Velocidad de $P$ con ejes móviles</span>
+<p>Con ejes fijos $O_1x_1y_1z_1$ y móviles $Oxyz$ (origen $O$ en el sólido), $\vec r_1=\overrightarrow{O_1O}+\vec r$ con $\vec r=x\vec\imath+y\vec\jmath+z\vec k$. Derivando, con $x,y,z$ constantes:</p>
+$$\vec v_P=\vec v_O+x\frac{d\vec\imath}{dt}+y\frac{d\vec\jmath}{dt}+z\frac{d\vec k}{dt}\qquad\text{[1.24]}$$
+<p>donde $\vec v_O$ es la velocidad del origen del triedro móvil. Falta saber cuánto valen las derivadas de los unitarios.</p>
+  <span class="src" data-l="U" data-ref="U §1.11, pp. 44-45">U p.44</span></div>
+<div class="box thm"><span class="h">Fórmulas de Poisson</span>
+<p>Cada unitario tiene módulo constante, así que su derivada es perpendicular a él y se puede escribir como un producto vectorial: $\dfrac{d\vec\imath}{dt}=\vec\alpha\times\vec\imath$, $\dfrac{d\vec\jmath}{dt}=\vec\beta\times\vec\jmath$, $\dfrac{d\vec k}{dt}=\vec\gamma\times\vec k$. Como además $\vec\imath\cdot\vec\jmath=\vec\jmath\cdot\vec k=\vec k\cdot\vec\imath=0$ para todo $t$, al derivar estas tres igualdades se obtiene $\vec\alpha=\vec\beta=\vec\gamma$: <b>los tres vectores son en realidad uno solo</b>, $\vec\omega$. Así,</p>
+$$\frac{d\vec\imath}{dt}=\vec\omega\times\vec\imath,\qquad\frac{d\vec\jmath}{dt}=\vec\omega\times\vec\jmath,\qquad\frac{d\vec k}{dt}=\vec\omega\times\vec k$$
+<p>Es decir, en ejes móviles la derivada temporal equivale al operador $\left(\dfrac{d}{dt}\right)_{\text{mov}}=\vec\omega\times$. (Son las fórmulas de Poisson.)</p>
+  <span class="src" data-l="U" data-ref="U §1.11, pp. 45-47">U p.45</span></div>
+<div class="box thm"><span class="h">Distribución de velocidades</span>
+<p>Sustituyendo en [1.24]:</p>
+$$\boxed{\vec v_P=\vec v_O+\vec\omega\times\vec r}\qquad\vec r=\overrightarrow{OP}\qquad\text{[1.25]}$$
+<p>El primer término es una <b>traslación</b> (la misma para todos los puntos); el segundo, una <b>rotación</b> de vector $\vec\omega$ alrededor de un eje que pasa por $O$. Si se eligiera otro origen $O'$, cambiaría $\vec v_O$ pero no $\vec\omega$ ni la velocidad total de $P$: hay infinitas descomposiciones posibles del mismo movimiento.</p>
+  <span class="src" data-l="U" data-ref="U §1.11, pp. 47-48">U p.47</span></div>
+<div class="box ex"><span class="h">Ejemplo mínimo</span>
+<p>$\vec v_O=(1,0,0)$ m/s y $\vec\omega=(0,0,2)$ rad/s. Velocidad de $P(0,1,0)$ m:</p>
+$$\vec v_P=\vec v_O+\vec\omega\times\overrightarrow{OP}=(1,0,0)+(0,0,2)\times(0,1,0)=(1,0,0)+(-2,0,0)=(-1,0,0)\ \text{m/s}$$
+  <span class="src" data-l="P" data-ref="Ejemplo propio (aplica [1.25], U §1.11, p. 48)">P</span></div>
+<div class="box warn"><span class="h">Error típico: $\vec r\times\vec\omega$ en vez de $\vec\omega\times\vec r$</span>
+<p>El producto vectorial cambia de signo al permutar los factores. La fórmula es $\vec\omega\times\overrightarrow{OP}$ (primero la rotación, luego el vector que va <b>del punto de reducción al punto que buscas</b>). Un buen control: para $\vec\omega=\omega\vec k$ y $P$ en el eje $x$ positivo, la velocidad debe salir hacia $+y$.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Qué es lo único que cambia con el tiempo de las coordenadas $(x,y,z)$ de $P$ en los ejes móviles?<details><summary>Ver respuesta</summary>Nada: son constantes porque $P$ es un punto del sólido. Lo que cambia son los unitarios $\vec\imath,\vec\jmath,\vec k$.</details></li>
+<li>Si cambiamos el origen $O$ por otro punto del sólido, ¿qué cambia en $\vec v_P=\vec v_O+\vec\omega\times\vec r$?<details><summary>Ver respuesta</summary>$\vec v_O$ y $\vec r$ cambian, pero $\vec\omega$ no, y la velocidad total de $P$ tampoco.</details></li>
+<li>Aplica Poisson: $\vec\omega=2\vec k$ y $\vec\imath=(1,0,0)$ en el instante dado. ¿Cuánto vale $d\vec\imath/dt$?<details><summary>Ver respuesta</summary>$\vec\omega\times\vec\imath=2\vec k\times\vec\imath=2\vec\jmath$: el unitario gira hacia $+y$.</details></li>
+</ol>
+</details>
+
+<h2 id="s5"><span class="n">5</span>Grupo cinemático, invariantes y velocidad de deslizamiento <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §1.12, pp. 48-50">U p.48</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> si cambias el punto de referencia con el que describes el movimiento de un sólido, ¿qué vector crees que sigue siendo el mismo y cuál cambia? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box def"><span class="h">Grupo cinemático</span>
+<p>El par de vectores $(\vec v_O,\vec\omega)$ en un punto $O$ determina la velocidad de <b>todos</b> los puntos del sólido (por [1.25]). Se llama <b>grupo cinemático</b> en $O$. Es el análogo de «resultante y momento» de un sistema de fuerzas.</p>
+  <span class="src" data-l="U" data-ref="U §1.12, p. 48">U p.48</span></div>
+<div class="box thm"><span class="h">Cambio de origen e invariantes</span>
+<p>Si el origen pasa de $O$ a $O_1$ (otro punto del sólido), el grupo cinemático en $O_1$ es $(\vec v_{O_1},\vec\omega_1)$. Igualando la velocidad de un punto genérico $P$ calculada con los dos grupos, $\vec v_O+\vec\omega\times\vec r=\vec v_{O_1}+\vec\omega_1\times\vec r_1$, y usando $\vec v_{O_1}=\vec v_O+\vec\omega\times\overrightarrow{OO_1}$, resulta $(\vec\omega-\vec\omega_1)\times\vec r_1=\vec0$ para todo $P$, luego $\vec\omega_1=\vec\omega$:</p>
+<ul><li><b>Primer invariante:</b> la rotación $\vec\omega$ no depende del origen elegido.</li><li><b>Segundo invariante:</b> $\vec v_{O_1}\cdot\vec\omega=(\vec v_O+\vec\omega\times\overrightarrow{OO_1})\cdot\vec\omega=\vec v_O\cdot\vec\omega$, porque $(\vec\omega\times\overrightarrow{OO_1})\cdot\vec\omega=0$ (producto mixto con dos factores iguales).</li></ul>
+<p class="sale"><b>Sale de:</b> [1.25] escrita con dos orígenes distintos; no hay nada que memorizar aparte de [1.25].</p>
+  <span class="src" data-l="U" data-ref="U §1.12, pp. 48-50">U p.48</span></div>
+<div class="box def"><span class="h">Velocidad de deslizamiento</span>
+<p>Como $\vec v_O\cdot\vec\omega$ es constante, también lo es la proyección de la velocidad de cualquier punto sobre la dirección de $\vec\omega$:</p>
+$$|\vec\omega|\operatorname{proy}_{\vec\omega}\vec v_O=|\vec\omega|\,v_d\ \Longrightarrow\ v_d=\frac{\vec v_O\cdot\vec\omega}{|\vec\omega|}$$
+<p>Esa proyección constante es la <b>velocidad de deslizamiento</b>: la parte de la velocidad que no es «giro» y que es la misma en todos los puntos.</p>
+<p class="sale"><b>Sale de:</b> proyectar [1.25] sobre $\vec\omega$: $\vec v_P\cdot\vec\omega=\vec v_O\cdot\vec\omega$ porque $(\vec\omega\times\vec r)\cdot\vec\omega=0$.</p>
+  <span class="src" data-l="U" data-ref="U §1.12, p. 50">U p.50</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/campo-helicoidal.svg">
+<div class="figph" role="img" aria-label="Campo de velocidades helicoidal: deslizamiento constante y parte giratoria proporcional a la distancia al eje" style="aspect-ratio:330/214"></div>
+<figcaption>Con la rotación $\vec\Omega$ (morado) en el eje y un deslizamiento $v_d$ a lo largo de él, cada punto a distancia $\rho$ del eje tiene la velocidad $\vec v=\vec v_d+\vec\Omega\times\vec\rho$ (naranja): la parte de deslizamiento (verde) es la misma en todos los puntos y solo crece la giratoria (perpendicular al plano del dibujo, dibujada en perspectiva). En el eje ($\rho=0$) la velocidad es solo $\vec v_d$. <span class="src" data-l="P" data-ref="Diagrama propio (invariantes y velocidad de deslizamiento, U §1.12, pp. 48-50)">P</span></figcaption>
+</figure>
+<figure class="interactivo" data-escena="campo-velocidades-solido" data-params='{}' aria-label="Interactivo: campo de velocidades de un sólido con eje instantáneo y deslizamiento, en 3D">
+  <figcaption><b>Pruébalo tú:</b> un cubo gira con $\omega$ alrededor de un eje vertical que pasa por la distancia $a$ del centro $G$ y, a la vez, desliza $v_d$ a lo largo de él (movimiento helicoidal). Las flechas verdes son las velocidades $\vec v_P=\vec v_d+\vec\Omega\times(\vec P-\vec A)$ de los vértices y del centro. Gira la vista y mueve los deslizadores. Fíjate en tres cosas: (1) la <b>proyección de la velocidad sobre el eje</b> es la misma en todos los puntos y vale $v_d$ (segundo invariante); (2) las velocidades son perpendiculares al radio que une cada punto con el eje y crecen con la distancia a él; (3) con $\omega=0$ queda una traslación (todas las flechas iguales) y con $v_d=0$ una rotación pura (los puntos del eje no se mueven). Con $\omega=1{,}2$ rad/s, $v_d=0{,}5$ m/s y $a=0{,}8$ m, el centro $G$ lleva $|\vec v_G|=\sqrt{(\omega a)^2+v_d^2}\approx1{,}08$ m/s. <span class="src" data-l="P" data-ref="Interactivo propio (U §1.11-1.15, pp. 44-53)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Qué movimiento instantáneo tiene el sólido</span>
+<table><tr><th>Condición</th><th>Movimiento instantáneo</th></tr>
+<tr><td>$\vec\omega=\vec0$</td><td>Traslación (todas las velocidades iguales)</td></tr>
+<tr><td>$\vec\omega\ne\vec0$ y $\vec v_O\cdot\vec\omega=0$</td><td>Rotación pura alrededor de un eje (hay puntos en reposo)</td></tr>
+<tr><td>$\vec\omega\ne\vec0$ y $\vec v_O\cdot\vec\omega\ne0$</td><td>Helicoidal: rotación más deslizamiento $v_d\ne0$ (ningún punto en reposo)</td></tr></table>
+  <span class="src" data-l="P" data-ref="Consecuencia de los invariantes de U §1.12, pp. 49-50">P</span></div>
+<div class="box ex"><span class="h">Ejemplo mínimo</span>
+<p>$\vec\omega=(0,0,2)$ rad/s y $\vec v_O=(3,0,4)$ m/s. Velocidad de deslizamiento: $v_d=\dfrac{(3,0,4)\cdot(0,0,2)}{2}=4$ m/s (no 5, que es $|\vec v_O|$). El movimiento es helicoidal, porque $\vec v_O\cdot\vec\omega=8\ne0$.</p>
+  <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §1.12, p. 50)">P</span></div>
+<div class="box warn"><span class="h">Error típico</span>
+<p>Confundir la velocidad de deslizamiento con $|\vec v_O|$: hay que <b>proyectar</b> sobre $\vec\omega$. Y recordar que lo invariante es el <b>producto escalar</b> $\vec v\cdot\vec\omega$, no la velocidad: $\vec v_O$ cambia al cambiar de punto, $\vec\omega$ no.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Cuáles son los dos invariantes del campo de velocidades de un sólido?<details><summary>Ver respuesta</summary>La rotación $\vec\omega$ (primer invariante) y el producto escalar $\vec v_O\cdot\vec\omega$ (segundo invariante), independientes del punto $O$ elegido.</details></li>
+<li>Con $\vec\omega=(0,0,1)$ y $\vec v_O=(5,0,0)$, ¿hay deslizamiento?<details><summary>Ver respuesta</summary>No: $\vec v_O\cdot\vec\omega=0$, así que $v_d=0$ y el movimiento es una rotación pura (aunque $\vec v_O\ne0$).</details></li>
+<li>Si $\vec v_A\cdot\vec\omega=6$ en $A$, ¿cuánto vale $\vec v_B\cdot\vec\omega$ en otro punto $B$?<details><summary>Ver respuesta</summary>6: el segundo invariante es el mismo en todos los puntos.</details></li>
+</ol>
+</details>
+
+<h2 id="s6"><span class="n">6</span>Distribución de aceleraciones <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §1.13, pp. 50-51">U p.50</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> una noria gira a velocidad angular constante. ¿Tienen aceleración sus cabinas? ¿Hacia dónde apunta? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Tres contribuciones a la aceleración de un punto</span>
+<p>La aceleración de $P$ es la de $O$ (que arrastra a todo el sólido), más el efecto de que la rotación <b>esté cambiando</b> (aceleración angular, da una componente <i>tangencial</i>), más el efecto de que $P$ <b>gira</b> (aceleración <i>centrípeta</i>, hacia el eje). Es la fórmula de la aceleración de un punto en un movimiento circular, generalizada al espacio.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia (U §1.13, p. 50)">P</span></div>
+<div class="box thm"><span class="h">Aceleración de un punto del sólido</span>
+<p>Se deriva respecto al tiempo la expresión [1.25]: $\vec a_P=\dfrac{d\vec v_P}{dt}=\vec a_O+\dfrac{d\vec\omega}{dt}\times\vec r+\vec\omega\times\dfrac{d\vec r}{dt}$. Como $\vec r$ es un vector del sólido, en ejes móviles $d\vec r/dt=\vec\omega\times\vec r$ (Poisson). Resulta:</p>
+$$\boxed{\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times\left(\vec\omega\times\vec r\right)}\qquad\text{[1.26]}$$
+<p>$\vec a_O$ es la aceleración del origen del triedro móvil y $\dot{\vec\omega}$ la aceleración angular, igual para todos los puntos en cada instante.</p>
+  <span class="src" data-l="U" data-ref="U §1.13, p. 50">U p.50</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/suma-de-aceleraciones.svg">
+<div class="figph" role="img" aria-label="Aceleración de un punto del sólido: aceleración del origen, tangencial y centrípeta" style="aspect-ratio:330/186"></div>
+<figcaption>Aceleración de un punto $P$ de un sólido (rotación plana de eje perpendicular al papel, con $\vec\omega$ y $\vec\alpha=\dot{\vec\omega}$ hacia el lector). Se suman, punta con cola, la aceleración del origen $\vec a_O$ (gris), la <b>tangencial</b> $\vec\alpha\times\vec r$ (verde, perpendicular a $\vec r$) y la <b>centrípeta</b> $\vec\omega\times(\vec\omega\times\vec r)=-\omega^2\vec r$ (morado, hacia el eje). La resultante $\vec a_P$ sale de $P$ (naranja). No está a escala. <span class="src" data-l="P" data-ref="Diagrama propio ([1.26], U §1.13, p. 50)">P</span></figcaption>
+</figure>
+<div class="box def"><span class="h">Significado de cada término</span>
+<p>$\dot{\vec\omega}\times\vec r$ (<b>tangencial</b>) es perpendicular al plano de $\dot{\vec\omega}$ y $\vec r$; $\vec\omega\times(\vec\omega\times\vec r)$ (<b>centrípeta</b>) apunta hacia el eje y vale $-\omega^2\vec\rho$, siendo $\vec\rho$ la componente de $\vec r$ perpendicular al eje; su módulo es $\omega^2\rho$.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia a partir de [1.26] (U §1.13, p. 50)">P</span></div>
+<div class="box ex"><span class="h">Ejemplo mínimo</span>
+<p>Disco de radio $R=0{,}5$ m que gira en torno a su centro fijo con $\omega=3$ rad/s y $\dot\omega=2$ rad/s$^2$. Un punto del borde: $a_t=\dot\omega R=1$ m/s$^2$ y $a_n=\omega^2R=4{,}5$ m/s$^2$ (perpendiculares), luego $|\vec a|=\sqrt{1+20{,}25}\approx4{,}610$ m/s$^2$.</p>
+  <span class="src" data-l="P" data-ref="Ejemplo propio (aplica [1.26], U §1.13, p. 50)">P</span></div>
+<div class="box warn"><span class="h">Error típico: olvidar la aceleración centrípeta</span>
+<p>Escribir $\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r$ como si las aceleraciones se repartieran igual que las velocidades. Con $\omega$ constante $\dot{\vec\omega}=\vec0$, pero el punto sigue acelerando por el término $\vec\omega\times(\vec\omega\times\vec r)$. Tampoco vale aquí la equiproyectividad: es un resultado de velocidades.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Un disco gira con $\omega=4$ rad/s constante alrededor de su centro fijo. ¿Tiene aceleración un punto del borde de radio $0{,}5$ m?<details><summary>Ver respuesta</summary>Sí: solo centrípeta, $\omega^2R=16\cdot0{,}5=8$ m/s$^2$ hacia el centro. La aceleración angular es nula.</details></li>
+<li>¿Qué términos de [1.26] se anulan si el sólido gira con $\vec\omega$ constante alrededor de un punto fijo $O$?<details><summary>Ver respuesta</summary>$\vec a_O=\vec0$ y $\dot{\vec\omega}\times\vec r=\vec0$; queda solo $\vec\omega\times(\vec\omega\times\vec r)$.</details></li>
+</ol>
+</details>
+
+<h2 id="s7"><span class="n">7</span>Reducción del movimiento general a rotaciones. Par de rotaciones <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §1.14, pp. 51-52">U p.51</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> con dos fuerzas iguales y opuestas, ¿qué movimiento produce un par sobre un sólido? ¿Existirá algo parecido con rotaciones? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Las rotaciones se componen como las fuerzas</span>
+<p>Hay una analogía completa con un sistema de <b>vectores deslizantes</b> (las fuerzas): la rotación resultante $\vec\Omega$ hace de «resultante», la velocidad $\vec v_O$ de «momento respecto a $O$», un <b>par de rotaciones</b> es un «par de fuerzas» y una traslación equivale a un par. La analogía es válida solo para el estado instantáneo de velocidades, no para la evolución en el tiempo.</p>
+  <span class="src" data-l="U" data-ref="U §1.14, pp. 51-52">U p.51</span></div>
+<div class="box def"><span class="h">Par de rotaciones: equivale a una traslación</span>
+<p>Se llama <b>par de rotaciones</b> a dos rotaciones de igual módulo, igual dirección y sentidos opuestos: un primer sistema gira con $\vec\omega$ y otro gira respecto al anterior con $-\vec\omega$. La velocidad de un punto es</p>
+$$\vec v_P=\vec v_O+(\vec\omega-\vec\omega)\times\vec r=\vec v_O$$
+<p>la misma para todos: un par de rotaciones aplicado a un sólido <b>equivale a una traslación</b>. Si las líneas de acción están a distancia $d$, la traslación es perpendicular al plano del par y vale $\omega d$.</p>
+<p class="sale"><b>Sale de:</b> la composición de rotaciones con $\vec\Omega=\vec0$: $\vec\omega\times\overrightarrow{A_1P}-\vec\omega\times\overrightarrow{A_2P}=\vec\omega\times\overrightarrow{A_1A_2}$, constante y de módulo $\omega d$.</p>
+  <span class="src" data-l="U" data-ref="U §1.14, p. 51">U p.51</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/par-de-rotaciones.svg">
+<div class="figph" role="img" aria-label="Un par de rotaciones equivale a una traslación perpendicular a su plano" style="aspect-ratio:330/206"></div>
+<figcaption>Dos rotaciones de igual módulo $\omega$, misma dirección y sentidos opuestos, con líneas de acción separadas una distancia $d$, forman un <b>par de rotaciones</b> (morado). Su resultante es nula, pero todos los puntos tienen la misma velocidad: el par equivale a una <b>traslación</b> (verde) de módulo $\omega d$, perpendicular al plano que contiene las dos rectas (aquí $\vec v=\vec\omega\times\overrightarrow{DO}$). <span class="src" data-l="P" data-ref="Diagrama propio (par de rotaciones, U §1.14, p. 51)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Siempre se reduce a una rotación única</span>
+<p>Como cada traslación equivale a dos rotaciones, un sistema con $r$ rotaciones y $t$ traslaciones se reduce a $2t+r$ rotaciones, y su resultante es la <b>rotación única</b> $\vec\Omega$ a la que está sometido el sistema: siempre se puede reducir el movimiento general de un sólido a un conjunto de rotaciones. La <b>reducción a un punto</b> $P$ consiste en dar $\vec\Omega$ y la velocidad de $P$; la de cualquier otro punto $Q$ es</p>
+$$\vec v_Q=\vec v_P+\vec\Omega\times\overrightarrow{PQ}$$
+<p>Para rotaciones $\vec\omega_i$ aplicadas en los puntos $A_i$: $\ \vec\Omega=\sum\vec\omega_i\ $ y $\ \vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$.</p>
+<p class="sale"><b>Sale de:</b> aplicar [1.23] a cada rotación y sumar (superposición); $\vec v_Q=\vec v_P+\vec\Omega\times\overrightarrow{PQ}$ es [1.25] restada entre $P$ y $Q$.</p>
+  <span class="src" data-l="U" data-ref="U §1.14, p. 51">U p.51</span></div>
+<div class="box tip"><span class="h">Receta para reducir varias rotaciones</span>
+<ol><li>Suma las rotaciones: $\vec\Omega=\sum\vec\omega_i$.</li><li>Calcula la velocidad del origen: $\vec v_O=\sum\vec\omega_i\times\overrightarrow{A_iO}$ (el vector va <b>del punto de aplicación al punto que buscas</b>).</li><li>Ya tienes el grupo cinemático $(\vec v_O,\vec\Omega)$: deslizamiento, eje y velocidad de cualquier punto salen de las secciones 5 y 8.</li></ol>
+  <span class="src" data-l="P" data-ref="Método propio (aplica U §1.14, p. 51); ejercicios X1 y E2">P</span></div>
+<div class="box warn"><span class="h">Error típico</span>
+<p>Usar $\overrightarrow{OA_i}$ en vez de $\overrightarrow{A_iO}$ (cambia el signo de $\vec v_O$), o sumar las rotaciones pero olvidar que cada una está <b>aplicada en su punto</b>: dos rotaciones iguales con distinta línea de acción dan velocidades distintas. Y no te dejes engañar por un par: su resultante es nula, pero la velocidad que produce no.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Dos rotaciones $+3\vec k$ y $-3\vec k$ con líneas de acción separadas $0{,}4$ m. ¿Qué movimiento producen?<details><summary>Ver respuesta</summary>Un par de rotaciones: una traslación perpendicular al plano del par, de módulo $3\cdot0{,}4=1{,}2$ m/s.</details></li>
+<li>¿Cuántas rotaciones hacen falta para reducir un sistema de $r$ rotaciones y $t$ traslaciones?<details><summary>Ver respuesta</summary>$2t+r$ (cada traslación se sustituye por un par de rotaciones); su suma da la rotación única $\vec\Omega$.</details></li>
+<li>Sabiendo $\vec\Omega$ y $\vec v_P$, ¿cómo se halla la velocidad de $Q$?<details><summary>Ver respuesta</summary>$\vec v_Q=\vec v_P+\vec\Omega\times\overrightarrow{PQ}$.</details></li>
+</ol>
+</details>
+
+<h2 id="s8"><span class="n">8</span>Eje instantáneo de rotación y deslizamiento mínimo. Axoides <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §1.15, pp. 52-53">U p.52</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> un sacacorchos entra girando y avanzando. ¿Hay algún punto de él que vaya más lento que el resto? ¿Cuál? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Todo movimiento es, en cada instante, el de un tornillo</span>
+<p>Hay una recta (el eje) alrededor de la cual el sólido gira y a lo largo de la cual desliza, igual que un tornillo que avanza. Los puntos del eje son los que menos velocidad tienen. Es el análogo del <b>eje central</b> de un sistema de fuerzas.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia (U §1.15, p. 52)">P</span></div>
+<div class="box def"><span class="h">Eje instantáneo de rotación y deslizamiento mínimo</span>
+<p>Es el lugar geométrico de los puntos de velocidad <b>mínima</b>, es decir, aquellos donde la velocidad es <b>paralela</b> a la rotación resultante $\vec\Omega$. La velocidad sobre el eje es la <b>velocidad de deslizamiento</b>, $\vec v_d$ (si es nula, el eje es una recta de puntos en reposo).</p>
+  <span class="src" data-l="U" data-ref="U §1.15, p. 52">U p.52</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/eje-instantaneo-deslizamiento.svg">
+<div class="figph" role="img" aria-label="Eje instantáneo de rotación y deslizamiento mínimo: la velocidad de un punto se descompone en deslizamiento y giro" style="aspect-ratio:330/200"></div>
+<figcaption>En el <b>eje instantáneo de rotación y deslizamiento mínimo</b> la velocidad es paralela a $\vec\Omega$ y vale $\vec v_d$ (la mínima del sólido). Un punto $O$ fuera del eje, con $H$ la proyección de $O$ sobre él, tiene $\vec v_O=\vec v_d+\vec\Omega\times\overrightarrow{HO}$: el término $\vec\Omega\times\overrightarrow{HO}$ (morado) es perpendicular al plano que forman el eje y $O$ (aquí dibujado en perspectiva). <span class="src" data-l="P" data-ref="Diagrama propio (eje instantáneo, U §1.15, p. 52)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Ecuación del eje</span>
+<p>Si el grupo cinemático en $O(x_0,y_0,z_0)$ es $(\vec v_O,\vec\Omega)$ y $P$ está en el eje, $\vec v_O+\vec\Omega\times\overrightarrow{OP}=\lambda\vec\Omega$. En componentes (paramétricas):</p>
+$$\begin{aligned}v_{0x}+\Omega_y(z-z_0)-\Omega_z(y-y_0)&=\lambda\,\Omega_x\\v_{0y}+\Omega_z(x-x_0)-\Omega_x(z-z_0)&=\lambda\,\Omega_y\\v_{0z}+\Omega_x(y-y_0)-\Omega_y(x-x_0)&=\lambda\,\Omega_z\end{aligned}$$
+<p>y eliminando $\lambda$ queda la ecuación canónica:</p>
+$$\frac{v_{0x}+\Omega_y(z-z_0)-\Omega_z(y-y_0)}{\Omega_x}=\frac{v_{0y}+\Omega_z(x-x_0)-\Omega_x(z-z_0)}{\Omega_y}=\frac{v_{0z}+\Omega_x(y-y_0)-\Omega_y(x-x_0)}{\Omega_z}$$
+<p>El punto del eje más próximo a $O$ es $\ \overrightarrow{OH}=\dfrac{\vec\Omega\times\vec v_O}{|\vec\Omega|^2}$ (se comprueba tomando $\vec\Omega\times$ de $\vec v_O+\vec\Omega\times\overrightarrow{OH}=\vec v_d$ con $\overrightarrow{OH}\perp\vec\Omega$).</p>
+<p class="sale"><b>Sale de:</b> [1.25] pidiendo que $\vec v_P$ sea paralela a $\vec\Omega$ (velocidad mínima, la proyección de $\vec v_O$ sobre $\vec\Omega$); no es una fórmula nueva, es [1.25] con una condición.</p>
+  <span class="src" data-l="U" data-ref="U §1.15, pp. 52-53">U p.52</span></div>
+<div class="box def"><span class="h">Axoides fijo y móvil</span>
+<p>El eje instantáneo cambia con el tiempo. Al lugar de sus sucesivas posiciones se le llama <b>axoide</b>: es una superficie reglada. Referido a ejes del sistema fijo, <b>axoide fijo</b>; referido a ejes que acompañan al sólido, <b>axoide móvil</b>. En cada instante ambos tienen una <b>tangente común</b>: el eje instantáneo. Es el movimiento del axoide móvil rodando (y deslizando a lo largo de la generatriz común) sobre el fijo.</p>
+<p>Ejemplo: un cilindro rueda sin deslizar sobre un plano. El eje instantáneo es la generatriz de contacto (sus puntos tienen velocidad nula). Visto desde el plano, el axoide fijo es el propio plano; visto desde el cilindro, el axoide móvil es su superficie cilíndrica.</p>
+  <span class="src" data-l="U" data-ref="U §1.15, p. 53">U p.53</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/axoides-cilindro-plano.svg">
+<div class="figph" role="img" aria-label="Axoides de un cilindro que rueda sin deslizar sobre un plano" style="aspect-ratio:330/210"></div>
+<figcaption>Cilindro que rueda sin deslizar sobre un plano. Como los puntos de la generatriz de contacto tienen velocidad nula, esa generatriz (naranja) es el <b>eje instantáneo de rotación</b>. Sus posiciones sucesivas vistas desde el plano barren el propio plano: es el <b>axoide fijo</b>. Vistas desde el cilindro, barren su superficie lateral: es el <b>axoide móvil</b>. En cada instante ambos son tangentes a lo largo del eje instantáneo. <span class="src" data-l="P" data-ref="Diagrama propio (ejemplo del cilindro de U §1.15, p. 53)">P</span></figcaption>
+</figure>
+<div class="box tip"><span class="h">Tres maneras de hallar el eje en un examen</span>
+<ol><li><b>Condición de paralelismo:</b> escribe $\vec v_P(x,y,z)=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ e impón $\vec v_P\parallel\vec\Omega$ (ejercicios X1, E2).</li><li><b>Dos puntos de velocidad nula:</b> si el sólido rueda sin deslizar y tiene un punto fijo, la recta que los une es el eje (X3, X4).</li><li><b>Eje conocido:</b> escribe $\vec\Omega=\Omega\vec u$ y $\vec v_O=v_d\vec u$ y ajusta con la velocidad de un punto (X2).</li></ol>
+<p>Los axoides de una rodadura con un punto fijo son <b>conos</b>: se verán en el tema 5 con los conos que ruedan.</p>
+  <span class="src" data-l="P" data-ref="Método propio (aplica U §1.15, pp. 52-53)">P</span></div>
+<div class="box warn"><span class="h">Error típico: exigir velocidad nula en el eje</span>
+<p>Solo vale si no hay deslizamiento ($v_d=0$). En el caso general, sobre el eje la velocidad es <b>paralela a $\vec\Omega$ y no nula</b>. Otro error: tomar el módulo $|\vec v_O|$ como deslizamiento (hay que proyectar) o dar la ecuación del eje sin comprobar un punto.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Un cilindro rueda sin deslizar sobre el suelo. ¿Cuál es el eje instantáneo y cuánto vale $v_d$?<details><summary>Ver respuesta</summary>La generatriz de contacto con el suelo; $v_d=0$ porque los puntos de contacto no se mueven.</details></li>
+<li>Con $\vec\Omega=(0,0,2)$ y $\vec v_O=(1,0,3)$ (en el origen), ¿pasa el eje por el origen?<details><summary>Ver respuesta</summary>No: $\vec v_O$ no es paralela a $\vec\Omega$ (tiene componente $x$). El eje pasa por $x=0$, $y=\tfrac12$ (ver P1).</details></li>
+<li>¿Qué son el axoide fijo y el móvil?<details><summary>Ver respuesta</summary>Las superficies regladas que describe el eje instantáneo vistas desde el sistema fijo y desde el sólido, respectivamente; son tangentes a lo largo del eje instantáneo.</details></li>
+</ol>
+</details>
+
+<h2 id="s9"><span class="n">9</span>Superficies en contacto: rodadura y pivotamiento <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §1.16, pp. 53-54">U p.53</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> un trompo se apoya sobre la mesa y gira. ¿Puede estar girando sobre sí mismo y a la vez no deslizar? ¿Cómo describirías esos giros? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">La peonza sobre la mesa</span>
+<p>Una peonza o una moneda sobre una mesa puede <b>rodar</b> (girar alrededor de un eje tumbado, contenido en el plano de la mesa), <b>pivotar</b> (girar alrededor de la vertical por el punto de contacto) o las dos cosas a la vez. En el contacto de dos superficies hay que distinguir esos dos tipos de giro.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia (U §1.16, pp. 53-54)">P</span></div>
+<div class="box def"><span class="h">Rotación de pivotamiento y de rodadura</span>
+<p>Se estudia el movimiento relativo de dos sólidos cuyas superficies se tocan en $O$: se considera una fija y la otra móvil y se reduce el movimiento de la móvil al punto de contacto con su grupo cinemático $(\vec v_O,\vec\Omega)$. La velocidad $\vec v_O$ ha de estar en el <b>plano tangente común</b>: si tuviera componente normal, las superficies se penetrarían o se separarían. La rotación $\vec\Omega$ se descompone en dos:</p>
+$$\vec\Omega=\vec\Omega_p+\vec\Omega_r$$
+<ul><li>$\vec\Omega_p$, <b>rotación de pivotamiento</b>: según la normal común al plano tangente en $O$.</li><li>$\vec\Omega_r$, <b>rotación de rodadura</b>: contenida en el plano tangente.</li></ul>
+  <span class="src" data-l="U" data-ref="U §1.16, pp. 53-54">U p.53</span></div>
+<figure class="fig" data-svg="../assets/figs/t02/pivotamiento-y-rodadura.svg">
+<div class="figph" role="img" aria-label="Rotación de pivotamiento y de rodadura en el contacto de dos superficies" style="aspect-ratio:330/190"></div>
+<figcaption>Dos sólidos con superficies $S_1$ y $S_2$ en contacto en $O$. La velocidad $\vec v_O$ ha de estar en el plano tangente común (si no, las superficies se penetrarían o se separarían). La rotación $\vec\Omega$ (morado) se descompone en la <b>rotación de pivotamiento</b> $\vec\Omega_p$ (naranja, según la normal común) y la <b>rotación de rodadura</b> $\vec\Omega_r$ (verde, contenida en el plano tangente). <span class="src" data-l="P" data-ref="Diagrama propio (fig. 1.14 de U, p. 54)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Rodar sin deslizar</span>
+<p>Si no hay deslizamiento, $\vec v_O=\vec0$: el punto de contacto de la superficie móvil está en reposo respecto a la fija y el eje instantáneo pasa por $O$. Entonces el sólido <b>rueda</b> con $\vec\Omega_r$ y, si además $\vec\Omega_p\ne\vec0$, <b>pivota</b> a la vez. Con $\vec\Omega_p=\vec0$ solo rueda; con $\vec\Omega_r=\vec0$ solo pivota.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia a partir de U §1.16, pp. 53-54">P</span></div>
+<div class="box warn"><span class="h">Error típico</span>
+<p>Creer que «rodar sin deslizar» ($\vec v_O=\vec0$) implica que no pivota. Son condiciones distintas: puede haber $\vec\Omega_p\ne\vec0$ con $\vec v_O=\vec0$ (un disco que rueda y además gira alrededor de la vertical). Otra confusión: $\vec\Omega_r$ y $\vec\Omega_p$ son componentes de la <b>misma</b> rotación $\vec\Omega$, no dos movimientos independientes.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Un disco apoyado en el suelo gira con $\vec\Omega=(3,4,2)$ rad/s (normal al suelo: $\vec k$). ¿Cuánto valen las rotaciones de rodadura y de pivotamiento?<details><summary>Ver respuesta</summary>$\vec\Omega_p=(0,0,2)$ (pivotamiento, según la normal) y $\vec\Omega_r=(3,4,0)$ (rodadura, en el plano tangente), de módulo $5$ rad/s.</details></li>
+<li>¿Por qué $\vec v_O$ ha de ser tangente a las superficies?<details><summary>Ver respuesta</summary>Si tuviera componente normal, las superficies se separarían o se penetrarían, y se ha supuesto que permanecen en contacto.</details></li>
+</ol>
+</details>
+
+<h2 id="ejercicios"><span class="n">8</span>Ejercicios resueltos</h2>
+<p><b>Los ejercicios «X» son de examen real</b> (cuatro problemas distintos, siete convocatorias; cada uno indica en qué otras convocatorias se repitió). Se completan con dos del libro (E2 y E3 = Ejercicios 1.5 y 1.6 de U, reescritos con más pasos; el Ejercicio 1.4 es el problema X1) y tres ejemplos propios (P1-P3) para los métodos que no salen con números en los demás. Ordenados de fácil a difícil por método, no por fuente. <b>Intenta resolver tú antes de abrir la solución.</b> Cada ejercicio termina con su receta; los de examen, además, con el reparto orientativo de la puntuación. Las unidades del enunciado se respetan; si no se dan (X1, E2, E3) los resultados quedan en las unidades de los datos.</p>
+<div class="nivel"><b>🔴 Núcleo: 7 ejercicios (4 de examen real), un método distinto cada uno</b><span>Si solo haces esto, ya cubres los tipos de problema que han caído en examen.</span></div>
+<table class="metodos">
+<tr><th>Ejercicio</th><th>Qué tipo es</th><th>Método que te llevas</th></tr>
+<tr><td><a href="#p1">P1</a></td><td>Grupo cinemático dado: velocidad de un punto, deslizamiento y eje</td><td>$\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$; $v_d=\vec v_O\cdot\vec\Omega/|\vec\Omega|$; eje: $\vec v_P\parallel\vec\Omega$</td></tr>
+<tr><td><a href="#x2">X2</a> · 3 convoc.</td><td>Eje instantáneo conocido y la velocidad de un punto</td><td>$\vec\Omega=\Omega\vec u$, $\vec v_O=v_d\vec u$; un punto da las dos incógnitas; lugar geométrico imponiendo componentes a $\vec v_P$</td></tr>
+<tr><td><a href="#x1">X1</a> · Jun 2025 · U 1.4</td><td>Varias rotaciones aplicadas en puntos distintos</td><td>$\vec\Omega=\sum\vec\omega_i$; $\vec v_O=\sum\vec\omega_i\times\overrightarrow{A_iO}$; $v_d$ = proyección; eje: $\vec v_P\parallel\vec\Omega$</td></tr>
+<tr><td><a href="#e2">E2</a> · U 1.5</td><td>Eje impuesto: rotación incógnita</td><td>$\vec\Omega$ paralela al eje; $\vec v_P\parallel\vec\Omega$ en un punto del eje; sobre él, $\vec v=\vec v_d$</td></tr>
+<tr><td><a href="#e3">E3</a> · U 1.6</td><td>Un par de rotaciones y una rotación más</td><td>Par = traslación $\omega d$ ⟂ al plano; $\vec v_O$ del par; eje: velocidad nula, paralelo a $\vec\Omega$ y desplazado</td></tr>
+<tr><td><a href="#x3">X3</a> · 2 convoc.</td><td>Rodadura con un punto fijo: eje, rotación y conos</td><td>Dos puntos de velocidad nula (contacto y punto fijo) dan el eje; $\vec\Omega=\vec\omega+\vec\omega_z$; conos por ángulos</td></tr>
+<tr><td><a href="#x4">X4</a> · Sept 2015</td><td>Giro propio y giro del centro: rodadura pura, axoides</td><td>$\vec\Omega_T=\vec\omega+\vec\Omega$; $d=v_C/|\vec\Omega_T|$; corte de los dos ejes de giro = vértice; conos</td></tr>
+<tr><td><a href="#p2">P2</a></td><td>Rueda que rueda sin deslizar: velocidades y aceleración</td><td>$v=0$ en el contacto; $\vec v_P=\vec v_C+\vec\omega\times\vec r$; $\vec a_P=\vec a_C+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$</td></tr>
+<tr><td><a href="#p3">P3</a></td><td>Contacto de dos superficies: pivotamiento y rodadura</td><td>$\vec\Omega=\vec\Omega_p$ (normal) $+\vec\Omega_r$ (plano tangente); $\vec v_O$ en el plano tangente</td></tr>
+</table>
+<details class="sol" id="p1"><summary>P1 — De $(\vec v_O,\vec\Omega)$ a la velocidad de un punto, el deslizamiento y el eje <span class="prio p1">🔴</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §1.11, p. 48; §1.12, p. 50; §1.15, p. 52)">P</span></summary>
+<p class="enun">Un sólido indeformable tiene, en un cierto instante, el grupo cinemático $\vec\Omega=2\,\vec k$ rad/s y $\vec v_O=\vec\imath+3\,\vec k$ m/s en el origen $O$ de unos ejes fijos. Calcular: a) la velocidad del punto $P(2,1,0)$ (m); b) la velocidad de deslizamiento; c) el eje instantáneo de rotación y deslizamiento mínimo.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Escribe $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ con $\overrightarrow{OP}=(2,1,0)$ y calcula el producto vectorial con el determinante.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>El deslizamiento es la proyección de $\vec v_O$ sobre $\vec\Omega$: producto escalar entre el módulo de $\vec\Omega$.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>Para el eje, pon $\vec v_P(x,y,z)=\lambda\vec\Omega$ y fíjate en qué componentes tienen que ser nulas.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: distribución de velocidades $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ (U [1.25])</li>
+      <li>Base: $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ $\Rightarrow$ deslizamiento: $v_d=\dfrac{\vec v_O\cdot\vec\Omega}{|\vec\Omega|}$ (se proyecta sobre $\vec\Omega$; U §1.12)</li>
+      <li>Base: $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ $\Rightarrow$ eje: $\vec v_O+\vec\Omega\times\overrightarrow{OP}=\lambda\vec\Omega$ (se impone $\vec v_P\parallel\vec\Omega$; U §1.15)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\Omega$ rotación; $\vec v_O$ velocidad del origen; $\overrightarrow{OP}$ posición de $P$ respecto a $O$; $\lambda$ parámetro.</p></div>
+  <ol class="steps">
+    <li><b>a) Velocidad de $P$.</b> Primero el producto vectorial:
+      $$\vec\Omega\times\overrightarrow{OP}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\0&0&2\\2&1&0\end{vmatrix}=-2\,\vec\imath+4\,\vec\jmath$$
+      $$\vec v_P=(1,0,3)+(-2,4,0)=(-1,\,4,\,3)\ \text{m/s}\ \Rightarrow\ |\vec v_P|=\sqrt{1+16+9}\approx\mathbf{5{,}099\ m/s}$$
+      <span class="por">El orden importa: $\vec\Omega\times\overrightarrow{OP}$ y no al revés (el signo cambiaría).</span></li>
+    <li><b>b) Deslizamiento.</b>
+      $$v_d=\frac{\vec v_O\cdot\vec\Omega}{|\vec\Omega|}=\frac{1\cdot0+0\cdot0+3\cdot2}{2}=\mathbf{3\ m/s}$$
+      <span class="por">Comprobación con el segundo invariante: $\vec v_P\cdot\vec\Omega/|\vec\Omega|=(3\cdot2)/2=3$ m/s, igual que en $O$.</span></li>
+    <li><b>c) Eje.</b> Para un punto genérico $P(x,y,z)$, $\ \vec\Omega\times\overrightarrow{OP}=(-2y,\,2x,\,0)$, así que
+      $$\vec v_P=(1-2y,\ 2x,\ 3)$$
+      Imponemos $\vec v_P=\lambda\vec\Omega=(0,0,2\lambda)$: $\ 1-2y=0$, $\ 2x=0$, $\ 2\lambda=3$.
+      $$\mathbf{x=0,\qquad y=\tfrac12}\quad(z\ \text{cualquiera})$$
+      <span class="por">Es la recta paralela a $OZ$ que pasa por $(0,\tfrac12,0)$. Sobre ella $\vec v=3\vec k=\vec v_d$ (no es nula: hay deslizamiento).</span></li>
+  </ol>
+  <p><b>Resultado:</b> $\vec v_P=(-1,4,3)$ m/s ($5{,}099$ m/s); $v_d=3$ m/s; eje: $x=0$, $y=\tfrac12$.</p>
+  <div class="recipe"><b>Receta:</b> con el grupo cinemático escribe $\vec v_P(x,y,z)=\vec v_O+\vec\Omega\times\overrightarrow{OP}$. De ahí salen la velocidad de cualquier punto, el deslizamiento (proyección de $\vec v_O$ sobre $\vec\Omega$) y el eje (componentes perpendiculares a $\vec\Omega$ nulas).</div>
+  <div class="recipe"><b>Error típico:</b> tomar $v_d=|\vec v_O|$ en lugar de proyectar, o exigir $\vec v_P=\vec0$ para el eje (aquí no hay ningún punto en reposo).</div>
+</details>
+</details>
+<details class="sol" id="x2"><summary>X2 — Sólido con el semieje $OX$ como eje instantáneo y un punto con velocidad conocida <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2022 (2ª semana) P-2">X</span></summary>
+<p class="enun">El eje instantáneo de rotación de un sólido rígido es el semieje $x$ positivo. Se sabe que el punto $A(4,0,2)$, perteneciente al sólido, tiene por velocidad $10$ m/s paralela al semieje $y$ negativo. Se pide: a) rotación instantánea; b) velocidad de deslizamiento; c) lugar geométrico de los puntos cuya velocidad es paralela al semieje $z$ negativo. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Si el eje es $OX$, la rotación va según $\vec\imath$, y la velocidad de los puntos del eje (por ejemplo $O$) también: $\vec\Omega=\Omega\vec\imath$, $\vec v_O=v_d\vec\imath$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Escribe $\vec v_A=\vec v_O+\vec\Omega\times\overrightarrow{OA}$ con $A(4,0,2)$ y compara con $-10\,\vec\jmath$: salen dos ecuaciones y dos incógnitas.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>Para el lugar geométrico escribe $\vec v_P(x,y,z)$ con los valores hallados y pide que su componente $\vec\jmath$ sea nula y la $\vec k$ negativa.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t02/x2-planteamiento.svg">
+<div class="figph" role="img" aria-label="Sólido cuyo eje instantáneo es el semieje OX, con el punto A y su velocidad" style="aspect-ratio:330/190"></div>
+<figcaption>Datos: el eje instantáneo es el semieje $OX$ positivo (naranja) y el punto $A(4,0,2)$, que dista 2 m del eje, tiene velocidad de 10 m/s según $-\vec\jmath$. Incógnitas: la rotación $\vec\Omega$ (paralela a $OX$), la velocidad de deslizamiento $v_d$ y el lugar geométrico de los puntos con velocidad paralela a $-\vec k$. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Eje instantáneo $=OX$ (semieje positivo); $A(4,0,2)$ m, a 2 m del eje; $\vec v_A=-10\,\vec\jmath$ m/s</li>
+      <li>El enunciado no escribe la unidad de las coordenadas: se toma el metro, coherente con m/s</li>
+      <li>Incógnitas: $\vec\Omega$, $v_d$ y el lugar de los puntos con $\vec v\parallel-\vec k$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ (U [1.25], §1.11)</li>
+      <li>Base: [1.25] $\Rightarrow$ en el eje instantáneo la velocidad es paralela a $\vec\Omega$ (velocidad mínima, U §1.15, p. 52): $\vec v=v_d\,\vec\Omega/|\vec\Omega|$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $O$ origen, que está en el eje; $\Omega$ módulo (con signo) de la rotación; $v_d$ velocidad de deslizamiento.</p></div>
+  <p><b>Planteamiento.</b> Ejes fijos $OXYZ$ con el eje $OX$ como eje instantáneo. $O$ pertenece al eje, así que su velocidad es la de deslizamiento y es paralela al eje.</p>
+  <ol class="steps">
+    <li><b>Forma de las incógnitas.</b> $\vec\Omega$ tiene la dirección del eje y la velocidad de los puntos del eje es paralela a $\vec\Omega$:
+      $$\vec\Omega=\Omega\,\vec\imath,\qquad\vec v_O=v_d\,\vec\imath$$</li>
+    <li><b>Velocidad de un punto cualquiera</b> $P(x,y,z)$:
+      $$\vec v_P=v_d\,\vec\imath+\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\\Omega&0&0\\x&y&z\end{vmatrix}=v_d\,\vec\imath-\Omega z\,\vec\jmath+\Omega y\,\vec k$$</li>
+    <li><b>La condición del punto $A$.</b> Con $x=4$, $y=0$, $z=2$ igualamos al dato:
+      $$v_d\,\vec\imath-2\Omega\,\vec\jmath+0\,\vec k=-10\,\vec\jmath$$</li>
+    <li><b>a) Rotación</b> (componente $\vec\jmath$): $-2\Omega=-10$, luego
+      $$\mathbf{\vec\Omega=5\,\vec\imath\ rad/s}$$
+      <span class="por">Sale positiva: tiene el sentido del semieje $OX$ positivo, como dice el enunciado.</span></li>
+    <li><b>b) Deslizamiento</b> (componente $\vec\imath$): $\ \mathbf{v_d=0}$.
+      <span class="por">El movimiento instantáneo es una rotación pura: los puntos de $OX$ tienen velocidad nula.</span></li>
+    <li><b>c) Campo de velocidades</b> con los valores hallados:
+      $$\vec v_P=-5z\,\vec\jmath+5y\,\vec k$$
+      Para que sea paralela a $-\vec k$: componente $\vec\jmath$ nula y componente $\vec k$ negativa,
+      $$-5z=0\Rightarrow z=0,\qquad 5y\lt0\Rightarrow y\lt0$$
+      $$\mathbf{z=0,\quad y\lt0,\quad x\ \text{cualquiera}}$$
+      <span class="por">Es el <b>semiplano</b> del plano $XOY$ situado en el lado de las $y$ negativas (sin el eje $OX$, donde la velocidad es nula).</span></li>
+    <li><b>Comprobación</b> en $(1,-3,0)$: $\ \vec v=5\cdot(-3)\,\vec k=-15\,\vec k$ m/s ✓ (paralela a $-\vec k$, de $15$ m/s).</li>
+  </ol>
+  <figure class="fig" data-svg="../assets/figs/t02/x2-lugar.svg">
+<div class="figph" role="img" aria-label="Campo de velocidades visto desde el semieje OX positivo y lugar de los puntos con velocidad paralela a menos OZ" style="aspect-ratio:330/205"></div>
+<figcaption>Vista desde $+OX$ (el eje instantáneo sale del papel): las velocidades (verdes) son tangentes a circunferencias y proporcionales a la distancia al eje. Solo en el semieje $OY$ negativo (naranja) la velocidad, $\vec v=5y\,\vec k$, apunta según $-\vec k$. <span class="src" data-l="P" data-ref="Diagrama propio con los valores del cálculo verificado del ejercicio X2">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> $\vec\Omega=5\,\vec\imath$ rad/s; $v_d=0$ (rotación pura); lugar: semiplano $z=0$, $y\lt0$.</p>
+  <div class="recipe"><b>Receta:</b> si conoces el eje, escribe $\vec\Omega=\Omega\vec u$ y $\vec v_O=v_d\vec u$ y ajusta $\Omega$ y $v_d$ con la velocidad de un punto. Un lugar geométrico de velocidades se obtiene imponiendo condiciones a las componentes del campo $\vec v_P(x,y,z)$.</div>
+  <div class="recipe"><b>Error típico:</b> dividir la velocidad entre $|OA|=\sqrt{20}$ en vez de entre la distancia de $A$ al eje (2 m). Otro: dar todo el plano $z=0$ como lugar; con $y\gt0$ la velocidad va hacia $+\vec k$.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2014 (reserva) P-2 (mismo enunciado, con los apartados a y b juntos) <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-2">X</span>, Junio 2019 (1ª semana) P-2 (solo rotación instantánea y deslizamiento) <span class="src" data-l="X" data-ref="Examen Junio 2019 (1ª semana) P-2">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento (0,5) · a) rotación (1) · b) deslizamiento (0,75) · c) lugar geométrico (1,25). Dentro de cada apartado conviene cuidar en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> ejes, eje instantáneo como $OX$ y forma de $\vec\Omega$ y $\vec v_O$.</li><li><b>Ecuaciones (≈40 %):</b> el campo $\vec v_P(x,y,z)$ y las ecuaciones que da el punto $A$.</li><li><b>Resultado y unidades (≈30 %):</b> $5\vec\imath$ rad/s, $v_d=0$ y el semiplano $z=0$, $y\lt0$.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>
+</details>
+</details>
+<details class="sol" id="x1"><summary>X1 — Tres rotaciones aplicadas en $A$, $B$ y $C$ <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2025 (1ª semana) P-2">X</span></summary>
+<p class="enun">Un sólido indeformable está sometido en un cierto instante a las siguientes rotaciones: $\vec\omega_1=\vec\imath-2\vec\jmath-\vec k$, $\vec\omega_2=-\vec\imath+4\vec\jmath-\vec k$ y $\vec\omega_3=\vec\imath-\vec\jmath+3\vec k$, aplicadas en los puntos $A(1,0,0)$, $B(0,1,0)$ y $C(0,0,1)$, respectivamente. Determinar: a) rotación instantánea del sistema; b) velocidad de deslizamiento mínimo; c) eje instantáneo de rotación. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>La rotación instantánea es la suma de las tres. Para la velocidad de $O$, cada rotación $\vec\omega_i$ aplicada en $A_i$ aporta $\vec\omega_i\times\overrightarrow{A_iO}$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>El deslizamiento es la proyección de $\vec v_O$ sobre $\vec\Omega$: producto escalar entre $|\vec\Omega|$.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>El eje es el lugar de los puntos con $\vec v_P\parallel\vec\Omega$; como $\vec\Omega=(1,1,1)$, las tres componentes de $\vec v_P$ han de ser iguales.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t02/x1-planteamiento.svg">
+<div class="figph" role="img" aria-label="Tres rotaciones aplicadas en los puntos A, B y C de los ejes coordenados" style="aspect-ratio:330/200"></div>
+<figcaption>Datos del enunciado: : tres rotaciones aplicadas en $A(1,0,0)$, $B(0,1,0)$ y $C(0,0,1)$ (las longitudes de las flechas no están a escala). Se piden la rotación resultante $\vec\Omega$, la velocidad de deslizamiento mínimo $v_d$ y el eje instantáneo. Ejes fijos $OXYZ$. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$\vec\omega_1=(1,-2,-1)$ en $A(1,0,0)$; $\ \vec\omega_2=(-1,4,-1)$ en $B(0,1,0)$; $\ \vec\omega_3=(1,-1,3)$ en $C(0,0,1)$</li>
+      <li>El enunciado no da unidades: los resultados quedan en las unidades de los datos</li>
+      <li>Incógnitas: $\vec\Omega$, $v_d$ y la recta del eje</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: composición de rotaciones $\vec\Omega=\sum\vec\omega_i$ (U §1.14, p. 51)</li>
+      <li>Base: $\vec v_P=\vec\omega\times\overrightarrow{AP}$ [1.23] $\Rightarrow$ $\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$ (una por cada rotación, se suman)</li>
+      <li>Base: $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ (U [1.25]) $\Rightarrow$ $v_d=\vec v_O\cdot\vec\Omega/|\vec\Omega|$ (proyección; U §1.12) y eje: $\vec v_P\parallel\vec\Omega$ (U §1.15, p. 52)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\omega_i$ rotación aplicada en $A_i$; $\vec\Omega$ rotación resultante; $\vec v_O$ velocidad del origen; $v_d$ velocidad de deslizamiento.</p></div>
+  <p><b>Planteamiento.</b> Ejes fijos $OXYZ$. Reducimos el sistema de rotaciones al origen $O$: hallamos el grupo cinemático $(\vec v_O,\vec\Omega)$ y con él el deslizamiento y el eje.</p>
+  <ol class="steps">
+    <li><b>a) Rotación instantánea.</b> Las rotaciones se suman como vectores deslizantes:
+      $$\vec\Omega=\vec\omega_1+\vec\omega_2+\vec\omega_3=(1-1+1)\vec\imath+(-2+4-1)\vec\jmath+(-1-1+3)\vec k$$
+      $$\mathbf{\vec\Omega=\vec\imath+\vec\jmath+\vec k},\qquad|\vec\Omega|=\sqrt3\approx1{,}732$$</li>
+    <li><b>Velocidad que cada rotación da a $O$.</b> Una rotación aplicada en $A$ mueve $O$ con $\vec\omega\times\overrightarrow{AO}$ (el vector va <b>del punto de aplicación al punto cuya velocidad buscamos</b>): $\overrightarrow{AO}=-\vec\imath$, $\overrightarrow{BO}=-\vec\jmath$, $\overrightarrow{CO}=-\vec k$.
+      $$\vec\omega_1\times\overrightarrow{AO}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\1&-2&-1\\-1&0&0\end{vmatrix}=\vec\jmath-2\vec k$$
+      $$\vec\omega_2\times\overrightarrow{BO}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\-1&4&-1\\0&-1&0\end{vmatrix}=-\vec\imath+\vec k$$
+      $$\vec\omega_3\times\overrightarrow{CO}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\1&-1&3\\0&0&-1\end{vmatrix}=\vec\imath+\vec\jmath$$</li>
+    <li><b>Velocidad de $O$</b> (suma de las tres):
+      $$\vec v_O=(0-1+1)\vec\imath+(1+0+1)\vec\jmath+(-2+1+0)\vec k=\mathbf{2\vec\jmath-\vec k}$$</li>
+    <li><b>b) Deslizamiento mínimo.</b> La proyección de la velocidad sobre $\vec\Omega$ es la misma en todos los puntos (segundo invariante); en el eje es toda la velocidad:
+      $$v_d=\frac{\vec v_O\cdot\vec\Omega}{|\vec\Omega|}=\frac{0\cdot1+2\cdot1+(-1)\cdot1}{\sqrt3}\ \Rightarrow\ \mathbf{v_d=\frac1{\sqrt3}\approx0{,}577}$$
+      $$\vec v_d=v_d\,\frac{\vec\Omega}{|\vec\Omega|}=\tfrac13(\vec\imath+\vec\jmath+\vec k)$$
+      <span class="por">Es distinta de cero: el movimiento instantáneo es helicoidal, no hay ningún punto en reposo.</span></li>
+    <li><b>c) Velocidad de un punto genérico</b> $P(x,y,z)$:
+      $$\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}=(z-y)\,\vec\imath+(2+x-z)\,\vec\jmath+(-1+y-x)\,\vec k$$</li>
+    <li><b>Condición de eje: $\vec v_P\parallel\vec\Omega$.</b> Como $\Omega_x=\Omega_y=\Omega_z=1$, las tres componentes son iguales:
+      $$z-y=2+x-z=-1+y-x$$</li>
+    <li><b>Ponerlo como recta.</b> Las tres componentes suman $1$ y son iguales, así que cada una vale $\tfrac13$ (coincide con $\vec v_d$). De la tercera, $y-x=\tfrac43$; de la segunda, $z-x=\tfrac53$:
+      $$\mathbf{x=y-\frac43=z-\frac53}$$
+      <span class="por">Recta de dirección $(1,1,1)$ que pasa por $\left(0,\tfrac43,\tfrac53\right)$.</span></li>
+    <li><b>Comprobación</b> en ese punto: $\ \vec v=\left(\tfrac53-\tfrac43,\ 2-\tfrac53,\ -1+\tfrac43\right)=\left(\tfrac13,\tfrac13,\tfrac13\right)=\vec v_d$ ✓</li>
+  </ol>
+  <figure class="fig" data-svg="../assets/figs/t02/x1-eje.svg">
+<div class="figph" role="img" aria-label="Eje instantáneo de rotación del problema de las tres rotaciones: recta paralela a la resultante" style="aspect-ratio:330/215"></div>
+<figcaption>El eje instantáneo (naranja) es la recta de dirección $\vec\Omega=(1,1,1)$ que pasa por $(0,\tfrac43,\tfrac53)$. En él la velocidad es $\vec v_d=\tfrac13(1,1,1)$, paralela a $\vec\Omega$ (no hay ningún punto en reposo). $H$ es su punto más próximo a $O$. <span class="src" data-l="P" data-ref="Diagrama propio con los valores del cálculo verificado del ejercicio X1">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> $\vec\Omega=\vec\imath+\vec\jmath+\vec k$; $v_d=1/\sqrt3\approx0{,}577$; eje: $x=y-\tfrac43=z-\tfrac53$.</p>
+  <div class="recipe"><b>Receta:</b> suma las rotaciones; calcula $\vec v_O$ con $\vec\omega_i\times\overrightarrow{A_iO}$; proyecta $\vec v_O$ sobre $\vec\Omega$ ($v_d$); impón $\vec v_P\parallel\vec\Omega$ (eje).</div>
+  <div class="recipe"><b>Error típico:</b> usar $\overrightarrow{OA}$ en vez de $\overrightarrow{AO}$ (cambia el signo de $\vec v_O$). Otro: en el paso 5 multiplicar por el unitario $\vec\Omega/|\vec\Omega|$ en lugar de por $\vec\Omega$; el unitario solo sirve para proyectar.</div>
+
+  <p class="tambien"><b>Es también el ejercicio 1.4 del libro:</b> mismos vectores y puntos <span class="src" data-l="E" data-ref="U Ejercicio 1.4, p. 55 (sol. pp. 63-64)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento (0,5) · a) rotación instantánea (0,5) · velocidad de $O$ (1) · b) deslizamiento (0,5) · c) eje (1). Dentro de cada apartado conviene cuidar en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> ejes, reducción al origen y qué teoremas usas ($\vec\Omega=\sum\vec\omega_i$, invariantes).</li><li><b>Ecuaciones (≈40 %):</b> los tres productos $\vec\omega_i\times\overrightarrow{A_iO}$ y la condición de paralelismo.</li><li><b>Resultado y unidades (≈30 %):</b> $\vec\Omega=(1,1,1)$, $v_d=1/\sqrt3$ y la recta del eje; comprobar un punto.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>
+</details>
+</details>
+<details class="sol" id="e2"><summary>E2 — Rotación que hay que aplicar para que el eje instantáneo sea una recta dada <span class="prio p2">🟡</span> <span class="src" data-l="E" data-ref="U Ejercicio 1.5, p. 55 (sol. pp. 64-65)">E</span></summary>
+<p class="enun">Sobre un sistema indeformable actúan las rotaciones instantáneas $\vec\omega_1=2\vec\imath-3\vec\jmath$, aplicada en el punto $(2,0,0)$, y $\vec\omega_2=-2\vec\imath+3\vec\jmath+2\vec k$, aplicada en el punto $(0,6,0)$. Se desea que el eje instantáneo de rotación sea la recta $x=0$, $y=3$. Determinar: a) la rotación $\vec\omega$ que hay que aplicar al sistema en el origen de coordenadas; b) la velocidad de deslizamiento mínimo.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>El eje instantáneo es paralelo a $\vec\Omega$: la recta $x=0$, $y=3$ es paralela a $OZ$, luego $\vec\omega$ solo puede tener componente $z$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Toma un punto del eje, por ejemplo $P(0,3,0)$, y suma las velocidades que le dan las tres rotaciones: $\sum\vec\omega_i\times\overrightarrow{A_iP}$.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>Impón que $\vec v_P$ sea paralela a $OZ$ (sin componente $\vec\imath$) y despeja $\omega$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t02/e2-planteamiento.svg">
+<div class="figph" role="img" aria-label="Dos rotaciones dadas y recta que se quiere como eje instantáneo" style="aspect-ratio:330/205"></div>
+<figcaption>Datos: $\vec\omega_1=(2,-3,0)$ en $(2,0,0)$ y $\vec\omega_2=(-2,3,2)$ en $(0,6,0)$ (naranja; flechas a escala reducida). Se quiere que el eje instantáneo sea la recta $x=0$, $y=3$ (verde, paralela a $OZ$). Incógnita: la rotación $\vec\omega$ (morado) que hay que aplicar en $O$ y la velocidad de deslizamiento. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$\vec\omega_1=(2,-3,0)$ en $(2,0,0)$; $\ \vec\omega_2=(-2,3,2)$ en $(0,6,0)$</li>
+      <li>Eje deseado: $x=0$, $y=3$ (paralelo a $OZ$). Sin unidades en el enunciado</li>
+      <li>Incógnitas: $\vec\omega$ (aplicada en $O$) y $v_d$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega=\sum\vec\omega_i$ (U §1.14, p. 51)</li>
+      <li>Base: $\vec v_P=\vec\omega\times\overrightarrow{AP}$ [1.23] $\Rightarrow$ $\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$</li>
+      <li>Base: [1.25] $\Rightarrow$ el eje es paralelo a $\vec\Omega$ y en él $\vec v\parallel\vec\Omega$ (U §1.15, p. 52); $\vec v$ en el eje $=\vec v_d$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\omega$ incógnita aplicada en $O$; $P$ un punto cualquiera del eje deseado; $\vec v_d$ velocidad de deslizamiento.</p></div>
+  <ol class="steps">
+    <li><b>Dirección de $\vec\Omega$.</b> La recta $x=0$, $y=3$ es paralela a $OZ$ y el eje siempre es paralelo a $\vec\Omega$. Con $\vec\omega=a\vec\imath+b\vec\jmath+\omega\vec k$:
+      $$\vec\Omega=\vec\omega_1+\vec\omega_2+\vec\omega=a\,\vec\imath+b\,\vec\jmath+(2+\omega)\vec k$$
+      Para que sea paralela a $OZ$: $a=b=0$, luego $\vec\omega=\omega\,\vec k$ y $\vec\Omega=(2+\omega)\vec k$.</li>
+    <li><b>Un punto del eje.</b> Tomamos $P(0,3,0)$. Vectores desde cada punto de aplicación hasta $P$:
+      $$\overrightarrow{O_1P}=(-2,3,0),\quad\overrightarrow{O_2P}=(0,-3,0),\quad\overrightarrow{OP}=(0,3,0)$$</li>
+    <li><b>Velocidad de $P$:</b>
+      $$\vec v_P=\vec\omega_1\times\overrightarrow{O_1P}+\vec\omega_2\times\overrightarrow{O_2P}+\vec\omega\times\overrightarrow{OP}$$
+      $$=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\2&-3&0\\-2&3&0\end{vmatrix}+\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\-2&3&2\\0&-3&0\end{vmatrix}+\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\0&0&\omega\\0&3&0\end{vmatrix}$$
+      $$=\vec0+(6\vec\imath+6\vec k)-3\omega\,\vec\imath=(6-3\omega)\vec\imath+6\vec k$$
+      <span class="por">El primer producto es nulo porque $\overrightarrow{O_1P}=-\vec\omega_1$: $P$ está en la línea de acción de $\vec\omega_1$.</span></li>
+    <li><b>a) $P$ está en el eje</b> si $\vec v_P\parallel\vec\Omega$, es decir, sin componente $\vec\imath$:
+      $$6-3\omega=0\ \Rightarrow\ \mathbf{\vec\omega=2\,\vec k},\qquad\vec\Omega=4\,\vec k$$</li>
+    <li><b>b) Deslizamiento.</b> La velocidad de un punto del eje ya es la de deslizamiento:
+      $$\mathbf{\vec v_d=6\,\vec k},\qquad v_d=6$$</li>
+    <li><b>Comprobación.</b> Con $\vec\omega=2\vec k$, el campo completo es $\vec v=(12-4y)\,\vec\imath+4x\,\vec\jmath+6\,\vec k$; es paralelo a $OZ$ solo si $x=0$ e $y=3$ ✓.</li>
+  </ol>
+  <p><b>Resultado:</b> $\vec\omega=2\,\vec k$ (rotación total $\vec\Omega=4\,\vec k$); $v_d=6$ (en la dirección de $OZ$).</p>
+  <div class="recipe"><b>Receta:</b> con el eje dado: (1) $\vec\Omega$ paralela al eje; (2) la velocidad de un punto del eje, también paralela. Lo que queda es el valor de $v_d$.</div>
+  <div class="recipe"><b>Error típico:</b> exigir $\vec v_P=\vec0$ en el eje. Solo valdría si no hubiera deslizamiento; aquí $6\,\vec k\neq\vec0$ para cualquier $\omega$.</div>
+</details>
+</details>
+<details class="sol" id="e3"><summary>E3 — Un par de rotaciones y una tercera rotación <span class="prio p1">🔴</span> <span class="src" data-l="E" data-ref="U Ejercicio 1.6, p. 56 (sol. pp. 65-67)">E</span></summary>
+<p class="enun">Sobre un sistema indeformable actúan tres rotaciones. Dos de ellas tienen igual módulo, $\omega$, sentidos opuestos y sus líneas de acción son paralelas y están separadas una distancia $d$. La tercera tiene de módulo $\Omega$ y su línea de acción corta a las otras dos formando un ángulo $\pi/2-\alpha$. Calcular: a) la rotación resultante; b) el eje instantáneo de rotación.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Dibuja las tres líneas de acción en un plano: $OY$ por una de las paralelas, $OX$ hacia la otra, $O$ en el corte con la tercera. Así $-\omega\vec\jmath$ va en $O$ y $+\omega\vec\jmath$ en $D(d,0,0)$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La resultante es solo la tercera rotación (el par suma cero). Para $\vec v_O$ solo cuenta la rotación aplicada en $D$.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>En el eje la velocidad es nula (el deslizamiento es cero): anula las tres componentes de $\vec v_P$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t02/e3-planteamiento.svg">
+<div class="figph" role="img" aria-label="Un par de rotaciones y una tercera rotación que corta a sus líneas de acción" style="aspect-ratio:330/205"></div>
+<figcaption>Plano $XOY$ visto desde $+OZ$ (que sale del papel). El par: $-\omega\vec\jmath$ en la recta que pasa por $O$ y $+\omega\vec\jmath$ en la recta paralela por $D$, a distancia $d$. La tercera rotación $\vec\Omega$ pasa por $O$ y forma el ángulo $\alpha$ con $OX$ (y $\pi/2-\alpha$ con las otras dos líneas de acción). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y planteamiento</span>
+    <ul>
+      <li>Par: $-\omega\,\vec\jmath$ en la recta por $O$ y $+\omega\,\vec\jmath$ en la recta paralela por $D(d,0,0)$; tercera: $\vec\Omega=\Omega(\cos\alpha\,\vec\imath+\operatorname{sen}\alpha\,\vec\jmath)$ por $O$, con $0\le\alpha\lt\pi/2$</li>
+      <li>Como la tercera línea corta a las otras dos, las tres están en un plano: lo tomamos como $XOY$</li>
+      <li>Incógnitas: rotación resultante y eje instantáneo</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega=\sum\vec\omega_i$ (U §1.14, p. 51)</li>
+      <li>Base: [1.23] $\Rightarrow$ $\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$; con $\vec\Omega=\vec0$ da el par de rotaciones $=$ traslación $\omega d$ (U §1.14, p. 51)</li>
+      <li>Base: [1.25] $\Rightarrow$ eje: $\vec v_P\parallel\vec\Omega$ (U §1.15)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\omega$ módulo de cada rotación del par; $d$ separación; $\Omega$ y $\alpha$ módulo y ángulo de la tercera rotación; $D$ punto de la segunda recta del par.</p></div>
+  <ol class="steps">
+    <li><b>a) Resultante.</b> El par se cancela:
+      $$\vec\Omega_{\text{res}}=\omega\vec\jmath-\omega\vec\jmath+\vec\Omega\ \Rightarrow\ \mathbf{\vec\Omega_{\text{res}}=\Omega(\cos\alpha\,\vec\imath+\operatorname{sen}\alpha\,\vec\jmath)}$$</li>
+    <li><b>Velocidad de $O$.</b> Las dos rotaciones aplicadas en $O$ no lo mueven; solo cuenta la de $D$:
+      $$\vec v_O=\omega\vec\jmath\times\overrightarrow{DO}=\omega\vec\jmath\times(-d\,\vec\imath)=\omega d\,\vec k$$
+      <span class="por">El par equivale a una traslación perpendicular al plano, de módulo $\omega d$.</span></li>
+    <li><b>Deslizamiento:</b> $\vec v_O\cdot\vec\Omega=0$, luego $v_d=0$. Los puntos del eje tendrán <b>velocidad nula</b>.</li>
+    <li><b>Velocidad de $P(x,y,z)$:</b>
+      $$\vec v_P=\omega d\,\vec k+\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\\Omega\cos\alpha&\Omega\operatorname{sen}\alpha&0\\x&y&z\end{vmatrix}$$
+      $$=z\,\Omega\operatorname{sen}\alpha\,\vec\imath-z\,\Omega\cos\alpha\,\vec\jmath+\left[\omega d+\Omega(y\cos\alpha-x\operatorname{sen}\alpha)\right]\vec k$$</li>
+    <li><b>b) Anular las tres componentes.</b> Las dos primeras no pueden anularse a la vez si no es con $z=0$ ($\operatorname{sen}\alpha$ y $\cos\alpha$ no son nulos a la vez). De la tercera:
+      $$\mathbf{z=0,\qquad x\operatorname{sen}\alpha-y\cos\alpha=\frac{\omega d}{\Omega}}$$</li>
+    <li><b>Qué significa.</b> Es una recta paralela a la línea de $\vec\Omega$, en el mismo plano y a distancia $\omega d/\Omega$ de ella: el par no cambia la rotación, solo <b>traslada el eje</b>.</li>
+    <li><b>Ejemplo numérico</b> ($\omega=2$ rad/s, $\Omega=4$ rad/s, $d=0{,}6$ m, $\alpha=30^\circ$): la distancia es $\dfrac{2\cdot0{,}6}{4}=0{,}3$ m; el eje corta a $OX$ en $x=\dfrac{0{,}3}{\operatorname{sen}30^\circ}=0{,}6$ m (justo en $D$) y a $OY$ en $y=-\dfrac{0{,}3}{\cos30^\circ}\approx-0{,}346$ m.</li>
+  </ol>
+  <figure class="fig" data-svg="../assets/figs/t02/e3-eje.svg">
+<div class="figph" role="img" aria-label="El par desplaza el eje instantáneo paralelamente a la rotación resultante" style="aspect-ratio:330/205"></div>
+<figcaption>El par no cambia la resultante $\vec\Omega$, pero traslada el eje instantáneo (verde): es la recta paralela a la línea de $\vec\Omega$, en el mismo plano, a la distancia $\omega d/\Omega$ (aquí se usan los datos del ejemplo: $\omega=2$ rad/s, $\Omega=4$ rad/s, $d=0{,}6$ m y $\alpha=30^\circ$, y el eje pasa justo por $D$). Sobre él la velocidad es nula. <span class="src" data-l="P" data-ref="Diagrama propio con los valores del cálculo verificado del ejercicio E3">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> $\vec\Omega_{\text{res}}=\vec\Omega$ (el par no la modifica); eje: recta $z=0$, $\ x\operatorname{sen}\alpha-y\cos\alpha=\omega d/\Omega$, paralela a $\vec\Omega$, con $v_d=0$.</p>
+  <div class="recipe"><b>Receta:</b> sustituye cada par por su traslación $\omega d$ (perpendicular al plano del par) y busca dónde la compensa $\vec\Omega\times\overrightarrow{OP}$.</div>
+  <div class="recipe"><b>Error típico:</b> creer que, como el par tiene resultante nula, no influye: no cambia $\vec\Omega$, pero sí las velocidades y la posición del eje. Si se intercambian los sentidos del par, el eje queda al otro lado de la línea de $\vec\Omega$, a la misma distancia.</div>
+</details>
+</details>
+<details class="sol" id="x3"><summary>X3 — Disco que rueda sin deslizar sobre un carril circular <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2024 (2ª semana) P-2">X</span></summary>
+<p class="enun">Un disco de radio $r$ gira sin deslizar sobre un carril circular de radio $R$ situado en un plano horizontal, manteniéndose vertical. La velocidad de rotación del disco alrededor de su eje es $\omega$. Calcular: a) eje instantáneo de rotación del sistema; b) rotación instantánea del sistema; c) conos de Poinsot del movimiento. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>El disco gira alrededor de su eje y a la vez da vueltas al carril. Busca puntos de velocidad nula: el de contacto $M$ y el punto $P$ en que el eje del disco corta a la vertical por el centro del carril.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La recta $MP$ es el eje instantáneo. Para $\vec\Omega$ compón $\vec\omega$ (según $CP$) con $\vec\omega_z$ (según $OZ$) e impón $v_M=0$.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>Los conos tienen vértice $P$. Cada uno queda definido por el ángulo que forma $MP$ con su eje: $OZ$ el fijo, $PC$ el móvil.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t02/x3-planteamiento.svg">
+<div class="figph" role="img" aria-label="Disco vertical que rueda sin deslizar sobre un carril circular horizontal" style="aspect-ratio:330/190"></div>
+<figcaption>Disco de radio $r$ que gira con $\omega$ alrededor de su eje horizontal $PC$ y rueda sin deslizar sobre un carril circular de radio $R$ y centro $O$ (el dibujo no está a escala). Ejes: $OZ$ vertical y $OX$ hacia el punto de contacto $M$; el eje del disco corta a $OZ$ en $P$ (a altura $r$). Incógnitas: eje instantáneo, rotación instantánea y conos de Poinsot. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$r$ radio del disco; $R$ radio del carril; $\omega$ giro del disco alrededor de su eje</li>
+      <li>El disco es vertical y tangente al carril: su eje es horizontal y corta al eje vertical del carril</li>
+      <li>Incógnitas: eje instantáneo, $\vec\Omega$ y los dos conos. Este mismo enunciado es el ejercicio 3.4 del libro, del tema 5 (movimiento esférico)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega=\sum\vec\omega_i$ (U §1.14, p. 51) y [1.25]: $\vec v_Q=\vec v_P+\vec\Omega\times\overrightarrow{PQ}$</li>
+      <li>Base: [1.25] $\Rightarrow$ con dos puntos de velocidad nula, $\vec\Omega\times\overrightarrow{PM}=\vec0$: la recta que los une es el eje (U §1.15, p. 52)</li>
+      <li>Axoides = lugar del eje en ejes fijos y en ejes del sólido (U §1.15, p. 53); aquí, dos conos</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\omega$ giro propio del disco; $\vec\omega_z$ giro del disco alrededor de $OZ$; $M$ punto de contacto; $P$ punto de corte del eje del disco con $OZ$.</p></div>
+  <p><b>Planteamiento.</b> $O$ centro del carril, $OZ$ vertical, $OX$ hacia el punto de contacto en el instante considerado: contacto $M(R,0,0)$, centro del disco $C(R,0,r)$. Llamamos $P(0,0,r)$ al punto donde el eje del disco corta a $OZ$. El movimiento es la suma de dos rotaciones: $\vec\omega$ alrededor del eje $PC$ y $\vec\omega_z$ alrededor de $OZ$ (el disco da vueltas al carril).</p>
+  <ol class="steps">
+    <li><b>$P$ es un punto fijo.</b> Está en los dos ejes de giro, así que ninguna de las dos rotaciones lo mueve (se considera unido rígidamente al disco):
+      $$\vec v_P=\vec0$$</li>
+    <li><b>El contacto tampoco se mueve.</b> Rodar sin deslizar significa que el punto del disco que toca el carril tiene velocidad nula:
+      $$\vec v_M=\vec0$$</li>
+    <li><b>a) Eje instantáneo.</b> Con dos puntos de velocidad nula, la recta que los une es el eje:
+      $$\mathbf{\text{recta }MP:\quad y=0,\quad \frac xR+\frac zr=1}$$
+      Forma con el eje del disco el ángulo $\alpha$ del triángulo $PCM$ (rectángulo en $C$): $\ \operatorname{tg}\alpha=\dfrac{\overline{CM}}{\overline{PC}}=\dfrac rR$.</li>
+    <li><b>Giro alrededor de $OZ$.</b> El centro $C$ se mueve igual visto desde los dos giros. Desde el contacto, $v_C=\omega r$; desde $OZ$, $v_C=\omega_zR$:
+      $$\omega_zR=\omega r\ \Rightarrow\ \omega_z=\frac{\omega r}{R}$$</li>
+    <li><b>b) Rotación instantánea.</b> Tomando $\vec\omega_z$ hacia arriba, el rodar exige que $\vec\omega$ apunte de $C$ hacia $P$:
+      $$\vec\Omega=\vec\omega+\vec\omega_z\ \Rightarrow\ \mathbf{\vec\Omega=-\omega\,\vec\imath+\frac{\omega r}{R}\,\vec k}$$
+      $$\Omega=\sqrt{\omega^2+\frac{\omega^2r^2}{R^2}}\ \Rightarrow\ \mathbf{\Omega=\omega\sqrt{1+\frac{r^2}{R^2}}}$$
+      <span class="por">Si el disco recorre el carril al revés cambian los dos signos; el eje y el módulo son los mismos.</span></li>
+    <li><b>Comprobación:</b> $\vec\Omega=\dfrac{\omega}{R}(-R\,\vec\imath+r\,\vec k)=\dfrac\omega R\,\overrightarrow{MP}$: está sobre el eje $MP$ ✓</li>
+    <li><b>c) Conos de Poinsot.</b> Son los axoides cuando el eje pasa siempre por un punto fijo (los conos de Poinsot se estudian en el tema 5). Aquí ese vértice es $P$. Basta mirar qué ángulo constante forma $MP$ con cada eje.
+      <ul>
+        <li><b>Cono fijo</b> (lo que barre $MP$ visto desde el suelo): $M$ recorre el carril. Vértice $P$, eje $OZ$, base el carril (radio $R$, altura $r$):
+          $$\mathbf{\operatorname{tg}\beta=\frac Rr},\qquad x^2+y^2=\frac{R^2}{r^2}(z-r)^2$$</li>
+        <li><b>Cono móvil</b> (visto desde el disco): $M$ recorre el borde. Vértice $P$, eje $PC$, base el disco (radio $r$, altura $R$):
+          $$\mathbf{\operatorname{tg}\alpha=\frac rR}$$</li>
+      </ul>
+      <span class="por">Se cumple $\alpha+\beta=90^\circ$: los conos se tocan por fuera a lo largo de $MP$ y el móvil rueda sobre el fijo.</span></li>
+    <li><b>Ejemplo numérico</b> ($R=4$ m, $r=3$ m, $\omega=2$ rad/s): $\omega_z=1{,}5$ rad/s, $\Omega=\sqrt{2^2+1{,}5^2}=2{,}5$ rad/s, $\alpha\approx36{,}87^\circ$, $\beta\approx53{,}13^\circ$.</li>
+  </ol>
+  <figure class="fig" data-svg="../assets/figs/t02/x3-conos.svg">
+<div class="figph" role="img" aria-label="Conos de Poinsot del disco en el carril circular: cono fijo y cono móvil tangentes a lo largo del eje instantáneo" style="aspect-ratio:330/192"></div>
+<figcaption>Corte por el plano $XOZ$ con $R=4$ y $r=3$ (en cualquier unidad). El eje instantáneo es la recta $MP$. <b>Cono fijo</b> (azul): vértice $P$, eje $OZ$, base el carril, de semiángulo $\beta$ con $\operatorname{tg}\beta=R/r$. <b>Cono móvil</b> (naranja): vértice $P$, eje $PC$, base el disco, de semiángulo $\alpha$ con $\operatorname{tg}\alpha=r/R$. Se tocan a lo largo de $MP$ y $\alpha+\beta=90^\circ$. <span class="src" data-l="P" data-ref="Diagrama propio con los valores del cálculo verificado del ejercicio X3">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> eje: recta $MP$ ($y=0$, $x/R+z/r=1$); $\vec\Omega=-\omega\vec\imath+(\omega r/R)\vec k$, $\Omega=\omega\sqrt{1+r^2/R^2}$; cono fijo de semiángulo $\beta=\operatorname{arctg}(R/r)$ y cono móvil de semiángulo $\alpha=\operatorname{arctg}(r/R)$, ambos de vértice $P$.</p>
+  <div class="recipe"><b>Receta:</b> en una rodadura busca dos puntos de velocidad nula (contacto y punto fijo): dan el eje. Descompón $\vec\Omega$ en giro propio y giro alrededor de la vertical (la rodadura fija la relación entre ambos). Los conos salen del ángulo del eje instantáneo con cada eje.</div>
+  <div class="recipe"><b>Error típico:</b> responder que la rotación instantánea es $\omega$ y el eje es el del disco: falta $\vec\omega_z$. Otro: tomar $O$ como vértice de los conos; el vértice es $P$, a la altura $r$ del centro del disco.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2014 (reserva) P-3 (mismo enunciado, sin la frase del planteamiento) <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-3">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento (0,5) · a) eje (1) · b) rotación (1) · c) conos (1). Dentro de cada apartado conviene cuidar en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> ejes, puntos $M$ y $P$ de velocidad nula y las dos rotaciones que se componen.</li><li><b>Ecuaciones (≈40 %):</b> la relación $\omega_zR=\omega r$ y la composición de las rotaciones.</li><li><b>Resultado y unidades (≈30 %):</b> eje $MP$, $\Omega=\omega\sqrt{1+r^2/R^2}$, $\operatorname{tg}\beta=R/r$ y $\operatorname{tg}\alpha=r/R$; comprobar que $\vec\Omega\parallel\overrightarrow{MP}$.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>
+</details>
+</details>
+<details class="sol" id="x4"><summary>X4 — Esfera con rodadura pura: distancia al eje y axoides <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2015 (reserva) P-2">X</span></summary>
+<p class="enun">Una esfera gira alrededor de uno de sus ejes de simetría con velocidad angular $\omega$. El centro de la esfera describe una circunferencia de radio $R$ con una velocidad angular $\Omega$ que forma un ángulo $\theta$ ($\lt90^\circ$) con $\omega$. El movimiento es de rodadura pura. Calcular: a) la distancia desde el eje instantáneo de rotación al centro de la esfera; b) los axoides fijo y móvil del movimiento. (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>El centro $C$ solo se mueve por el giro $\Omega$ (está en el eje del giro propio): $v_C=\Omega R$. «Rodadura pura» significa velocidad de deslizamiento nula.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La rotación total es $\vec\Omega_T=\vec\omega+\vec\Omega$, con el ángulo $\theta$ entre ambos. La distancia del eje instantáneo al centro es $d=v_C/|\vec\Omega_T|$.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>El eje de la esfera corta a $OZ$ en un punto $V$ que está siempre en reposo: es el vértice de los dos conos (axoides).</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t02/x4-planteamiento.svg">
+<div class="figph" role="img" aria-label="Esfera que gira con omega alrededor de un eje de simetría mientras su centro describe una circunferencia con Omega" style="aspect-ratio:330/192"></div>
+<figcaption>Datos: la esfera gira con $\omega$ alrededor de uno de sus ejes de simetría (el giro propio, verde) y su centro $C$ describe una circunferencia de radio $R$ y centro $O$ con velocidad angular $\Omega$ (morado, según $OZ$); el ángulo entre $\vec\omega$ y $\vec\Omega$ es $\theta\lt90^\circ$. Corte por el plano $XOZ$ (el dibujo no está a escala). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$\omega$, $\Omega$, $\theta$ y $R$; no se dan el radio de la esfera ni la superficie sobre la que rueda, y no hacen falta</li>
+      <li><b>Lectura del enunciado:</b> $\vec\omega$ es el <b>giro propio</b> alrededor de un eje de la esfera (ligado a ella); $\vec\Omega$ es el giro de ese eje alrededor de la recta fija perpendicular al plano de la circunferencia por su centro. La rotación total es $\vec\Omega_T=\vec\omega+\vec\Omega$</li>
+      <li><b>Rodadura pura:</b> no hay deslizamiento; el eje instantáneo tiene velocidad nula ($v_d=0$). $\omega$, $\Omega$ y $\theta$ constantes</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega_T=\vec\omega+\vec\Omega$ (composición, U §1.14, p. 51); $\ \vec v_P=\vec\Omega\times\overrightarrow{OP}$ si $P$ gira alrededor de un eje por $O$ (U [1.23])</li>
+      <li>Base: [1.23] $\Rightarrow$ $v=\Omega_Td$ (velocidad de un punto a distancia $d$ del eje) $\Rightarrow$ $d=v_C/\Omega_T$</li>
+      <li>Base: [1.25] $\Rightarrow$ sin deslizamiento, $\vec v\cdot\vec\Omega_T=0$ (U §1.12)</li>
+      <li>Axoides: lugar del eje en ejes fijos y móviles (U §1.15, p. 53)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\Omega_T$ rotación instantánea total; $C$ centro de la esfera; $d$ distancia del eje instantáneo a $C$; $V$ punto fijo en que se cortan los ejes de los dos giros.</p></div>
+  <p><b>Planteamiento.</b> $O$ centro de la circunferencia, $OZ$ según $\vec\Omega$, $OX$ hacia el centro de la esfera $C(R,0,0)$.</p>
+  <ol class="steps">
+    <li><b>Velocidad del centro</b> ($C$ está en el eje de $\vec\omega$, así que solo lo mueve $\vec\Omega$):
+      $$\vec v_C=\vec\Omega\times\overrightarrow{OC}=\Omega\vec k\times R\,\vec\imath=\Omega R\,\vec\jmath$$</li>
+    <li><b>Dónde está $\vec\omega$.</b> Si $v_d=0$, entonces $\vec v_C\cdot\vec\Omega_T=0$. Como $\vec v_C\perp\vec\Omega$, queda $\vec\omega\perp\vec\jmath$: $\vec\omega$ está en el plano vertical $XZ$, el que contiene a $OZ$ y a $C$. Tomamos
+      $$\vec\omega=\omega(\operatorname{sen}\theta\,\vec\imath+\cos\theta\,\vec k)$$
+      <span class="por">Inclinado hacia fuera; hacia dentro la figura se refleja y los resultados son los mismos.</span></li>
+    <li><b>Rotación total:</b>
+      $$\vec\Omega_T=\omega\operatorname{sen}\theta\,\vec\imath+(\Omega+\omega\cos\theta)\,\vec k,\qquad|\vec\Omega_T|=\sqrt{\omega^2+\Omega^2+2\omega\Omega\cos\theta}$$</li>
+    <li><b>a) Distancia al eje.</b> Sin deslizamiento, la velocidad de $C$ es la de un giro alrededor del eje instantáneo, $v_C=|\vec\Omega_T|\,d$:
+      $$d=\frac{v_C}{|\vec\Omega_T|}\ \Rightarrow\ \mathbf{d=\frac{\Omega R}{\sqrt{\omega^2+\Omega^2+2\omega\Omega\cos\theta}}}$$</li>
+    <li><b>Un punto fijo.</b> El eje de la esfera (recta por $C$ con dirección $\vec\omega$) corta a $OZ$ en
+      $$V\left(0,0,-\frac{R}{\operatorname{tg}\theta}\right)$$
+      $V$ está en los dos ejes de giro, luego $\vec v_V=\vec0$ siempre. El eje instantáneo pasa por $V$ con la dirección de $\vec\Omega_T$.</li>
+    <li><b>b) Axoides.</b> Como todas las posiciones del eje pasan por $V$, son <b>dos conos de revolución de vértice $V$</b>. Hay que hallar el ángulo de $\vec\Omega_T$ con cada eje.
+      <ul>
+        <li><b>Axoide fijo:</b> eje $OZ$ (el de $\vec\Omega$). De las componentes del paso 3:
+          $$\mathbf{\operatorname{tg}\beta=\frac{\omega\operatorname{sen}\theta}{\Omega+\omega\cos\theta}}$$</li>
+        <li><b>Axoide móvil:</b> eje $VC$ (el de $\vec\omega$). Descomponiendo $\vec\Omega$ según $\vec\omega$ y su perpendicular:
+          $$\mathbf{\operatorname{tg}\gamma=\frac{\Omega\operatorname{sen}\theta}{\omega+\Omega\cos\theta}}$$</li>
+      </ul>
+      <span class="por">En el paralelogramo de $\vec\omega$ y $\vec\Omega$ la diagonal queda entre ambos, así que $\beta+\gamma=\theta$: el cono móvil rueda por fuera del fijo.</span></li>
+    <li><b>Comprobación de a):</b> $\overline{VC}=R/\operatorname{sen}\theta$ y $d=\overline{VC}\operatorname{sen}\gamma=\dfrac{R}{\operatorname{sen}\theta}\cdot\dfrac{\Omega\operatorname{sen}\theta}{|\vec\Omega_T|}=\dfrac{\Omega R}{|\vec\Omega_T|}$ ✓</li>
+    <li><b>Ejemplo numérico</b> ($\omega=5$ rad/s, $\Omega=3$ rad/s, $\theta=60^\circ$, $R=0{,}7$ m): $|\vec\Omega_T|=\sqrt{25+9+15}=7$ rad/s; $d=\dfrac{3\cdot0{,}7}{7}=0{,}3$ m; $\beta\approx38{,}2^\circ$, $\gamma\approx21{,}8^\circ$ (suman $60^\circ$ ✓).</li>
+  </ol>
+  <figure class="fig" data-svg="../assets/figs/t02/x4-axoides.svg">
+<div class="figph" role="img" aria-label="Eje instantáneo y axoides de la esfera con rodadura pura: dos conos de vértice V" style="aspect-ratio:330/200"></div>
+<figcaption>Con los datos del ejemplo ($\omega=5$, $\Omega=3$ rad/s, $\theta=60^\circ$, $R=0{,}7$ m; escala 1 m = 150 px) el eje instantáneo (naranja) pasa por el punto fijo $V$ y deja a $C$ a la distancia $d=0{,}3$ m. <b>Axoide fijo</b> (azul): cono de vértice $V$ y eje $OZ$, semiángulo $\beta\approx38{,}2^\circ$. <b>Axoide móvil</b> (verde): cono de vértice $V$ y eje el de la esfera ($VC$), semiángulo $\gamma\approx21{,}8^\circ$. Se tocan a lo largo del eje instantáneo y $\beta+\gamma=\theta$. <span class="src" data-l="P" data-ref="Diagrama propio con los valores del cálculo verificado del ejercicio X4">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> $d=\Omega R/\sqrt{\omega^2+\Omega^2+2\omega\Omega\cos\theta}$; axoide fijo: cono de vértice $V$, eje $OZ$ y semiángulo $\beta$ con $\operatorname{tg}\beta=\omega\operatorname{sen}\theta/(\Omega+\omega\cos\theta)$; axoide móvil: cono de vértice $V$, eje el de la esfera y semiángulo $\gamma$ con $\operatorname{tg}\gamma=\Omega\operatorname{sen}\theta/(\omega+\Omega\cos\theta)$.</p>
+  <div class="recipe"><b>Receta:</b> suma giro propio y giro del centro; $d=v_C/|\vec\Omega_T|$; busca el corte de los dos ejes de giro (vértice) y mide el ángulo de $\vec\Omega_T$ con cada uno.</div>
+  <div class="recipe"><b>Error típico:</b> usar $d=\Omega R/\omega$, olvidando que la rotación total incluye $\vec\Omega$. Otro: intercambiar los conos; el fijo tiene por eje el de $\vec\Omega$ y el móvil el de la esfera.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento (0,5) · a) distancia (1,5) · b) axoides (1,5). Dentro de cada apartado conviene cuidar en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> la lectura de $\omega$ y $\Omega$, la rodadura pura ($v_d=0$) y los ejes.</li><li><b>Ecuaciones (≈40 %):</b> $\vec\Omega_T$, $v_C$ y la condición $v_C=\Omega_Td$; el punto fijo $V$.</li><li><b>Resultado y unidades (≈30 %):</b> $d$ y los semiángulos de los dos conos; comprobar $\beta+\gamma=\theta$.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>
+</details>
+</details>
+<div class="nivel"><b>🟡 Práctica: 2 ejemplos propios más</b><span>Cubren las aceleraciones (que el libro no trabaja con números) y la descomposición pivotamiento-rodadura. Haz tú el planteamiento antes de leer los pasos.</span></div>
+<details class="sol" id="p2"><summary>P2 — Rueda que rueda sin deslizar: velocidades y aceleración del contacto <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §1.9, p. 42; §1.11, p. 48; §1.13, p. 50; §1.15, p. 53)">P</span></summary>
+<p class="enun">Una rueda de radio $R=0{,}5$ m rueda sin deslizar sobre el suelo horizontal con velocidad angular constante $\omega=4$ rad/s, de modo que su centro $C$ avanza con velocidad constante. Calcular: a) la velocidad de $C$; b) la velocidad del punto más alto y la del extremo del radio horizontal delantero; c) la aceleración del punto de contacto con el suelo.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Toma el centro $C$ como punto de reducción: $\vec v_P=\vec v_C+\vec\omega\times\overrightarrow{CP}$. Que el contacto esté en reposo da $v_C=\omega R$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Para el punto más alto y para el extremo del radio horizontal, calcula $\vec\omega\times\overrightarrow{CP}$ con los ejes $x$ (avance), $z$ (vertical) e $y$ (hacia dentro del papel).</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>La aceleración del contacto no es nula aunque su velocidad sí: usa [1.26] con $\vec a_C=\vec0$ y $\dot{\vec\omega}=\vec0$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$R=0{,}5$ m; $\omega=4$ rad/s constante; no hay deslizamiento: el punto de contacto $M$ tiene $\vec v_M=\vec0$</li>
+      <li>Ejes: $x$ en el sentido del avance, $z$ vertical hacia arriba, $y$ hacia dentro del papel; $\vec\omega=\omega\,\vec\jmath$ (la rueda gira en sentido horario visto desde fuera, hacia $+x$)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_P=\vec v_C+\vec\omega\times\overrightarrow{CP}$ (U [1.25]) $\Rightarrow$ con el contacto en reposo, $v_C=\omega R$</li>
+      <li>Base: $\vec a_P=\vec a_C+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$ (U [1.26])</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $C$ centro de la rueda (punto de reducción); $M$ punto de contacto; $\vec r=\overrightarrow{CP}$.</p></div>
+  <ol class="steps">
+    <li><b>a) Velocidad de $C$.</b> El contacto $M$ está en reposo: $\overrightarrow{CM}=-R\,\vec k$,
+      $$\vec0=\vec v_C+\omega\vec\jmath\times(-R\vec k)=\vec v_C-\omega R\,\vec\imath\ \Rightarrow\ \vec v_C=\omega R\,\vec\imath=\mathbf{2\ m/s}\ (\text{hacia }+x)$$</li>
+    <li><b>b) Punto más alto</b> ($\overrightarrow{CP}=R\vec k$):
+      $$\vec v=2\vec\imath+4\vec\jmath\times0{,}5\vec k=(2+2)\vec\imath\ \Rightarrow\ \mathbf{4\ m/s}$$
+      <span class="por">El doble que el centro: el giro y el avance se suman.</span>
+      <b>Extremo delantero del radio horizontal</b> ($\overrightarrow{CP}=R\vec\imath$):
+      $$\vec v=2\vec\imath+4\vec\jmath\times0{,}5\vec\imath=2\vec\imath-2\vec k\ \Rightarrow\ |\vec v|=2\sqrt2\approx\mathbf{2{,}83\ m/s}$$
+      <span class="por">Baja y avanza a la vez, formando $45^\circ$ con el suelo.</span></li>
+    <li><b>c) Aceleración del contacto.</b> $\vec a_C=\vec0$ (velocidad constante) y $\dot{\vec\omega}=\vec0$, queda el término centrípeto con $\vec r=\overrightarrow{CM}=-R\vec k$:
+      $$\vec\omega\times\vec r=4\vec\jmath\times(-0{,}5\vec k)=-2\vec\imath,\qquad\vec a_M=\vec\omega\times(-2\vec\imath)=8\,\vec k\ \Rightarrow\ \mathbf{a_M=\omega^2R=8\ m/s^2}$$
+      <span class="por">El contacto tiene velocidad nula pero aceleración $8$ m/s$^2$ <b>hacia arriba</b> (hacia el centro): por eso un punto de la rueda no se «detiene» al tocar el suelo, sino que se levanta.</span></li>
+  </ol>
+  <p><b>Resultado:</b> $v_C=2$ m/s; $v_{\text{alto}}=4$ m/s; $v_{\text{lateral}}=2{,}83$ m/s; $a_M=8$ m/s$^2$ hacia el centro.</p>
+  <div class="recipe"><b>Receta:</b> en una rodadura el eje instantáneo es la recta de contacto (velocidad nula). Reduce al centro con $\vec v_P=\vec v_C+\vec\omega\times\overrightarrow{CP}$ y, para aceleraciones, usa [1.26] aparte: <b>la velocidad nula del contacto no implica aceleración nula</b>.</div>
+  <div class="recipe"><b>Error típico:</b> suponer $\vec a_M=\vec0$ porque $\vec v_M=\vec0$. Otro: calcular la velocidad del punto más alto como $\omega R$ en vez de $2\omega R$.</div>
+</details>
+</details>
+<details class="sol" id="p3"><summary>P3 — Descomponer la rotación en pivotamiento y rodadura <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §1.16, pp. 53-54)">P</span></summary>
+<p class="enun">Una esfera apoyada en una mesa horizontal tiene, en el punto de contacto $O$, la rotación $\vec\Omega=3\,\vec\imath+4\,\vec\jmath+2\,\vec k$ rad/s ($\vec k$ vertical hacia arriba) y $\vec v_O=\vec0$. Calcular: a) las rotaciones de pivotamiento y de rodadura; b) si hay deslizamiento; c) si sería posible $\vec v_O=(1,-2,0{,}5)$ m/s en lugar de $\vec0$; d) la rotación que daría rodadura sin pivotamiento con la misma rodadura.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>El plano tangente es el horizontal: la normal común es $\vec k$. La componente de $\vec\Omega$ según $\vec k$ es el pivotamiento; el resto, la rodadura.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Sin deslizamiento significa $\vec v_O=\vec0$. La velocidad del contacto debe estar en el plano tangente.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>Para rodar sin pivotar hay que anular la componente normal de $\vec\Omega$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [1.25] en el contacto $\Rightarrow$ $\vec\Omega=\vec\Omega_p+\vec\Omega_r$: pivotamiento según la normal común, rodadura en el plano tangente (U §1.16, p. 54)</li>
+      <li>$\vec v_O$ debe estar contenida en el plano tangente (U §1.16, pp. 53-54)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec n=\vec k$ normal común a la esfera y a la mesa en $O$.</p></div>
+  <ol class="steps">
+    <li><b>a) Descomposición.</b> La componente según la normal $\vec n=\vec k$ es el pivotamiento y la parte restante, contenida en el plano $XOY$, la rodadura:
+      $$\vec\Omega_p=(\vec\Omega\cdot\vec k)\,\vec k=\mathbf{2\,\vec k},\qquad\vec\Omega_r=\vec\Omega-\vec\Omega_p=\mathbf{3\,\vec\imath+4\,\vec\jmath},\qquad|\vec\Omega_r|=\sqrt{9+16}=\mathbf5\ \text{rad/s}$$</li>
+    <li><b>b) Deslizamiento.</b> $\vec v_O=\vec0$: no desliza. La esfera <b>rueda</b> con $5$ rad/s y <b>pivota</b> con $2$ rad/s a la vez.</li>
+    <li><b>c) $\vec v_O=(1,-2,0{,}5)$.</b> Tiene componente normal $0{,}5\ne0$: la esfera se separaría de la mesa (o la penetraría), contra la hipótesis de contacto. Con $\vec v_O=(1,-2,0)$ sí sería posible (con deslizamiento de $\sqrt5$ m/s).</li>
+    <li><b>d) Sin pivotar:</b> $\vec\Omega_p=\vec0$, es decir, $\vec\Omega=3\,\vec\imath+4\,\vec\jmath$ rad/s (solo rodadura, de $5$ rad/s).</li>
+  </ol>
+  <p><b>Resultado:</b> $\vec\Omega_p=2\vec k$ y $\vec\Omega_r=(3,4,0)$ ($5$ rad/s); no desliza (rueda y pivota); $\vec v_O$ con componente normal es imposible; para rodar sin pivotar, $\Omega_z=0$.</p>
+  <div class="recipe"><b>Receta:</b> en el contacto, proyecta $\vec\Omega$ sobre la normal común (pivotamiento) y sobre el plano tangente (rodadura). Comprueba que $\vec v_O$ no tiene componente normal.</div>
+  <div class="recipe"><b>Error típico:</b> pensar que «sin deslizar» ($\vec v_O=\vec0$) quiere decir «sin pivotar»: son condiciones distintas.</div>
+</details>
+</details>
+<div class="nivel"><b>🔎 Encuentra el error</b><span>Cuatro soluciones con un fallo típico. Localiza dónde se rompe antes de abrir la respuesta: es la mejor forma de que no te pase en el examen.</span></div>
+<details class="mas"><summary>1. Velocidad de un punto: el orden del producto vectorial <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores">P</span></summary>
+<p class="enun">Un sólido gira con $\vec\omega=2\,\vec k$ rad/s alrededor del eje $z$ y $\vec v_O=\vec0$. Calcular la velocidad de $P(1,0,0)$ m.</p>
+<p><b>Solución con fallo.</b> $\vec v_P=\vec r\times\vec\omega=(1,0,0)\times(0,0,2)=(0,-2,0)$ m/s.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>El orden: es $\vec\omega\times\vec r$, no $\vec r\times\vec\omega$. Con el orden correcto, $\vec v_P=(0,0,2)\times(1,0,0)=\mathbf{(0,\,2,\,0)}$ m/s: el punto del eje $x$ positivo sube hacia $+y$ cuando el sólido gira en sentido antihorario visto desde $+z$. El signo equivocado habría invertido el sentido del giro.</p></details></details>
+<details class="mas"><summary>2. Velocidad de deslizamiento tomada como el módulo de $\vec v_O$ <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores">P</span></summary>
+<p class="enun">En un sólido, $\vec\omega=(0,0,2)$ rad/s y $\vec v_O=(3,0,4)$ m/s. Calcular la velocidad de deslizamiento.</p>
+<p><b>Solución con fallo.</b> $v_d=|\vec v_O|=\sqrt{3^2+0+4^2}=5$ m/s.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>La velocidad de deslizamiento es la <i>proyección</i> de $\vec v_O$ sobre la dirección de $\vec\omega$, no su módulo: $v_d=\dfrac{\vec v_O\cdot\vec\omega}{|\vec\omega|}=\dfrac{(3,0,4)\cdot(0,0,2)}{2}=\mathbf{4}$ m/s. La componente $x$ de $\vec v_O$ es la parte «giratoria» (depende del punto $O$ elegido); lo invariante es solo $\vec v\cdot\vec\omega$.</p></details></details>
+<details class="mas"><summary>3. Aceleración de un punto sin el término centrípeto <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores">P</span></summary>
+<p class="enun">Un disco de radio $0{,}5$ m gira con $\omega=4$ rad/s constante alrededor de su centro fijo. Calcular la aceleración de un punto del borde.</p>
+<p><b>Solución con fallo.</b> Como $\dot{\omega}=0$ y $\vec a_O=\vec0$, $\ \vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r=\vec 0$: no acelera.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>Falta el término $\vec\omega\times(\vec\omega\times\vec r)$ de [1.26]. Un punto que describe una circunferencia siempre acelera hacia el centro: $a=\omega^2R=16\cdot0{,}5=\mathbf{8\ m/s^2}$. Que la rotación sea constante solo anula la aceleración angular, no la centrípeta.</p></details></details>
+<details class="mas"><summary>4. Exigir velocidad nula en el eje instantáneo <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del ejemplo P1)">P</span></summary>
+<p class="enun">Con $\vec\Omega=(0,0,2)$ rad/s y $\vec v_O=(1,0,3)$ m/s, hallar el eje instantáneo.</p>
+<p><b>Solución con fallo.</b> En el eje $\vec v_P=\vec0$: $\ 1-2y=0$, $2x=0$, $3=0$. La última ecuación es imposible: no hay eje instantáneo.</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>El eje no es la recta de puntos en reposo (eso solo ocurre si $v_d=0$), sino la de los puntos con velocidad <i>paralela</i> a $\vec\Omega$. Aquí $\vec v_P=(1-2y,\ 2x,\ 3)\parallel(0,0,2)$ exige $1-2y=0$ y $2x=0$: el eje es $\mathbf{x=0,\ y=\tfrac12}$, y sobre él $\vec v=3\,\vec k=\vec v_d\ne\vec 0$. Siempre existe un eje (si $\vec\Omega\ne\vec0$).</p></details></details>
+<div class="nivel"><b>📝 Pregunta de teoría</b><span>Ha caído cinco veces como P-1 (3 puntos): «Grupo cinemático. Invariantes» (dos veces), «Eje instantáneo y deslizamiento mínimo. Axoides», «Distribución de aceleraciones» y «Reducción a rotaciones». Aquí tienes un guion de cada una.</span></div>
+<div class="box tip"><span class="h">Si te toca una pregunta de teoría: grupo cinemático, eje instantáneo, aceleraciones o reducción a rotaciones</span>
+<p>Estas cinco preguntas han caído como teoría (3 puntos): <b>Grupo cinemático e invariantes</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2010 (ordinaria) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2025 (ordinaria) P-1">X</span>; <b>Eje instantáneo de rotación y deslizamiento mínimo. Axoides</b> <span class="src" data-l="X" data-ref="Examen Junio 2011 (2ª semana) P-1">X</span>; <b>Distribución de aceleraciones</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (ordinaria) P-1">X</span>; <b>Reducción del movimiento general a rotaciones</b> <span class="src" data-l="X" data-ref="Examen Junio 2015 (2ª semana) P-1">X</span>. Estructura que funciona para cualquier deducción de cinemática de sólidos:</p>
+<ol><li>Punto de partida y notación: $\vec v_P=\vec v_O+\vec\omega\times\vec r$ y qué es cada símbolo.</li><li>Deducción paso a paso, diciendo qué regla usas (Poisson, producto mixto, cambio de origen).</li><li>Resultado recuadrado e interpretación física de cada término.</li><li>Un caso conocido (rueda sobre el suelo, rotación pura) como comprobación.</li></ol>
+  <span class="src" data-l="P" data-ref="Guion propio basado en U §1.11-1.15">P</span></div>
+<details class="mas"><summary>Respuesta modelo de teoría: «Grupo cinemático. Invariantes»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.11-1.12, pp. 44-50; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: planteamiento y definición (30 %) · cambio de origen y demostración del primer invariante (30 %) · segundo invariante y velocidad de deslizamiento (30 %) · interpretación (10 %). Escríbela en este orden, nombrando cada fórmula que uses.</p>
+<ol>
+<li><b>Punto de partida.</b> Con ejes móviles $Oxyz$ ligados al sólido, $\vec v_P=\vec v_O+\vec\omega\times\overrightarrow{OP}$ [1.25] (se obtiene derivando $\vec r_1=\overrightarrow{O_1O}+\vec r$ y usando las fórmulas de Poisson $d\vec\imath/dt=\vec\omega\times\vec\imath$, etc.).</li>
+<li><b>Definición.</b> El par $(\vec v_O,\vec\omega)$ se llama <b>grupo cinemático</b> en $O$: determina la velocidad de todos los puntos.</li>
+<li><b>Cambio de origen.</b> En $O_1$, $\vec v_P=\vec v_{O_1}+\vec\omega_1\times\vec r_1$. Como $\vec v_{O_1}=\vec v_O+\vec\omega\times\overrightarrow{OO_1}$ y $\vec r=\overrightarrow{OO_1}+\vec r_1$, igualando resulta $(\vec\omega-\vec\omega_1)\times\vec r_1=\vec0$ para todo $P$.</li>
+<li><b>Primer invariante.</b> De lo anterior, $\vec\omega_1=\vec\omega$: la rotación no depende del origen elegido.</li>
+<li><b>Segundo invariante.</b> $\vec v_{O_1}\cdot\vec\omega=\vec v_O\cdot\vec\omega+(\vec\omega\times\overrightarrow{OO_1})\cdot\vec\omega=\vec v_O\cdot\vec\omega$, porque el producto mixto con dos factores iguales es nulo.</li>
+<li><b>Velocidad de deslizamiento.</b> $|\vec\omega|\operatorname{proy}_{\vec\omega}\vec v_O=|\vec\omega|\,v_d$: la proyección de la velocidad de cualquier punto sobre $\vec\omega$ es constante, $v_d=\vec v_O\cdot\vec\omega/|\vec\omega|$.</li>
+<li><b>Interpretación.</b> Si $\vec\omega=\vec0$, traslación; si $\vec v\cdot\vec\omega=0$, rotación pura; si no, movimiento helicoidal (rotación más deslizamiento).</li>
+</ol>
+<p><b>Error que más descuenta:</b> decir que $\vec v_O$ es invariante, o no demostrar que $\vec\omega_1=\vec\omega$.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Distribución de aceleraciones»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.13, pp. 50-51; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: partida y derivación (50 %) · significado de los términos (30 %) · casos particulares y ejemplo (20 %).</p>
+<ol>
+<li><b>Partida.</b> La distribución de velocidades es $\vec v_P=\vec v_O+\vec\omega\times\vec r$ [1.25], con $\vec r=\overrightarrow{OP}$ en el sólido.</li>
+<li><b>Derivación.</b> Se deriva respecto al tiempo: $\vec a_P=\vec a_O+\dfrac{d\vec\omega}{dt}\times\vec r+\vec\omega\times\dfrac{d\vec r}{dt}$. Con las fórmulas de Poisson, $\dfrac{d\vec r}{dt}=\vec\omega\times\vec r$ (el operador derivada en ejes móviles es $\vec\omega\times$). Resulta:
+$$\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)\qquad[1.26]$$</li>
+<li><b>Términos.</b> $\vec a_O$: aceleración del origen del triedro móvil (la misma para todos); $\dot{\vec\omega}\times\vec r$: tangencial, con $\dot{\vec\omega}$ la aceleración angular, independiente del punto; $\vec\omega\times(\vec\omega\times\vec r)=-\omega^2\vec\rho$: centrípeta, hacia el eje, de módulo $\omega^2\rho$.</li>
+<li><b>Casos.</b> Traslación: $\vec\omega=\vec0$ y $\vec a_P=\vec a_O$ (mismas aceleraciones). Rotación uniforme alrededor de un punto fijo: solo el término centrípeto.</li>
+<li><b>Ejemplo.</b> Disco de $0{,}5$ m con $\omega=3$ rad/s y $\dot\omega=2$ rad/s$^2$: $a_t=1$ y $a_n=4{,}5$ m/s$^2$.</li>
+</ol>
+<p><b>Error que más descuenta:</b> olvidar el término centrípeto o no justificar que $d\vec r/dt=\vec\omega\times\vec r$.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Eje instantáneo de rotación y deslizamiento mínimo. Axoides»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.14-1.15, pp. 51-53; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: reducción y definición del eje (35 %) · ecuación del eje (30 %) · axoides y ejemplo (35 %).</p>
+<ol>
+<li><b>Reducción.</b> El movimiento de un sólido se reduce siempre a rotaciones; en $O$ hay un grupo cinemático $(\vec v_O,\vec\Omega)$, análogo a resultante y momento de un sistema de vectores deslizantes.</li>
+<li><b>Definición.</b> Igual que el eje central de un sistema de fuerzas es el lugar de momento mínimo, el <b>eje instantáneo de rotación y deslizamiento mínimo</b> es el lugar de los puntos de velocidad mínima, donde la velocidad es paralela a $\vec\Omega$. Esa velocidad es la <b>velocidad de deslizamiento</b> $\vec v_d$.</li>
+<li><b>Ecuación.</b> Se impone el paralelismo $\vec v_O+\vec\Omega\times\overrightarrow{OP}=\lambda\vec\Omega$. En componentes se obtienen las ecuaciones paramétricas $v_{0x}+\Omega_y(z-z_0)-\Omega_z(y-y_0)=\lambda\Omega_x$ (y las dos cíclicas) y, eliminando $\lambda$, la forma canónica de tres fracciones iguales.</li>
+<li><b>Axoides.</b> El eje cambia con el tiempo. El lugar de sus posiciones, referido a ejes fijos, es el <b>axoide fijo</b>; referido a ejes ligados al sólido, el <b>axoide móvil</b>. Son superficies regladas con una tangente común en cada instante, el eje instantáneo.</li>
+<li><b>Ejemplo.</b> Cilindro que rueda sin deslizar sobre un plano: el eje es la generatriz de contacto ($v=0$); axoide fijo, el plano; axoide móvil, el cilindro.</li>
+</ol>
+<p><b>Error que más descuenta:</b> no distinguir el eje (puntos de velocidad mínima, no nula en general) de la recta de puntos en reposo, o confundir axoide fijo y móvil.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Reducción del movimiento general de un sistema a rotaciones»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.14, pp. 51-52; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: par de rotaciones (35 %) · reducción a una rotación única (35 %) · reducción a un punto y analogía (30 %).</p>
+<ol>
+<li><b>Punto de partida.</b> $\vec v_P=\vec v_O+\vec\omega\times\vec r$: todo movimiento es traslación más rotación.</li>
+<li><b>Par de rotaciones.</b> Dos rotaciones de igual módulo y dirección y sentidos opuestos. La velocidad de un punto es $\vec v_P=\vec v_O+(\vec\omega-\vec\omega)\times\vec r=\vec v_O$, igual para todos: <b>un par de rotaciones equivale a una traslación</b> (de módulo $\omega d$, perpendicular al par, si las líneas de acción distan $d$).</li>
+<li><b>Reducción.</b> Cada traslación equivale a un par, es decir, a dos rotaciones. Un sistema con $r$ rotaciones y $t$ traslaciones queda reducido a $2t+r$ rotaciones; su resultante es la <b>rotación única</b> $\vec\Omega=\sum\vec\omega_i$. Por tanto siempre se puede reducir el movimiento general de un sólido a un conjunto de rotaciones.</li>
+<li><b>Reducción a un punto.</b> Basta dar $\vec\Omega$ y la velocidad $\vec v_P$ del punto; la de otro punto $Q$ es $\vec v_Q=\vec v_P+\vec\Omega\times\overrightarrow{PQ}$, con $\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$.</li>
+<li><b>Analogía.</b> Equivale a un sistema de vectores deslizantes (resultante $\leftrightarrow\vec\Omega$, momento $\leftrightarrow\vec v_P$, par de fuerzas $\leftrightarrow$ par de rotaciones), válida solo para el estado instantáneo de velocidades, no para la evolución en el tiempo.</li>
+</ol>
+<p><b>Error que más descuenta:</b> no mencionar que el par es una traslación, o presentar la analogía como válida para la evolución temporal.</p></div>
+</details>
+<h2 id="chuleta"><span class="n">9</span>Chuleta, errores frecuentes y lista de comprobación</h2>
+<table>
+<tr><th colspan="2">Fórmulas base (las del Esquema-resumen del capítulo de U, pp. 21-22)</th></tr>
+<tr><td>Sistema indeformable</td><td>$\dfrac{d}{dt}|\overrightarrow{PQ}|=0$ [1.21]; 6 grados de libertad (9 coordenadas $-$ 3 distancias)</td></tr>
+<tr><td>Rotación</td><td>$\omega=d\alpha/dt$ [1.22]; $\vec v_P=\vec\omega\times\overrightarrow{OP}$ [1.23]</td></tr>
+<tr><td>Poisson</td><td>$d\vec\imath/dt=\vec\omega\times\vec\imath$, $d\vec\jmath/dt=\vec\omega\times\vec\jmath$, $d\vec k/dt=\vec\omega\times\vec k$</td></tr>
+<tr><td>Distribución de velocidades</td><td>$\vec v_P=\vec v_O+\vec\omega\times\vec r$ [1.25]</td></tr>
+<tr><td>Distribución de aceleraciones</td><td>$\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$ [1.26]</td></tr>
+<tr><td>Composición de rotaciones</td><td>$\vec\Omega=\sum\vec\omega_i$ (vectores deslizantes)</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Traslación</td><td>$d\overrightarrow{PQ}/dt=\vec0$ en [1.21] $\Rightarrow$ $\vec v_P=\vec v_Q$, $\vec a_P=\vec a_Q$ (es [1.25] con $\vec\omega=\vec0$)</td></tr>
+<tr><td>Equiproyectividad</td><td>$\vec u\cdot\vec v_Q=\vec u\cdot\vec v_P$: se deriva $|\overrightarrow{PQ}|^2=\text{cte}$ de [1.21]</td></tr>
+<tr><td>Cambio de punto</td><td>$\vec v_Q=\vec v_P+\vec\omega\times\overrightarrow{PQ}$: restar [1.25] en $P$ y en $Q$</td></tr>
+<tr><td>Grupo cinemático e invariantes</td><td>$\vec\omega$ invariante (cambio de origen en [1.25]); $\vec v_O\cdot\vec\omega$ invariante (producto escalar con $\vec\omega$); $v_d=\vec v_O\cdot\vec\omega/|\vec\omega|$ (proyección)</td></tr>
+<tr><td>Reducción a rotaciones</td><td>$\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$ ([1.23] para cada rotación); par $\pm\vec\omega$ a distancia $d$ = traslación $\omega d$ (con $\vec\Omega=\vec0$); $2t+r$ rotaciones</td></tr>
+<tr><td>Eje instantáneo</td><td>$\vec v_O+\vec\Omega\times\overrightarrow{OP}=\lambda\vec\Omega$: [1.25] con $\vec v_P\parallel\vec\Omega$; $\overrightarrow{OH}=\vec\Omega\times\vec v_O/|\vec\Omega|^2$ (multiplicar vectorialmente por $\vec\Omega$); sobre el eje $\vec v=\vec v_d$</td></tr>
+<tr><td>Axoides</td><td>Fijo: lugar del eje en ejes fijos; móvil: en ejes del sólido; tangentes a lo largo del eje instantáneo</td></tr>
+<tr><td>Superficies en contacto</td><td>$\vec v_O$ en el plano tangente; $\vec\Omega=\vec\Omega_p$ (normal) $+\vec\Omega_r$ (plano tangente)</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec\omega$ rotación (vector deslizante sobre el eje); $\dot{\vec\omega}$ aceleración angular; $\vec\Omega$ rotación resultante; $\vec v_O$ velocidad del punto de reducción; $\vec r=\overrightarrow{OP}$; $\vec\omega_i$ rotación aplicada en $A_i$; $v_d$ velocidad de deslizamiento; $H$ punto del eje más próximo a $O$; $\vec\Omega_p,\vec\Omega_r$ rotaciones de pivotamiento y de rodadura.</p>
+<div class="box warn"><span class="h">Otros errores frecuentes</span>
+<ul><li>Escribir $\vec r\times\vec\omega$ en vez de $\vec\omega\times\vec r$.</li><li>Tomar $v_d=|\vec v_O|$ sin proyectar sobre $\vec\omega$.</li><li>Olvidar el término centrípeto $\vec\omega\times(\vec\omega\times\vec r)$ en las aceleraciones.</li><li>Usar $\overrightarrow{OA}$ en vez de $\overrightarrow{AO}$ al reducir rotaciones aplicadas en $A$.</li><li>Exigir velocidad nula en el eje cuando hay deslizamiento.</li><li>Confundir el axoide fijo con el móvil, o rodar sin deslizar con no pivotar.</li><li>Pensar que un par de rotaciones no tiene efecto: equivale a una traslación.</li></ul>
+  <span class="src" data-l="P" data-ref="Resumen propio de errores del tema 2">P</span></div>
+<ul class="checklist">
+  <li>Sé definir sistema indeformable, justificar que tiene 6 grados de libertad y decir cuántos tiene con ligaduras.</li>
+  <li>Sé distinguir traslación (campo uniforme) y rotación ($\vec v=\vec\omega\times\vec r$) y reconocer el movimiento helicoidal.</li>
+  <li>Sé enunciar y usar el teorema de las velocidades proyectadas.</li>
+  <li>Sé deducir $\vec v_P=\vec v_O+\vec\omega\times\vec r$ con las fórmulas de Poisson y escribirlas.</li>
+  <li>Sé definir el grupo cinemático, demostrar los dos invariantes y calcular la velocidad de deslizamiento.</li>
+  <li>Sé deducir y aplicar $\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$ e interpretar cada término.</li>
+  <li>Sé que un par de rotaciones equivale a una traslación y reducir un sistema de rotaciones a una rotación única y un grupo cinemático.</li>
+  <li>Sé hallar el eje instantáneo de rotación y deslizamiento mínimo con las ecuaciones paramétrica y canónica, y el punto más próximo a $O$.</li>
+  <li>Sé definir los axoides fijo y móvil y dar un ejemplo (cilindro sobre un plano; conos en una rodadura con un punto fijo).</li>
+  <li>Sé resolver un problema con el eje conocido (X2), con varias rotaciones (X1), con un par (E3), con rodadura (X3, X4) y con un eje impuesto (E2).</li>
+  <li>Sé descomponer una rotación en pivotamiento y rodadura en el contacto de dos superficies.</li>
+</ul>
+<h2 id="fuentes"><span class="n">★</span>Fuentes de este tema</h2>
+<details class="fuentes-toggle">
+<summary>Mostrar lista de fuentes</summary>
+<div id="panel-fuentes"></div>
+</details>
+
+<footer>Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U.</footer>
+</main>
+</div>
+</body>
+</html>

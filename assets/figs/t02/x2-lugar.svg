@@ -1,0 +1,29 @@
+<svg class="fig" viewBox="0 0 330 205" width="100%" role="img" aria-label="Campo de velocidades visto desde el semieje OX positivo y lugar de los puntos con velocidad paralela a menos OZ">
+  <defs><marker id="max2lugar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx2lugar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx2lugar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx2lugar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx2lugar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx2lugar" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="15" y1="112" x2="285" y2="112" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfx2lugar)"/>
+  <line x1="150" y1="202" x2="150" y2="12" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfx2lugar)"/>
+  <text x="290" y="126" class="sm" text-anchor="end">y</text>
+  <text x="159" y="14" class="sm" text-anchor="start">z</text>
+  <path d="M 195.0 112.0 L 194.8 108.1 L 194.3 104.2 L 193.5 100.4 L 192.3 96.6 L 190.8 93.0 L 189.0 89.5 L 186.9 86.2 L 184.5 83.1 L 181.8 80.2 L 178.9 77.5 L 175.8 75.1 L 172.5 73.0 L 169.0 71.2 L 165.4 69.7 L 161.6 68.5 L 157.8 67.7 L 153.9 67.2 L 150.0 67.0 L 146.1 67.2 L 142.2 67.7 L 138.4 68.5 L 134.6 69.7 L 131.0 71.2 L 127.5 73.0 L 124.2 75.1 L 121.1 77.5 L 118.2 80.2 L 115.5 83.1 L 113.1 86.2 L 111.0 89.5 L 109.2 93.0 L 107.7 96.6 L 106.5 100.4 L 105.7 104.2 L 105.2 108.1 L 105.0 112.0 L 105.2 115.9 L 105.7 119.8 L 106.5 123.6 L 107.7 127.4 L 109.2 131.0 L 111.0 134.5 L 113.1 137.8 L 115.5 140.9 L 118.2 143.8 L 121.1 146.5 L 124.2 148.9 L 127.5 151.0 L 131.0 152.8 L 134.6 154.3 L 138.4 155.5 L 142.2 156.3 L 146.1 156.8 L 150.0 157.0 L 153.9 156.8 L 157.8 156.3 L 161.6 155.5 L 165.4 154.3 L 169.0 152.8 L 172.5 151.0 L 175.8 148.9 L 178.9 146.5 L 181.8 143.8 L 184.5 140.9 L 186.9 137.8 L 189.0 134.5 L 190.8 131.0 L 192.3 127.4 L 193.5 123.6 L 194.3 119.8 L 194.8 115.9 L 195.0 112.0" fill="none" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <path d="M 240.0 112.0 L 239.7 104.2 L 238.6 96.4 L 236.9 88.7 L 234.6 81.2 L 231.6 74.0 L 227.9 67.0 L 223.7 60.4 L 218.9 54.1 L 213.6 48.4 L 207.9 43.1 L 201.6 38.3 L 195.0 34.1 L 188.0 30.4 L 180.8 27.4 L 173.3 25.1 L 165.6 23.4 L 157.8 22.3 L 150.0 22.0 L 142.2 22.3 L 134.4 23.4 L 126.7 25.1 L 119.2 27.4 L 112.0 30.4 L 105.0 34.1 L 98.4 38.3 L 92.1 43.1 L 86.4 48.4 L 81.1 54.1 L 76.3 60.4 L 72.1 67.0 L 68.4 74.0 L 65.4 81.2 L 63.1 88.7 L 61.4 96.4 L 60.3 104.2 L 60.0 112.0 L 60.3 119.8 L 61.4 127.6 L 63.1 135.3 L 65.4 142.8 L 68.4 150.0 L 72.1 157.0 L 76.3 163.6 L 81.1 169.9 L 86.4 175.6 L 92.1 180.9 L 98.4 185.7 L 105.0 189.9 L 112.0 193.6 L 119.2 196.6 L 126.7 198.9 L 134.4 200.6 L 142.2 201.7 L 150.0 202.0 L 157.8 201.7 L 165.6 200.6 L 173.3 198.9 L 180.8 196.6 L 188.0 193.6 L 195.0 189.9 L 201.6 185.7 L 207.9 180.9 L 213.6 175.6 L 218.9 169.9 L 223.7 163.6 L 227.9 157.0 L 231.6 150.0 L 234.6 142.8 L 236.9 135.3 L 238.6 127.6 L 239.7 119.8 L 240.0 112.0" fill="none" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <line x1="184.5" y1="83.1" x2="169.0" y2="64.7" stroke="var(--X)" stroke-width="2.2" fill="none" marker-end="url(#mgx2lugar)"/>
+  <circle cx="184.5" cy="83.1" r="3" fill="var(--acc)"/>
+  <line x1="113.1" y1="137.8" x2="126.9" y2="157.5" stroke="var(--X)" stroke-width="2.2" fill="none" marker-end="url(#mgx2lugar)"/>
+  <circle cx="113.1" cy="137.8" r="3" fill="var(--acc)"/>
+  <line x1="201.6" y1="38.3" x2="182.0" y2="24.5" stroke="var(--X)" stroke-width="2.2" fill="none" marker-end="url(#mgx2lugar)"/>
+  <circle cx="201.6" cy="38.3" r="3" fill="var(--acc)"/>
+  <line x1="92.1" y1="43.1" x2="73.8" y2="58.5" stroke="var(--X)" stroke-width="2.2" fill="none" marker-end="url(#mgx2lugar)"/>
+  <circle cx="92.1" cy="43.1" r="3" fill="var(--acc)"/>
+  <line x1="195.0" y1="189.9" x2="215.8" y2="177.9" stroke="var(--X)" stroke-width="2.2" fill="none" marker-end="url(#mgx2lugar)"/>
+  <circle cx="195.0" cy="189.9" r="3" fill="var(--acc)"/>
+  <line x1="25" y1="112" x2="150" y2="112" stroke="var(--A)" stroke-width="4.5"/>
+  <line x1="120" y1="112" x2="120" y2="127.9" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbx2lugar)"/>
+  <line x1="85" y1="112" x2="85" y2="139.4" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbx2lugar)"/>
+  <line x1="50" y1="112" x2="50" y2="151.0" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbx2lugar)"/>
+  <circle cx="150" cy="112" r="6" fill="var(--E)" fill-opacity="0.2" stroke="var(--E)" stroke-width="1.5"/>
+  <circle cx="150" cy="112" r="2" fill="var(--E)"/>
+  <text x="162" y="104" class="sm bd" text-anchor="start" style="fill:var(--E)">Ω (hacia el lector)</text>
+  <text x="88" y="102" class="sm bd" text-anchor="middle" style="fill:var(--A)">z = 0, y &lt; 0</text>
+  <text x="88" y="182" class="sm" text-anchor="middle" style="fill:var(--A)">v paralela a −OZ</text>
+  <text x="268" y="22" class="sm" text-anchor="end">vista desde +OX</text>
+</svg>

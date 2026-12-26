@@ -8,8 +8,8 @@
   },
   "2": {
    "lema": "Cinemática de los sistemas",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "Un sólido indeformable queda descrito en cada instante por su grupo cinemático $(\\vec v_O,\\vec\\omega)$: $\\vec v_P=\\vec v_O+\\vec\\omega\\times\\overrightarrow{OP}$ y $\\vec a_P=\\vec a_O+\\dot{\\vec\\omega}\\times\\vec r+\\vec\\omega\\times(\\vec\\omega\\times\\vec r)$. $\\vec\\omega$ y $\\vec v\\cdot\\vec\\omega$ son invariantes; el movimiento es helicoidal alrededor del eje instantáneo, donde $\\vec v=\\vec v_d\\parallel\\vec\\omega$, y varias rotaciones se reducen a $\\vec\\Omega=\\sum\\vec\\omega_i$.",
+   "ojo": "El orden es $\\vec\\omega\\times\\vec r$ (no $\\vec r\\times\\vec\\omega$); $v_d$ es la proyección de $\\vec v_O$ sobre $\\vec\\omega$, no su módulo; la aceleración tiene término centrípeto aunque $\\omega$ sea constante; en el eje la velocidad no es nula salvo que $v_d=0$."
   },
   "3": {
    "lema": "Cinemática del movimiento relativo",

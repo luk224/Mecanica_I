@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Rueda que rueda sin deslizar: velocidades y aceleración",
+  "metodo": "$v=0$ en el contacto; $\\vec v_P=\\vec v_C+\\vec\\omega\\times\\vec r$; $\\vec a_P=\\vec a_C+\\dot{\\vec\\omega}\\times\\vec r+\\vec\\omega\\times(\\vec\\omega\\times\\vec r)$"
+ },
+ "id": "p2",
+ "etiqueta": "P2",
+ "titulo": "Rueda que rueda sin deslizar: velocidades y aceleración del contacto",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §1.9, p. 42; §1.11, p. 48; §1.13, p. 50; §1.15, p. 53)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Toma el centro $C$ como punto de reducción: $\\vec v_P=\\vec v_C+\\vec\\omega\\times\\overrightarrow{CP}$. Que el contacto esté en reposo da $v_C=\\omega R$.",
+  "Para el punto más alto y para el extremo del radio horizontal, calcula $\\vec\\omega\\times\\overrightarrow{CP}$ con los ejes $x$ (avance), $z$ (vertical) e $y$ (hacia dentro del papel).",
+  "La aceleración del contacto no es nula aunque su velocidad sí: usa [1.26] con $\\vec a_C=\\vec0$ y $\\dot{\\vec\\omega}=\\vec0$."
+ ]
+}

@@ -1,0 +1,50 @@
+<p class="enun">Un sólido indeformable está sometido en un cierto instante a las siguientes rotaciones: $\vec\omega_1=\vec\imath-2\vec\jmath-\vec k$, $\vec\omega_2=-\vec\imath+4\vec\jmath-\vec k$ y $\vec\omega_3=\vec\imath-\vec\jmath+3\vec k$, aplicadas en los puntos $A(1,0,0)$, $B(0,1,0)$ y $C(0,0,1)$, respectivamente. Determinar: a) rotación instantánea del sistema; b) velocidad de deslizamiento mínimo; c) eje instantáneo de rotación. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+  {{fig:x1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$\vec\omega_1=(1,-2,-1)$ en $A(1,0,0)$; $\ \vec\omega_2=(-1,4,-1)$ en $B(0,1,0)$; $\ \vec\omega_3=(1,-1,3)$ en $C(0,0,1)$</li>
+      <li>El enunciado no da unidades: los resultados quedan en las unidades de los datos</li>
+      <li>Incógnitas: $\vec\Omega$, $v_d$ y la recta del eje</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: composición de rotaciones $\vec\Omega=\sum\vec\omega_i$ (U §1.14, p. 51)</li>
+      <li>Base: $\vec v_P=\vec\omega\times\overrightarrow{AP}$ [1.23] $\Rightarrow$ $\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$ (una por cada rotación, se suman)</li>
+      <li>Base: $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ (U [1.25]) $\Rightarrow$ $v_d=\vec v_O\cdot\vec\Omega/|\vec\Omega|$ (proyección; U §1.12) y eje: $\vec v_P\parallel\vec\Omega$ (U §1.15, p. 52)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\omega_i$ rotación aplicada en $A_i$; $\vec\Omega$ rotación resultante; $\vec v_O$ velocidad del origen; $v_d$ velocidad de deslizamiento.</p></div>
+  <p><b>Planteamiento.</b> Ejes fijos $OXYZ$. Reducimos el sistema de rotaciones al origen $O$: hallamos el grupo cinemático $(\vec v_O,\vec\Omega)$ y con él el deslizamiento y el eje.</p>
+  <ol class="steps">
+    <li><b>a) Rotación instantánea.</b> Las rotaciones se suman como vectores deslizantes:
+      $$\vec\Omega=\vec\omega_1+\vec\omega_2+\vec\omega_3=(1-1+1)\vec\imath+(-2+4-1)\vec\jmath+(-1-1+3)\vec k$$
+      $$\mathbf{\vec\Omega=\vec\imath+\vec\jmath+\vec k},\qquad|\vec\Omega|=\sqrt3\approx1{,}732$$</li>
+    <li><b>Velocidad que cada rotación da a $O$.</b> Una rotación aplicada en $A$ mueve $O$ con $\vec\omega\times\overrightarrow{AO}$ (el vector va <b>del punto de aplicación al punto cuya velocidad buscamos</b>): $\overrightarrow{AO}=-\vec\imath$, $\overrightarrow{BO}=-\vec\jmath$, $\overrightarrow{CO}=-\vec k$.
+      $$\vec\omega_1\times\overrightarrow{AO}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\1&-2&-1\\-1&0&0\end{vmatrix}=\vec\jmath-2\vec k$$
+      $$\vec\omega_2\times\overrightarrow{BO}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\-1&4&-1\\0&-1&0\end{vmatrix}=-\vec\imath+\vec k$$
+      $$\vec\omega_3\times\overrightarrow{CO}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\1&-1&3\\0&0&-1\end{vmatrix}=\vec\imath+\vec\jmath$$</li>
+    <li><b>Velocidad de $O$</b> (suma de las tres):
+      $$\vec v_O=(0-1+1)\vec\imath+(1+0+1)\vec\jmath+(-2+1+0)\vec k=\mathbf{2\vec\jmath-\vec k}$$</li>
+    <li><b>b) Deslizamiento mínimo.</b> La proyección de la velocidad sobre $\vec\Omega$ es la misma en todos los puntos (segundo invariante); en el eje es toda la velocidad:
+      $$v_d=\frac{\vec v_O\cdot\vec\Omega}{|\vec\Omega|}=\frac{0\cdot1+2\cdot1+(-1)\cdot1}{\sqrt3}\ \Rightarrow\ \mathbf{v_d=\frac1{\sqrt3}\approx0{,}577}$$
+      $$\vec v_d=v_d\,\frac{\vec\Omega}{|\vec\Omega|}=\tfrac13(\vec\imath+\vec\jmath+\vec k)$$
+      <span class="por">Es distinta de cero: el movimiento instantáneo es helicoidal, no hay ningún punto en reposo.</span></li>
+    <li><b>c) Velocidad de un punto genérico</b> $P(x,y,z)$:
+      $$\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}=(z-y)\,\vec\imath+(2+x-z)\,\vec\jmath+(-1+y-x)\,\vec k$$</li>
+    <li><b>Condición de eje: $\vec v_P\parallel\vec\Omega$.</b> Como $\Omega_x=\Omega_y=\Omega_z=1$, las tres componentes son iguales:
+      $$z-y=2+x-z=-1+y-x$$</li>
+    <li><b>Ponerlo como recta.</b> Las tres componentes suman $1$ y son iguales, así que cada una vale $\tfrac13$ (coincide con $\vec v_d$). De la tercera, $y-x=\tfrac43$; de la segunda, $z-x=\tfrac53$:
+      $$\mathbf{x=y-\frac43=z-\frac53}$$
+      <span class="por">Recta de dirección $(1,1,1)$ que pasa por $\left(0,\tfrac43,\tfrac53\right)$.</span></li>
+    <li><b>Comprobación</b> en ese punto: $\ \vec v=\left(\tfrac53-\tfrac43,\ 2-\tfrac53,\ -1+\tfrac43\right)=\left(\tfrac13,\tfrac13,\tfrac13\right)=\vec v_d$ ✓</li>
+  </ol>
+  {{fig:x1-eje}}
+  <p><b>Resultado:</b> $\vec\Omega=\vec\imath+\vec\jmath+\vec k$; $v_d=1/\sqrt3\approx0{,}577$; eje: $x=y-\tfrac43=z-\tfrac53$.</p>
+  <div class="recipe"><b>Receta:</b> suma las rotaciones; calcula $\vec v_O$ con $\vec\omega_i\times\overrightarrow{A_iO}$; proyecta $\vec v_O$ sobre $\vec\Omega$ ($v_d$); impón $\vec v_P\parallel\vec\Omega$ (eje).</div>
+  <div class="recipe"><b>Error típico:</b> usar $\overrightarrow{OA}$ en vez de $\overrightarrow{AO}$ (cambia el signo de $\vec v_O$). Otro: en el paso 5 multiplicar por el unitario $\vec\Omega/|\vec\Omega|$ en lugar de por $\vec\Omega$; el unitario solo sirve para proyectar.</div>
+
+  <p class="tambien"><b>Es también el ejercicio 1.4 del libro:</b> mismos vectores y puntos <span class="src" data-l="E" data-ref="U Ejercicio 1.4, p. 55 (sol. pp. 63-64)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento (0,5) · a) rotación instantánea (0,5) · velocidad de $O$ (1) · b) deslizamiento (0,5) · c) eje (1). Dentro de cada apartado conviene cuidar en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> ejes, reducción al origen y qué teoremas usas ($\vec\Omega=\sum\vec\omega_i$, invariantes).</li><li><b>Ecuaciones (≈40 %):</b> los tres productos $\vec\omega_i\times\overrightarrow{A_iO}$ y la condición de paralelismo.</li><li><b>Resultado y unidades (≈30 %):</b> $\vec\Omega=(1,1,1)$, $v_d=1/\sqrt3$ y la recta del eje; comprobar un punto.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>

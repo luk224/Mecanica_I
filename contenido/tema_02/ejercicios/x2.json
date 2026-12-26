@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "3 convoc.",
+  "tipo": "Eje instantáneo conocido y la velocidad de un punto",
+  "metodo": "$\\vec\\Omega=\\Omega\\vec u$, $\\vec v_O=v_d\\vec u$; un punto da las dos incógnitas; lugar geométrico imponiendo componentes a $\\vec v_P$"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Sólido con el semieje $OX$ como eje instantáneo y un punto con velocidad conocida",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2022 (2ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Si el eje es $OX$, la rotación va según $\\vec\\imath$, y la velocidad de los puntos del eje (por ejemplo $O$) también: $\\vec\\Omega=\\Omega\\vec\\imath$, $\\vec v_O=v_d\\vec\\imath$.",
+  "Escribe $\\vec v_A=\\vec v_O+\\vec\\Omega\\times\\overrightarrow{OA}$ con $A(4,0,2)$ y compara con $-10\\,\\vec\\jmath$: salen dos ecuaciones y dos incógnitas.",
+  "Para el lugar geométrico escribe $\\vec v_P(x,y,z)$ con los valores hallados y pide que su componente $\\vec\\jmath$ sea nula y la $\\vec k$ negativa."
+ ]
+}

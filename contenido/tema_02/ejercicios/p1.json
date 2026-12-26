@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Grupo cinemático dado: velocidad de un punto, deslizamiento y eje",
+  "metodo": "$\\vec v_P=\\vec v_O+\\vec\\Omega\\times\\overrightarrow{OP}$; $v_d=\\vec v_O\\cdot\\vec\\Omega/|\\vec\\Omega|$; eje: $\\vec v_P\\parallel\\vec\\Omega$"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "De $(\\vec v_O,\\vec\\Omega)$ a la velocidad de un punto, el deslizamiento y el eje",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §1.11, p. 48; §1.12, p. 50; §1.15, p. 52)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Escribe $\\vec v_P=\\vec v_O+\\vec\\Omega\\times\\overrightarrow{OP}$ con $\\overrightarrow{OP}=(2,1,0)$ y calcula el producto vectorial con el determinante.",
+  "El deslizamiento es la proyección de $\\vec v_O$ sobre $\\vec\\Omega$: producto escalar entre el módulo de $\\vec\\Omega$.",
+  "Para el eje, pon $\\vec v_P(x,y,z)=\\lambda\\vec\\Omega$ y fíjate en qué componentes tienen que ser nulas."
+ ]
+}

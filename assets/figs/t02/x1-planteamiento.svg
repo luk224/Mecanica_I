@@ -1,0 +1,22 @@
+<svg class="fig" viewBox="0 0 330 200" width="100%" role="img" aria-label="Tres rotaciones aplicadas en los puntos A, B y C de los ejes coordenados">
+  <defs><marker id="max1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="150.0" y1="128.0" x2="93.0" y2="169.0" stroke="var(--fg)" stroke-width="1.8" fill="none" marker-end="url(#mfx1planteamie)"/>
+  <text x="107.0" y="175.0" class="sm" text-anchor="middle">x</text>
+  <line x1="150.0" y1="128.0" x2="279.6" y2="128.0" stroke="var(--fg)" stroke-width="1.8" fill="none" marker-end="url(#mfx1planteamie)"/>
+  <text x="287.6" y="132.0" class="sm" text-anchor="middle">y</text>
+  <line x1="150.0" y1="128.0" x2="150.0" y2="30.8" stroke="var(--fg)" stroke-width="1.8" fill="none" marker-end="url(#mfx1planteamie)"/>
+  <text x="141.0" y="34.8" class="sm" text-anchor="middle">z</text>
+  <circle cx="120.0" cy="149.6" r="4.5" fill="var(--acc)"/>
+  <text x="110.0" y="163.6" class="sm bd" text-anchor="middle">A</text>
+  <circle cx="204.0" cy="128.0" r="4.5" fill="var(--acc)"/>
+  <text x="210.0" y="144.0" class="sm bd" text-anchor="middle">B</text>
+  <circle cx="150.0" cy="74.0" r="4.5" fill="var(--acc)"/>
+  <text x="140.0" y="72.0" class="sm bd" text-anchor="middle">C</text>
+  <line x1="120.0" y1="149.6" x2="74.5" y2="174.5" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbx1planteamie)"/>
+  <text x="68.5" y="180.5" class="sm bd" text-anchor="end" style="fill:var(--A)">ω<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <line x1="204.0" y1="128.0" x2="285.2" y2="138.7" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbx1planteamie)"/>
+  <text x="293.2" y="142.7" class="sm bd" text-anchor="start" style="fill:var(--A)">ω<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <line x1="150.0" y1="74.0" x2="122.3" y2="27.7" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbx1planteamie)"/>
+  <text x="130.3" y="23.7" class="sm bd" text-anchor="start" style="fill:var(--A)">ω<tspan dy="3" font-size="9">3</tspan><tspan dy="-3"></tspan></text>
+  <text x="162.0" y="142.0" class="sm bd" text-anchor="start">O</text>
+</svg>

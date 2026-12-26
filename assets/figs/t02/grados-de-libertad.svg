@@ -1,0 +1,19 @@
+<svg class="fig" viewBox="0 0 330 228" width="100%" role="img" aria-label="Tres puntos no alineados fijan la posición de un sólido indeformable">
+  <defs><marker id="magradosdelibe" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbgradosdelibe" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmgradosdelibe" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mggradosdelibe" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpgradosdelibe" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfgradosdelibe" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 55 125 C 38 62 118 28 192 42 C 262 52 302 100 272 150 C 240 192 118 188 55 125 Z" fill="var(--mut)" fill-opacity=".10" stroke="var(--mut)" stroke-width="1.4"/>
+  <line x1="95" y1="128" x2="245" y2="140" stroke="var(--A)" stroke-width="2"/>
+  <line x1="245" y1="140" x2="170" y2="66" stroke="var(--A)" stroke-width="2"/>
+  <line x1="95" y1="128" x2="170" y2="66" stroke="var(--A)" stroke-width="2"/>
+  <circle cx="95" cy="128" r="4.5" fill="var(--acc)"/>
+  <circle cx="245" cy="140" r="4.5" fill="var(--acc)"/>
+  <circle cx="170" cy="66" r="4.5" fill="var(--acc)"/>
+  <text x="85" y="133" class="sm bd" text-anchor="end">A</text>
+  <text x="255" y="145" class="sm bd" text-anchor="start">B</text>
+  <text x="170" y="56" class="sm bd" text-anchor="middle">C</text>
+  <text x="170" y="152" class="sm bd" text-anchor="middle" style="fill:var(--A)">d<tspan dy="3" font-size="9">AB</tspan><tspan dy="-3"></tspan></text>
+  <text x="222" y="98" class="sm bd" text-anchor="start" style="fill:var(--A)">d<tspan dy="3" font-size="9">BC</tspan><tspan dy="-3"></tspan></text>
+  <text x="118" y="92" class="sm bd" text-anchor="end" style="fill:var(--A)">d<tspan dy="3" font-size="9">AC</tspan><tspan dy="-3"></tspan></text>
+  <text x="165" y="20" class="sm" text-anchor="middle">sólido indeformable</text>
+  <text x="165" y="207" class="sm bd" text-anchor="middle">9 coordenadas de A, B, C</text>
+  <text x="165" y="222" class="sm bd" text-anchor="middle">− 3 distancias constantes = 6 grados de libertad</text>
+</svg>

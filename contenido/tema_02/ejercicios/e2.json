@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "U 1.5",
+  "tipo": "Eje impuesto: rotación incógnita",
+  "metodo": "$\\vec\\Omega$ paralela al eje; $\\vec v_P\\parallel\\vec\\Omega$ en un punto del eje; sobre él, $\\vec v=\\vec v_d$"
+ },
+ "id": "e2",
+ "etiqueta": "E2",
+ "titulo": "Rotación que hay que aplicar para que el eje instantáneo sea una recta dada",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 1.5, p. 55 (sol. pp. 64-65)",
+  "txt": "E"
+ },
+ "pistas": [
+  "El eje instantáneo es paralelo a $\\vec\\Omega$: la recta $x=0$, $y=3$ es paralela a $OZ$, luego $\\vec\\omega$ solo puede tener componente $z$.",
+  "Toma un punto del eje, por ejemplo $P(0,3,0)$, y suma las velocidades que le dan las tres rotaciones: $\\sum\\vec\\omega_i\\times\\overrightarrow{A_iP}$.",
+  "Impón que $\\vec v_P$ sea paralela a $OZ$ (sin componente $\\vec\\imath$) y despeja $\\omega$."
+ ]
+}

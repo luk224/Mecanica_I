@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "Jun 2025 · U 1.4",
+  "tipo": "Varias rotaciones aplicadas en puntos distintos",
+  "metodo": "$\\vec\\Omega=\\sum\\vec\\omega_i$; $\\vec v_O=\\sum\\vec\\omega_i\\times\\overrightarrow{A_iO}$; $v_d$ = proyección; eje: $\\vec v_P\\parallel\\vec\\Omega$"
+ },
+ "id": "x1",
+ "etiqueta": "X1",
+ "titulo": "Tres rotaciones aplicadas en $A$, $B$ y $C$",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2025 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "La rotación instantánea es la suma de las tres. Para la velocidad de $O$, cada rotación $\\vec\\omega_i$ aplicada en $A_i$ aporta $\\vec\\omega_i\\times\\overrightarrow{A_iO}$.",
+  "El deslizamiento es la proyección de $\\vec v_O$ sobre $\\vec\\Omega$: producto escalar entre $|\\vec\\Omega|$.",
+  "El eje es el lugar de los puntos con $\\vec v_P\\parallel\\vec\\Omega$; como $\\vec\\Omega=(1,1,1)$, las tres componentes de $\\vec v_P$ han de ser iguales."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "Sept 2015",
+  "tipo": "Giro propio y giro del centro: rodadura pura, axoides",
+  "metodo": "$\\vec\\Omega_T=\\vec\\omega+\\vec\\Omega$; $d=v_C/|\\vec\\Omega_T|$; corte de los dos ejes de giro = vértice; conos"
+ },
+ "id": "x4",
+ "etiqueta": "X4",
+ "titulo": "Esfera con rodadura pura: distancia al eje y axoides",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2015 (reserva) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "El centro $C$ solo se mueve por el giro $\\Omega$ (está en el eje del giro propio): $v_C=\\Omega R$. «Rodadura pura» significa velocidad de deslizamiento nula.",
+  "La rotación total es $\\vec\\Omega_T=\\vec\\omega+\\vec\\Omega$, con el ángulo $\\theta$ entre ambos. La distancia del eje instantáneo al centro es $d=v_C/|\\vec\\Omega_T|$.",
+  "El eje de la esfera corta a $OZ$ en un punto $V$ que está siempre en reposo: es el vértice de los dos conos (axoides)."
+ ]
+}

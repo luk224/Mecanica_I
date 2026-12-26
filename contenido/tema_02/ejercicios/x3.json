@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc.",
+  "tipo": "Rodadura con un punto fijo: eje, rotación y conos",
+  "metodo": "Dos puntos de velocidad nula (contacto y punto fijo) dan el eje; $\\vec\\Omega=\\vec\\omega+\\vec\\omega_z$; conos por ángulos"
+ },
+ "id": "x3",
+ "etiqueta": "X3",
+ "titulo": "Disco que rueda sin deslizar sobre un carril circular",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2024 (2ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "El disco gira alrededor de su eje y a la vez da vueltas al carril. Busca puntos de velocidad nula: el de contacto $M$ y el punto $P$ en que el eje del disco corta a la vertical por el centro del carril.",
+  "La recta $MP$ es el eje instantáneo. Para $\\vec\\Omega$ compón $\\vec\\omega$ (según $CP$) con $\\vec\\omega_z$ (según $OZ$) e impón $v_M=0$.",
+  "Los conos tienen vértice $P$. Cada uno queda definido por el ángulo que forma $MP$ con su eje: $OZ$ el fijo, $PC$ el móvil."
+ ]
+}

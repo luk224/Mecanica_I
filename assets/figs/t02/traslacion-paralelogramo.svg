@@ -1,0 +1,24 @@
+<svg class="fig" viewBox="0 0 330 190" width="100%" role="img" aria-label="Traslación: el vector PQ se mantiene equipolente y todos los puntos tienen la misma velocidad">
+  <defs><marker id="matraslacionpa" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbtraslacionpa" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmtraslacionpa" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgtraslacionpa" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mptraslacionpa" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mftraslacionpa" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 30 158.8 L 35 158.0 L 40 157.1 L 45 156.1 L 50 155.0 L 55 153.9 L 60 152.7 L 65 151.4 L 70 150.0 L 75 148.6 L 80 147.0 L 85 145.5 L 90 143.8 L 95 142.1 L 100 140.2 L 105 138.4 L 110 136.4 L 115 134.4 L 120 132.2 L 125 130.1 L 130 127.8 L 135 125.5 L 140 123.1 L 145 120.6 L 150 118.0 L 155 115.4 L 160 112.6 L 165 109.9 L 170 107.0 L 175 104.1 L 180 101.0 L 185 98.0 L 190 94.8 L 195 91.6 L 200 88.2 L 205 84.9" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <path d="M 90 83.8 L 95 83.0 L 100 82.1 L 105 81.1 L 110 80.0 L 115 78.9 L 120 77.7 L 125 76.4 L 130 75.0 L 135 73.6 L 140 72.0 L 145 70.5 L 150 68.8 L 155 67.1 L 160 65.2 L 165 63.4 L 170 61.4 L 175 59.4 L 180 57.2 L 185 55.1 L 190 52.8 L 195 50.5 L 200 48.1 L 205 45.6 L 210 43.0 L 215 40.4 L 220 37.6 L 225 34.9 L 230 32.0 L 235 29.1 L 240 26.0 L 245 23.0 L 250 19.8 L 255 16.6 L 260 13.2 L 265 9.9" fill="none" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="70" y1="150.0" x2="130" y2="75.0" stroke="var(--mut)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="150" y1="118.0" x2="210" y2="43.0" stroke="var(--mut)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="70" y1="150.0" x2="150" y2="118.0" stroke="var(--A)" stroke-width="1.2"/>
+  <line x1="130" y1="75.0" x2="210" y2="43.0" stroke="var(--A)" stroke-width="1.2"/>
+  <line x1="70" y1="150.0" x2="114.2" y2="137.3" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgtraslacionpa)"/>
+  <line x1="130" y1="75.0" x2="174.2" y2="62.3" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgtraslacionpa)"/>
+  <circle cx="70" cy="150.0" r="3.5" fill="var(--fg)"/>
+  <circle cx="150" cy="118.0" r="3.5" fill="var(--fg)"/>
+  <circle cx="130" cy="75.0" r="3.5" fill="var(--fg)"/>
+  <circle cx="210" cy="43.0" r="3.5" fill="var(--fg)"/>
+  <text x="64" y="166.0" class="sm bd" text-anchor="end">P<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="153" y="135.0" class="sm bd" text-anchor="start">P<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="122" y="69.0" class="sm bd" text-anchor="end">Q<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="213" y="35.0" class="sm bd" text-anchor="start">Q<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="117.2" y="149.3" class="sm bd" text-anchor="start" style="fill:var(--X)">v<tspan dy="3" font-size="9">P</tspan><tspan dy="-3"></tspan></text>
+  <text x="177.2" y="76.3" class="sm bd" text-anchor="start" style="fill:var(--X)">v<tspan dy="3" font-size="9">Q</tspan><tspan dy="-3"></tspan></text>
+  <text x="272" y="150" class="sm" text-anchor="middle">P<tspan dy="3" font-size="9">1</tspan><tspan dy="-3">Q</tspan><tspan dy="3" font-size="9">1</tspan><tspan dy="-3"> ∥ P</tspan><tspan dy="3" font-size="9">2</tspan><tspan dy="-3">Q</tspan><tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="272" y="164" class="sm" text-anchor="middle">(paralelogramo)</text>
+  <text x="272" y="100" class="sm bd" text-anchor="middle" style="fill:var(--X)">v<tspan dy="3" font-size="9">P</tspan><tspan dy="-3"> = v</tspan><tspan dy="3" font-size="9">Q</tspan><tspan dy="-3"></tspan></text>
+</svg>

@@ -1,0 +1,34 @@
+<p class="enun">Sobre un sistema indeformable actúan tres rotaciones. Dos de ellas tienen igual módulo, $\omega$, sentidos opuestos y sus líneas de acción son paralelas y están separadas una distancia $d$. La tercera tiene de módulo $\Omega$ y su línea de acción corta a las otras dos formando un ángulo $\pi/2-\alpha$. Calcular: a) la rotación resultante; b) el eje instantáneo de rotación.</p>
+  {{fig:e3-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y planteamiento</span>
+    <ul>
+      <li>Par: $-\omega\,\vec\jmath$ en la recta por $O$ y $+\omega\,\vec\jmath$ en la recta paralela por $D(d,0,0)$; tercera: $\vec\Omega=\Omega(\cos\alpha\,\vec\imath+\operatorname{sen}\alpha\,\vec\jmath)$ por $O$, con $0\le\alpha\lt\pi/2$</li>
+      <li>Como la tercera línea corta a las otras dos, las tres están en un plano: lo tomamos como $XOY$</li>
+      <li>Incógnitas: rotación resultante y eje instantáneo</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega=\sum\vec\omega_i$ (U §1.14, p. 51)</li>
+      <li>Base: [1.23] $\Rightarrow$ $\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$; con $\vec\Omega=\vec0$ da el par de rotaciones $=$ traslación $\omega d$ (U §1.14, p. 51)</li>
+      <li>Base: [1.25] $\Rightarrow$ eje: $\vec v_P\parallel\vec\Omega$ (U §1.15)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\omega$ módulo de cada rotación del par; $d$ separación; $\Omega$ y $\alpha$ módulo y ángulo de la tercera rotación; $D$ punto de la segunda recta del par.</p></div>
+  <ol class="steps">
+    <li><b>a) Resultante.</b> El par se cancela:
+      $$\vec\Omega_{\text{res}}=\omega\vec\jmath-\omega\vec\jmath+\vec\Omega\ \Rightarrow\ \mathbf{\vec\Omega_{\text{res}}=\Omega(\cos\alpha\,\vec\imath+\operatorname{sen}\alpha\,\vec\jmath)}$$</li>
+    <li><b>Velocidad de $O$.</b> Las dos rotaciones aplicadas en $O$ no lo mueven; solo cuenta la de $D$:
+      $$\vec v_O=\omega\vec\jmath\times\overrightarrow{DO}=\omega\vec\jmath\times(-d\,\vec\imath)=\omega d\,\vec k$$
+      <span class="por">El par equivale a una traslación perpendicular al plano, de módulo $\omega d$.</span></li>
+    <li><b>Deslizamiento:</b> $\vec v_O\cdot\vec\Omega=0$, luego $v_d=0$. Los puntos del eje tendrán <b>velocidad nula</b>.</li>
+    <li><b>Velocidad de $P(x,y,z)$:</b>
+      $$\vec v_P=\omega d\,\vec k+\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\\Omega\cos\alpha&\Omega\operatorname{sen}\alpha&0\\x&y&z\end{vmatrix}$$
+      $$=z\,\Omega\operatorname{sen}\alpha\,\vec\imath-z\,\Omega\cos\alpha\,\vec\jmath+\left[\omega d+\Omega(y\cos\alpha-x\operatorname{sen}\alpha)\right]\vec k$$</li>
+    <li><b>b) Anular las tres componentes.</b> Las dos primeras no pueden anularse a la vez si no es con $z=0$ ($\operatorname{sen}\alpha$ y $\cos\alpha$ no son nulos a la vez). De la tercera:
+      $$\mathbf{z=0,\qquad x\operatorname{sen}\alpha-y\cos\alpha=\frac{\omega d}{\Omega}}$$</li>
+    <li><b>Qué significa.</b> Es una recta paralela a la línea de $\vec\Omega$, en el mismo plano y a distancia $\omega d/\Omega$ de ella: el par no cambia la rotación, solo <b>traslada el eje</b>.</li>
+    <li><b>Ejemplo numérico</b> ($\omega=2$ rad/s, $\Omega=4$ rad/s, $d=0{,}6$ m, $\alpha=30^\circ$): la distancia es $\dfrac{2\cdot0{,}6}{4}=0{,}3$ m; el eje corta a $OX$ en $x=\dfrac{0{,}3}{\operatorname{sen}30^\circ}=0{,}6$ m (justo en $D$) y a $OY$ en $y=-\dfrac{0{,}3}{\cos30^\circ}\approx-0{,}346$ m.</li>
+  </ol>
+  {{fig:e3-eje}}
+  <p><b>Resultado:</b> $\vec\Omega_{\text{res}}=\vec\Omega$ (el par no la modifica); eje: recta $z=0$, $\ x\operatorname{sen}\alpha-y\cos\alpha=\omega d/\Omega$, paralela a $\vec\Omega$, con $v_d=0$.</p>
+  <div class="recipe"><b>Receta:</b> sustituye cada par por su traslación $\omega d$ (perpendicular al plano del par) y busca dónde la compensa $\vec\Omega\times\overrightarrow{OP}$.</div>
+  <div class="recipe"><b>Error típico:</b> creer que, como el par tiene resultante nula, no influye: no cambia $\vec\Omega$, pero sí las velocidades y la posición del eje. Si se intercambian los sentidos del par, el eje queda al otro lado de la línea de $\vec\Omega$, a la misma distancia.</div>

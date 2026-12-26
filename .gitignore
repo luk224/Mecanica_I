@@ -11,3 +11,6 @@ assets/img/pag_tmp*.png
 
 # Copias temporales de las pruebas en navegador
 temas/_tmp_*.html
+
+# borradores internos de soluciones del tema 2 (con notas sobre fuentes)
+fuentes_txt/soluciones_tema02.md

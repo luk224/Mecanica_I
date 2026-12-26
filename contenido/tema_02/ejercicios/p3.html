@@ -1,0 +1,17 @@
+<p class="enun">Una esfera apoyada en una mesa horizontal tiene, en el punto de contacto $O$, la rotación $\vec\Omega=3\,\vec\imath+4\,\vec\jmath+2\,\vec k$ rad/s ($\vec k$ vertical hacia arriba) y $\vec v_O=\vec0$. Calcular: a) las rotaciones de pivotamiento y de rodadura; b) si hay deslizamiento; c) si sería posible $\vec v_O=(1,-2,0{,}5)$ m/s en lugar de $\vec0$; d) la rotación que daría rodadura sin pivotamiento con la misma rodadura.</p>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [1.25] en el contacto $\Rightarrow$ $\vec\Omega=\vec\Omega_p+\vec\Omega_r$: pivotamiento según la normal común, rodadura en el plano tangente (U §1.16, p. 54)</li>
+      <li>$\vec v_O$ debe estar contenida en el plano tangente (U §1.16, pp. 53-54)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec n=\vec k$ normal común a la esfera y a la mesa en $O$.</p></div>
+  <ol class="steps">
+    <li><b>a) Descomposición.</b> La componente según la normal $\vec n=\vec k$ es el pivotamiento y la parte restante, contenida en el plano $XOY$, la rodadura:
+      $$\vec\Omega_p=(\vec\Omega\cdot\vec k)\,\vec k=\mathbf{2\,\vec k},\qquad\vec\Omega_r=\vec\Omega-\vec\Omega_p=\mathbf{3\,\vec\imath+4\,\vec\jmath},\qquad|\vec\Omega_r|=\sqrt{9+16}=\mathbf5\ \text{rad/s}$$</li>
+    <li><b>b) Deslizamiento.</b> $\vec v_O=\vec0$: no desliza. La esfera <b>rueda</b> con $5$ rad/s y <b>pivota</b> con $2$ rad/s a la vez.</li>
+    <li><b>c) $\vec v_O=(1,-2,0{,}5)$.</b> Tiene componente normal $0{,}5\ne0$: la esfera se separaría de la mesa (o la penetraría), contra la hipótesis de contacto. Con $\vec v_O=(1,-2,0)$ sí sería posible (con deslizamiento de $\sqrt5$ m/s).</li>
+    <li><b>d) Sin pivotar:</b> $\vec\Omega_p=\vec0$, es decir, $\vec\Omega=3\,\vec\imath+4\,\vec\jmath$ rad/s (solo rodadura, de $5$ rad/s).</li>
+  </ol>
+  <p><b>Resultado:</b> $\vec\Omega_p=2\vec k$ y $\vec\Omega_r=(3,4,0)$ ($5$ rad/s); no desliza (rueda y pivota); $\vec v_O$ con componente normal es imposible; para rodar sin pivotar, $\Omega_z=0$.</p>
+  <div class="recipe"><b>Receta:</b> en el contacto, proyecta $\vec\Omega$ sobre la normal común (pivotamiento) y sobre el plano tangente (rodadura). Comprueba que $\vec v_O$ no tiene componente normal.</div>
+  <div class="recipe"><b>Error típico:</b> pensar que «sin deslizar» ($\vec v_O=\vec0$) quiere decir «sin pivotar»: son condiciones distintas.</div>

@@ -1,0 +1,35 @@
+<p class="enun">Sobre un sistema indeformable actúan las rotaciones instantáneas $\vec\omega_1=2\vec\imath-3\vec\jmath$, aplicada en el punto $(2,0,0)$, y $\vec\omega_2=-2\vec\imath+3\vec\jmath+2\vec k$, aplicada en el punto $(0,6,0)$. Se desea que el eje instantáneo de rotación sea la recta $x=0$, $y=3$. Determinar: a) la rotación $\vec\omega$ que hay que aplicar al sistema en el origen de coordenadas; b) la velocidad de deslizamiento mínimo.</p>
+  {{fig:e2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$\vec\omega_1=(2,-3,0)$ en $(2,0,0)$; $\ \vec\omega_2=(-2,3,2)$ en $(0,6,0)$</li>
+      <li>Eje deseado: $x=0$, $y=3$ (paralelo a $OZ$). Sin unidades en el enunciado</li>
+      <li>Incógnitas: $\vec\omega$ (aplicada en $O$) y $v_d$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega=\sum\vec\omega_i$ (U §1.14, p. 51)</li>
+      <li>Base: $\vec v_P=\vec\omega\times\overrightarrow{AP}$ [1.23] $\Rightarrow$ $\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$</li>
+      <li>Base: [1.25] $\Rightarrow$ el eje es paralelo a $\vec\Omega$ y en él $\vec v\parallel\vec\Omega$ (U §1.15, p. 52); $\vec v$ en el eje $=\vec v_d$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\omega$ incógnita aplicada en $O$; $P$ un punto cualquiera del eje deseado; $\vec v_d$ velocidad de deslizamiento.</p></div>
+  <ol class="steps">
+    <li><b>Dirección de $\vec\Omega$.</b> La recta $x=0$, $y=3$ es paralela a $OZ$ y el eje siempre es paralelo a $\vec\Omega$. Con $\vec\omega=a\vec\imath+b\vec\jmath+\omega\vec k$:
+      $$\vec\Omega=\vec\omega_1+\vec\omega_2+\vec\omega=a\,\vec\imath+b\,\vec\jmath+(2+\omega)\vec k$$
+      Para que sea paralela a $OZ$: $a=b=0$, luego $\vec\omega=\omega\,\vec k$ y $\vec\Omega=(2+\omega)\vec k$.</li>
+    <li><b>Un punto del eje.</b> Tomamos $P(0,3,0)$. Vectores desde cada punto de aplicación hasta $P$:
+      $$\overrightarrow{O_1P}=(-2,3,0),\quad\overrightarrow{O_2P}=(0,-3,0),\quad\overrightarrow{OP}=(0,3,0)$$</li>
+    <li><b>Velocidad de $P$:</b>
+      $$\vec v_P=\vec\omega_1\times\overrightarrow{O_1P}+\vec\omega_2\times\overrightarrow{O_2P}+\vec\omega\times\overrightarrow{OP}$$
+      $$=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\2&-3&0\\-2&3&0\end{vmatrix}+\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\-2&3&2\\0&-3&0\end{vmatrix}+\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\0&0&\omega\\0&3&0\end{vmatrix}$$
+      $$=\vec0+(6\vec\imath+6\vec k)-3\omega\,\vec\imath=(6-3\omega)\vec\imath+6\vec k$$
+      <span class="por">El primer producto es nulo porque $\overrightarrow{O_1P}=-\vec\omega_1$: $P$ está en la línea de acción de $\vec\omega_1$.</span></li>
+    <li><b>a) $P$ está en el eje</b> si $\vec v_P\parallel\vec\Omega$, es decir, sin componente $\vec\imath$:
+      $$6-3\omega=0\ \Rightarrow\ \mathbf{\vec\omega=2\,\vec k},\qquad\vec\Omega=4\,\vec k$$</li>
+    <li><b>b) Deslizamiento.</b> La velocidad de un punto del eje ya es la de deslizamiento:
+      $$\mathbf{\vec v_d=6\,\vec k},\qquad v_d=6$$</li>
+    <li><b>Comprobación.</b> Con $\vec\omega=2\vec k$, el campo completo es $\vec v=(12-4y)\,\vec\imath+4x\,\vec\jmath+6\,\vec k$; es paralelo a $OZ$ solo si $x=0$ e $y=3$ ✓.</li>
+  </ol>
+  <p><b>Resultado:</b> $\vec\omega=2\,\vec k$ (rotación total $\vec\Omega=4\,\vec k$); $v_d=6$ (en la dirección de $OZ$).</p>
+  <div class="recipe"><b>Receta:</b> con el eje dado: (1) $\vec\Omega$ paralela al eje; (2) la velocidad de un punto del eje, también paralela. Lo que queda es el valor de $v_d$.</div>
+  <div class="recipe"><b>Error típico:</b> exigir $\vec v_P=\vec0$ en el eje. Solo valdría si no hubiera deslizamiento; aquí $6\,\vec k\neq\vec0$ para cualquier $\omega$.</div>

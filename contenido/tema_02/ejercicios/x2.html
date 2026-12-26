@@ -1,0 +1,46 @@
+<p class="enun">El eje instantáneo de rotación de un sólido rígido es el semieje $x$ positivo. Se sabe que el punto $A(4,0,2)$, perteneciente al sólido, tiene por velocidad $10$ m/s paralela al semieje $y$ negativo. Se pide: a) rotación instantánea; b) velocidad de deslizamiento; c) lugar geométrico de los puntos cuya velocidad es paralela al semieje $z$ negativo. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+  {{fig:x2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Eje instantáneo $=OX$ (semieje positivo); $A(4,0,2)$ m, a 2 m del eje; $\vec v_A=-10\,\vec\jmath$ m/s</li>
+      <li>El enunciado no escribe la unidad de las coordenadas: se toma el metro, coherente con m/s</li>
+      <li>Incógnitas: $\vec\Omega$, $v_d$ y el lugar de los puntos con $\vec v\parallel-\vec k$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ (U [1.25], §1.11)</li>
+      <li>Base: [1.25] $\Rightarrow$ en el eje instantáneo la velocidad es paralela a $\vec\Omega$ (velocidad mínima, U §1.15, p. 52): $\vec v=v_d\,\vec\Omega/|\vec\Omega|$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $O$ origen, que está en el eje; $\Omega$ módulo (con signo) de la rotación; $v_d$ velocidad de deslizamiento.</p></div>
+  <p><b>Planteamiento.</b> Ejes fijos $OXYZ$ con el eje $OX$ como eje instantáneo. $O$ pertenece al eje, así que su velocidad es la de deslizamiento y es paralela al eje.</p>
+  <ol class="steps">
+    <li><b>Forma de las incógnitas.</b> $\vec\Omega$ tiene la dirección del eje y la velocidad de los puntos del eje es paralela a $\vec\Omega$:
+      $$\vec\Omega=\Omega\,\vec\imath,\qquad\vec v_O=v_d\,\vec\imath$$</li>
+    <li><b>Velocidad de un punto cualquiera</b> $P(x,y,z)$:
+      $$\vec v_P=v_d\,\vec\imath+\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\\Omega&0&0\\x&y&z\end{vmatrix}=v_d\,\vec\imath-\Omega z\,\vec\jmath+\Omega y\,\vec k$$</li>
+    <li><b>La condición del punto $A$.</b> Con $x=4$, $y=0$, $z=2$ igualamos al dato:
+      $$v_d\,\vec\imath-2\Omega\,\vec\jmath+0\,\vec k=-10\,\vec\jmath$$</li>
+    <li><b>a) Rotación</b> (componente $\vec\jmath$): $-2\Omega=-10$, luego
+      $$\mathbf{\vec\Omega=5\,\vec\imath\ rad/s}$$
+      <span class="por">Sale positiva: tiene el sentido del semieje $OX$ positivo, como dice el enunciado.</span></li>
+    <li><b>b) Deslizamiento</b> (componente $\vec\imath$): $\ \mathbf{v_d=0}$.
+      <span class="por">El movimiento instantáneo es una rotación pura: los puntos de $OX$ tienen velocidad nula.</span></li>
+    <li><b>c) Campo de velocidades</b> con los valores hallados:
+      $$\vec v_P=-5z\,\vec\jmath+5y\,\vec k$$
+      Para que sea paralela a $-\vec k$: componente $\vec\jmath$ nula y componente $\vec k$ negativa,
+      $$-5z=0\Rightarrow z=0,\qquad 5y\lt0\Rightarrow y\lt0$$
+      $$\mathbf{z=0,\quad y\lt0,\quad x\ \text{cualquiera}}$$
+      <span class="por">Es el <b>semiplano</b> del plano $XOY$ situado en el lado de las $y$ negativas (sin el eje $OX$, donde la velocidad es nula).</span></li>
+    <li><b>Comprobación</b> en $(1,-3,0)$: $\ \vec v=5\cdot(-3)\,\vec k=-15\,\vec k$ m/s ✓ (paralela a $-\vec k$, de $15$ m/s).</li>
+  </ol>
+  {{fig:x2-lugar}}
+  <p><b>Resultado:</b> $\vec\Omega=5\,\vec\imath$ rad/s; $v_d=0$ (rotación pura); lugar: semiplano $z=0$, $y\lt0$.</p>
+  <div class="recipe"><b>Receta:</b> si conoces el eje, escribe $\vec\Omega=\Omega\vec u$ y $\vec v_O=v_d\vec u$ y ajusta $\Omega$ y $v_d$ con la velocidad de un punto. Un lugar geométrico de velocidades se obtiene imponiendo condiciones a las componentes del campo $\vec v_P(x,y,z)$.</div>
+  <div class="recipe"><b>Error típico:</b> dividir la velocidad entre $|OA|=\sqrt{20}$ en vez de entre la distancia de $A$ al eje (2 m). Otro: dar todo el plano $z=0$ como lugar; con $y\gt0$ la velocidad va hacia $+\vec k$.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2014 (reserva) P-2 (mismo enunciado, con los apartados a y b juntos) <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-2">X</span>, Junio 2019 (1ª semana) P-2 (solo rotación instantánea y deslizamiento) <span class="src" data-l="X" data-ref="Examen Junio 2019 (1ª semana) P-2">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento (0,5) · a) rotación (1) · b) deslizamiento (0,75) · c) lugar geométrico (1,25). Dentro de cada apartado conviene cuidar en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> ejes, eje instantáneo como $OX$ y forma de $\vec\Omega$ y $\vec v_O$.</li><li><b>Ecuaciones (≈40 %):</b> el campo $\vec v_P(x,y,z)$ y las ecuaciones que da el punto $A$.</li><li><b>Resultado y unidades (≈30 %):</b> $5\vec\imath$ rad/s, $v_d=0$ y el semiplano $z=0$, $y\lt0$.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>

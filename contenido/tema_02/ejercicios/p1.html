@@ -1,0 +1,25 @@
+<p class="enun">Un sólido indeformable tiene, en un cierto instante, el grupo cinemático $\vec\Omega=2\,\vec k$ rad/s y $\vec v_O=\vec\imath+3\,\vec k$ m/s en el origen $O$ de unos ejes fijos. Calcular: a) la velocidad del punto $P(2,1,0)$ (m); b) la velocidad de deslizamiento; c) el eje instantáneo de rotación y deslizamiento mínimo.</p>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: distribución de velocidades $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ (U [1.25])</li>
+      <li>Base: $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ $\Rightarrow$ deslizamiento: $v_d=\dfrac{\vec v_O\cdot\vec\Omega}{|\vec\Omega|}$ (se proyecta sobre $\vec\Omega$; U §1.12)</li>
+      <li>Base: $\vec v_P=\vec v_O+\vec\Omega\times\overrightarrow{OP}$ $\Rightarrow$ eje: $\vec v_O+\vec\Omega\times\overrightarrow{OP}=\lambda\vec\Omega$ (se impone $\vec v_P\parallel\vec\Omega$; U §1.15)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\Omega$ rotación; $\vec v_O$ velocidad del origen; $\overrightarrow{OP}$ posición de $P$ respecto a $O$; $\lambda$ parámetro.</p></div>
+  <ol class="steps">
+    <li><b>a) Velocidad de $P$.</b> Primero el producto vectorial:
+      $$\vec\Omega\times\overrightarrow{OP}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\0&0&2\\2&1&0\end{vmatrix}=-2\,\vec\imath+4\,\vec\jmath$$
+      $$\vec v_P=(1,0,3)+(-2,4,0)=(-1,\,4,\,3)\ \text{m/s}\ \Rightarrow\ |\vec v_P|=\sqrt{1+16+9}\approx\mathbf{5{,}099\ m/s}$$
+      <span class="por">El orden importa: $\vec\Omega\times\overrightarrow{OP}$ y no al revés (el signo cambiaría).</span></li>
+    <li><b>b) Deslizamiento.</b>
+      $$v_d=\frac{\vec v_O\cdot\vec\Omega}{|\vec\Omega|}=\frac{1\cdot0+0\cdot0+3\cdot2}{2}=\mathbf{3\ m/s}$$
+      <span class="por">Comprobación con el segundo invariante: $\vec v_P\cdot\vec\Omega/|\vec\Omega|=(3\cdot2)/2=3$ m/s, igual que en $O$.</span></li>
+    <li><b>c) Eje.</b> Para un punto genérico $P(x,y,z)$, $\ \vec\Omega\times\overrightarrow{OP}=(-2y,\,2x,\,0)$, así que
+      $$\vec v_P=(1-2y,\ 2x,\ 3)$$
+      Imponemos $\vec v_P=\lambda\vec\Omega=(0,0,2\lambda)$: $\ 1-2y=0$, $\ 2x=0$, $\ 2\lambda=3$.
+      $$\mathbf{x=0,\qquad y=\tfrac12}\quad(z\ \text{cualquiera})$$
+      <span class="por">Es la recta paralela a $OZ$ que pasa por $(0,\tfrac12,0)$. Sobre ella $\vec v=3\vec k=\vec v_d$ (no es nula: hay deslizamiento).</span></li>
+  </ol>
+  <p><b>Resultado:</b> $\vec v_P=(-1,4,3)$ m/s ($5{,}099$ m/s); $v_d=3$ m/s; eje: $x=0$, $y=\tfrac12$.</p>
+  <div class="recipe"><b>Receta:</b> con el grupo cinemático escribe $\vec v_P(x,y,z)=\vec v_O+\vec\Omega\times\overrightarrow{OP}$. De ahí salen la velocidad de cualquier punto, el deslizamiento (proyección de $\vec v_O$ sobre $\vec\Omega$) y el eje (componentes perpendiculares a $\vec\Omega$ nulas).</div>
+  <div class="recipe"><b>Error típico:</b> tomar $v_d=|\vec v_O|$ en lugar de proyectar, o exigir $\vec v_P=\vec0$ para el eje (aquí no hay ningún punto en reposo).</div>

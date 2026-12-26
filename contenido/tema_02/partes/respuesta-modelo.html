@@ -1,0 +1,51 @@
+<details class="mas"><summary>Respuesta modelo de teoría: «Grupo cinemático. Invariantes»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.11-1.12, pp. 44-50; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: planteamiento y definición (30 %) · cambio de origen y demostración del primer invariante (30 %) · segundo invariante y velocidad de deslizamiento (30 %) · interpretación (10 %). Escríbela en este orden, nombrando cada fórmula que uses.</p>
+<ol>
+<li><b>Punto de partida.</b> Con ejes móviles $Oxyz$ ligados al sólido, $\vec v_P=\vec v_O+\vec\omega\times\overrightarrow{OP}$ [1.25] (se obtiene derivando $\vec r_1=\overrightarrow{O_1O}+\vec r$ y usando las fórmulas de Poisson $d\vec\imath/dt=\vec\omega\times\vec\imath$, etc.).</li>
+<li><b>Definición.</b> El par $(\vec v_O,\vec\omega)$ se llama <b>grupo cinemático</b> en $O$: determina la velocidad de todos los puntos.</li>
+<li><b>Cambio de origen.</b> En $O_1$, $\vec v_P=\vec v_{O_1}+\vec\omega_1\times\vec r_1$. Como $\vec v_{O_1}=\vec v_O+\vec\omega\times\overrightarrow{OO_1}$ y $\vec r=\overrightarrow{OO_1}+\vec r_1$, igualando resulta $(\vec\omega-\vec\omega_1)\times\vec r_1=\vec0$ para todo $P$.</li>
+<li><b>Primer invariante.</b> De lo anterior, $\vec\omega_1=\vec\omega$: la rotación no depende del origen elegido.</li>
+<li><b>Segundo invariante.</b> $\vec v_{O_1}\cdot\vec\omega=\vec v_O\cdot\vec\omega+(\vec\omega\times\overrightarrow{OO_1})\cdot\vec\omega=\vec v_O\cdot\vec\omega$, porque el producto mixto con dos factores iguales es nulo.</li>
+<li><b>Velocidad de deslizamiento.</b> $|\vec\omega|\operatorname{proy}_{\vec\omega}\vec v_O=|\vec\omega|\,v_d$: la proyección de la velocidad de cualquier punto sobre $\vec\omega$ es constante, $v_d=\vec v_O\cdot\vec\omega/|\vec\omega|$.</li>
+<li><b>Interpretación.</b> Si $\vec\omega=\vec0$, traslación; si $\vec v\cdot\vec\omega=0$, rotación pura; si no, movimiento helicoidal (rotación más deslizamiento).</li>
+</ol>
+<p><b>Error que más descuenta:</b> decir que $\vec v_O$ es invariante, o no demostrar que $\vec\omega_1=\vec\omega$.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Distribución de aceleraciones»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.13, pp. 50-51; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: partida y derivación (50 %) · significado de los términos (30 %) · casos particulares y ejemplo (20 %).</p>
+<ol>
+<li><b>Partida.</b> La distribución de velocidades es $\vec v_P=\vec v_O+\vec\omega\times\vec r$ [1.25], con $\vec r=\overrightarrow{OP}$ en el sólido.</li>
+<li><b>Derivación.</b> Se deriva respecto al tiempo: $\vec a_P=\vec a_O+\dfrac{d\vec\omega}{dt}\times\vec r+\vec\omega\times\dfrac{d\vec r}{dt}$. Con las fórmulas de Poisson, $\dfrac{d\vec r}{dt}=\vec\omega\times\vec r$ (el operador derivada en ejes móviles es $\vec\omega\times$). Resulta:
+$$\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)\qquad[1.26]$$</li>
+<li><b>Términos.</b> $\vec a_O$: aceleración del origen del triedro móvil (la misma para todos); $\dot{\vec\omega}\times\vec r$: tangencial, con $\dot{\vec\omega}$ la aceleración angular, independiente del punto; $\vec\omega\times(\vec\omega\times\vec r)=-\omega^2\vec\rho$: centrípeta, hacia el eje, de módulo $\omega^2\rho$.</li>
+<li><b>Casos.</b> Traslación: $\vec\omega=\vec0$ y $\vec a_P=\vec a_O$ (mismas aceleraciones). Rotación uniforme alrededor de un punto fijo: solo el término centrípeto.</li>
+<li><b>Ejemplo.</b> Disco de $0{,}5$ m con $\omega=3$ rad/s y $\dot\omega=2$ rad/s$^2$: $a_t=1$ y $a_n=4{,}5$ m/s$^2$.</li>
+</ol>
+<p><b>Error que más descuenta:</b> olvidar el término centrípeto o no justificar que $d\vec r/dt=\vec\omega\times\vec r$.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Eje instantáneo de rotación y deslizamiento mínimo. Axoides»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.14-1.15, pp. 51-53; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: reducción y definición del eje (35 %) · ecuación del eje (30 %) · axoides y ejemplo (35 %).</p>
+<ol>
+<li><b>Reducción.</b> El movimiento de un sólido se reduce siempre a rotaciones; en $O$ hay un grupo cinemático $(\vec v_O,\vec\Omega)$, análogo a resultante y momento de un sistema de vectores deslizantes.</li>
+<li><b>Definición.</b> Igual que el eje central de un sistema de fuerzas es el lugar de momento mínimo, el <b>eje instantáneo de rotación y deslizamiento mínimo</b> es el lugar de los puntos de velocidad mínima, donde la velocidad es paralela a $\vec\Omega$. Esa velocidad es la <b>velocidad de deslizamiento</b> $\vec v_d$.</li>
+<li><b>Ecuación.</b> Se impone el paralelismo $\vec v_O+\vec\Omega\times\overrightarrow{OP}=\lambda\vec\Omega$. En componentes se obtienen las ecuaciones paramétricas $v_{0x}+\Omega_y(z-z_0)-\Omega_z(y-y_0)=\lambda\Omega_x$ (y las dos cíclicas) y, eliminando $\lambda$, la forma canónica de tres fracciones iguales.</li>
+<li><b>Axoides.</b> El eje cambia con el tiempo. El lugar de sus posiciones, referido a ejes fijos, es el <b>axoide fijo</b>; referido a ejes ligados al sólido, el <b>axoide móvil</b>. Son superficies regladas con una tangente común en cada instante, el eje instantáneo.</li>
+<li><b>Ejemplo.</b> Cilindro que rueda sin deslizar sobre un plano: el eje es la generatriz de contacto ($v=0$); axoide fijo, el plano; axoide móvil, el cilindro.</li>
+</ol>
+<p><b>Error que más descuenta:</b> no distinguir el eje (puntos de velocidad mínima, no nula en general) de la recta de puntos en reposo, o confundir axoide fijo y móvil.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Reducción del movimiento general de un sistema a rotaciones»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §1.14, pp. 51-52; el reparto de puntos es orientativo">P</span></span>
+<p>Reparto orientativo: par de rotaciones (35 %) · reducción a una rotación única (35 %) · reducción a un punto y analogía (30 %).</p>
+<ol>
+<li><b>Punto de partida.</b> $\vec v_P=\vec v_O+\vec\omega\times\vec r$: todo movimiento es traslación más rotación.</li>
+<li><b>Par de rotaciones.</b> Dos rotaciones de igual módulo y dirección y sentidos opuestos. La velocidad de un punto es $\vec v_P=\vec v_O+(\vec\omega-\vec\omega)\times\vec r=\vec v_O$, igual para todos: <b>un par de rotaciones equivale a una traslación</b> (de módulo $\omega d$, perpendicular al par, si las líneas de acción distan $d$).</li>
+<li><b>Reducción.</b> Cada traslación equivale a un par, es decir, a dos rotaciones. Un sistema con $r$ rotaciones y $t$ traslaciones queda reducido a $2t+r$ rotaciones; su resultante es la <b>rotación única</b> $\vec\Omega=\sum\vec\omega_i$. Por tanto siempre se puede reducir el movimiento general de un sólido a un conjunto de rotaciones.</li>
+<li><b>Reducción a un punto.</b> Basta dar $\vec\Omega$ y la velocidad $\vec v_P$ del punto; la de otro punto $Q$ es $\vec v_Q=\vec v_P+\vec\Omega\times\overrightarrow{PQ}$, con $\vec v_P=\sum\vec\omega_i\times\overrightarrow{A_iP}$.</li>
+<li><b>Analogía.</b> Equivale a un sistema de vectores deslizantes (resultante $\leftrightarrow\vec\Omega$, momento $\leftrightarrow\vec v_P$, par de fuerzas $\leftrightarrow$ par de rotaciones), válida solo para el estado instantáneo de velocidades, no para la evolución en el tiempo.</li>
+</ol>
+<p><b>Error que más descuenta:</b> no mencionar que el par es una traslación, o presentar la analogía como válida para la evolución temporal.</p></div>
+</details>

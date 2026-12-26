@@ -1,0 +1,18 @@
+<svg class="fig" viewBox="0 0 330 186" width="100%" role="img" aria-label="Aceleración de un punto del sólido: aceleración del origen, tangencial y centrípeta">
+  <defs><marker id="masumadeaceler" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbsumadeaceler" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmsumadeaceler" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgsumadeaceler" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpsumadeaceler" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfsumadeaceler" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="50" y1="150" x2="190" y2="116" stroke="var(--mut)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="50" cy="150" r="3.5" fill="var(--fg)"/>
+  <line x1="190" y1="116" x2="242" y2="146" stroke="var(--mut)" stroke-width="2.4" fill="none" marker-end="url(#mmsumadeaceler)"/>
+  <line x1="242" y1="146" x2="223.3" y2="69.0" stroke="var(--X)" stroke-width="2.4" fill="none" marker-end="url(#mgsumadeaceler)"/>
+  <line x1="223.3" y1="69.0" x2="160.3" y2="84.3" stroke="var(--E)" stroke-width="2.4" fill="none" marker-end="url(#mpsumadeaceler)"/>
+  <line x1="190" y1="116" x2="160.3" y2="84.3" stroke="var(--A)" stroke-width="3.4" fill="none" marker-end="url(#mbsumadeaceler)"/>
+  <circle cx="190" cy="116" r="4.5" fill="var(--acc)"/>
+  <text x="42" y="166" class="sm bd" text-anchor="end">O</text>
+  <text x="186" y="134" class="sm bd" text-anchor="end">P</text>
+  <text x="120" y="148" class="sm" text-anchor="middle">r</text>
+  <text x="250" y="156" class="sm bd" text-anchor="start" style="fill:var(--mut)">a<tspan dy="3" font-size="9">O</tspan><tspan dy="-3"></tspan></text>
+  <text x="231.3" y="55.0" class="sm bd" text-anchor="start" style="fill:var(--X)">α × r</text>
+  <text x="166.3" y="76.3" class="sm bd" text-anchor="end" style="fill:var(--E)">ω × (ω × r)</text>
+  <text x="156.3" y="104.3" class="sm bd" text-anchor="end" style="fill:var(--A)">a<tspan dy="3" font-size="9">P</tspan><tspan dy="-3"></tspan></text>
+  <text x="165" y="176" class="sm bd" text-anchor="middle">a<tspan dy="3" font-size="9">P</tspan><tspan dy="-3"> = a</tspan><tspan dy="3" font-size="9">O</tspan><tspan dy="-3"> + α × r + ω × (ω × r)</tspan></text>
+</svg>

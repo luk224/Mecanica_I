@@ -1,0 +1,28 @@
+<p class="enun">Una rueda de radio $R=0{,}5$ m rueda sin deslizar sobre el suelo horizontal con velocidad angular constante $\omega=4$ rad/s, de modo que su centro $C$ avanza con velocidad constante. Calcular: a) la velocidad de $C$; b) la velocidad del punto más alto y la del extremo del radio horizontal delantero; c) la aceleración del punto de contacto con el suelo.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$R=0{,}5$ m; $\omega=4$ rad/s constante; no hay deslizamiento: el punto de contacto $M$ tiene $\vec v_M=\vec0$</li>
+      <li>Ejes: $x$ en el sentido del avance, $z$ vertical hacia arriba, $y$ hacia dentro del papel; $\vec\omega=\omega\,\vec\jmath$ (la rueda gira en sentido horario visto desde fuera, hacia $+x$)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_P=\vec v_C+\vec\omega\times\overrightarrow{CP}$ (U [1.25]) $\Rightarrow$ con el contacto en reposo, $v_C=\omega R$</li>
+      <li>Base: $\vec a_P=\vec a_C+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$ (U [1.26])</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $C$ centro de la rueda (punto de reducción); $M$ punto de contacto; $\vec r=\overrightarrow{CP}$.</p></div>
+  <ol class="steps">
+    <li><b>a) Velocidad de $C$.</b> El contacto $M$ está en reposo: $\overrightarrow{CM}=-R\,\vec k$,
+      $$\vec0=\vec v_C+\omega\vec\jmath\times(-R\vec k)=\vec v_C-\omega R\,\vec\imath\ \Rightarrow\ \vec v_C=\omega R\,\vec\imath=\mathbf{2\ m/s}\ (\text{hacia }+x)$$</li>
+    <li><b>b) Punto más alto</b> ($\overrightarrow{CP}=R\vec k$):
+      $$\vec v=2\vec\imath+4\vec\jmath\times0{,}5\vec k=(2+2)\vec\imath\ \Rightarrow\ \mathbf{4\ m/s}$$
+      <span class="por">El doble que el centro: el giro y el avance se suman.</span>
+      <b>Extremo delantero del radio horizontal</b> ($\overrightarrow{CP}=R\vec\imath$):
+      $$\vec v=2\vec\imath+4\vec\jmath\times0{,}5\vec\imath=2\vec\imath-2\vec k\ \Rightarrow\ |\vec v|=2\sqrt2\approx\mathbf{2{,}83\ m/s}$$
+      <span class="por">Baja y avanza a la vez, formando $45^\circ$ con el suelo.</span></li>
+    <li><b>c) Aceleración del contacto.</b> $\vec a_C=\vec0$ (velocidad constante) y $\dot{\vec\omega}=\vec0$, queda el término centrípeto con $\vec r=\overrightarrow{CM}=-R\vec k$:
+      $$\vec\omega\times\vec r=4\vec\jmath\times(-0{,}5\vec k)=-2\vec\imath,\qquad\vec a_M=\vec\omega\times(-2\vec\imath)=8\,\vec k\ \Rightarrow\ \mathbf{a_M=\omega^2R=8\ m/s^2}$$
+      <span class="por">El contacto tiene velocidad nula pero aceleración $8$ m/s$^2$ <b>hacia arriba</b> (hacia el centro): por eso un punto de la rueda no se «detiene» al tocar el suelo, sino que se levanta.</span></li>
+  </ol>
+  <p><b>Resultado:</b> $v_C=2$ m/s; $v_{\text{alto}}=4$ m/s; $v_{\text{lateral}}=2{,}83$ m/s; $a_M=8$ m/s$^2$ hacia el centro.</p>
+  <div class="recipe"><b>Receta:</b> en una rodadura el eje instantáneo es la recta de contacto (velocidad nula). Reduce al centro con $\vec v_P=\vec v_C+\vec\omega\times\overrightarrow{CP}$ y, para aceleraciones, usa [1.26] aparte: <b>la velocidad nula del contacto no implica aceleración nula</b>.</div>
+  <div class="recipe"><b>Error típico:</b> suponer $\vec a_M=\vec0$ porque $\vec v_M=\vec0$. Otro: calcular la velocidad del punto más alto como $\omega R$ en vez de $2\omega R$.</div>

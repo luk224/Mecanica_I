@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Contacto de dos superficies: pivotamiento y rodadura",
+  "metodo": "$\\vec\\Omega=\\vec\\Omega_p$ (normal) $+\\vec\\Omega_r$ (plano tangente); $\\vec v_O$ en el plano tangente"
+ },
+ "id": "p3",
+ "etiqueta": "P3",
+ "titulo": "Descomponer la rotación en pivotamiento y rodadura",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §1.16, pp. 53-54)",
+  "txt": "P"
+ },
+ "pistas": [
+  "El plano tangente es el horizontal: la normal común es $\\vec k$. La componente de $\\vec\\Omega$ según $\\vec k$ es el pivotamiento; el resto, la rodadura.",
+  "Sin deslizamiento significa $\\vec v_O=\\vec0$. La velocidad del contacto debe estar en el plano tangente.",
+  "Para rodar sin pivotar hay que anular la componente normal de $\\vec\\Omega$."
+ ]
+}

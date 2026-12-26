@@ -1,0 +1,50 @@
+<p class="enun">Una esfera gira alrededor de uno de sus ejes de simetría con velocidad angular $\omega$. El centro de la esfera describe una circunferencia de radio $R$ con una velocidad angular $\Omega$ que forma un ángulo $\theta$ ($\lt90^\circ$) con $\omega$. El movimiento es de rodadura pura. Calcular: a) la distancia desde el eje instantáneo de rotación al centro de la esfera; b) los axoides fijo y móvil del movimiento. (3,5 puntos.)</p>
+  {{fig:x4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$\omega$, $\Omega$, $\theta$ y $R$; no se dan el radio de la esfera ni la superficie sobre la que rueda, y no hacen falta</li>
+      <li><b>Lectura del enunciado:</b> $\vec\omega$ es el <b>giro propio</b> alrededor de un eje de la esfera (ligado a ella); $\vec\Omega$ es el giro de ese eje alrededor de la recta fija perpendicular al plano de la circunferencia por su centro. La rotación total es $\vec\Omega_T=\vec\omega+\vec\Omega$</li>
+      <li><b>Rodadura pura:</b> no hay deslizamiento; el eje instantáneo tiene velocidad nula ($v_d=0$). $\omega$, $\Omega$ y $\theta$ constantes</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega_T=\vec\omega+\vec\Omega$ (composición, U §1.14, p. 51); $\ \vec v_P=\vec\Omega\times\overrightarrow{OP}$ si $P$ gira alrededor de un eje por $O$ (U [1.23])</li>
+      <li>Base: [1.23] $\Rightarrow$ $v=\Omega_Td$ (velocidad de un punto a distancia $d$ del eje) $\Rightarrow$ $d=v_C/\Omega_T$</li>
+      <li>Base: [1.25] $\Rightarrow$ sin deslizamiento, $\vec v\cdot\vec\Omega_T=0$ (U §1.12)</li>
+      <li>Axoides: lugar del eje en ejes fijos y móviles (U §1.15, p. 53)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\Omega_T$ rotación instantánea total; $C$ centro de la esfera; $d$ distancia del eje instantáneo a $C$; $V$ punto fijo en que se cortan los ejes de los dos giros.</p></div>
+  <p><b>Planteamiento.</b> $O$ centro de la circunferencia, $OZ$ según $\vec\Omega$, $OX$ hacia el centro de la esfera $C(R,0,0)$.</p>
+  <ol class="steps">
+    <li><b>Velocidad del centro</b> ($C$ está en el eje de $\vec\omega$, así que solo lo mueve $\vec\Omega$):
+      $$\vec v_C=\vec\Omega\times\overrightarrow{OC}=\Omega\vec k\times R\,\vec\imath=\Omega R\,\vec\jmath$$</li>
+    <li><b>Dónde está $\vec\omega$.</b> Si $v_d=0$, entonces $\vec v_C\cdot\vec\Omega_T=0$. Como $\vec v_C\perp\vec\Omega$, queda $\vec\omega\perp\vec\jmath$: $\vec\omega$ está en el plano vertical $XZ$, el que contiene a $OZ$ y a $C$. Tomamos
+      $$\vec\omega=\omega(\operatorname{sen}\theta\,\vec\imath+\cos\theta\,\vec k)$$
+      <span class="por">Inclinado hacia fuera; hacia dentro la figura se refleja y los resultados son los mismos.</span></li>
+    <li><b>Rotación total:</b>
+      $$\vec\Omega_T=\omega\operatorname{sen}\theta\,\vec\imath+(\Omega+\omega\cos\theta)\,\vec k,\qquad|\vec\Omega_T|=\sqrt{\omega^2+\Omega^2+2\omega\Omega\cos\theta}$$</li>
+    <li><b>a) Distancia al eje.</b> Sin deslizamiento, la velocidad de $C$ es la de un giro alrededor del eje instantáneo, $v_C=|\vec\Omega_T|\,d$:
+      $$d=\frac{v_C}{|\vec\Omega_T|}\ \Rightarrow\ \mathbf{d=\frac{\Omega R}{\sqrt{\omega^2+\Omega^2+2\omega\Omega\cos\theta}}}$$</li>
+    <li><b>Un punto fijo.</b> El eje de la esfera (recta por $C$ con dirección $\vec\omega$) corta a $OZ$ en
+      $$V\left(0,0,-\frac{R}{\operatorname{tg}\theta}\right)$$
+      $V$ está en los dos ejes de giro, luego $\vec v_V=\vec0$ siempre. El eje instantáneo pasa por $V$ con la dirección de $\vec\Omega_T$.</li>
+    <li><b>b) Axoides.</b> Como todas las posiciones del eje pasan por $V$, son <b>dos conos de revolución de vértice $V$</b>. Hay que hallar el ángulo de $\vec\Omega_T$ con cada eje.
+      <ul>
+        <li><b>Axoide fijo:</b> eje $OZ$ (el de $\vec\Omega$). De las componentes del paso 3:
+          $$\mathbf{\operatorname{tg}\beta=\frac{\omega\operatorname{sen}\theta}{\Omega+\omega\cos\theta}}$$</li>
+        <li><b>Axoide móvil:</b> eje $VC$ (el de $\vec\omega$). Descomponiendo $\vec\Omega$ según $\vec\omega$ y su perpendicular:
+          $$\mathbf{\operatorname{tg}\gamma=\frac{\Omega\operatorname{sen}\theta}{\omega+\Omega\cos\theta}}$$</li>
+      </ul>
+      <span class="por">En el paralelogramo de $\vec\omega$ y $\vec\Omega$ la diagonal queda entre ambos, así que $\beta+\gamma=\theta$: el cono móvil rueda por fuera del fijo.</span></li>
+    <li><b>Comprobación de a):</b> $\overline{VC}=R/\operatorname{sen}\theta$ y $d=\overline{VC}\operatorname{sen}\gamma=\dfrac{R}{\operatorname{sen}\theta}\cdot\dfrac{\Omega\operatorname{sen}\theta}{|\vec\Omega_T|}=\dfrac{\Omega R}{|\vec\Omega_T|}$ ✓</li>
+    <li><b>Ejemplo numérico</b> ($\omega=5$ rad/s, $\Omega=3$ rad/s, $\theta=60^\circ$, $R=0{,}7$ m): $|\vec\Omega_T|=\sqrt{25+9+15}=7$ rad/s; $d=\dfrac{3\cdot0{,}7}{7}=0{,}3$ m; $\beta\approx38{,}2^\circ$, $\gamma\approx21{,}8^\circ$ (suman $60^\circ$ ✓).</li>
+  </ol>
+  {{fig:x4-axoides}}
+  <p><b>Resultado:</b> $d=\Omega R/\sqrt{\omega^2+\Omega^2+2\omega\Omega\cos\theta}$; axoide fijo: cono de vértice $V$, eje $OZ$ y semiángulo $\beta$ con $\operatorname{tg}\beta=\omega\operatorname{sen}\theta/(\Omega+\omega\cos\theta)$; axoide móvil: cono de vértice $V$, eje el de la esfera y semiángulo $\gamma$ con $\operatorname{tg}\gamma=\Omega\operatorname{sen}\theta/(\omega+\Omega\cos\theta)$.</p>
+  <div class="recipe"><b>Receta:</b> suma giro propio y giro del centro; $d=v_C/|\vec\Omega_T|$; busca el corte de los dos ejes de giro (vértice) y mide el ángulo de $\vec\Omega_T$ con cada uno.</div>
+  <div class="recipe"><b>Error típico:</b> usar $d=\Omega R/\omega$, olvidando que la rotación total incluye $\vec\Omega$. Otro: intercambiar los conos; el fijo tiene por eje el de $\vec\Omega$ y el móvil el de la esfera.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento (0,5) · a) distancia (1,5) · b) axoides (1,5). Dentro de cada apartado conviene cuidar en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> la lectura de $\omega$ y $\Omega$, la rodadura pura ($v_d=0$) y los ejes.</li><li><b>Ecuaciones (≈40 %):</b> $\vec\Omega_T$, $v_C$ y la condición $v_C=\Omega_Td$; el punto fijo $V$.</li><li><b>Resultado y unidades (≈30 %):</b> $d$ y los semiángulos de los dos conos; comprobar $\beta+\gamma=\theta$.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>

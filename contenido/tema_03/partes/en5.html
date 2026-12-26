@@ -1,0 +1,45 @@
+<section class="en5" id="en5" aria-labelledby="en5-t">
+<h2 id="en5-t" style="display:block">El tema en 5 minutos <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §2.1-2.5 y en los ejercicios de este tema">P</span></h2>
+<p><b>Un mismo punto se describe desde dos referencias:</b> una <i>fija</i> (el suelo) y otra <i>móvil</i> (un disco, un tubo, la Tierra…) que se traslada y gira. Lo que mide cada una se relaciona con dos fórmulas: la velocidad absoluta es la de <b>arrastre</b> más la <b>relativa</b>, $\vec v=\vec v_{arr}+\vec v_r$, y la aceleración absoluta es <b>arrastre + relativa + Coriolis</b>, $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$, con $\vec a_c=2\vec\omega\times\vec v_r$. El arrastre es lo que tendría el punto <i>si estuviese pegado</i> al sistema móvil; la relativa, lo que ve quien viaja en él; y Coriolis es el término «extra» que aparece cuando el sistema gira y el punto se mueve respecto a él.</p>
+
+<p><b>Necesitas:</b> derivada de vectores, producto vectorial (con su signo), las fórmulas de Poisson y las aceleraciones de un punto de un sólido (tema 2), y coordenadas polares (tema 1). Casi todos los problemas son <b>cuentas con vectores en ejes que giran</b>: no hay trucos, hay un método.</p>
+
+<h3>El método en 4 pasos (úsalo siempre, en este orden)</h3>
+<div class="dcev">
+  <div><b>1 · Elige los dos sistemas</b>Fijo: el suelo (o la Tierra sin girar). Móvil: ejes ligados al disco, tubo, triángulo… con origen <i>en el centro de giro</i> si puedes. Escribe $\vec\omega$ del móvil con su sentido.</div>
+  <div><b>2 · Movimiento relativo</b>$\vec v_r$ y $\vec a_r$: lo que ve quien va montado (recta, circunferencia, $\dot x,\ddot x$…). Dibuja $\vec v_r$ antes de calcular nada.</div>
+  <div><b>3 · Arrastre</b>$\vec v_{arr}=\vec v_o+\vec\omega\times\vec r$ y $\vec a_{arr}=\vec a_o+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$, con $\vec r$ medido <i>desde el origen móvil</i> (si lo pones en el centro de giro, $\vec v_o=\vec a_o=\vec0$), no desde el origen del enunciado.</div>
+  <div><b>4 · Coriolis y suma</b>$\vec a_c=2\vec\omega\times\vec v_r$ y suma <i>vectorial</i> en una misma base. Comprueba: con $\vec v_r=\vec0$ debe salir un sólido; con $\vec\omega=\vec0$, $\vec a=\vec a_o+\vec a_r$.</div>
+</div>
+
+<h3>Las 6 fórmulas que hay que saber (el resto se deduce de ellas)</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (las de los epígrafes del Esquema-resumen del capítulo de U, p. 71)</th></tr>
+<tr><td>$\vec R=\vec r_o+\vec r$</td><td>Posición del punto respecto al sistema fijo, sumando la del origen móvil y la del punto respecto al móvil.</td></tr>
+<tr><td>$\vec v=\vec v_{arr}+\vec v_r$, con $\vec v_{arr}=\vec v_o+\vec\omega\times\vec r$ [2.1], [2.2]</td><td>Siempre que pidan velocidades (absoluta, relativa o de arrastre).</td></tr>
+<tr><td>$\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3]</td><td>Siempre que pidan aceleraciones: son tres términos que se calculan por separado.</td></tr>
+<tr><td>$\vec v_r=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\vec a_r=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</td><td>Velocidad y aceleración relativas: derivar las coordenadas en los ejes móviles dejando quietos los unitarios.</td></tr>
+<tr><td>$\vec a_{arr}=\vec a_o+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$</td><td>La aceleración que tendría $P$ si estuviese pegado al móvil (es [1.26] del tema 2).</td></tr>
+<tr><td>$\vec a_c=2\,\vec\omega\times\vec v_r$</td><td>Aceleración de Coriolis: sólo si el sistema gira y $P$ se mueve respecto a él.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Origen en el eje, $\omega$ cte., $\vec r\perp\vec\omega$: $\vec a_{arr}=-\omega^2\vec\rho$</td><td>Del doble producto $\vec\omega\times(\vec\omega\times\vec r)=(\vec\omega\cdot\vec r)\vec\omega-\omega^2\vec r$: arrastre hacia el eje, de módulo $\omega^2\rho$.</td></tr>
+<tr><td>Problema inverso: $\vec v_r=\vec v-\vec v_{arr}$; $\vec a_r=\vec a-\vec a_{arr}-\vec a_c$</td><td>Se despejan de [2.2] y [2.3] (movimiento absoluto sencillo visto por quien gira).</td></tr>
+<tr><td>Polares: $\vec v=\dot r\vec u_r+r\dot\theta\vec u_\theta$; $\vec a=(\ddot r-r\dot\theta^2)\vec u_r+(r\ddot\theta+2\dot r\dot\theta)\vec u_\theta$</td><td>[2.2] y [2.3] con el móvil ligado al radio: $\vec\omega=\dot\theta\vec k$, $\vec v_r=\dot r\vec u_r$, $\vec a_r=\ddot r\vec u_r$.</td></tr>
+<tr><td>Tierra: $\vec\omega=\omega\cos\lambda\,\vec\jmath+\omega\operatorname{sen}\lambda\,\vec k$ ($\Omega_H$ Norte, $\Omega_V$ vertical)</td><td>Se proyecta $\vec\omega$ (según el eje terrestre) sobre el Norte y la vertical del lugar de latitud $\lambda$; luego $\vec a_c=2\vec\omega\times\vec v_r$.</td></tr>
+<tr><th colspan="2">Conceptos (definiciones, no hay fórmula que memorizar)</th></tr>
+<tr><td>Coriolis nulo</td><td>Si $\vec\omega=\vec0$, $\vec v_r=\vec0$ o $\vec v_r\parallel\vec\omega$.</td></tr>
+<tr><td>Efecto geostrófico</td><td>Efecto igual y de signo contrario a Coriolis: desvía a la derecha en el hemisferio norte.</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec v,\vec a$ absolutas; $\vec v_{arr},\vec a_{arr}$ de arrastre; $\vec v_r,\vec a_r$ relativas; $\vec a_c$ de Coriolis; $\vec\omega$ rotación del sistema móvil respecto al fijo; $\vec r=\overrightarrow{oP}$ desde el origen móvil; $\vec v_o,\vec a_o$ velocidad y aceleración del origen móvil; $\rho$ distancia al eje de giro; $\lambda$ latitud.</p>
+
+<h3>Qué cae en examen</h3>
+<p><b>Sí hay exámenes catalogados:</b> 12 preguntas (2010-2025) del tema: 11 problemas y 1 de teoría. <b>Teoría (P-1, 3 puntos):</b> «Velocidad en el movimiento relativo» <span class="src" data-l="X" data-ref="Examen Junio 2017 (2ª semana) P-1">X</span>. <b>Problemas (3,5 puntos), cinco enunciados distintos:</b> <b>(1)</b> un punto que se mueve por el perímetro de un disco que gira y luego por un radio, aceleración absoluta (X1; también es el ejercicio 2.3 del libro) <span class="src" data-l="X" data-ref="Examen Junio 2024 (1ª semana) P-2">X</span>; <b>(2)</b> triángulo equilátero $OAB$ que gira alrededor de $A$ mientras un punto recorre $OB$ (X2, <b>cuatro</b> convocatorias) <span class="src" data-l="X" data-ref="Examen Junio 2018 (2ª semana) P-3">X</span>; <b>(3)</b> movimiento rectilíneo uniforme visto por un observador que gira: trayectoria, velocidad y aceleración relativas (X3, dos convocatorias; es el ejercicio 2.2 del libro) <span class="src" data-l="X" data-ref="Examen Septiembre 2019 (ordinaria) P-2">X</span>; <b>(4)</b> reloj de esfera plana a 45º de latitud Norte, aceleraciones relativa, de arrastre, de Coriolis y absoluta (X4, dos convocatorias) <span class="src" data-l="X" data-ref="Examen Septiembre 2024 (ordinaria) P-3">X</span>; <b>(5)</b> bolita lisa en un tubo recto que gira en un plano horizontal alrededor de un extremo: ecuación diferencial, trayectoria absoluta en polares y velocidades a la salida (E1, dos convocatorias; es el ejercicio 2.1 del libro) <span class="src" data-l="X" data-ref="Examen Septiembre 2024 (ordinaria) P-2">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2010 (ordinaria) P-3">X</span>. Los cuatro problemas de «aceleración normal al radio polar» (2011-2018) están catalogados en el tema 1.</p>
+
+<h3>Elige tu ruta</h3>
+<div class="rutas">
+  <div><b>Ruta rápida</b><br>Esta página + lo marcado <span class="prio p1">🔴 imprescindible</span> (secciones 1-5) + ejercicios del bloque «Núcleo» (los cinco de examen) y los guiones de teoría.</div>
+  <div><b>Ruta completa</b><br>Todo lo anterior + <span class="prio p2">🟡 conveniente</span> (polares como movimiento relativo) + «Práctica» + «Encuentra el error».</div>
+  <div><b>Repaso final</b><br>Chuleta, errores frecuentes, lista de comprobación y los ejercicios del Núcleo sin mirar la solución.</div>
+</div>
+<div class="leyprio"><span><span class="prio p1">🔴 imprescindible</span> cae o hace falta para resolver lo que cae</span><span><span class="prio p2">🟡 conveniente</span> refuerza, aparece en el libro</span><span><span class="prio p3">⚪ extra</span> cultura, no suele pedirse</span></div>
+</section>

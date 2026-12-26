@@ -1,0 +1,41 @@
+<p class="enun">Un avión que se desplaza con velocidad $v$ respecto al suelo está girando alrededor de un eje vertical describiendo una circunferencia de radio $R$ en sentido antihorario. Desde el avión se observa que la hélice, de longitud $2r$, da $n$ vueltas por minuto en sentido contrario al movimiento de las agujas del reloj. Calcular: a) Aceleración absoluta del extremo derecho de la hélice, vista desde el avión, cuando se encuentra en posición horizontal. b) Aceleración absoluta del extremo superior de la hélice cuando se encuentra en posición vertical.</p>
+  {{fig:e5-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$v$ velocidad del centro $A$ de la hélice, $R$ radio de la trayectoria, $r$ media hélice, $n$ r.p.m.; todo uniforme</li>
+      <li>Giro de arrastre (el del avión): $\Omega=v/R$ alrededor del eje vertical, antihorario; giro relativo (la hélice): $\omega=2\pi n/60$ respecto al avión</li>
+      <li>«Derecha» e «izquierda» son las del piloto; la hélice gira antihoraria vista desde la cabina (mirando hacia delante)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3] $\Rightarrow$ $a_{arr}=\Omega^2\cdot(\text{distancia al eje vertical})$, hacia el eje; $\vec a_c=2\,\vec\Omega\times\vec v_r$</li>
+      <li>Base: $\vec v_r=\vec\omega\times\vec r$ (giro de la hélice respecto al avión) $\Rightarrow$ $a_r=\omega^2r$, hacia el centro de la hélice</li>
+      <li>Conversión: $n$ r.p.m. $=\dfrac{2\pi n}{60}$ rad/s; $v=\Omega R$</li>
+    </ul></div>
+  <p><b>Planteamiento.</b> Fijo: $OXYZ$ con $OZ$ en el eje del viraje. Móvil: ligado al avión, que gira alrededor de $OZ$. Triedro en el centro $A$ de la hélice: $\vec u_R$ (de $O$ hacia $A$), $\vec u_\theta$ (sentido de la marcha) y $\vec k$ (vertical). El avión vira a la izquierda, así que la <b>derecha</b> del piloto es $+\vec u_R$.</p>
+  <ol class="steps">
+    <li><b>Las dos velocidades angulares.</b> La hélice, vista desde el avión (mirando hacia delante), gira en sentido antihorario: el vector apunta hacia quien mira, es decir, hacia atrás.
+      $$\vec\Omega=\frac vR\,\vec k,\qquad\omega=\frac{2\pi n}{60}=\frac{\pi n}{30},\qquad\vec\omega=-\omega\,\vec u_\theta$$</li>
+    <li><b>a) Extremo derecho $B$.</b> Posición respecto a $A$: $r\,\vec u_R$. Con $\vec u_\theta\times\vec u_R=-\vec k$:
+      $$\vec v_r=-\omega\vec u_\theta\times r\,\vec u_R=+\omega r\,\vec k$$
+      <span class="por">El extremo derecho sube, como corresponde al giro antihorario ✓.</span></li>
+    <li><b>Los tres términos.</b> $B$ está a $R+r$ del eje vertical:
+      $$\vec a_{arr}=-\Omega^2(R+r)\,\vec u_R,\qquad\vec a_r=-\omega^2r\,\vec u_R,\qquad\vec a_c=2\Omega\vec k\times\omega r\,\vec k=\vec0$$
+      <span class="por">$\vec v_r\parallel\vec\Omega$ (ambos verticales): Coriolis nulo.</span></li>
+    <li><b>Suma:</b>
+      $$\boxed{\vec a_B=-\left[\frac{v^2}{R^2}(R+r)+\frac{\pi^2n^2}{900}\,r\right]\vec u_R}$$</li>
+    <li><b>b) Extremo superior $C$.</b> Posición respecto a $A$: $r\,\vec k$. Con $\vec u_\theta\times\vec k=\vec u_R$:
+      $$\vec v_r=-\omega\vec u_\theta\times r\,\vec k=-\omega r\,\vec u_R$$
+      <span class="por">El extremo superior va hacia la izquierda ✓.</span></li>
+    <li><b>Los tres términos.</b> $C$ está a $R$ del eje vertical (subir no aleja del eje):
+      $$\vec a_{arr}=-\Omega^2R\,\vec u_R=-\frac{v^2}R\,\vec u_R,\qquad\vec a_r=-\omega^2r\,\vec k$$
+      $$\vec a_c=2\Omega\vec k\times(-\omega r\,\vec u_R)=-2\Omega\omega r\,\vec u_\theta$$</li>
+    <li><b>Suma:</b>
+      $$\boxed{\vec a_C=-\frac{v^2}R\,\vec u_R-\frac{\pi n\,v\,r}{15R}\,\vec u_\theta-\frac{\pi^2n^2}{900}\,r\,\vec k}$$</li>
+    <li><b>Módulo</b> (tres componentes perpendiculares):
+      $$|\vec a_C|=\sqrt{\frac{v^4}{R^2}+\frac{\pi^2n^2r^2}{900}\left(\frac{4v^2}{R^2}+\frac{\pi^2n^2}{900}\right)}$$</li>
+  </ol>
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio E5">P</span>: $v=100$ m/s, $R=1000$ m, $r=1$ m, $n=600$ rpm: $\Omega=0{,}1$ rad/s y $\omega\approx62{,}83$ rad/s. En $B$: $a_{arr}=10{,}01$ y $a_r\approx3947{,}84$, luego $|\vec a_B|\approx3957{,}85$ m/s$^2$. En $C$: $a_{arr}=10$, $a_c\approx12{,}57$ y $a_r\approx3947{,}84$, luego $|\vec a_C|\approx3947{,}87$ m/s$^2$.</p>
+  <p><b>Resultado:</b> $\vec a_B=-\left[\tfrac{v^2}{R^2}(R+r)+\tfrac{\pi^2n^2}{900}r\right]\vec u_R$; $\vec a_C=-\tfrac{v^2}R\,\vec u_R-\tfrac{\pi nvr}{15R}\,\vec u_\theta-\tfrac{\pi^2n^2}{900}r\,\vec k$.</p>
+  <div class="recipe"><b>Receta:</b> escribe cada giro como vector (regla de la mano derecha) en un triedro común; $\vec v_r=\vec\omega\times\vec r$ con el giro <b>relativo</b> y Coriolis con el giro <b>de arrastre</b>. El arrastre se mide desde el eje de arrastre, no desde el centro de la hélice.</div>
+  <div class="recipe"><b>Error típico:</b> usar en Coriolis la $\omega$ de la hélice ($2\vec\omega\times\vec v_r$): siempre es la del sistema móvil, $\vec\Omega$. Otro: tomar $R+r$ también en $C$.</div>

@@ -1,0 +1,23 @@
+<svg class="fig" viewBox="0 0 330 238" width="100%" role="img" aria-label="Tubo liso que gira con omega alrededor de uno de sus extremos con una bolita en su punto medio">
+  <defs><marker id="mae1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbe1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mme1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mge1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpe1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfe1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="40" y1="168" x2="250" y2="168" stroke="var(--fg)" stroke-width="1.5" fill="none" marker-end="url(#mfe1planteamie)"/>
+  <text x="254" y="172" class="sm" text-anchor="start">X</text>
+  <line x1="40" y1="168" x2="252.0" y2="35.5" stroke="var(--mut)" stroke-width="7"/>
+  <line x1="40" y1="168" x2="252.0" y2="35.5" stroke="var(--fg)" stroke-width="1.2"/>
+  <path d="M 100.0 168.0 A 60 60 0 0 0 90.9 136.2" fill="none" stroke="var(--fg)" stroke-width="1.3"/>
+  <text x="106" y="182" class="sm bd" text-anchor="start">θ = ω t</text>
+  <path d="M 68.4 145.8 L 67.7 145.0 L 66.9 144.1 L 66.2 143.3 L 65.4 142.5 L 64.6 141.7 L 63.7 140.9 L 62.9 140.2 L 62.0 139.5 L 61.1 138.8 L 60.1 138.2 L 59.2 137.5 L 58.2 136.9 L 57.2 136.4 L 56.2 135.9 L 55.2 135.4 L 54.2 134.9 L 53.1 134.5 L 52.1 134.1 L 51.0 133.7 L 49.9 133.4 L 48.8 133.1 L 47.7 132.8 L 46.6 132.6 L 45.5 132.4 L 44.4 132.3 L 43.3 132.1 L 42.1 132.1 L 41.0 132.0" fill="none" stroke="var(--E)" stroke-width="2.2"/><line x1="48.7" y1="132.0" x2="38.7" y2="132.0" stroke="var(--E)" stroke-width="2.2" fill="none" marker-end="url(#mpe1planteamie)"/>
+  <text x="36.3" y="120.0" class="sm bd" text-anchor="end" style="fill:var(--E)">ω</text>
+  <circle cx="40" cy="168" r="3.5" fill="var(--fg)"/>
+  <text x="34" y="182" class="sm bd" text-anchor="end">O</text>
+  <circle cx="146.0" cy="101.8" r="5.5" fill="var(--acc)"/>
+  <text x="158.0" y="131.8" class="sm" text-anchor="start">bola (r = l/2)</text>
+  <line x1="146.0" y1="101.8" x2="174.8" y2="83.7" stroke="var(--fg)" stroke-width="2" fill="none" marker-end="url(#mfe1planteamie)"/>
+  <line x1="146.0" y1="101.8" x2="128.0" y2="72.9" stroke="var(--fg)" stroke-width="2" fill="none" marker-end="url(#mfe1planteamie)"/>
+  <text x="182.8" y="99.7" class="sm bd" text-anchor="start">u<tspan dy="3" font-size="9">r</tspan><tspan dy="-3"></tspan></text>
+  <text x="124.0" y="70.9" class="sm bd" text-anchor="end">u<tspan dy="3" font-size="9">θ</tspan><tspan dy="-3"></tspan></text>
+  <text x="227.6" y="71.3" class="sm bd" text-anchor="middle">l</text>
+  <text x="248.0" y="25.5" class="sm" text-anchor="middle">extremo libre</text>
+  <text x="165" y="214" class="sm" text-anchor="middle">Tubo liso que gira con ω constante.</text>
+  <text x="165" y="228" class="sm" text-anchor="middle">En t = 0: bola en el punto medio, con ṙ = 0.</text>
+</svg>

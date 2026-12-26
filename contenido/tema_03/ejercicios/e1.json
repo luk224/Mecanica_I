@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc. · U 2.1",
+  "tipo": "Bolita lisa en un tubo que gira",
+  "metodo": "La aceleración absoluta radial es nula $\\Rightarrow$ $\\ddot r-\\omega^2r=0$; exponenciales y condiciones iniciales; eliminar $t$ con $\\theta=\\omega t$"
+ },
+ "id": "e1",
+ "etiqueta": "E1",
+ "titulo": "Bolita en un tubo que gira alrededor de un extremo",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2024 (ordinaria) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Sin rozamiento, el tubo sólo puede empujar a la bola perpendicularmente a sí mismo (según $\\vec u_\\theta$): la componente de la aceleración <b>absoluta</b> según $\\vec u_r$ es nula.",
+  "En polares esa componente es $\\ddot r-r\\dot\\theta^2=\\ddot r-\\omega^2r$ (arrastre más relativa). Resuelve $\\ddot r=\\omega^2r$ con $r(0)=l/2$ y $\\dot r(0)=0$.",
+  "La salida es cuando $r=l$: $\\operatorname{ch}\\omega\\tau=2$. La velocidad relativa es $\\dot r$ y la de arrastre $\\omega l\\,\\vec u_\\theta$."
+ ]
+}

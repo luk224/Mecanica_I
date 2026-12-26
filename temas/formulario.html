@@ -148,6 +148,50 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <p class="ir"><a href="tema_02_cinematica_sistemas.html">→ Abrir el tema 2 completo</a></p>
 </section>
 <p class="form-bloque">Bloque 2. Cinemática del movimiento relativo · Tema 3</p>
+<section class="form-tema" id="f3">
+<h2 id="f3-t"><span class="n">3</span> Cinemática del movimiento relativo</h2>
+<p class="lema">Cinemática del movimiento relativo</p>
+<h3>Lo imprescindible y cuándo se usa</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (las de los epígrafes del Esquema-resumen del capítulo de U, p. 71)</th></tr>
+<tr><td>$\vec R=\vec r_o+\vec r$</td><td>Posición del punto respecto al sistema fijo, sumando la del origen móvil y la del punto respecto al móvil.</td></tr>
+<tr><td>$\vec v=\vec v_{arr}+\vec v_r$, con $\vec v_{arr}=\vec v_o+\vec\omega\times\vec r$ [2.1], [2.2]</td><td>Siempre que pidan velocidades (absoluta, relativa o de arrastre).</td></tr>
+<tr><td>$\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3]</td><td>Siempre que pidan aceleraciones: son tres términos que se calculan por separado.</td></tr>
+<tr><td>$\vec v_r=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$, $\vec a_r=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$</td><td>Velocidad y aceleración relativas: derivar las coordenadas en los ejes móviles dejando quietos los unitarios.</td></tr>
+<tr><td>$\vec a_{arr}=\vec a_o+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$</td><td>La aceleración que tendría $P$ si estuviese pegado al móvil (es [1.26] del tema 2).</td></tr>
+<tr><td>$\vec a_c=2\,\vec\omega\times\vec v_r$</td><td>Aceleración de Coriolis: sólo si el sistema gira y $P$ se mueve respecto a él.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Origen en el eje, $\omega$ cte., $\vec r\perp\vec\omega$: $\vec a_{arr}=-\omega^2\vec\rho$</td><td>Del doble producto $\vec\omega\times(\vec\omega\times\vec r)=(\vec\omega\cdot\vec r)\vec\omega-\omega^2\vec r$: arrastre hacia el eje, de módulo $\omega^2\rho$.</td></tr>
+<tr><td>Problema inverso: $\vec v_r=\vec v-\vec v_{arr}$; $\vec a_r=\vec a-\vec a_{arr}-\vec a_c$</td><td>Se despejan de [2.2] y [2.3] (movimiento absoluto sencillo visto por quien gira).</td></tr>
+<tr><td>Polares: $\vec v=\dot r\vec u_r+r\dot\theta\vec u_\theta$; $\vec a=(\ddot r-r\dot\theta^2)\vec u_r+(r\ddot\theta+2\dot r\dot\theta)\vec u_\theta$</td><td>[2.2] y [2.3] con el móvil ligado al radio: $\vec\omega=\dot\theta\vec k$, $\vec v_r=\dot r\vec u_r$, $\vec a_r=\ddot r\vec u_r$.</td></tr>
+<tr><td>Tierra: $\vec\omega=\omega\cos\lambda\,\vec\jmath+\omega\operatorname{sen}\lambda\,\vec k$ ($\Omega_H$ Norte, $\Omega_V$ vertical)</td><td>Se proyecta $\vec\omega$ (según el eje terrestre) sobre el Norte y la vertical del lugar de latitud $\lambda$; luego $\vec a_c=2\vec\omega\times\vec v_r$.</td></tr>
+<tr><th colspan="2">Conceptos (definiciones, no hay fórmula que memorizar)</th></tr>
+<tr><td>Coriolis nulo</td><td>Si $\vec\omega=\vec0$, $\vec v_r=\vec0$ o $\vec v_r\parallel\vec\omega$.</td></tr>
+<tr><td>Efecto geostrófico</td><td>Efecto igual y de signo contrario a Coriolis: desvía a la derecha en el hemisferio norte.</td></tr>
+</table>
+<details class="chul" open><summary>Chuleta completa del tema 3</summary>
+<table>
+<tr><th colspan="2">Fórmulas base (las de los epígrafes del Esquema-resumen del capítulo de U, p. 71)</th></tr>
+<tr><td>Posición</td><td>$\vec R=\vec r_o+\vec r$ (fijo = origen móvil + relativa)</td></tr>
+<tr><td>Velocidad</td><td>$\dfrac{d\vec R}{dt}=\dfrac{d\vec r_o}{dt}+\vec\omega\times\vec r+\vec v_r$ [2.1]; $\vec v=\vec v_{arr}+\vec v_r$ [2.2], con $\vec v_{arr}=\vec v_o+\vec\omega\times\vec r$ y $\vec v_r=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$</td></tr>
+<tr><td>Aceleración</td><td>$\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3]</td></tr>
+<tr><td>Arrastre</td><td>$\vec a_{arr}=\vec a_o+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$ (es [1.26] del tema 2)</td></tr>
+<tr><td>Relativa y Coriolis</td><td>$\vec a_r=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$; $\vec a_c=2\,\vec\omega\times\vec v_r$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Arrastre con origen en el eje</td><td>$\vec\omega\times(\vec\omega\times\vec r)=(\vec\omega\cdot\vec r)\vec\omega-\omega^2\vec r$; con $\omega$ cte. y $\vec r\perp\vec\omega$: $\vec a_{arr}=-\omega^2\vec\rho$ (hacia el eje)</td></tr>
+<tr><td>Problema inverso</td><td>$\vec v_r=\vec v-\vec v_{arr}$; $\vec a_r=\vec a-\vec a_{arr}-\vec a_c$ (despejar de [2.2] y [2.3])</td></tr>
+<tr><td>Polares</td><td>$\vec v=\dot r\vec u_r+r\dot\theta\vec u_\theta$; $\vec a=(\ddot r-r\dot\theta^2)\vec u_r+(r\ddot\theta+2\dot r\dot\theta)\vec u_\theta$: [2.2] y [2.3] con $\vec\omega=\dot\theta\vec k$, $\vec v_r=\dot r\vec u_r$, $\vec a_r=\ddot r\vec u_r$ y $\vec a_c=2\dot\theta\dot r\,\vec u_\theta$</td></tr>
+<tr><td>Tierra</td><td>$\vec\Omega_H=\Omega\cos\lambda$ (Norte), $\vec\Omega_V=\Omega\operatorname{sen}\lambda$ (vertical): se proyecta $\vec\Omega$; $a_c=2\Omega\cos\lambda\,v_r\cos\alpha$ (vertical, de $\Omega_H$) y $2\Omega\operatorname{sen}\lambda\,v_r$ (horizontal, de $\Omega_V$); arrastre $\omega^2R\cos\lambda$</td></tr>
+<tr><td>Movimiento relativo que es un giro</td><td>$\vec v_r=\vec\omega_{rel}\times\vec r$ con el giro relativo; Coriolis siempre con la $\vec\omega$ del sistema móvil</td></tr>
+<tr><th colspan="2">Conceptos (definiciones, no hay fórmula que memorizar)</th></tr>
+<tr><td>Coriolis nulo</td><td>$\vec\omega=\vec0$, $\vec v_r=\vec0$ o $\vec v_r\parallel\vec\omega$</td></tr>
+<tr><td>Sentido de Coriolis</td><td>Si $\vec v_r\perp\vec\omega$: se gira $\vec v_r$ un ángulo recto en el sentido de $\vec\omega$</td></tr>
+<tr><td>Efecto geostrófico</td><td>Efecto de signo contrario a Coriolis: a la derecha en el hemisferio norte, a la izquierda en el sur</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec\omega$ rotación del móvil; $\dot{\vec\omega}$ su variación; $\vec r=\overrightarrow{oP}$ desde el origen móvil; $\vec v_o,\vec a_o$ del origen móvil; $\vec\rho$ vector del eje a $P$; $\lambda$ latitud; $\Omega$ rotación de la Tierra; $\alpha$ ángulo con la dirección Oeste-Este.</p>
+</details>
+<p class="ir"><a href="tema_03_movimiento_relativo.html">→ Abrir el tema 3 completo</a></p>
+</section>
 <p class="form-bloque">Bloque 3. Movimiento plano y esférico · Temas 4-5</p>
 <p class="form-bloque">Bloque 4. Estática del punto y de los sistemas · Temas 6-7</p>
 <section class="form-tema" id="f7">
@@ -209,6 +253,9 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <div class="rcard"><h3><a href="tema_02_cinematica_sistemas.html"><span>2</span>Cinemática de los sistemas</a></h3>
 <p>Un sólido indeformable queda descrito en cada instante por su grupo cinemático $(\vec v_O,\vec\omega)$: $\vec v_P=\vec v_O+\vec\omega\times\overrightarrow{OP}$ y $\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$. $\vec\omega$ y $\vec v\cdot\vec\omega$ son invariantes; el movimiento es helicoidal alrededor del eje instantáneo, donde $\vec v=\vec v_d\parallel\vec\omega$, y varias rotaciones se reducen a $\vec\Omega=\sum\vec\omega_i$.</p>
 <p class="ojo"><b>Ojo:</b> El orden es $\vec\omega\times\vec r$ (no $\vec r\times\vec\omega$); $v_d$ es la proyección de $\vec v_O$ sobre $\vec\omega$, no su módulo; la aceleración tiene término centrípeto aunque $\omega$ sea constante; en el eje la velocidad no es nula salvo que $v_d=0$.</p></div>
+<div class="rcard"><h3><a href="tema_03_movimiento_relativo.html"><span>3</span>Cinemática del movimiento relativo</a></h3>
+<p>Un punto visto desde un sistema que se mueve y gira: v = v_arr + v_r y a = a_arr + a_r + a_c, con a_c = 2 ω × v_r. Se calculan los tres términos por separado y se suman como vectores.</p>
+<p class="ojo"><b>Ojo:</b> Medir el arrastre desde el centro de giro (no desde el origen de los ejes), no olvidar el factor 2 de Coriolis y sumar vectores, no módulos.</p></div>
 <div class="rcard"><h3><a href="tema_07_estatica_sistemas.html"><span>7</span>Estática de los sistemas</a></h3>
 <p>Sólido rígido en equilibrio: $\sum\vec F=0$ y $\sum\vec M=0$ (tres ecuaciones en el plano), con cada apoyo sustituido por su reacción; momentos donde se cortan más incógnitas; tres fuerzas no paralelas son concurrentes; rozamiento $F_r\le\mu N$ (cono $\operatorname{tg}\varphi=\mu$) vuelco cuando una normal llega a cero y, sobre una superficie curva que rueda, equilibrio estable si $G$ está bajo el centro de curvatura.</p>
 <p class="ojo"><b>Ojo:</b> $F_r=\mu N$ solo en el límite de deslizar; una normal negativa significa vuelco; la reacción de una articulación solo va según la barra si esta tiene dos fuerzas; $h$ y $k$ (rodadura, pivotamiento) son longitudes.</p></div>

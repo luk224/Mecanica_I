@@ -1,0 +1,33 @@
+<svg class="fig" viewBox="0 0 330 232" width="100%" role="img" aria-label="Sistema fijo OXYZ, sistema móvil oxyz y los vectores R, r_o y r de un punto P">
+  <defs><marker id="masistemasfijo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbsistemasfijo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmsistemasfijo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgsistemasfijo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpsistemasfijo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfsistemasfijo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="62" y1="196" x2="62" y2="78" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfsistemasfijo)"/>
+  <line x1="62" y1="196" x2="166" y2="196" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfsistemasfijo)"/>
+  <line x1="62" y1="196" x2="22" y2="218" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfsistemasfijo)"/>
+  <text x="69" y="80" class="sm" text-anchor="start">Z</text>
+  <text x="168" y="210" class="sm" text-anchor="start">Y</text>
+  <text x="20" y="218" class="sm" text-anchor="end">X</text>
+  <line x1="62" y1="196" x2="168" y2="118" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbsistemasfijo)"/>
+  <line x1="62" y1="196" x2="288" y2="92" stroke="var(--acc)" stroke-width="2.6" fill="none" marker-end="url(#masistemasfijo)"/>
+  <line x1="168" y1="118" x2="288" y2="92" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgsistemasfijo)"/>
+  <line x1="168" y1="118" x2="156" y2="164" stroke="var(--mut)" stroke-width="1.6" fill="none" marker-end="url(#mmsistemasfijo)"/>
+  <line x1="168" y1="118" x2="220" y2="134" stroke="var(--mut)" stroke-width="1.6" fill="none" marker-end="url(#mmsistemasfijo)"/>
+  <line x1="168" y1="118" x2="190" y2="64" stroke="var(--mut)" stroke-width="1.6" fill="none" marker-end="url(#mmsistemasfijo)"/>
+  <text x="154" y="176" class="sm" text-anchor="end">x</text>
+  <text x="224" y="140" class="sm" text-anchor="start">y</text>
+  <text x="194" y="62" class="sm" text-anchor="start">z</text>
+  <line x1="168" y1="118" x2="144" y2="56" stroke="var(--E)" stroke-width="3" fill="none" marker-end="url(#mpsistemasfijo)"/>
+  <text x="140" y="56" class="sm bd" text-anchor="end" style="fill:var(--E)">ω</text>
+  <line x1="168" y1="118" x2="106" y2="90" stroke="var(--fg)" stroke-width="1.8" fill="none" stroke-dasharray="5 4" marker-end="url(#mfsistemasfijo)"/>
+  <text x="104" y="88" class="sm bd" text-anchor="end">v<tspan dy="3" font-size="9">o</tspan><tspan dy="-3"></tspan></text>
+  <circle cx="62" cy="196" r="3.5" fill="var(--fg)"/>
+  <circle cx="168" cy="118" r="3.5" fill="var(--fg)"/>
+  <circle cx="288" cy="92" r="4.5" fill="var(--acc)"/>
+  <text x="54" y="190" class="sm bd" text-anchor="end">O</text>
+  <text x="177" y="128" class="sm bd" text-anchor="start">o</text>
+  <text x="292" y="84" class="sm bd" text-anchor="start">P</text>
+  <text x="104" y="168" class="sm bd" text-anchor="end" style="fill:var(--A)">r<tspan dy="3" font-size="9">o</tspan><tspan dy="-3"></tspan></text>
+  <text x="166" y="181" class="sm bd" text-anchor="start" style="fill:var(--acc)">R</text>
+  <text x="228" y="96" class="sm bd" text-anchor="middle" style="fill:var(--X)">r</text>
+  <text x="10" y="18" class="sm bd" text-anchor="start">fijo OXYZ</text>
+  <text x="10" y="34" class="sm bd" text-anchor="start">móvil oxyz (gira con ω)</text>
+</svg>

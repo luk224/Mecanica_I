@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc.",
+  "tipo": "Objeto sobre la Tierra a una latitud dada",
+  "metodo": "Ejes locales Este-Norte-vertical; $\\vec\\omega=\\omega(\\cos\\lambda\\,\\vec\\jmath+\\operatorname{sen}\\lambda\\,\\vec k)$; arrastre desde el centro de la Tierra; Coriolis con $\\vec v_r$"
+ },
+ "id": "x4",
+ "etiqueta": "X4",
+ "titulo": "Reloj de esfera plana sobre el suelo a 45º de latitud Norte",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2024 (ordinaria) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "Ejes locales: $\\vec\\imath$ Este, $\\vec\\jmath$ Norte, $\\vec k$ vertical. La rotación terrestre queda $\\vec\\omega=\\omega(\\cos45^\\circ\\,\\vec\\jmath+\\operatorname{sen}45^\\circ\\,\\vec k)$.",
+  "La manilla da una vuelta en 12 h y la Tierra en 24 h: $\\omega_m=2\\omega$, en sentido horario (vector hacia abajo). A las 3, con las 12 al Norte, apunta al Este: $\\vec r=L\\vec\\imath$.",
+  "Arrastre: $\\vec\\omega\\times(\\vec\\omega\\times\\vec\\rho)$ con $\\vec\\rho=L\\vec\\imath+R\\vec k$ desde el centro de la Tierra (usa $(\\vec\\omega\\cdot\\vec\\rho)\\vec\\omega-\\omega^2\\vec\\rho$). Coriolis: $2\\vec\\omega\\times\\vec v_r$."
+ ]
+}

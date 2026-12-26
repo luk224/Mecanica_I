@@ -1,0 +1,52 @@
+<p class="enun">Un triángulo equilátero $OAB$, de lado $L$, se encuentra situado de forma que su lado $OB$ coincide con el eje $OX$ de un sistema cartesiano $OXY$, siendo $O$ el origen de coordenadas. Un punto recorre el lado $OB$ del triángulo con velocidad constante $v$ y éste, a su vez, gira con velocidad angular constante $\omega$ alrededor del punto $A$, en sentido contrario a las agujas del reloj. Calcular: a) Velocidad relativa, de arrastre y absoluta del punto al llegar a $B$. b) Aceleración absoluta del punto en ese mismo instante. (3,5 puntos.)</p>
+  {{fig:x2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$O(0,0)$, $B(L,0)$ y $A\!\left(\tfrac L2,\tfrac{\sqrt3}2L\right)$ (altura de un equilátero de lado $L$); $\omega$ y $v$ constantes</li>
+      <li>Suposición: $A$ está <b>por encima</b> de $OX$ (primer cuadrante), como en la figura. Si $A$ estuviera por debajo de $OX$, cambia el signo de los términos con $\sqrt3$: $\vec v_{arr}=-\tfrac{\sqrt3}2\omega L\,\vec\imath+\tfrac12\omega L\,\vec\jmath$, $\vec v=\left(v-\tfrac{\sqrt3}2\omega L\right)\vec\imath+\tfrac12\omega L\,\vec\jmath$ y $\vec a=-\tfrac12\omega^2L\,\vec\imath+\left(2\omega v-\tfrac{\sqrt3}2\omega^2L\right)\vec\jmath$</li>
+      <li>Suposición: $v$ es la velocidad del punto <b>respecto al triángulo</b> y es constante, igual que $\omega$</li>
+      <li>Las componentes se dan en ejes $\vec\imath,\vec\jmath$ ligados al triángulo; coinciden con $OXY$ cuando $OB$ está sobre $OX$</li>
+      <li>Incógnitas: $\vec v_r$, $\vec v_{arr}$, $\vec v$ y $\vec a$ en el instante en que el punto llega a $B$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v=\vec v_{arr}+\vec v_r$ y $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.2], [2.3] (U §2.2-2.3, pp. 75-76)</li>
+      <li>Base: con el origen móvil en $A$ (fijo, $\vec v_o=\vec a_o=\vec0$) $\Rightarrow$ $\vec v_{arr}=\vec\omega\times\overrightarrow{AB}$ y, con $\omega$ constante, $\vec a_{arr}=\vec\omega\times(\vec\omega\times\overrightarrow{AB})=-\omega^2\,\overrightarrow{AB}$</li>
+      <li>Base: $\vec a_c=2\,\vec\omega\times\vec v_r$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $A$ centro de giro; $\overrightarrow{AB}$ posición del punto respecto a $A$; $\vec\omega=\omega\vec k$.</p></div>
+  <p><b>Planteamiento.</b> Sistema fijo $OXY$. Sistema móvil: ejes ligados al triángulo con origen en $A$, que no se mueve; $\vec\imath$ según $OB$, $\vec\jmath$ perpendicular a $OB$ hacia el lado de $A$, $\vec\omega=\omega\vec k$. Se estudia el instante en que el punto está en $B$.</p>
+  <ol class="steps">
+    <li><b>Posición respecto al centro de giro</b> (no respecto a $O$):
+      $$\overrightarrow{AB}=B-A=\frac L2\,\vec\imath-\frac{\sqrt3}2L\,\vec\jmath,\qquad|\overrightarrow{AB}|=L$$</li>
+    <li><b>a) Velocidad relativa.</b> Desde el triángulo, el punto va de $O$ a $B$ en línea recta:
+      $$\boxed{\vec v_r=v\,\vec\imath}$$</li>
+    <li><b>Velocidad de arrastre</b> (la de $B$ como punto del triángulo), con $\vec k\times\vec\imath=\vec\jmath$ y $\vec k\times\vec\jmath=-\vec\imath$:
+      $$\vec v_{arr}=\omega\vec k\times\left(\frac L2\,\vec\imath-\frac{\sqrt3}2L\,\vec\jmath\right)\ \Rightarrow\ \boxed{\vec v_{arr}=\frac{\sqrt3}2\omega L\,\vec\imath+\frac12\omega L\,\vec\jmath},\quad|\vec v_{arr}|=\omega L$$
+      <span class="por">Es perpendicular a $AB$ ✓ (cada punto gira alrededor de $A$).</span></li>
+    <li><b>Velocidad absoluta:</b>
+      $$\boxed{\vec v=\left(v+\frac{\sqrt3}2\omega L\right)\vec\imath+\frac12\omega L\,\vec\jmath},\qquad|\vec v|=\sqrt{v^2+\omega^2L^2+\sqrt3\,v\,\omega L}$$</li>
+    <li><b>b) Aceleración de arrastre.</b> $A$ fijo y $\omega$ constante: solo queda la centrípeta, de $B$ hacia $A$.
+      $$\vec a_{arr}=-\omega^2\,\overrightarrow{AB}=-\frac12\omega^2L\,\vec\imath+\frac{\sqrt3}2\omega^2L\,\vec\jmath$$</li>
+    <li><b>Aceleración relativa.</b> Recta con velocidad constante:
+      $$\vec a_r=\vec0$$</li>
+    <li><b>Coriolis</b> (sólo hace falta $\vec v_r$):
+      $$\vec a_c=2\omega\vec k\times v\,\vec\imath=2\omega v\,\vec\jmath$$</li>
+    <li><b>Suma:</b>
+      $$\boxed{\vec a=-\frac12\omega^2L\,\vec\imath+\left(\frac{\sqrt3}2\omega^2L+2\omega v\right)\vec\jmath}$$
+      $$|\vec a|=\omega\sqrt{\omega^2L^2+4v^2+2\sqrt3\,\omega L\,v}$$
+      <span class="por">$\vec a_{arr}$ y $\vec a_c$ no son paralelas: no se suman los módulos.</span></li>
+  </ol>
+  {{fig:x2-velocidades}}
+  {{fig:x2-aceleraciones}}
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X2">P</span>: $L=0{,}5$ m, $\omega=2$ rad/s, $v=0{,}3$ m/s. $\vec v=1{,}166\,\vec\imath+0{,}5\,\vec\jmath$ ($|\vec v|\approx1{,}269$ m/s); $a_{arr}=2$ y $a_c=1{,}2$ m/s$^2$, luego $\vec a=-\vec\imath+2{,}932\,\vec\jmath$ ($|\vec a|\approx3{,}098$ m/s$^2$).</p>
+  <p><b>Resultado:</b> $\vec v_r=v\vec\imath$; $\vec v_{arr}=\tfrac{\sqrt3}2\omega L\vec\imath+\tfrac12\omega L\vec\jmath$; $\vec v=\left(v+\tfrac{\sqrt3}2\omega L\right)\vec\imath+\tfrac12\omega L\vec\jmath$; $\vec a=-\tfrac12\omega^2L\vec\imath+\left(\tfrac{\sqrt3}2\omega^2L+2\omega v\right)\vec\jmath$.</p>
+  <div class="recipe"><b>Receta:</b> pon el origen móvil en el centro de giro, aunque no sea el origen de los ejes del enunciado; calcula el vector centro $\to$ punto y de él salen $\vec v_{arr}=\vec\omega\times\overrightarrow{AB}$ y $\vec a_{arr}=-\omega^2\overrightarrow{AB}$. Coriolis sólo necesita $\vec v_r$. Si $v$ o $\omega$ no fuesen constantes, se añaden $\dot v\,\vec\imath$ a la relativa y $\dot\omega\,\vec k\times\overrightarrow{AB}$ al arrastre.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $\overrightarrow{OB}$ en lugar de $\overrightarrow{AB}$ (el triángulo gira alrededor de $A$, no de $O$). Otro: sumar $\omega^2L$ y $2\omega v$ como módulos, aunque no son paralelas.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Junio 2012 (2ª semana) P-3 (sin dar la velocidad del punto: se llama $v$ y se supone constante) <span class="src" data-l="X" data-ref="Examen Junio 2012 (2ª semana) P-3">X</span>, Septiembre 2016 (ordinaria) P-2 («velocidad uniforme $v$») <span class="src" data-l="X" data-ref="Examen Septiembre 2016 (ordinaria) P-2">X</span> y Septiembre 2025 (ordinaria) P-2 (sin dar la velocidad del punto, y con la frase del planteamiento) <span class="src" data-l="X" data-ref="Examen Septiembre 2025 (ordinaria) P-2">X</span>. Solo Junio 2018 dice que $\omega$ es constante; en las otras tres se supone constante.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> sistemas, origen móvil en $A$, ejes ligados al triángulo y las hipótesis ($v$, $\omega$ constantes; $A$ sobre $OX$).</li><li><b>Velocidades:</b> las tres con su vector ($\vec v_r$, $\vec v_{arr}\perp AB$, $\vec v$ suma).</li><li><b>Aceleración:</b> los tres términos (diciendo por qué $\vec a_r=\vec0$), la suma y el módulo.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

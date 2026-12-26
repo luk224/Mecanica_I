@@ -13,8 +13,8 @@
   },
   "3": {
    "lema": "Cinemática del movimiento relativo",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "Un punto visto desde un sistema que se mueve y gira: v = v_arr + v_r y a = a_arr + a_r + a_c, con a_c = 2 ω × v_r. Se calculan los tres términos por separado y se suman como vectores.",
+   "ojo": "Medir el arrastre desde el centro de giro (no desde el origen de los ejes), no olvidar el factor 2 de Coriolis y sumar vectores, no módulos."
   },
   "4": {
    "lema": "Movimiento plano",

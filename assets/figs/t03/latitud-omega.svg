@@ -1,0 +1,30 @@
+<svg class="fig" viewBox="0 0 330 232" width="100%" role="img" aria-label="Descomposición de la rotación terrestre en una componente horizontal hacia el Norte y otra vertical según la latitud">
+  <defs><marker id="malatitudomega" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mblatitudomega" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmlatitudomega" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mglatitudomega" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mplatitudomega" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mflatitudomega" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <circle cx="92" cy="128" r="78" fill="var(--acc)" fill-opacity="0.06" stroke="var(--acc)" stroke-width="1.5"/>
+  <line x1="0" y1="128" x2="184" y2="128" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="98" y="218" class="sm" text-anchor="start">eje</text>
+  <line x1="92" y1="220" x2="92" y2="30" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="92" y1="128" x2="147.2" y2="72.8" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="103.3" y1="29.0" x2="191.0" y2="116.7" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="147.2" y1="72.8" x2="147.2" y2="10.8" stroke="var(--E)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="147.2" y1="72.8" x2="147.2" y2="10.8" stroke="var(--E)" stroke-width="2.4" fill="none" marker-end="url(#mplatitudomega)"/>
+  <line x1="147.2" y1="72.8" x2="178.2" y2="41.8" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mblatitudomega)"/>
+  <line x1="147.2" y1="72.8" x2="116.2" y2="41.8" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mglatitudomega)"/>
+  <line x1="178.2" y1="41.8" x2="147.2" y2="10.8" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="116.2" y1="41.8" x2="147.2" y2="10.8" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <circle cx="147.2" cy="72.8" r="4.5" fill="var(--fg)"/>
+  <circle cx="92" cy="128" r="3" fill="var(--fg)"/>
+  <text x="86" y="142" class="sm" text-anchor="end">C</text>
+  <path d="M 126.0 128.0 A 34 34 0 0 0 116.0 104.0" fill="none" stroke="var(--fg)" stroke-width="1.3"/>
+  <text x="132" y="119" class="sm bd" text-anchor="start">λ</text>
+  <text x="148.2" y="90.8" class="sm bd" text-anchor="middle">P</text>
+  <text x="182.2" y="35.8" class="sm bd" text-anchor="start" style="fill:var(--A)">Ω<tspan dy="3" font-size="9">V</tspan><tspan dy="-3"></tspan></text>
+  <text x="112.2" y="33.8" class="sm bd" text-anchor="end" style="fill:var(--X)">Ω<tspan dy="3" font-size="9">H</tspan><tspan dy="-3"></tspan></text>
+  <text x="157.2" y="14.8" class="sm bd" text-anchor="start" style="fill:var(--E)">Ω</text>
+  <text x="196" y="56" class="sm bd" text-anchor="start" style="fill:var(--X)">Ω<tspan dy="3" font-size="9">H</tspan><tspan dy="-3"> = Ω cos λ</tspan></text>
+  <text x="196" y="72" class="sm" text-anchor="start">hacia el Norte</text>
+  <text x="196" y="104" class="sm bd" text-anchor="start" style="fill:var(--A)">Ω<tspan dy="3" font-size="9">V</tspan><tspan dy="-3"> = Ω sen λ</tspan></text>
+  <text x="196" y="120" class="sm" text-anchor="start">vertical, hacia arriba</text>
+  <text x="186" y="144" class="sm" text-anchor="start">ecuador</text>
+  <text x="196" y="190" class="sm" text-anchor="start">meridiano de P</text>
+</svg>

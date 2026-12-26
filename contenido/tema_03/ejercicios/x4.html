@@ -1,0 +1,52 @@
+<p class="enun">En un lugar de latitud 45º N se coloca sobre el suelo un reloj de esfera plana, cuya manilla horaria tiene una longitud $L$, de modo que quede con su eje coincidente con el radio terrestre. Se supondrá que la Tierra es una esfera de radio $R$ y que la velocidad angular de rotación alrededor de su eje es $\omega$. En el instante en el que la manilla horaria marca las tres, calcular: a) Aceleraciones relativa y de arrastre del extremo de la manilla horaria. b) Aceleraciones de Coriolis y absoluta del citado punto. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+  {{fig:x4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$\lambda=45^\circ$ N; Tierra esférica de radio $R$ que gira con $\omega$ constante; manilla de longitud $L$ (extremo $Q$)</li>
+      <li>El <b>eje del reloj</b> sigue el radio terrestre, es decir, es vertical: la esfera es horizontal y la manilla gira en el plano del suelo</li>
+      <li>Suposición: las 12 están hacia el <b>Norte</b> (el enunciado no lo dice); a las 3 la manilla apunta al <b>Este</b>. No dependen de ella $|\vec a_r|=4\omega^2L$ (hacia el centro del reloj) ni los términos con $R$; sí cambian la dirección de $\vec a_r$ y los términos con $L$ de $\vec a_{arr}$ y $\vec a_c$. Con la manilla a un ángulo $\beta$ del Este hacia el Norte, $\vec a_c=2\sqrt2\,\omega^2L\,(\cos\beta\,\vec\imath+\operatorname{sen}\beta\,\vec\jmath-\operatorname{sen}\beta\,\vec k)$; con las 12 al Sur solo cambia el signo de los términos en $\vec\imath$</li>
+      <li>La manilla horaria da una vuelta en 12 h y la Tierra en 24 h: $\omega_m=2\omega$, en sentido horario visto desde arriba</li>
+      <li>Incógnitas: $\vec a_r$, $\vec a_{arr}$, $\vec a_c$ y $\vec a$ del extremo de la manilla</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3] (U §2.3, p. 76)</li>
+      <li>Base: [2.3] con el origen móvil en el centro de la Tierra ($\vec a_o=\vec0$, $\omega$ constante) $\Rightarrow$ $\vec a_{arr}=\vec\omega\times(\vec\omega\times\vec\rho)=(\vec\omega\cdot\vec\rho)\,\vec\omega-\omega^2\vec\rho$</li>
+      <li>Base: $\vec a_c=2\,\vec\omega\times\vec v_r$ y $\vec\omega=\omega(\cos\lambda\,\vec\jmath+\operatorname{sen}\lambda\,\vec k)$ (U §2.4.1, p. 78)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\rho$ posición del extremo desde el centro de la Tierra; $\vec r$ posición respecto al centro del reloj; $\omega_m$ giro de la manilla respecto a la Tierra.</p></div>
+  <p><b>Planteamiento.</b> Sistema fijo: ejes con origen en el centro de la Tierra que no giran con ella. Sistema móvil: ejes ligados a la Tierra. Direcciones locales en el reloj: $\vec\imath$ Este, $\vec\jmath$ Norte, $\vec k$ vertical hacia arriba (a derechas: $\vec\imath\times\vec\jmath=\vec k$).</p>
+  <ol class="steps">
+    <li><b>Rotación terrestre en ejes locales.</b> Está en el plano Norte-vertical: $\omega\cos\lambda$ hacia el Norte y $\omega\operatorname{sen}\lambda$ hacia arriba.
+      $$\vec\omega=\omega\cos45^\circ\,\vec\jmath+\omega\operatorname{sen}45^\circ\,\vec k=\frac{\sqrt2}2\omega\,(\vec\jmath+\vec k)$$</li>
+    <li><b>Rotación de la manilla respecto a la Tierra.</b> Visto desde arriba el reloj gira en sentido horario: vector hacia abajo.
+      $$\vec\omega_m=-2\omega\,\vec k$$</li>
+    <li><b>Velocidad relativa del extremo</b> ($\vec r=L\,\vec\imath$):
+      $$\vec v_r=\vec\omega_m\times\vec r=-2\omega\vec k\times L\,\vec\imath=-2\omega L\,\vec\jmath$$
+      <span class="por">Hacia el Sur: de las 3 la manilla pasa a las 4 ✓.</span></li>
+    <li><b>a) Aceleración relativa.</b> Circular uniforme de radio $L$, hacia el centro del reloj:
+      $$\vec a_r=-(2\omega)^2L\,\vec\imath\ \Rightarrow\ \boxed{\vec a_r=-4\omega^2L\,\vec\imath}$$</li>
+    <li><b>Posición desde el centro de la Tierra</b> (un punto del eje de giro, así $\vec a_o=\vec0$):
+      $$\vec\rho=L\,\vec\imath+R\,\vec k,\qquad\vec\omega\cdot\vec\rho=\frac{\sqrt2}2\omega R$$</li>
+    <li><b>Aceleración de arrastre</b> ($\omega$ constante):
+      $$\vec a_{arr}=\frac{\sqrt2}2\omega R\cdot\frac{\sqrt2}2\omega(\vec\jmath+\vec k)-\omega^2(L\,\vec\imath+R\,\vec k)$$
+      $$\boxed{\vec a_{arr}=\omega^2\left(-L\,\vec\imath+\frac R2\,\vec\jmath-\frac R2\,\vec k\right)},\qquad|\vec a_{arr}|=\omega^2\sqrt{L^2+\frac{R^2}2}$$
+      <span class="por">Es $\omega^2$ por la distancia al eje terrestre y apunta hacia el eje ✓.</span></li>
+    <li><b>b) Coriolis:</b>
+      $$\vec a_c=2\vec\omega\times\vec v_r=2\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\0&\frac{\sqrt2}2\omega&\frac{\sqrt2}2\omega\\0&-2\omega L&0\end{vmatrix}\ \Rightarrow\ \boxed{\vec a_c=2\sqrt2\,\omega^2L\,\vec\imath}$$
+      <span class="por">Hacia el Este. Sólo cuenta la componente vertical de $\vec\omega$: la horizontal es paralela a $\vec v_r$.</span></li>
+    <li><b>Aceleración absoluta</b> (en $\vec\imath$: $-1-4+2\sqrt2=-(5-2\sqrt2)\approx-2{,}17$):
+      $$\boxed{\vec a=-(5-2\sqrt2)\,\omega^2L\,\vec\imath+\frac{\omega^2R}2\,\vec\jmath-\frac{\omega^2R}2\,\vec k}$$
+      $$|\vec a|=\omega^2\sqrt{(33-20\sqrt2)\,L^2+\frac{R^2}2}$$</li>
+  </ol>
+  <p><b>Orden de magnitud</b> <span class="src" data-l="P" data-ref="Cálculo propio sobre el ejercicio X4">P</span>: con $R=6370$ km y un giro en 24 h, $|\vec a_{arr}|\approx\omega^2R/\sqrt2\approx0{,}0238$ m/s$^2$; los términos con $L$ son inapreciables, porque $L$ es de centímetros y $R$ de miles de kilómetros.</p>
+  <p><b>Resultado:</b> $\vec a_r=-4\omega^2L\vec\imath$; $\vec a_{arr}=\omega^2\!\left(-L\vec\imath+\tfrac R2\vec\jmath-\tfrac R2\vec k\right)$; $\vec a_c=2\sqrt2\,\omega^2L\vec\imath$; $\vec a=-(5-2\sqrt2)\omega^2L\vec\imath+\tfrac{\omega^2R}2(\vec\jmath-\vec k)$.</p>
+  <div class="recipe"><b>Receta:</b> problema sobre la Tierra $\Rightarrow$ ejes locales Este-Norte-vertical, $\vec\omega=\omega(\cos\lambda\,\vec\jmath+\operatorname{sen}\lambda\,\vec k)$, posición desde el centro de la Tierra para el arrastre y movimiento visto en el suelo para $\vec v_r$ y $\vec a_r$. Si se prefiere dejar $\omega_m$ sin sustituir: $\vec v_r=-\omega_mL\vec\jmath$, $\vec a_r=-\omega_m^2L\vec\imath$, $\vec a_c=\sqrt2\,\omega\,\omega_mL\,\vec\imath$.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $\vec a_{arr}=\omega^2R$ hacia el centro de la Tierra: el giro es alrededor del <b>eje</b> y la distancia es $R\cos45^\circ$. Otro: olvidar que las agujas giran en sentido horario ($\vec\omega_m$ hacia abajo), lo que cambia el signo de Coriolis.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Junio 2013 (2ª semana) P-2 (mismo texto, sin la frase del planteamiento) <span class="src" data-l="X" data-ref="Examen Junio 2013 (2ª semana) P-2">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> sistemas, ejes locales Este-Norte-vertical, hipótesis de las 12 al Norte y $\vec\omega$ en esos ejes.</li><li><b>Relativa y arrastre:</b> $\omega_m=2\omega$, $\vec v_r$, $\vec a_r$ y $\vec a_{arr}$ con la distancia al eje terrestre.</li><li><b>Coriolis y absoluta:</b> $2\vec\omega\times\vec v_r$ y la suma de los tres términos.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

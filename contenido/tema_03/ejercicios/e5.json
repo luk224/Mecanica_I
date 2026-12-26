@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "U 2.5",
+  "tipo": "Dos giros con ejes distintos (avión que vira con la hélice girando)",
+  "metodo": "Cada giro como vector en un triedro común; $\\vec v_r=\\vec\\omega\\times\\vec r$ con el giro relativo; Coriolis con $\\vec\\Omega$ de arrastre; arrastre desde el eje vertical"
+ },
+ "id": "e5",
+ "etiqueta": "E5",
+ "titulo": "Hélice de un avión que vira",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 2.5, p. 82 (sol. pp. 90-92)",
+  "txt": "E"
+ },
+ "pistas": [
+  "El avión es el sistema móvil: gira alrededor de un eje vertical con $\\Omega=v/R$. La hélice gira respecto al avión con $\\omega=2\\pi n/60$ en otro eje, el de la marcha.",
+  "La velocidad relativa de un extremo es $\\vec\\omega\\times\\vec r$ con el giro de la hélice; Coriolis usa siempre la rotación del sistema móvil, $\\vec\\Omega$.",
+  "El arrastre se mide desde el <b>eje vertical</b>: en el extremo derecho horizontal la distancia es $R+r$; en el superior, $R$ (subir no aleja del eje)."
+ ]
+}

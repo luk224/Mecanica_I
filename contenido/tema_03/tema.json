@@ -1,0 +1,964 @@
+{
+ "num": 3,
+ "kick": "Bloque 2 · Tema 3",
+ "titulo": "Cinemática del movimiento relativo",
+ "descripcion": "Describir un mismo movimiento desde un sistema fijo y desde otro que se traslada y gira: composición de velocidades, aceleración de arrastre, relativa y de Coriolis, el efecto de la rotación terrestre y las coordenadas polares como movimiento relativo.",
+ "chips": [
+  "Libro oficial: Artés, Mecánica, cap. 2, §2.1-2.5 (pp. 73-80)",
+  "Ejercicios de examen real: 5 problemas (11 convocatorias) y 1 pregunta de teoría",
+  "Ejercicios del libro (fin de capítulo): 2.1 (E1, también de examen), 2.4 y 2.5 propios; el 2.2 y el 2.3 son los problemas X3 y X1",
+  "Ejemplos propios: 1 con la rotación terrestre, más numéricos",
+  "⏱ ruta rápida ~2 h · completa ~4 h"
+ ],
+ "pie": "Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U.",
+ "titulo_pagina": "Mecánica I · Tema 3 Cinemática del movimiento relativo",
+ "archivo": "tema_03_movimiento_relativo.html",
+ "examenes_requeridos": [
+  "Examen Septiembre 2010 (ordinaria) P-3",
+  "Examen Junio 2012 (1ª semana) P-2",
+  "Examen Junio 2012 (2ª semana) P-3",
+  "Examen Junio 2013 (2ª semana) P-2",
+  "Examen Septiembre 2016 (ordinaria) P-2",
+  "Examen Junio 2017 (2ª semana) P-1",
+  "Examen Junio 2018 (2ª semana) P-3",
+  "Examen Septiembre 2019 (ordinaria) P-2",
+  "Examen Junio 2024 (1ª semana) P-2",
+  "Examen Septiembre 2024 (ordinaria) P-2",
+  "Examen Septiembre 2024 (ordinaria) P-3",
+  "Examen Septiembre 2025 (ordinaria) P-2"
+ ],
+ "figuras": {
+  "sistemas-fijo-movil": {
+   "w": "330",
+   "h": "232",
+   "label": "Sistema fijo OXYZ, sistema móvil oxyz y los vectores R, r_o y r de un punto P",
+   "pie": "Dos referencias: el triedro <b>fijo</b> $OXYZ$ (negro) y el <b>móvil</b> $oxyz$ (gris), que se mueve como un sólido: su origen $o$ tiene velocidad $\\vec v_o$ y los ejes giran con $\\vec\\omega$ (morado). La posición de $P$ respecto al fijo es $\\vec R$ (azul); respecto al móvil, $\\vec r$ (verde); y $\\vec R=\\vec r_o+\\vec r$ (naranja el vector $\\vec r_o$). No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 2.1 de U, p. 73)",
+    "txt": "P"
+   }
+  },
+  "composicion-velocidades": {
+   "w": "330",
+   "h": "236",
+   "label": "Composición de velocidades: la velocidad absoluta es la de arrastre más la relativa",
+   "pie": "Plataforma que gira con $\\vec\\omega$ (morado) y un punto $P$ que se mueve por un radio con velocidad relativa $\\vec v_r$ (verde, medida por quien gira con la plataforma). Si $P$ estuviera quieto en ella tendría la velocidad de arrastre $\\vec v_{arr}$ (naranja, tangente a su circunferencia). La velocidad absoluta (azul) es la suma de las dos: $\\vec v=\\vec v_{arr}+\\vec v_r$ [2.2]. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio ([2.2], U §2.2, p. 75)",
+    "txt": "P"
+   }
+  },
+  "coriolis-disco": {
+   "w": "330",
+   "h": "250",
+   "label": "Aceleración de Coriolis en un disco que gira con un punto que se mueve por un radio",
+   "pie": "Un punto sale del centro de un disco que gira con $\\vec\\omega$ y se mueve por un radio con velocidad relativa $\\vec v_r$ constante. Al pasar de $P$ a $P'$ encuentra puntos del disco que se mueven más deprisa en la dirección tangencial ($\\omega r'\\gt\\omega r$): su velocidad tangencial aumenta, es decir, tiene una aceleración tangencial, la <b>de Coriolis</b> $\\vec a_c=2\\vec\\omega\\times\\vec v_r$. (La mitad viene de que el punto cambia de radio y la otra mitad de que $\\vec v_r$ gira con el disco.)",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (ejemplo del disco de U §2.4, p. 77)",
+    "txt": "P"
+   }
+  },
+  "latitud-omega": {
+   "w": "330",
+   "h": "232",
+   "label": "Descomposición de la rotación terrestre en una componente horizontal hacia el Norte y otra vertical según la latitud",
+   "pie": "Corte de la Tierra por el meridiano de un lugar $P$ de latitud $\\lambda$ (hemisferio norte). La rotación $\\vec\\Omega$ (morado, según el eje) se lleva a $P$ y se descompone en $\\vec\\Omega_H=\\Omega\\cos\\lambda$ (verde, tangente al meridiano y hacia el Norte, contenida en el plano horizontal) y $\\vec\\Omega_V=\\Omega\\operatorname{sen}\\lambda$ (naranja, según la vertical del lugar, hacia el exterior). En el ecuador solo hay $\\Omega_H$; en el polo, solo $\\Omega_V$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 2.2 de U, p. 78)",
+    "txt": "P"
+   }
+  },
+  "desviacion-hemisferio-norte": {
+   "w": "330",
+   "h": "232",
+   "label": "Desviación a la derecha de un cuerpo que se mueve hacia el Norte en el hemisferio norte",
+   "pie": "Plano horizontal en el hemisferio norte (Norte arriba, Este a la derecha). Un cuerpo se mueve hacia el Norte con $\\vec v_r$ (verde). Sólo cuenta la componente vertical de la rotación: $\\vec\\Omega_V\\times\\vec v_r$ apunta a la <b>izquierda</b> del movimiento (morado), de modo que $\\vec a_c$ es hacia el Oeste. El efecto que se nota sobre el cuerpo, igual y de signo contrario (naranja, el <b>efecto geostrófico</b>), lo desvía a la <b>derecha</b>: la trayectoria vista desde la Tierra se curva hacia el Este. En el hemisferio sur, al revés.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 2.2 y texto de U §2.4.1, p. 78)",
+    "txt": "P"
+   }
+  },
+  "polares-movil": {
+   "w": "330",
+   "h": "250",
+   "label": "Coordenadas polares como movimiento relativo: el sistema móvil gira con el radio",
+   "pie": "El sistema móvil $Or\\theta z$ lleva el eje $Or$ sobre el radio vector de $P$ y gira con $\\omega=\\dot\\theta$ y $\\alpha=\\ddot\\theta$ respecto al fijo $OXYZ$. Respecto a él, $P$ solo se mueve a lo largo del radio: $\\vec v_r=\\dot r\\,\\vec u_r$ (verde). El arrastre es la rotación del radio: $\\vec v_{arr}=\\vec\\omega\\times\\vec r=r\\dot\\theta\\,\\vec u_\\theta$ (naranja). La suma (azul) es $\\vec v=\\dot r\\,\\vec u_r+r\\dot\\theta\\,\\vec u_\\theta$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 2.4 de U, p. 79, y U §2.5.1, p. 80)",
+    "txt": "P"
+   }
+  },
+  "x1-planteamiento": {
+   "w": "330",
+   "h": "244",
+   "label": "Disco que gira con omega y punto que se mueve por su perímetro o por un radio",
+   "pie": "Datos: disco de radio $R$ que gira con $\\omega$ constante (morado, antihorario); el punto $P$ se mueve con velocidad relativa $v$ de módulo constante, en sentido contrario al giro del disco por el perímetro (a) y hacia el centro por un radio (b). Ejes móviles en $P$: $\\vec u_r$ hacia fuera, $\\vec u_\\theta$ en el sentido de giro y $\\vec k$ vertical hacia el lector. Incógnita: $\\vec a$ absoluta en cada caso.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x2-planteamiento": {
+   "w": "330",
+   "h": "214",
+   "label": "Triángulo equilátero OAB que gira con omega alrededor de A mientras un punto recorre OB",
+   "pie": "Datos: triángulo equilátero $OAB$ de lado $L$ con $O$ en el origen y $OB$ sobre $OX$; gira con $\\omega$ constante (morado, antihorario) alrededor de $A$, por encima de $OX$. Un punto recorre $OB$ con velocidad constante $v$ respecto al triángulo; se dibuja en el instante en que llega a $B$ (verde, $\\vec v_r$). Ejes móviles $\\vec\\imath,\\vec\\jmath$ ligados al triángulo (con origen en $A$), $\\vec k$ hacia el lector. Incógnitas: $\\vec v_r$, $\\vec v_{arr}$, $\\vec v$ y $\\vec a$ en ese instante.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x2-velocidades": {
+   "w": "330",
+   "h": "244",
+   "label": "Velocidades relativa, de arrastre y absoluta del punto al llegar a B",
+   "pie": "Velocidades al llegar a $B$ con los datos del ejemplo propio ($L=0{,}5$ m, $\\omega=2$ rad/s, $v=0{,}3$ m/s; escala de $60$ px por m/s). $\\vec v_{arr}$ (naranja) es perpendicular a $AB$, porque $B$ gira alrededor de $A$; $\\vec v_r$ (verde) va según $OB$; $\\vec v$ (azul) es su suma.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X2",
+    "txt": "P"
+   }
+  },
+  "x2-aceleraciones": {
+   "w": "330",
+   "h": "244",
+   "label": "Aceleraciones de arrastre, de Coriolis y absoluta del punto al llegar a B",
+   "pie": "Aceleraciones al llegar a $B$ con los datos del ejemplo propio (escala de $30$ px por m/s²). $\\vec a_{arr}=-\\omega^2\\overrightarrow{AB}$ (naranja) apunta de $B$ hacia $A$; $\\vec a_c=2\\vec\\omega\\times\\vec v_r$ (morado) va según $\\vec\\jmath$ y no es paralela a la anterior; $\\vec a_r=\\vec0$. La suma (azul) tiene el valor $|\\vec a|\\approx3{,}10$ m/s².",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X2",
+    "txt": "P"
+   }
+  },
+  "x3-planteamiento": {
+   "w": "330",
+   "h": "226",
+   "label": "Ejes fijos OXY y ejes móviles girados omega t, con el punto P moviéndose sobre OX",
+   "pie": "Datos: el punto $P$ se mueve sobre el eje fijo $OX$ con velocidad constante $\\vec V=V\\,\\vec\\imath$ (verde), a la distancia $r=X_0+Vt$ de $O$. El observador lleva ejes $Oxyz$ que giran con $\\omega$ constante alrededor del eje $OZ$ (perpendicular al papel, que corta a la recta en $O$); en el instante $t$ han girado $\\omega t$. Incógnitas: la trayectoria de $P$ respecto a $Oxy$ y su velocidad y aceleración relativas.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x3-espiral": {
+   "w": "330",
+   "h": "248",
+   "label": "Trayectoria relativa del punto: una espiral de Arquímedes recorrida en sentido horario",
+   "pie": "Trayectoria vista desde los ejes que giran, con los datos del ejemplo propio ($V=3$ m/s, $X_0=1$ m, $\\omega=2$ rad/s; hasta $t=2{,}4$ s). Aunque el movimiento absoluto es una recta recorrida con velocidad constante, el observador que gira ve una <b>espiral de Arquímedes</b>: $r=X_0+Vt$ crece linealmente mientras el ángulo $\\theta=-\\omega t$ decrece (sentido horario). En $t=1$ s: $r=4$ m, $\\theta=-2$ rad.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X3",
+    "txt": "P"
+   }
+  },
+  "x4-planteamiento": {
+   "w": "330",
+   "h": "262",
+   "label": "Reloj de esfera plana en latitud 45 grados Norte: corte del meridiano y planta del reloj",
+   "pie": "Datos: latitud $\\lambda=45^\\circ$ N; la Tierra gira con $\\vec\\omega$ (morado) y el reloj tiene su eje sobre el radio terrestre, así que la esfera es horizontal. Izquierda: corte por el meridiano con los ejes locales $\\vec\\imath$ (Este, entra en el papel), $\\vec\\jmath$ (Norte) y $\\vec k$ (vertical). Derecha: planta del reloj, con las 12 hacia el Norte y la manilla horaria (longitud $L$) apuntando a las 3, es decir, al Este; gira en sentido horario con $\\omega_m$ relativa a la Tierra. Incógnitas: $\\vec a_r$, $\\vec a_{arr}$, $\\vec a_c$ y $\\vec a$ de su extremo.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "e1-planteamiento": {
+   "w": "330",
+   "h": "238",
+   "label": "Tubo liso que gira con omega alrededor de uno de sus extremos con una bolita en su punto medio",
+   "pie": "Datos: tubo recto de longitud $l$ en un plano horizontal que gira con $\\omega$ constante alrededor del extremo $O$; la bolita puede deslizar sin rozamiento y en $t=0$ está en su punto medio, sin deslizar aún por el tubo ($r=l/2$, $\\dot r=0$, $\\theta=0$). Ejes móviles $\\vec u_r$ (a lo largo del tubo) y $\\vec u_\\theta$. Incógnitas: trayectoria absoluta $r(\\theta)$ y las velocidades relativa y absoluta a la salida.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "e4-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Placa cuadrada que gira con omega y punto que recorre sobre ella una circunferencia de radio R/2",
+   "pie": "Datos: la placa gira con $\\vec\\omega$ constante alrededor de su centro $O$ (morado); el punto $P$ recorre sobre ella una circunferencia de radio $R/2$ y centro $O'$, con $\\overrightarrow{OO'}=R\\,\\vec\\imath$, en el mismo sentido (antihorario) y con velocidad relativa de módulo constante $v$ (verde). Se estudian dos posiciones: la más próxima a $O$ ($P_1$, donde $\\vec v_r=-v\\,\\vec\\jmath$) y la más alejada ($P_2$, con $\\vec v_r=+v\\,\\vec\\jmath$). Ejes móviles ligados a la placa, $\\vec k$ hacia el lector. Incógnitas: el valor de $v$ para el que $\\vec a=\\vec0$ en $P_1$, y $\\vec a$ en $P_2$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "e5-planteamiento": {
+   "w": "330",
+   "h": "250",
+   "label": "Avión que vira con velocidad v y hélice que gira con n vueltas por minuto",
+   "pie": "Datos: el avión describe con velocidad $v$ una circunferencia horizontal de radio $R$ en sentido antihorario (giro de arrastre $\\Omega=v/R$ alrededor de $OZ$) y la hélice, de longitud $2r$, gira respecto al avión $n$ r.p.m. en sentido antihorario visto desde la cabina. Triedro móvil en el centro $A$ de la hélice: $\\vec u_R$ (de $O$ hacia $A$, a la derecha del piloto), $\\vec u_\\theta$ (sentido de la marcha) y $\\vec k$ (vertical). Incógnitas: la aceleración absoluta del extremo derecho $B$ (hélice horizontal) y del superior $C$ (hélice vertical).",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  }
+ },
+ "bloques": [
+  {
+   "t": "parte",
+   "archivo": "en5.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "decide.html"
+  },
+  {
+   "t": "h2",
+   "id": "s1",
+   "n": "1",
+   "titulo": "Sistemas de referencia fijo y móvil",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §2.1, pp. 73-74",
+    "txt": "U p.73"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s1.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Antes de empezar: las matemáticas que vas a usar",
+   "html": [
+    "<p>Todo el tema es <b>derivar vectores</b> y usar el <b>producto vectorial</b> $\\vec a\\times\\vec b$ (perpendicular a ambos, de módulo $|\\vec a||\\vec b|\\operatorname{sen}\\varphi$ y sentido de la mano derecha; no es conmutativo). Del tema 2 necesitas una sola idea, las <b>fórmulas de Poisson</b>: un vector $\\vec A$ fijo en un sistema que gira con $\\vec\\omega$ varía con el tiempo como $d\\vec A/dt=\\vec\\omega\\times\\vec A$; en particular $d\\vec\\imath/dt=\\vec\\omega\\times\\vec\\imath$ para los unitarios del triedro móvil. También la composición $\\vec v_P=\\vec v_O+\\vec\\omega\\times\\overrightarrow{OP}$ y $\\vec a_P=\\vec a_O+\\dot{\\vec\\omega}\\times\\vec r+\\vec\\omega\\times(\\vec\\omega\\times\\vec r)$ de un punto de un sólido.</p>",
+    "<p>Además: coordenadas polares (tema 1) en la última sección, y trigonometría sencilla para proyectar vectores en ejes que giran.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Prerrequisitos (explicación propia)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: dos observadores que no se ponen de acuerdo",
+   "html": [
+    "<p>Un pasajero camina por el pasillo de un tren y alguien en el andén lo ve pasar. Cada uno mide una velocidad distinta para la misma persona, y las dos medidas son correctas: dependen del <b>sistema de referencia</b> de cada observador. El «andén» es el sistema <b>fijo</b>; el tren, el <b>móvil</b> (puede trasladarse y también girar, como un tiovivo). Este tema responde a una pregunta: ¿qué relación hay entre lo que mide uno y lo que mide el otro?</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.1, p. 73",
+    "txt": "U p.73"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Sistema fijo, sistema móvil y posición del punto",
+   "html": [
+    "<p>Se estudia el movimiento de un punto $P$ respecto a dos referencias. El sistema <b>fijo</b> $OXYZ$ lleva la terna de unitarios $\\vec I,\\vec J,\\vec K$ y en él la posición de $P$ es $\\vec R=X\\vec I+Y\\vec J+Z\\vec K$. El sistema <b>móvil</b> $oxyz$ (unitarios $\\vec\\imath,\\vec\\jmath,\\vec k$) está animado de un movimiento cualquiera, independiente del de $P$, y en él $\\vec r=x\\vec\\imath+y\\vec\\jmath+z\\vec k$. Si $\\vec r_o=\\overrightarrow{Oo}$ es la posición del origen móvil respecto al fijo (fig. 2.1):</p>",
+    "$$\\vec R=\\vec r_o+\\vec r$$",
+    "<p>Aquí, a diferencia del tema 2, $P$ <b>no es un punto del sólido móvil</b>: sus coordenadas $x,y,z$ en los ejes móviles <b>cambian</b> con el tiempo.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.1-2.2, pp. 73-74",
+    "txt": "U p.73"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "sistemas-fijo-movil"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Movimiento absoluto, relativo y de arrastre",
+   "html": [
+    "<p>Son tres movimientos distintos:</p><ul><li><b>Absoluto:</b> el de $P$ respecto al sistema fijo $OXYZ$ (lo que vería un observador en él).</li><li><b>Relativo:</b> el de $P$ respecto al sistema móvil $oxyz$ (lo que ve quien viaja con él).</li><li><b>De arrastre:</b> el del sistema móvil respecto al fijo; en la práctica, el movimiento que tendría $P$ si estuviese pegado al sistema móvil.</li></ul>",
+    "<p>Según esto, las magnitudes del problema se llaman $\\vec v,\\vec a$ (absolutas), $\\vec v_r,\\vec a_r$ (relativas) y $\\vec v_{arr},\\vec a_{arr}$ (de arrastre).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.1, p. 74",
+    "txt": "U p.74"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: mezclar los sistemas",
+   "html": [
+    "<p>Los errores más frecuentes son (1) decir «relativo» cuando se quiere decir «de arrastre» (el relativo se mide <b>desde dentro</b> del sistema móvil, con el sistema «congelado»); (2) usar el vector $\\vec r$ medido desde el origen fijo $O$ en lugar de desde el origen móvil $o$; y (3) olvidar que los dos observadores pueden usar ejes distintos: antes de sumar vectores hay que expresarlos <b>en la misma base</b>.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un pasajero camina a 1 m/s hacia delante por un tren que va a 20 m/s respecto a la vía, sin girar. ¿Cuánto vale su velocidad absoluta?",
+     "a": "$21$ m/s: es la del tren (arrastre, $20$) más la relativa ($1$), ambas en la misma dirección."
+    },
+    {
+     "q": "¿Qué sistema es el «fijo» en un problema con un disco que gira sobre el suelo?",
+     "a": "El suelo (el que se considera en reposo, lo que ve el observador exterior); el móvil es un sistema de ejes ligado al disco."
+    },
+    {
+     "q": "En este tema, ¿las coordenadas $x,y,z$ de $P$ en los ejes móviles son constantes?",
+     "a": "No: eso solo ocurre si $P$ es un punto del sólido móvil (tema 2). Aquí $P$ se mueve respecto a ellos y sus coordenadas varían."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s2",
+   "n": "2",
+   "titulo": "Velocidad en el movimiento relativo",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §2.2, pp. 74-75",
+    "txt": "U p.74"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s2.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Velocidad absoluta = velocidad de arrastre + velocidad relativa",
+   "html": [
+    "<p>Se deriva $\\vec R=\\vec r_o+x\\vec\\imath+y\\vec\\jmath+z\\vec k$ respecto a $t$ (ahora $x,y,z$ varían y los unitarios giran con $\\vec\\omega$, de modo que $d\\vec\\imath/dt=\\vec\\omega\\times\\vec\\imath$, etc.):</p>",
+    "$$\\frac{d\\vec R}{dt}=\\frac{d\\vec r_o}{dt}+\\vec\\omega\\times\\vec r+\\vec v_r\\qquad\\text{[2.1]}$$",
+    "<p>Con $\\vec v_o=d\\vec r_o/dt$ la velocidad del origen móvil, el término $\\vec v_o+\\vec\\omega\\times\\vec r$ es la <b>velocidad de arrastre</b> $\\vec v_{arr}$ (la que tendría $P$ si estuviese unido al triedro móvil) y $\\vec v_r=\\dot x\\,\\vec\\imath+\\dot y\\,\\vec\\jmath+\\dot z\\,\\vec k$ es la <b>velocidad relativa</b> (la de $P$ respecto al móvil). La velocidad absoluta $\\vec v=d\\vec R/dt$ es</p>",
+    "$$\\boxed{\\vec v=\\vec v_{arr}+\\vec v_r},\\qquad \\vec v_{arr}=\\vec v_o+\\vec\\omega\\times\\vec r\\qquad\\text{[2.2]}$$",
+    "<p class=\"sale\"><b>Sale de:</b> derivar $\\vec R=\\vec r_o+\\vec r$ con las fórmulas de Poisson (tema 2). El primer sumando de [2.1] y $\\vec\\omega\\times\\vec r$ juntos son la velocidad de un punto del sólido móvil, $\\vec v_P=\\vec v_O+\\vec\\omega\\times\\vec r$ [1.25].</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.2, pp. 74-75",
+    "txt": "U p.75"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "composicion-velocidades"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Cómo pensarlo: congelar una cosa cada vez",
+   "html": [
+    "<p><b>Velocidad relativa:</b> «congela» el sistema móvil (como si pararas el tiovivo) y mira cómo se mueve $P$. <b>Velocidad de arrastre:</b> «congela» el movimiento de $P$ respecto al móvil (pégalo a la plataforma) y mira cómo se mueve con ella. La velocidad absoluta es la suma de ambas porque las derivadas se suman. Si $\\vec\\omega=\\vec0$ y el sistema solo se traslada, $\\vec v_{arr}=\\vec v_o$ (suma de velocidades de toda la vida).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia (U §2.2, p. 75)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: una persona camina por un carrusel",
+   "html": [
+    "<p>Un carrusel gira con $\\omega=2$ rad/s. Una persona está a $r=3$ m del eje y camina radialmente hacia fuera con $v_r=1{,}5$ m/s respecto a la plataforma. Su velocidad de arrastre es la del punto de la plataforma que pisa: $v_{arr}=\\omega r=6$ m/s, tangente. Es perpendicular a la relativa, luego</p>",
+    "$$|\\vec v|=\\sqrt{v_{arr}^2+v_r^2}=\\sqrt{36+2{,}25}\\approx6{,}18\\ \\text{m/s}$$"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §2.2, pp. 74-75)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Sumar <b>módulos</b> en lugar de vectores (aquí $6+1{,}5\\ne6{,}18$); calcular $\\vec\\omega\\times\\vec r$ con $\\vec r$ medido desde el origen del sistema fijo en lugar de desde el origen móvil (con el origen móvil en el eje de giro y $\\vec v_o=\\vec0$ todo es más fácil); o confundir $\\vec v_r$ con $d\\vec r/dt$: $\\vec v_r$ deriva <b>sólo las componentes</b> $x,y,z$ y deja quietos los unitarios (con ellos se obtiene $\\vec v_r+\\vec\\omega\\times\\vec r$).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un carrusel gira con $\\omega=3$ rad/s. Una niña está a $2$ m del eje y se mueve radialmente a $1$ m/s respecto a él. ¿Cuánto valen $v_{arr}$ y $|\\vec v|$?",
+     "a": "$v_{arr}=\\omega r=6$ m/s (tangente) y, al ser perpendicular a $v_r$, $|\\vec v|=\\sqrt{36+1}\\approx6{,}08$ m/s."
+    },
+    {
+     "q": "Un punto está quieto respecto a la plataforma (no se mueve respecto al móvil). ¿Cuánto vale $\\vec v_r$ y qué es entonces $\\vec v$?",
+     "a": "$\\vec v_r=\\vec0$ y $\\vec v=\\vec v_{arr}$: se mueve igual que el punto de la plataforma que ocupa."
+    },
+    {
+     "q": "¿De dónde sale el término $\\vec\\omega\\times\\vec r$ de [2.1]?",
+     "a": "De derivar los unitarios móviles con las fórmulas de Poisson: $x\\,d\\vec\\imath/dt+y\\,d\\vec\\jmath/dt+z\\,d\\vec k/dt=\\vec\\omega\\times\\vec r$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s3",
+   "n": "3",
+   "titulo": "Aceleración en el movimiento relativo",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §2.3, pp. 75-77",
+    "txt": "U p.75"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s3.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Aceleración absoluta = arrastre + relativa + Coriolis",
+   "html": [
+    "<p>Se deriva [2.1] otra vez. Al derivar $\\vec\\omega\\times\\vec r$ aparece $\\dot{\\vec\\omega}\\times\\vec r+\\vec\\omega\\times d\\vec r/dt$; y $d\\vec r/dt=\\vec v_r+\\vec\\omega\\times\\vec r$. Al derivar $\\vec v_r$ aparecen su derivada por componentes ($\\vec a_r$) y otro $\\vec\\omega\\times\\vec v_r$. Todo junto:</p>",
+    "$$\\frac{d^2\\vec R}{dt^2}=\\frac{d^2\\vec r_o}{dt^2}+\\frac{d\\vec\\omega}{dt}\\times\\vec r+\\vec\\omega\\times(\\vec\\omega\\times\\vec r)+\\vec a_r+2\\,\\vec\\omega\\times\\vec v_r$$",
+    "<p>Los tres primeros sumandos forman la <b>aceleración de arrastre</b> $\\vec a_{arr}$ (aceleración del origen móvil, aceleración tangencial por la variación de $\\vec\\omega$ y aceleración debida a la rotación del sistema móvil). $\\vec a_r=\\ddot x\\,\\vec\\imath+\\ddot y\\,\\vec\\jmath+\\ddot z\\,\\vec k$ es la <b>aceleración relativa</b> y el último sumando es la <b>aceleración complementaria o de Coriolis</b>:</p>",
+    "$$\\boxed{\\vec a=\\vec a_{arr}+\\vec a_r+\\vec a_c}\\quad\\text{[2.3]}\\qquad\\vec a_{arr}=\\vec a_o+\\dot{\\vec\\omega}\\times\\vec r+\\vec\\omega\\times(\\vec\\omega\\times\\vec r),\\qquad\\vec a_c=2\\,\\vec\\omega\\times\\vec v_r$$",
+    "<p class=\"sale\"><b>Sale de:</b> derivar [2.1] (tema 2: $\\vec a_{arr}$ es la fórmula [1.26] de la aceleración de un punto del sólido móvil). Aquí $\\vec a_o=d^2\\vec r_o/dt^2$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.3, pp. 75-76",
+    "txt": "U p.76"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Qué es cada término (y cuándo no es cero)",
+   "html": [
+    "<ul><li><b>$\\vec a_{arr}$</b> aparece siempre que el sistema móvil se mueva respecto al fijo, aunque $P$ esté quieto en él. Si $\\vec\\omega$ es constante, el origen móvil está en el eje de giro ($\\vec a_o=\\vec0$) y $\\vec r\\perp\\vec\\omega$, queda $\\vec a_{arr}=-\\omega^2\\vec\\rho$: <b>hacia el eje</b>, de módulo $\\omega^2\\rho$ ($\\rho$ = distancia al eje).</li><li><b>$\\vec a_r$</b> es lo que mide quien va montado en el sistema móvil: derivar dos veces $x,y,z$, o decir qué trayectoria sigue (recta con $v$ constante: $\\vec a_r=\\vec0$; circunferencia: $v^2/R$ hacia su centro).</li><li><b>$\\vec a_c=2\\vec\\omega\\times\\vec v_r$</b> sólo existe si el sistema gira ($\\vec\\omega\\ne\\vec0$) <b>y</b> $P$ se mueve respecto a él ($\\vec v_r\\ne\\vec0$), con $\\vec v_r$ no paralela al eje (sección 4).</li></ul>",
+    "<p class=\"sale\"><b>Sale de:</b> la identidad del doble producto vectorial, $\\vec\\omega\\times(\\vec\\omega\\times\\vec r)=(\\vec\\omega\\cdot\\vec r)\\,\\vec\\omega-\\omega^2\\vec r$; si $\\vec r\\perp\\vec\\omega$ el primer sumando es cero.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.3, p. 76",
+    "txt": "U p.76"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: el mismo carrusel, ahora con aceleraciones",
+   "html": [
+    "<p>Con $\\omega=2$ rad/s constante, $r=3$ m y $v_r=1{,}5$ m/s radial hacia fuera y constante: $a_{arr}=\\omega^2r=12$ m/s$^2$ (hacia el eje), $\\vec a_r=\\vec0$ (recta con $v_r$ constante) y $a_c=2\\omega v_r=6$ m/s$^2$ (tangente; sentido en la sección 4). Son perpendiculares:</p>",
+    "$$|\\vec a|=\\sqrt{12^2+6^2}=\\sqrt{180}\\approx13{,}42\\ \\text{m/s}^2$$"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §2.3, pp. 75-76)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Olvidar Coriolis («a lo largo de un radio no hay aceleración relativa, luego solo arrastre»), o creer que si el movimiento <b>absoluto</b> es uniforme todas las aceleraciones son nulas: el observador que gira no es inercial: con $\\vec a=\\vec0$ sólo mide $\\vec a_r=-\\vec a_{arr}-\\vec a_c\\ne\\vec0$ (arrastre, relativa y Coriolis suman cero). Y no sumes módulos si los vectores no son paralelos.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto está en reposo sobre un disco que gira con $\\omega=4$ rad/s constante, a $0{,}5$ m del centro. ¿Cuánto vale su aceleración absoluta?",
+     "a": "Solo hay arrastre ($\\vec v_r=\\vec0$, $\\vec a_r=\\vec0$, $\\vec a_c=\\vec0$): $a=\\omega^2\\rho=16\\cdot0{,}5=8$ m/s$^2$, hacia el centro."
+    },
+    {
+     "q": "En [2.3], ¿qué término se anula si el sistema móvil se traslada sin girar?",
+     "a": "Coriolis ($\\vec\\omega=\\vec0$) y también los términos $\\dot{\\vec\\omega}\\times\\vec r$ y $\\vec\\omega\\times(\\vec\\omega\\times\\vec r)$: queda $\\vec a=\\vec a_o+\\vec a_r$."
+    },
+    {
+     "q": "Un punto recorre una circunferencia de radio $R$ con velocidad $v$ constante respecto al sistema móvil. ¿Cuánto vale $a_r$?",
+     "a": "$a_r=v^2/R$, hacia el centro de esa circunferencia: es la aceleración normal del tema 1 vista desde el sistema móvil."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s4",
+   "n": "4",
+   "titulo": "Aceleración de Coriolis",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §2.4, p. 77",
+    "txt": "U p.77"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s4.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Por qué aparece: un punto que se aleja del centro de un disco",
+   "html": [
+    "<p>Un disco gira con $\\vec\\omega$ y un punto sale de su centro por un radio con velocidad uniforme. Al alejarse va encontrando puntos del disco con mayor velocidad tangencial, $\\omega r$; su velocidad crece en la dirección tangencial, es decir, tiene una aceleración tangencial. Esa aceleración «extra» es la de Coriolis: no viene de que el punto se mueva ni de que el disco gire <i>por separado</i>, sino de las dos cosas a la vez.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.4, p. 77",
+    "txt": "U p.77"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "coriolis-disco"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Aceleración de Coriolis",
+   "html": [
+    "$$\\vec a_c=2\\,\\vec\\omega\\times\\vec v_r$$",
+    "<p>Es perpendicular a $\\vec\\omega$ y a $\\vec v_r$. <b>Regla práctica:</b> si $\\vec v_r$ es perpendicular a $\\vec\\omega$ (caso del disco), $\\vec a_c$ se obtiene <b>girando $\\vec v_r$ un ángulo recto en el sentido de $\\vec\\omega$</b> y multiplicando por $2\\omega$. Es <b>nula</b> si $\\vec\\omega=\\vec0$, si $\\vec v_r=\\vec0$ o si $\\vec v_r\\parallel\\vec\\omega$ (por ejemplo, un punto en el ecuador moviéndose según un meridiano: U §2.4.1, p. 77).</p>",
+    "<p class=\"sale\"><b>Sale de:</b> el sumando $2\\vec\\omega\\times\\vec v_r$ al derivar [2.1] (sección 3); en el disco, de que $\\omega r$ crece al aumentar $r$ y de que $\\vec v_r$ gira con el disco (dos mitades iguales, de ahí el 2).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.4 y §2.4.1, p. 77",
+    "txt": "U p.77"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "interactivo-coriolis-disco.html"
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: sentido de Coriolis si $\\vec v_r$ es tangente",
+   "html": [
+    "<p>El mismo carrusel ($\\omega=2$ rad/s, $R=3$ m), pero ahora la persona camina por el borde en el sentido del giro con $v=1$ m/s relativo. Con $\\vec\\omega=\\omega\\vec k$ y $\\vec v_r=v\\,\\vec u_\\theta$: $\\vec a_c=2\\omega\\vec k\\times v\\,\\vec u_\\theta=-2\\omega v\\,\\vec u_r$, es decir $4$ m/s$^2$ <b>hacia el centro</b>. Se suma a $a_{arr}=\\omega^2R=12$ y a $a_r=v^2/R=\\tfrac13$, también centrípetas:</p>",
+    "$$a=12+\\tfrac13+4=\\tfrac{49}{3}\\approx16{,}33\\ \\text{m/s}^2=\\frac{(\\omega R+v)^2}{R}$$",
+    "<p>(Es lo esperable: desde el suelo la persona recorre una circunferencia de radio $R$ con velocidad $\\omega R+v=7$ m/s.)</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §2.4, p. 77)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Olvidar el factor <b>2</b>; usar en Coriolis la rotación del movimiento <i>relativo</i> en lugar de la del sistema móvil ($\\vec\\omega$ es siempre la del sistema móvil respecto al fijo); y dar a Coriolis el sentido «de memoria». Con la regla del giro de $\\vec v_r$ el sentido sale sin errores. Cuando $\\vec v_r$ cambia de sentido, Coriolis también.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un disco gira con $\\omega=3$ rad/s. Un punto se mueve por un radio con $v_r=0{,}5$ m/s. ¿Cuánto vale $a_c$?",
+     "a": "$a_c=2\\omega v_r=3$ m/s$^2$, tangente (girando $\\vec v_r$ $90^\\circ$ en el sentido de $\\vec\\omega$)."
+    },
+    {
+     "q": "¿Cuándo es nula la aceleración de Coriolis?",
+     "a": "Si $\\vec\\omega=\\vec0$, si $\\vec v_r=\\vec0$ o si $\\vec v_r\\parallel\\vec\\omega$."
+    },
+    {
+     "q": "Si el punto del disco va hacia el centro en lugar de alejarse, ¿cambia $a_c$?",
+     "a": "Sí, cambia de sentido: $\\vec v_r$ cambia de signo y $\\vec a_c=2\\vec\\omega\\times\\vec v_r$ también (el módulo es el mismo)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s5",
+   "n": "5",
+   "titulo": "Coriolis en la Tierra: efecto geostrófico",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §2.4.1, pp. 77-79",
+    "txt": "U p.77"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s5.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La Tierra es un disco que gira",
+   "html": [
+    "<p>Todo cuerpo que se mueve sobre la superficie terrestre lo hace respecto a un sistema (la Tierra) que gira con $\\vec\\Omega$ (de Sur a Norte, una vuelta cada 24 h aproximadamente): sufre, pues, aceleración de Coriolis. Sólo es nula para un cuerpo en el ecuador que se mueva según un meridiano, porque entonces $\\vec v_r\\parallel\\vec\\Omega$. A la <b>aceleración igual a la de Coriolis y de signo contrario</b> que se nota sobre el cuerpo se le llama <b>efecto geostrófico</b>.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.4.1, p. 77",
+    "txt": "U p.77"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "latitud-omega"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Componentes de la rotación terrestre en un lugar de latitud $\\lambda$",
+   "html": [
+    "<p>En un punto $P$ de latitud $\\lambda$, el plano tangente a la superficie es el plano horizontal y la dirección Norte-Sur es el meridiano. Se lleva a $P$ la rotación $\\vec\\Omega$ y se descompone en dos componentes:</p><ul><li><b>$\\vec\\Omega_H=\\Omega\\cos\\lambda$</b>, según el meridiano, horizontal y hacia el <b>Norte</b>;</li><li><b>$\\vec\\Omega_V=\\Omega\\operatorname{sen}\\lambda$</b>, según la <b>vertical</b> del lugar: hacia el exterior en el hemisferio norte y hacia el interior en el sur.</li></ul>",
+    "<p>En ejes locales ($\\vec\\imath$ Este, $\\vec\\jmath$ Norte, $\\vec k$ vertical hacia arriba): $\\vec\\Omega=\\Omega\\cos\\lambda\\,\\vec\\jmath+\\Omega\\operatorname{sen}\\lambda\\,\\vec k$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> proyectar $\\vec\\Omega$ (paralelo al eje de la Tierra) sobre la tangente al meridiano y sobre la vertical: el ángulo entre el eje y el plano horizontal es $\\lambda$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.4.1, pp. 77-78",
+    "txt": "U p.78"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Efecto de cada componente (hemisferio norte)",
+   "html": [
+    "<p><b>a) $\\vec\\Omega_H$.</b> Si el cuerpo se mueve en el plano horizontal con velocidad $v_r$ que forma un ángulo $\\alpha$ con la dirección Oeste-Este, $\\vec\\Omega_H\\times\\vec v_r$ es <b>vertical</b> y de módulo $\\Omega\\cos\\lambda\\,v_r\\cos\\alpha$; es decir, $a_c=2\\Omega\\cos\\lambda\\,v_r\\cos\\alpha$. Hacia el Este apunta hacia abajo (el efecto, opuesto, resta del peso); hacia el Oeste, al revés. El cambio de hemisferio no lo altera, porque $\\cos(-\\lambda)=\\cos\\lambda$.</p>",
+    "<p><b>b) $\\vec\\Omega_V$.</b> $\\vec\\Omega_V\\times\\vec v_r$ va dirigido hacia la <b>izquierda</b> del movimiento en el hemisferio norte (a la derecha en el sur), con módulo $2\\Omega\\operatorname{sen}\\lambda\\,v_r$ para un movimiento horizontal. El efecto geostrófico, de signo contrario, <b>desvía el cuerpo hacia la derecha</b> en el hemisferio norte y hacia la izquierda en el sur.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> con $\\vec\\imath$ Este, $\\vec\\jmath$ Norte, $\\vec k$ vertical y $\\vec v_r=v(\\cos\\alpha\\,\\vec\\imath+\\operatorname{sen}\\alpha\\,\\vec\\jmath)$: $2\\vec\\Omega_H\\times\\vec v_r=2\\Omega\\cos\\lambda\\,\\vec\\jmath\\times\\vec v_r=-2\\Omega\\cos\\lambda\\,v\\cos\\alpha\\,\\vec k$ y $2\\vec\\Omega_V\\times\\vec v_r=2\\Omega\\operatorname{sen}\\lambda\\,\\vec k\\times\\vec v_r=2\\Omega\\operatorname{sen}\\lambda\\,v\\,(-\\operatorname{sen}\\alpha\\,\\vec\\imath+\\cos\\alpha\\,\\vec\\jmath)$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.4.1, p. 78",
+    "txt": "U p.78"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "desviacion-hemisferio-norte"
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: un avión hacia el Norte a 45º de latitud",
+   "html": [
+    "<p>$\\Omega=7{,}29\\times10^{-5}$ rad/s, $\\lambda=45^\\circ$, $v_r=100$ m/s horizontal hacia el Norte. Sólo cuenta $\\Omega_V=\\Omega\\operatorname{sen}45^\\circ$ (la componente $\\Omega_H$ es paralela a $\\vec v_r$ y no da Coriolis):</p>",
+    "$$a_c=2\\,\\Omega\\operatorname{sen}\\lambda\\,v_r=2\\cdot7{,}29\\times10^{-5}\\cdot0{,}707\\cdot100\\approx0{,}0103\\ \\text{m/s}^2$$",
+    "<p>hacia el Oeste (a la izquierda del movimiento); el avión parece desviarse hacia el Este (derecha). Es muy pequeña, pero actúa durante mucho tiempo o en grandes masas de aire.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §2.4.1, p. 78)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Receta para un problema sobre la Tierra",
+   "html": [
+    "<ol><li>Ejes locales en el lugar: $\\vec\\imath$ Este, $\\vec\\jmath$ Norte, $\\vec k$ vertical; $\\vec\\omega=\\omega(\\cos\\lambda\\,\\vec\\jmath+\\operatorname{sen}\\lambda\\,\\vec k)$ (hemisferio norte).</li><li>$\\vec v_r,\\vec a_r$: lo que se ve en el suelo (p. ej. la manilla de un reloj, un tren).</li><li>Arrastre: $\\vec\\omega\\times(\\vec\\omega\\times\\vec\\rho)$ con $\\vec\\rho$ desde el centro de la Tierra (o desde cualquier punto del eje): es $\\omega^2$ por la <b>distancia al eje</b> terrestre, no al centro, y apunta hacia el eje.</li><li>Coriolis $2\\vec\\omega\\times\\vec v_r$ y suma.</li></ol>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Guion propio (U §2.4.1, pp. 77-78; ejercicio X4)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "⚪ Cultura: efectos que cita el libro",
+   "html": [
+    "<p>El libro menciona como consecuencias la desviación de las corrientes de aire (derecha en el hemisferio norte, izquierda en el sur); la ley de Buys Ballot (en el hemisferio norte, quien da la espalda al viento tiene a la derecha las altas presiones y a la izquierda las bajas); el sentido de giro de los ciclones (contrario a las agujas del reloj en el hemisferio norte); la erosión más intensa de la margen derecha de los ríos (ley de Baer); el mayor desgaste del carril derecho en el sentido de la marcha en vías largas y rectas de alta velocidad; y la desviación hacia la derecha del plano de tiro de los proyectiles. Estos efectos sueltos no se piden en los problemas catalogados; lo que sí aparece es la teoría «Movimiento relativo en la superficie de la Tierra» (Junio 2026, 2ª semana, P-1, catalogada en el tema 12) <span class=\"src\" data-l=\"X\" data-ref=\"Examen Junio 2026 (2ª semana) P-1\">X</span>.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.4.1, pp. 78-79",
+    "txt": "U p.78"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Confundir la aceleración de Coriolis (hacia la <b>izquierda</b> en el norte) con la desviación observada (hacia la <b>derecha</b>, efecto geostrófico, de signo contrario). Otro: tomar la distancia al centro de la Tierra, $R$, en lugar de la distancia al eje, $R\\cos\\lambda$, para la aceleración de arrastre; y olvidar que sólo la componente de $\\vec\\omega$ perpendicular a $\\vec v_r$ da Coriolis.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Cuánto valen $\\Omega_H$ y $\\Omega_V$ en el ecuador y en el polo Norte?",
+     "a": "Ecuador: $\\Omega_H=\\Omega$, $\\Omega_V=0$. Polo: $\\Omega_H=0$, $\\Omega_V=\\Omega$."
+    },
+    {
+     "q": "Un cuerpo se mueve hacia el Este en el plano horizontal. ¿Hacia dónde apunta la componente de Coriolis debida a $\\Omega_H$?",
+     "a": "Verticalmente hacia abajo (el efecto, de signo contrario, aligera el peso)."
+    },
+    {
+     "q": "¿Hacia dónde se desvía un proyectil disparado horizontalmente en el hemisferio norte?",
+     "a": "Hacia la derecha de su movimiento (efecto de $\\Omega_V$); en el hemisferio sur, hacia la izquierda."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s6",
+   "n": "6",
+   "titulo": "Velocidad y aceleración en polares como movimiento relativo",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §2.5, pp. 79-80",
+    "txt": "U p.79"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s6.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Un radio que gira y un punto que se desliza por él",
+   "html": [
+    "<p>Las coordenadas polares planas son un caso particular de este tema: el sistema móvil $Or\\theta z$ lleva su eje $Or$ sobre el radio vector de $P$ y gira con el radio. Respecto a él, $P$ sólo se mueve <b>a lo largo del radio</b>; el arrastre es la rotación del radio, de velocidad angular $\\omega=\\dot\\theta$ y aceleración angular $\\alpha=\\ddot\\theta$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.5, p. 79",
+    "txt": "U p.79"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "polares-movil"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Velocidad y aceleración en polares (a partir de [2.2] y [2.3])",
+   "html": [
+    "<p>Con $\\vec r=r\\,\\vec u_r$, $\\vec\\omega=\\dot\\theta\\,\\vec k$ y $\\vec\\alpha=\\ddot\\theta\\,\\vec k$:</p><ul><li>Velocidades: $\\vec v_{arr}=\\vec\\omega\\times\\vec r=r\\dot\\theta\\,\\vec u_\\theta$ y $\\vec v_r=\\dot r\\,\\vec u_r$.</li><li>Aceleraciones: $\\vec a_{arr}=\\vec\\alpha\\times\\vec r+\\vec\\omega\\times(\\vec\\omega\\times\\vec r)=r\\ddot\\theta\\,\\vec u_\\theta-r\\dot\\theta^2\\,\\vec u_r$; $\\vec a_r=\\ddot r\\,\\vec u_r$; $\\vec a_c=2\\vec\\omega\\times\\vec v_r=2\\dot\\theta\\dot r\\,\\vec u_\\theta$.</li></ul>",
+    "$$\\vec v=\\dot r\\,\\vec u_r+r\\dot\\theta\\,\\vec u_\\theta,\\qquad\\vec a=\\left(\\ddot r-r\\dot\\theta^2\\right)\\vec u_r+\\left(r\\ddot\\theta+2\\dot r\\dot\\theta\\right)\\vec u_\\theta$$",
+    "<p class=\"sale\"><b>Sale de:</b> [2.2] y [2.3] con el sistema móvil ligado al radio. Es el resultado del tema 1 ($\\vec v$ y $\\vec a$ en polares) deducido de otra manera: $-r\\dot\\theta^2$ es el arrastre centrípeto y $2\\dot r\\dot\\theta$ es Coriolis.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §2.5.1-2.5.2, p. 80",
+    "txt": "U p.80"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo",
+   "html": [
+    "<p>Un punto está a $r=2$ m y se aleja con $\\dot r=1$ m/s mientras el radio gira con $\\dot\\theta=3$ rad/s constante ($\\ddot r=0$, $\\ddot\\theta=0$). Entonces $a_r=\\ddot r-r\\dot\\theta^2=-18$ m/s$^2$ y $a_\\theta=r\\ddot\\theta+2\\dot r\\dot\\theta=6$ m/s$^2$:</p>",
+    "$$|\\vec a|=\\sqrt{18^2+6^2}=\\sqrt{360}\\approx18{,}97\\ \\text{m/s}^2$$"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §2.5.2, p. 80)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Olvidar $2\\dot r\\dot\\theta$ en la componente transversal (es Coriolis), o creer que $a_r=\\ddot r$ (falta $-r\\dot\\theta^2$). Y no confundas la <b>aceleración radial</b> $\\ddot r-r\\dot\\theta^2$ con la relativa $\\ddot r$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Identifica en $a_\\theta=r\\ddot\\theta+2\\dot r\\dot\\theta$ los términos de arrastre y de Coriolis.",
+     "a": "$r\\ddot\\theta$ viene del arrastre ($\\vec\\alpha\\times\\vec r$) y $2\\dot r\\dot\\theta$ es la aceleración de Coriolis."
+    },
+    {
+     "q": "¿Cuánto vale $a_\\theta$ si el punto se mueve por una circunferencia con $\\dot\\theta$ constante?",
+     "a": "$a_\\theta=0$: $\\ddot\\theta=0$ y $\\dot r=0$."
+    },
+    {
+     "q": "¿Por qué $\\vec v_{arr}=r\\dot\\theta\\,\\vec u_\\theta$?",
+     "a": "Porque es la velocidad del punto del radio que pisa $P$: $\\vec\\omega\\times\\vec r=\\dot\\theta\\vec k\\times r\\vec u_r=r\\dot\\theta\\,\\vec u_\\theta$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "ejercicios",
+   "n": "7",
+   "titulo": "Ejercicios resueltos",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "ejercicios-intro.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-nucleo.html"
+  },
+  {
+   "t": "metodos"
+  },
+  {
+   "t": "ej",
+   "ref": "x1"
+  },
+  {
+   "t": "ej",
+   "ref": "x2"
+  },
+  {
+   "t": "ej",
+   "ref": "x3"
+  },
+  {
+   "t": "ej",
+   "ref": "e1"
+  },
+  {
+   "t": "ej",
+   "ref": "x4"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-practica.html"
+  },
+  {
+   "t": "ej",
+   "ref": "e4"
+  },
+  {
+   "t": "ej",
+   "ref": "e5"
+  },
+  {
+   "t": "ej",
+   "ref": "p1"
+  },
+  {
+   "t": "parte",
+   "archivo": "encuentra-error.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-teoria.html"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Si te toca una pregunta de teoría: velocidad y aceleración en el movimiento relativo",
+   "html": [
+    "<p>Ha caído como teoría (3 puntos): <b>Velocidad en el movimiento relativo</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Junio 2017 (2ª semana) P-1\">X</span>. Estructura que funciona para cualquier deducción de este tema:</p>",
+    "<ol><li>Sistemas fijo y móvil, y qué es cada movimiento (absoluto, relativo, de arrastre).</li><li>Derivar $\\vec R=\\vec r_o+\\vec r$ usando Poisson para los unitarios móviles.</li><li>Resultado recuadrado e interpretación de cada término.</li><li>Casos particulares (traslación pura, punto en reposo en el móvil) y un ejemplo con números.</li></ol>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Guion propio basado en U §2.1-2.4",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "respuesta-modelo.html"
+  },
+  {
+   "t": "h2",
+   "id": "chuleta",
+   "n": "8",
+   "titulo": "Chuleta, errores frecuentes y lista de comprobación",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "chuleta-tabla.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Otros errores frecuentes",
+   "html": [
+    "<ul><li>Olvidar el factor 2 de Coriolis, o su término entero.</li><li>Medir el arrastre desde el origen de los ejes y no desde el centro de giro.</li><li>Sumar módulos en lugar de vectores cuando las aceleraciones no son paralelas.</li><li>Confundir $\\vec a_r$ (lo que ve quien gira) con la componente radial de la absoluta.</li><li>Usar en Coriolis la rotación relativa en lugar de la del sistema móvil.</li><li>Dar a la desviación geostrófica el sentido de $\\vec a_c$ (es el contrario).</li><li>Tomar $\\omega^2R$ hacia el centro de la Tierra en lugar de $\\omega^2R\\cos\\lambda$ hacia el eje.</li></ul>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Resumen propio de errores del tema 3",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "lista-comprobacion.html"
+  },
+  {
+   "t": "h2",
+   "id": "fuentes",
+   "n": "★",
+   "titulo": "Fuentes de este tema",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "panel-fuentes.html"
+  }
+ ]
+}

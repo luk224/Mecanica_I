@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "4 convoc.",
+  "tipo": "Figura que gira alrededor de un punto (no el origen) y un punto que la recorre",
+  "metodo": "Origen móvil en el centro de giro: $\\vec v_{arr}=\\vec\\omega\\times\\overrightarrow{AB}$, $\\vec a_{arr}=-\\omega^2\\overrightarrow{AB}$; Coriolis con $\\vec v_r$"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Triángulo equilátero que gira alrededor de un vértice mientras un punto recorre un lado",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2018 (2ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "El triángulo gira alrededor de $A$, no de $O$: pon el origen móvil en $A$ y calcula $\\overrightarrow{AB}=B-A$.",
+  "Arrastre: $\\vec v_{arr}=\\vec\\omega\\times\\overrightarrow{AB}$ y $\\vec a_{arr}=-\\omega^2\\overrightarrow{AB}$ (hacia $A$). Relativa: recta con $v$ constante, $\\vec a_r=\\vec0$.",
+  "Coriolis sólo necesita $\\vec v_r$ y $\\vec\\omega$: $2\\omega\\vec k\\times v\\vec\\imath$. Después, suma vectorial (las componentes no son paralelas)."
+ ]
+}

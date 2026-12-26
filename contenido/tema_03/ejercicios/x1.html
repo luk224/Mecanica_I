@@ -1,0 +1,50 @@
+<p class="enun">Un punto $P$ se mueve a lo largo del perímetro de un disco de radio $R$ con velocidad de módulo constante $v$. El disco gira en sentido opuesto con velocidad angular constante $\vec\omega$ alrededor de un eje vertical. a) Determinar la aceleración absoluta del punto. b) A partir de un cierto instante, el punto inicia un movimiento según un radio del disco manteniendo la misma velocidad de módulo $v$. Determinar la aceleración absoluta del punto en este caso. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+  {{fig:x1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$R$, $v$ (velocidad <b>relativa al disco</b>, de módulo constante), $\omega$ constante; el punto va <b>en sentido contrario</b> al del giro del disco</li>
+      <li>Suposición: en b) el punto sale del borde (donde estaba en a)), así que sólo puede ir hacia el centro; se calcula a una distancia $r$ cualquiera y se particulariza en $r=R$</li>
+      <li>Incógnita: $\vec a$ absoluta en a) y en b)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3], con $\vec a_c=2\,\vec\omega\times\vec v_r$ y, con el origen móvil en el eje, $\vec a_{arr}=\vec\omega\times(\vec\omega\times\vec r)=-\omega^2\vec r$ (U §2.3, p. 76)</li>
+      <li>Base: aceleración normal $v^2/\rho$ (tema 1) $\Rightarrow$ $a_r=v^2/R$ en la circunferencia</li>
+      <li>Base: $\vec v=\vec v_{arr}+\vec v_r$ [2.2] $\Rightarrow$ comprobación del apartado a)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\omega$ rotación del disco; $v$ velocidad del punto respecto al disco; $r$ distancia al centro.</p></div>
+  <p><b>Planteamiento.</b> Sistema fijo: el suelo. Sistema móvil: ejes ligados al disco, con origen en su centro. Triedro en el punto: $\vec u_r$ (hacia fuera), $\vec u_\theta$ (sentido de giro del disco) y $\vec k$ (vertical), con $\vec u_r\times\vec u_\theta=\vec k$. Entonces $\vec\omega=\omega\,\vec k$.</p>
+  <ol class="steps">
+    <li><b>a) Velocidad relativa.</b> El punto va en contra del giro del disco:
+      $$\vec v_r=-v\,\vec u_\theta$$</li>
+    <li><b>Aceleración de arrastre.</b> La que tendría el punto pegado al disco: circular uniforme de radio $R$.
+      $$\vec a_{arr}=\vec\omega\times(\vec\omega\times R\,\vec u_r)=-\omega^2R\,\vec u_r$$</li>
+    <li><b>Aceleración relativa.</b> Lo que ve un observador montado en el disco: otra circular uniforme, de velocidad $v$ (no depende del sentido de recorrido).
+      $$\vec a_r=-\frac{v^2}{R}\,\vec u_r$$</li>
+    <li><b>Coriolis.</b> Con $\vec k\times\vec u_\theta=-\vec u_r$:
+      $$\vec a_c=2\omega\vec k\times(-v\,\vec u_\theta)=+2\omega v\,\vec u_r$$
+      <span class="por">Sale hacia fuera porque el punto se mueve en contra del giro del disco.</span></li>
+    <li><b>Suma:</b>
+      $$\vec a=\left(-\omega^2R-\frac{v^2}{R}+2\omega v\right)\vec u_r\ \Rightarrow\ \boxed{\vec a=-\frac{(v-\omega R)^2}{R}\,\vec u_r}$$</li>
+    <li><b>Comprobación.</b> Desde el suelo, $\vec v=\vec v_{arr}+\vec v_r=(\omega R-v)\,\vec u_\theta$: el punto describe una circunferencia de radio $R$ con esa velocidad constante en módulo, y su aceleración normal es $(\omega R-v)^2/R$ ✓.
+      <span class="por">Si $v=\omega R$ el punto está quieto respecto al suelo y $\vec a=\vec0$.</span></li>
+    <li><b>b) Movimiento por un radio.</b> A la distancia $r$ del centro, hacia el centro:
+      $$\vec v_r=-v\,\vec u_r,\qquad \vec a_{arr}=-\omega^2r\,\vec u_r,\qquad\vec a_r=\vec0$$
+      <span class="por">$\vec a_r=\vec0$: recta recorrida con velocidad constante.</span></li>
+    <li><b>Coriolis.</b> Con $\vec k\times\vec u_r=\vec u_\theta$:
+      $$\vec a_c=2\omega\vec k\times(-v\,\vec u_r)=-2\omega v\,\vec u_\theta$$</li>
+    <li><b>Suma y módulo</b> (las dos componentes son perpendiculares). Al empezar el movimiento, en el borde, $r=R$:
+      $$\boxed{\vec a=-\omega^2R\,\vec u_r-2\omega v\,\vec u_\theta,\qquad |\vec a|=\omega\sqrt{\omega^2R^2+4v^2}}$$
+      <span class="por">En un punto genérico, $\vec a=-\omega^2r\,\vec u_r-2\omega v\,\vec u_\theta$ y $|\vec a|=\omega\sqrt{\omega^2r^2+4v^2}$.</span></li>
+  </ol>
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X1">P</span>: $R=0{,}5$ m, $\omega=4$ rad/s, $v=0{,}8$ m/s. En a): $a_{arr}=8$, $a_r=1{,}28$ y $a_c=6{,}4$ m/s$^2$, luego $|\vec a|=8+1{,}28-6{,}4=2{,}88$ m/s$^2$. En b), en el borde: $|\vec a|=\sqrt{8^2+6{,}4^2}\approx10{,}24$ m/s$^2$.</p>
+  <p><b>Resultado:</b> a) $\vec a=-\dfrac{(v-\omega R)^2}{R}\,\vec u_r$; b) $\vec a=-\omega^2R\,\vec u_r-2\omega v\,\vec u_\theta$, $|\vec a|=\omega\sqrt{\omega^2R^2+4v^2}$.</p>
+  <div class="recipe"><b>Receta:</b> ejes móviles pegados al disco; escribe $\vec v_r$ en $(\vec u_r,\vec u_\theta)$ y calcula por separado arrastre, relativa y Coriolis. $\vec v_r$ tangencial da Coriolis radial; $\vec v_r$ radial da Coriolis tangencial.</div>
+  <div class="recipe"><b>Error típico:</b> olvidar Coriolis o ponerle signo «de memoria»: en a) saldría $(v+\omega R)^2/R$, que es el resultado del giro en el <b>mismo</b> sentido.</div>
+
+  <p class="tambien"><b>Es también el ejercicio 2.3 del libro:</b> mismo problema; el libro no precisa que $\omega$ sea constante ni que el eje sea vertical <span class="src" data-l="E" data-ref="U Ejercicio 2.3, p. 81 (sol. pp. 87-88)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> sistema fijo (suelo), móvil (ligado al disco), triedro $\vec u_r,\vec u_\theta,\vec k$ y $\vec\omega=\omega\vec k$.</li><li><b>Apartado a):</b> los tres términos por separado ($\vec a_{arr}$, $\vec a_r$, $\vec a_c$), su suma y la comprobación desde el suelo.</li><li><b>Apartado b):</b> $\vec v_r=-v\vec u_r$, $\vec a_r=\vec0$, Coriolis tangencial y el módulo.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

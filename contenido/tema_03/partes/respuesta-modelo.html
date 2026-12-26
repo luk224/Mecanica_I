@@ -1,0 +1,28 @@
+<details class="mas"><summary>Respuesta modelo de teoría: «Velocidad en el movimiento relativo» <span class="src" data-l="X" data-ref="Examen Junio 2017 (2ª semana) P-1">X</span></summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §2.1-2.2, pp. 73-75; el examen solo indica el título y 3 puntos">P</span></span>
+<p>Orden que conviene seguir (el examen sólo da el título y 3 puntos): planteamiento y definiciones, derivación, resultado con interpretación y casos particulares. Nombra cada fórmula que uses.</p>
+<ol>
+<li><b>Sistemas.</b> Sistema fijo $OXYZ$ (unitarios $\vec I,\vec J,\vec K$) y móvil $oxyz$ (unitarios $\vec\imath,\vec\jmath,\vec k$) con un movimiento cualquiera: su origen se mueve con $\vec v_o$ y los ejes giran con $\vec\omega$. El punto $P$ tiene $\vec R=X\vec I+Y\vec J+Z\vec K$ en el fijo y $\vec r=x\vec\imath+y\vec\jmath+z\vec k$ en el móvil: $\vec R=\vec r_o+\vec r$.</li>
+<li><b>Tres movimientos.</b> Absoluto (respecto al fijo), relativo (respecto al móvil) y de arrastre (el del móvil respecto al fijo).</li>
+<li><b>Derivación.</b> Se deriva $\vec R=\vec r_o+x\vec\imath+y\vec\jmath+z\vec k$ con $x,y,z$ variables: $\dfrac{d\vec R}{dt}=\dfrac{d\vec r_o}{dt}+\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k+x\dfrac{d\vec\imath}{dt}+y\dfrac{d\vec\jmath}{dt}+z\dfrac{d\vec k}{dt}$.</li>
+<li><b>Poisson.</b> $\dfrac{d\vec\imath}{dt}=\vec\omega\times\vec\imath$ (y análogas), luego los tres últimos términos suman $\vec\omega\times\vec r$ y queda $\dfrac{d\vec R}{dt}=\dfrac{d\vec r_o}{dt}+\vec\omega\times\vec r+\vec v_r$ [2.1].</li>
+<li><b>Definiciones y resultado.</b> $\vec v_r=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$ es la <b>velocidad relativa</b>; $\vec v_{arr}=\vec v_o+\vec\omega\times\vec r$ es la <b>velocidad de arrastre</b>, la del punto como si estuviese unido al triedro móvil. Entonces $\vec v=\vec v_{arr}+\vec v_r$ [2.2]: la velocidad absoluta es la de arrastre más la relativa.</li>
+<li><b>Casos particulares.</b> Si el móvil sólo se traslada ($\vec\omega=\vec0$): $\vec v=\vec v_o+\vec v_r$. Si $P$ está en reposo en el móvil ($\vec v_r=\vec0$): $\vec v=\vec v_{arr}$ (sólido, tema 2).</li>
+<li><b>Ejemplo.</b> Carrusel con $\omega=2$ rad/s; persona a $3$ m del eje que avanza radialmente a $1{,}5$ m/s: $v_{arr}=6$ y $|\vec v|=\sqrt{6^2+1{,}5^2}\approx6{,}18$ m/s.</li>
+</ol>
+<p><b>Errores que conviene evitar:</b> no justificar el término $\vec\omega\times\vec r$ con las fórmulas de Poisson, confundir $\vec v_{arr}$ con $\vec v_o$ o sumar módulos.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Aceleración en el movimiento relativo. Aceleración de Coriolis»</summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §2.3-2.4, pp. 75-79; guion de la continuación natural de la pregunta de velocidad">P</span></span>
+<p>Orden que conviene seguir: partida y derivación, significado de cada término, Coriolis (cuándo se anula, sentido) y ejemplo. Escríbela nombrando cada fórmula.</p>
+<ol>
+<li><b>Partida.</b> $\dfrac{d\vec R}{dt}=\vec v_o+\vec\omega\times\vec r+\vec v_r$ [2.1], con $\vec v_r=\dot x\vec\imath+\dot y\vec\jmath+\dot z\vec k$.</li>
+<li><b>Derivación.</b> Se deriva otra vez: $\dfrac{d^2\vec R}{dt^2}=\vec a_o+\dot{\vec\omega}\times\vec r+\vec\omega\times\dfrac{d\vec r}{dt}+\dfrac{d\vec v_r}{dt}$. Con $\dfrac{d\vec r}{dt}=\vec v_r+\vec\omega\times\vec r$ y $\dfrac{d\vec v_r}{dt}=\vec a_r+\vec\omega\times\vec v_r$ (Poisson en los unitarios), resulta $\vec a=\vec a_o+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)+\vec a_r+2\vec\omega\times\vec v_r$.</li>
+<li><b>Resultado.</b> $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3].</li>
+<li><b>Términos.</b> $\vec a_{arr}=\vec a_o+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)$: la del punto si estuviese pegado al móvil; con origen en el eje y $\omega$ constante es $-\omega^2\vec\rho$ (centrípeta). $\vec a_r=\ddot x\vec\imath+\ddot y\vec\jmath+\ddot z\vec k$: la que mide quien va en el móvil. $\vec a_c=2\vec\omega\times\vec v_r$ (complementaria o de Coriolis).</li>
+<li><b>Coriolis.</b> Perpendicular a $\vec\omega$ y a $\vec v_r$; nula si $\vec\omega=\vec0$, $\vec v_r=\vec0$ o $\vec v_r\parallel\vec\omega$. Ejemplo del disco: un punto que sale del centro por un radio encuentra puntos de mayor velocidad tangencial $\omega r$ y adquiere una aceleración tangencial $2\omega v_r$.</li>
+<li><b>Efecto geostrófico.</b> En la Tierra, $\vec\Omega_H=\Omega\cos\lambda$ (Norte) y $\vec\Omega_V=\Omega\operatorname{sen}\lambda$ (vertical); el efecto de signo contrario a Coriolis desvía a la derecha en el hemisferio norte.</li>
+<li><b>Ejemplo.</b> Disco con $\omega=2$ rad/s, $r=3$ m, $v_r=1{,}5$ m/s radial constante: $a_{arr}=12$ (al centro), $a_r=0$, $a_c=6$ (tangente), $|\vec a|=\sqrt{180}\approx13{,}42$ m/s$^2$.</li>
+</ol>
+<p><b>Errores que conviene evitar:</b> olvidar el término de Coriolis o su factor 2, o no justificar de dónde sale (segunda derivada de [2.1]).</p></div>
+</details>

@@ -83,13 +83,13 @@ Se asigna cada pregunta al tema cuyo contenido (secciones de U, ver índice del 
 ### Tema 3. Cinemática del movimiento relativo
 - **Junio 2012 (1ª semana) P-2** — archivo `E680310870-12J1.txt` — Movimiento absoluto rectilíneo y uniforme visto por un observador que gira con ω: trayectoria, velocidad y aceleración relativas.
 - **Junio 2012 (2ª semana) P-3** — archivo `E680310870-12J2.txt` — Triángulo equilátero OAB que gira con ω alrededor de A mientras un punto recorre el lado OB: velocidades relativa, de arrastre y absoluta al llegar a B, y aceleración absoluta (numerado «1.» en el original).
-- **Junio 2013 (2ª semana) P-2** — archivo `E680310870-13J2.txt` — Reloj de esfera plana en latitud 45º N con la manilla sobre el radio terrestre, a las tres: aceleraciones relativa, de arrastre, de Coriolis y absoluta del extremo.
+- **Junio 2013 (2ª semana) P-2** — archivo `E680310870-13J2.txt` — Reloj de esfera plana en latitud 45º N con su eje sobre el radio terrestre, a las tres: aceleraciones relativa, de arrastre, de Coriolis y absoluta del extremo.
 - **Septiembre 2016 (ordinaria) P-2** — archivo `E680310870-16SO.txt` — Triángulo equilátero OAB que gira con ω alrededor de A mientras un punto recorre OB con velocidad uniforme v: velocidades al llegar a B y aceleración absoluta.
 - **Junio 2017 (2ª semana) P-1** — archivo `E680310870-17J2.txt` — Velocidad en el movimiento relativo (teoría, 3 p).
 - **Junio 2018 (2ª semana) P-3** — archivo `E680310870-18J2.txt` — Triángulo equilátero OAB que gira con ω constante alrededor de A mientras un punto recorre OB con velocidad constante v: velocidades al llegar a B y aceleración absoluta.
 - **Septiembre 2019 (ordinaria) P-2** — archivo `E680310870-19SO.txt` — Movimiento absoluto rectilíneo y uniforme visto por un observador que gira con ω: trayectoria, velocidad y aceleración relativas.
 - **Junio 2024 (1ª semana) P-2** — archivo `E680310870-24J1.txt` — Punto que recorre el perímetro de un disco con velocidad constante v mientras el disco gira con ω: aceleración absoluta, y cuando el punto pasa a moverse según un radio.
-- **Septiembre 2024 (ordinaria) P-3** — archivo `E680310870-24SO.txt` — Reloj de esfera plana en latitud 45º N con la manilla sobre el radio terrestre, a las tres: aceleraciones relativa, de arrastre, de Coriolis y absoluta del extremo.
+- **Septiembre 2024 (ordinaria) P-3** — archivo `E680310870-24SO.txt` — Reloj de esfera plana en latitud 45º N con su eje sobre el radio terrestre, a las tres: aceleraciones relativa, de arrastre, de Coriolis y absoluta del extremo.
 - **Septiembre 2025 (ordinaria) P-2** — archivo `E680310870-25SO.txt` — Triángulo equilátero OAB que gira con ω alrededor de A mientras un punto recorre OB: velocidades al llegar a B y aceleración absoluta.
 - (también interviene aquí) **Junio 2011 (2ª semana) P-2** — Punto con aceleración siempre normal al radio polar, que gira con ω constante: trayectoria…
 - (también interviene aquí) **Septiembre 2011 (reserva) P-2** — Punto con aceleración siempre normal al radio polar, que gira con ω constante: trayectoria…
@@ -237,12 +237,12 @@ Se asigna cada pregunta al tema cuyo contenido (secciones de U, ver índice del 
 
 ### Tema 12. Dinámica del movimiento relativo
 - **Junio 2010 (1ª semana) P-3** — archivo `E680310870-10J1.txt` — Péndulo en un sistema no inercial con aceleración constante a: ecuación diferencial y tensión de la varilla.
-- **Septiembre 2010 (ordinaria) P-3** — archivo `E680310870-10SO.txt` — Tubo recto que gira en plano horizontal con bolita sin rozamiento: ecuación diferencial y trayectoria absoluta en polares.
+- **Septiembre 2010 (ordinaria) P-3** — archivo `E680310870-10SO.txt` — Tubo recto que gira en plano horizontal con bolita sin rozamiento: ecuación diferencial y trayectoria absoluta en polares. (también interviene en el tema 3)
 - **Junio 2014 (2ª semana) P-3** — archivo `E680310870-14J2.txt` — Tubo semicircular en plano vertical que gira con ω constante con bolita sin rozamiento: ecuación diferencial y par en el eje.
 - **Junio 2019 (2ª semana) P-1** — archivo `E680310870-19J2.txt` — Dinámica del movimiento relativo del punto material libre (teoría, 3 p).
 - **Junio 2023 (1ª semana) P-1** — archivo `E680310870-23J1.txt` — Equilibrio relativo en la superficie de la Tierra (teoría, 3 p).
 - **Junio 2024 (1ª semana) P-3** — archivo `E680310870-24J1.txt` — Cono que gira con ω constante y partícula pesada sobre su superficie interior con rozamiento μ: relación ω-α-μ para que no deslice y ω mínima con μ=0,1 a 1 m del eje.
-- **Septiembre 2024 (ordinaria) P-2** — archivo `E680310870-24SO.txt` — Tubo recto que gira en plano horizontal con bolita sin rozamiento, en reposo al principio en el punto medio: trayectoria absoluta en polares y velocidades relativa y absoluta a la salida.
+- **Septiembre 2024 (ordinaria) P-2** — archivo `E680310870-24SO.txt` — Tubo recto que gira en plano horizontal con bolita sin rozamiento, en reposo al principio en el punto medio: trayectoria absoluta en polares y velocidades relativa y absoluta a la salida. (también interviene en el tema 3)
 - **Junio 2025 (2ª semana) P-3** — archivo `E680310870-25J2.txt` — Bolita en un tubo circular vertical que gira con ω constante: ecuación diferencial, momento en el eje y normal.
 - **Junio 2026 (2ª semana) P-1** — archivo `E680310870-26J2.txt` — Movimiento relativo en la superficie de la Tierra (teoría, 3 p).
 - **Septiembre 2026 (ordinaria) P-2** — archivo `E680310870-26SO.txt` — Tubo semicircular en plano vertical que gira con ω constante con bolita sin rozamiento: ecuación diferencial y par en el eje.

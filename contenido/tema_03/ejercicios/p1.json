@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Movimiento horizontal sobre la Tierra: Coriolis con números",
+  "metodo": "$\\vec\\omega=\\Omega(\\cos\\lambda\\,\\vec\\jmath+\\operatorname{sen}\\lambda\\,\\vec k)$ en ejes locales; $\\vec a_c=2\\vec\\omega\\times\\vec v_r$ (horizontal por $\\Omega_V$, vertical por $\\Omega_H$)"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "Un tren se mueve hacia el Este y hacia el Norte a 45º de latitud",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §2.4.1, pp. 77-78)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Ejes locales $\\vec\\imath$ Este, $\\vec\\jmath$ Norte, $\\vec k$ vertical, y $\\vec\\omega=\\Omega(\\cos45^\\circ\\,\\vec\\jmath+\\operatorname{sen}45^\\circ\\,\\vec k)$.",
+  "Hacia el Este, $\\vec v_r=v\\,\\vec\\imath$: calcula $2\\vec\\omega\\times\\vec v_r$ con el determinante. Verás una componente horizontal (por $\\Omega_V$) y una vertical (por $\\Omega_H$).",
+  "Hacia el Norte, $\\vec v_r=v\\,\\vec\\jmath$ es paralela a $\\Omega_H$: sólo queda la horizontal, $2\\Omega\\operatorname{sen}\\lambda\\,v$."
+ ]
+}

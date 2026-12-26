@@ -1,0 +1,47 @@
+<p class="enun">Un tubo recto de longitud $l$ gira en un plano horizontal con velocidad angular constante $\vec\omega$ alrededor de uno de sus extremos, perpendicular al plano horizontal. En el interior del tubo se encuentra situada una bolita que puede desplazarse a lo largo de él sin rozamiento. En el instante inicial la bolita se encuentra en reposo en el punto medio del tubo («respecto al sistema fijo», precisa el examen). Determinar: a) Trayectoria absoluta descrita por la bolita, en coordenadas polares. b) Velocidad relativa y absoluta de la bolita en el instante en el que sale del tubo. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+  {{fig:e1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>En $t=0$: $r=l/2$, $\theta=0$, $\dot\theta=\omega$ constante. Se toma $\dot r(0)=0$: en reposo <b>absoluto</b> no puede estar (el tubo la arrastra con velocidad $\omega l/2$), luego «en reposo» significa que no se desliza aún por el tubo</li>
+      <li>Sin rozamiento: la fuerza del tubo sobre la bola es perpendicular al tubo (esta idea se desarrolla en dinámica, tema 12; aquí basta usarla)</li>
+      <li>Las coordenadas polares son el movimiento relativo con el móvil ligado al radio (sección <a href="#s6">6</a>): $\vec\omega=\dot\theta\vec k$, $\vec v_r=\dot r\vec u_r$</li>
+      <li>Incógnitas: $r(\theta)$ y las velocidades relativa y absoluta a la salida ($r=l$)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3] $\Rightarrow$ en polares (U §2.5, p. 80): $\vec a=(\ddot r-r\dot\theta^2)\vec u_r+(r\ddot\theta+2\dot r\dot\theta)\vec u_\theta$</li>
+      <li>Base: $\vec v=\vec v_{arr}+\vec v_r$ [2.2] $\Rightarrow$ $\vec v=\dot r\,\vec u_r+r\dot\theta\,\vec u_\theta$</li>
+      <li>Definiciones: $\operatorname{ch}x=\tfrac{e^x+e^{-x}}2$, $\operatorname{sh}x=\tfrac{e^x-e^{-x}}2$, $\operatorname{ch}^2x-\operatorname{sh}^2x=1$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec u_r$ a lo largo del tubo, $\vec u_\theta$ perpendicular; $\tau$ instante de salida.</p></div>
+  <p><b>Planteamiento.</b> Fijo: el suelo, con origen en el extremo $O$. Móvil: el tubo, con $\vec u_r$ a lo largo de él y $\vec u_\theta$ perpendicular.</p>
+  <ol class="steps">
+    <li><b>Qué aceleración puede tener la bola.</b> Sin rozamiento, el tubo empuja sólo según $\vec u_\theta$; el peso es vertical y lo equilibra el tubo. No hay fuerza según $\vec u_r$, luego la componente radial de la aceleración <b>absoluta</b> es nula.</li>
+    <li><b>Ecuación del movimiento.</b> Según $\vec u_r$ están la relativa ($\ddot r$) y la de arrastre ($-\omega^2r$); Coriolis va según $\vec u_\theta$:
+      $$\ddot r-\omega^2r=0$$</li>
+    <li><b>Solución general.</b> Probando $r=e^{\alpha t}$: $\alpha^2-\omega^2=0$, $\alpha=\pm\omega$.
+      $$r=C_1e^{\omega t}+C_2e^{-\omega t},\qquad\dot r=\omega\left(C_1e^{\omega t}-C_2e^{-\omega t}\right)$$</li>
+    <li><b>Condiciones iniciales:</b> $C_1+C_2=\tfrac l2$ y $C_1-C_2=0$, luego $C_1=C_2=\tfrac l4$:
+      $$r=\frac l4\left(e^{\omega t}+e^{-\omega t}\right)=\frac l2\operatorname{ch}\omega t$$</li>
+    <li><b>a) Trayectoria.</b> Como $\theta=\omega t$:
+      $$\boxed{r=\frac l2\operatorname{ch}\theta}$$
+      <span class="por">Espiral que se abre, válida hasta que la bola sale ($r\le l$).</span></li>
+    <li><b>b) Instante de salida</b> $\tau$: $r=l$ $\Rightarrow$ $\operatorname{ch}\omega\tau=2$. Con $u=e^{\omega\tau}$:
+      $$u+\frac1u=4\ \Rightarrow\ u^2-4u+1=0\ \Rightarrow\ u=2\pm\sqrt3$$
+      Vale $u=2+\sqrt3$: la otra raíz es menor que 1 y daría $\tau\lt0$.
+      $$\omega\tau=\ln(2+\sqrt3)\approx1{,}317\ \text{rad}\approx75{,}5^\circ$$</li>
+    <li><b>Velocidad relativa al salir.</b> De $\operatorname{ch}^2-\operatorname{sh}^2=1$: $\operatorname{sh}\omega\tau=\sqrt{4-1}=\sqrt3$.
+      $$\dot r=\frac{\omega l}2\operatorname{sh}\omega\tau\ \Rightarrow\ \boxed{\vec v_r=\frac{\sqrt3}2\,\omega l\,\vec u_r\approx0{,}866\,\omega l\,\vec u_r}$$</li>
+    <li><b>Velocidad absoluta.</b> Arrastre en $r=l$: $\vec v_{arr}=\omega l\,\vec u_\theta$.
+      $$\boxed{\vec v=\frac{\sqrt3}2\,\omega l\,\vec u_r+\omega l\,\vec u_\theta},\qquad|\vec v|=\omega l\sqrt{\frac34+1}=\frac{\sqrt7}2\,\omega l\approx1{,}323\,\omega l$$</li>
+  </ol>
+  <p><b>Resultado:</b> a) $r=\tfrac l2\operatorname{ch}\theta$; b) $\vec v_r=\tfrac{\sqrt3}2\omega l\,\vec u_r$ y $\vec v=\tfrac{\sqrt3}2\omega l\,\vec u_r+\omega l\,\vec u_\theta$ ($|\vec v|=\tfrac{\sqrt7}2\omega l$), en $\omega\tau=\ln(2+\sqrt3)$.</p>
+  <div class="recipe"><b>Receta:</b> tubo o varilla lisa que gira $\Rightarrow$ aceleración absoluta nula a lo largo del tubo $\Rightarrow$ $\ddot r=\omega^2r$ $\Rightarrow$ exponenciales; ajusta con las condiciones iniciales y elimina $t$ con $\theta=\omega t$.</div>
+  <div class="recipe"><b>Error típico:</b> escribir $\ddot r=0$ («no hay fuerza a lo largo del tubo»). Lo nulo es la componente radial de la aceleración <b>absoluta</b>, $\ddot r-\omega^2r$, no la relativa.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2010 (ordinaria) P-3 (mismo tubo; pide primero la ecuación diferencial del movimiento, que es el paso 2, y después la trayectoria; no dice que $\omega$ sea constante, se supone) <span class="src" data-l="X" data-ref="Examen Septiembre 2010 (ordinaria) P-3">X</span>. La convocatoria de Septiembre 2024 (ordinaria) P-2 <span class="src" data-l="X" data-ref="Examen Septiembre 2024 (ordinaria) P-2">X</span> es la del enunciado de arriba. Es también el ejercicio 2.1 del libro <span class="src" data-l="E" data-ref="U Ejercicio 2.1, p. 81 (sol. pp. 83-85)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> sistema fijo (suelo), móvil (el tubo), triedro $\vec u_r,\vec u_\theta$ y la idea clave: sin rozamiento la fuerza del tubo es transversal.</li><li><b>Ecuación del movimiento:</b> $\ddot r-\omega^2r=0$ y su solución con las condiciones iniciales.</li><li><b>Apartado a):</b> eliminar $t$ con $\theta=\omega t$ y dar $r=\tfrac l2\operatorname{ch}\theta$.</li><li><b>Apartado b):</b> instante de salida, $\vec v_r$ y $\vec v$.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

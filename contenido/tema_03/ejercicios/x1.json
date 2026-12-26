@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U 2.3",
+  "tipo": "Punto sobre un disco que gira: aceleración absoluta",
+  "metodo": "Componer $\\vec a_{arr}+\\vec a_r+\\vec a_c$; Coriolis radial o tangencial según sea $\\vec v_r$"
+ },
+ "id": "x1",
+ "etiqueta": "X1",
+ "titulo": "Punto en un disco que gira en sentido contrario: por el perímetro y por un radio",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2024 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Ejes ligados al disco, con origen en su centro: $\\vec u_r$ hacia fuera, $\\vec u_\\theta$ en el sentido de giro del disco y $\\vec k$ vertical, con $\\vec\\omega=\\omega\\vec k$.",
+  "Calcula por separado: arrastre (circular uniforme de radio $R$, centrípeta), relativa (en a) circular de velocidad $v$; en b) nula) y Coriolis $2\\vec\\omega\\times\\vec v_r$ con $\\vec v_r=-v\\,\\vec u_\\theta$ (a) o $-v\\,\\vec u_r$ (b).",
+  "Comprueba a) viéndolo desde el suelo: el punto describe una circunferencia con velocidad $\\omega R-v$."
+ ]
+}

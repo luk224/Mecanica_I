@@ -1,0 +1,29 @@
+<p class="enun">Un tren circula con $v=30$ m/s (108 km/h) respecto a la vía, horizontal y recta, a una latitud de $45^\circ$ N. Con $\Omega=7{,}29\times10^{-5}$ rad/s para la rotación terrestre, calcular la aceleración de Coriolis y decir hacia dónde se desvía (el efecto geostrófico) si el tren va: a) hacia el Este; b) hacia el Norte. Comparar la componente vertical de a) con $g=9{,}81$ m/s$^2$.</p>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$\lambda=45^\circ$ N, $v=30$ m/s, $\Omega=7{,}29\times10^{-5}$ rad/s (constante)</li>
+      <li>Ejes locales a derechas: $\vec\imath$ Este, $\vec\jmath$ Norte, $\vec k$ vertical hacia arriba</li>
+      <li>Incógnitas: $\vec a_c$ en cada caso y la desviación (efecto de signo contrario)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec a_c=2\,\vec\omega\times\vec v_r$ (U §2.3-2.4, pp. 76-77)</li>
+      <li>Base: $\vec\Omega$ según el eje terrestre $\Rightarrow$ $\vec\omega=\Omega\cos\lambda\,\vec\jmath+\Omega\operatorname{sen}\lambda\,\vec k$ ($\Omega_H$ hacia el Norte y $\Omega_V$ vertical; U §2.4.1, p. 78)</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Rotación en ejes locales:</b>
+      $$\vec\omega=\Omega\,\frac{\sqrt2}2(\vec\jmath+\vec k)$$</li>
+    <li><b>a) Hacia el Este</b> ($\vec v_r=v\,\vec\imath$):
+      $$\vec a_c=2\vec\omega\times\vec v_r=2\Omega v\frac{\sqrt2}2\,(\vec\jmath\times\vec\imath+\vec k\times\vec\imath)=\sqrt2\,\Omega v\,(-\vec k+\vec\jmath)$$
+      $$\vec a_c=\sqrt2\cdot7{,}29\times10^{-5}\cdot30\,(\vec\jmath-\vec k)\approx3{,}09\times10^{-3}\,(\vec\jmath-\vec k)\ \text{m/s}^2$$
+      <span class="por">Una componente horizontal hacia el Norte (a la izquierda del movimiento, por $\Omega_V$) y otra vertical hacia abajo (por $\Omega_H$); $|\vec a_c|\approx4{,}37\times10^{-3}$ m/s$^2$.</span></li>
+    <li><b>Efecto geostrófico en a)</b> (signo contrario): el tren tiende a desviarse hacia el Sur (a la <b>derecha</b>) y el peso aparente <b>disminuye</b>. Respecto a $g$:
+      $$\frac{3{,}09\times10^{-3}}{9{,}81}\approx3{,}15\times10^{-4}$$
+      <span class="por">Un $0{,}03\,\%$ del peso: invisible en la práctica, pero es el efecto que aligera los objetos que viajan hacia el Este.</span></li>
+    <li><b>b) Hacia el Norte</b> ($\vec v_r=v\,\vec\jmath$, paralela a $\Omega_H$): sólo cuenta $\Omega_V$.
+      $$\vec a_c=2\Omega\frac{\sqrt2}2(\vec\jmath+\vec k)\times v\,\vec\jmath=\sqrt2\,\Omega v\,(\vec k\times\vec\jmath)=-\sqrt2\,\Omega v\,\vec\imath\approx-3{,}09\times10^{-3}\,\vec\imath\ \text{m/s}^2$$
+      <span class="por">Hacia el Oeste (izquierda del movimiento) y sin componente vertical; el efecto geostrófico lo desvía hacia el Este, a la derecha.</span></li>
+  </ol>
+  <p><b>Resultado:</b> a) $\vec a_c\approx3{,}09\times10^{-3}\,(\vec\jmath-\vec k)$ m/s$^2$ (desviación a la derecha y peso aparente menor en $3{,}15\times10^{-4}\,g$); b) $\vec a_c\approx-3{,}09\times10^{-3}\,\vec\imath$ m/s$^2$ (desviación a la derecha, hacia el Este).</p>
+  <div class="recipe"><b>Receta:</b> $\vec\omega$ en ejes locales con $\cos\lambda$ hacia el Norte y $\operatorname{sen}\lambda$ vertical; Coriolis con el determinante. Sólo la parte de $\vec\omega$ perpendicular a $\vec v_r$ cuenta, y siempre sale una aceleración horizontal a la izquierda (en el norte).</div>
+  <div class="recipe"><b>Error típico:</b> dar al efecto geostrófico el sentido de $\vec a_c$ (es el contrario) u olvidar la componente vertical cuando el movimiento es hacia el Este u Oeste.</div>

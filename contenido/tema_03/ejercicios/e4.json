@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "U 2.4",
+  "tipo": "Imponer aceleración absoluta nula en una posición",
+  "metodo": "Los tres términos sobre la misma recta con su signo; ecuación de segundo grado; quedarse con la raíz compatible con el sentido de recorrido"
+ },
+ "id": "e4",
+ "etiqueta": "E4",
+ "titulo": "Circunferencia recorrida sobre una placa que gira",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 2.4, p. 81 (sol. pp. 88-90)",
+  "txt": "E"
+ },
+ "pistas": [
+  "Dibuja $\\vec v_r$ en cada posición antes de calcular Coriolis: en $P_1$ el punto baja ($-\\vec\\jmath$) y en $P_2$ sube ($+\\vec\\jmath$).",
+  "Todos los términos están sobre la recta $OO'$: el arrastre apunta a $O$ ($-\\omega^2\\,OP$), la relativa a $O'$ ($2v^2/R$) y Coriolis $2\\omega\\vec k\\times\\vec v_r$.",
+  "La condición $\\vec a=\\vec0$ en $P_1$ da una ecuación de segundo grado en $v$; de las dos raíces, sólo vale la positiva (sentido de la placa)."
+ ]
+}

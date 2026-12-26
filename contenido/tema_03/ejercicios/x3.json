@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc. · U 2.2",
+  "tipo": "Movimiento absoluto sencillo visto por un observador que gira",
+  "metodo": "Proyectar la posición absoluta en ejes girados $\\omega t$; eliminar $t$ (espiral); derivar para $\\vec v_r$, $\\vec a_r$; comprobar con [2.2]-[2.3]"
+ },
+ "id": "x3",
+ "etiqueta": "X3",
+ "titulo": "Movimiento rectilíneo uniforme visto por un observador que gira",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2019 (ordinaria) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Escribe la posición absoluta ($X=X_0+Vt$, $Y=0$) y proyéctala sobre los ejes móviles, que han girado $\\omega t$: $x=X\\cos\\omega t$, $y=-X\\operatorname{sen}\\omega t$.",
+  "Para la trayectoria pasa a polares ($r=X_0+Vt$, $\\theta=-\\omega t$) y elimina $t$; es una espiral de Arquímedes.",
+  "Para $\\vec v_r$ y $\\vec a_r$ deriva $x(t)$, $y(t)$ (los ejes móviles están quietos para el observador); comprueba con $\\vec a_r=-\\vec a_{arr}-\\vec a_c$ (porque $\\vec a=\\vec0$)."
+ ]
+}

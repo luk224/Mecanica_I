@@ -1,0 +1,24 @@
+<svg class="fig" viewBox="0 0 330 244" width="100%" role="img" aria-label="Velocidades relativa, de arrastre y absoluta del punto al llegar a B">
+  <defs><marker id="max2velocidade" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx2velocidade" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx2velocidade" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx2velocidade" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx2velocidade" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx2velocidade" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 22 186 L 172 186 L 97.0 56.1 Z" fill="none" stroke="var(--mut)" stroke-width="2"/>
+  <path d="M 22 186 L 172 186 L 97.0 56.1 Z" fill="var(--mut)" fill-opacity="0.07" stroke="none"/>
+  <line x1="97.0" y1="56.1" x2="172" y2="186" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="172" y1="186" x2="224.0" y2="156.0" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbx2velocidade)"/>
+  <line x1="172" y1="186" x2="190.0" y2="186" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgx2velocidade)"/>
+  <line x1="190.0" y1="186" x2="242.0" y2="156.0" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="224.0" y1="156.0" x2="242.0" y2="156.0" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="172" y1="186" x2="242.0" y2="156.0" stroke="var(--acc)" stroke-width="3.4" fill="none" marker-end="url(#max2velocidade)"/>
+  <path d="M 78.2 62.9 L 78.8 64.3 L 79.5 65.7 L 80.2 67.0 L 81.1 68.2 L 82.1 69.4 L 83.1 70.5 L 84.2 71.5 L 85.4 72.4 L 86.7 73.2 L 88.0 74.0 L 89.4 74.6 L 90.8 75.1 L 92.3 75.5 L 93.8 75.8 L 95.3 76.0 L 96.8 76.1 L 98.3 76.1 L 99.8 75.9 L 101.3 75.6 L 102.7 75.3 L 104.2 74.8 L 105.6 74.2 L 106.9 73.5 L 108.2 72.7 L 109.4 71.8 L 110.6 70.8 L 111.6 69.7 L 112.6 68.6" fill="none" stroke="var(--E)" stroke-width="2"/><line x1="108.7" y1="74.4" x2="114.3" y2="66.1" stroke="var(--E)" stroke-width="2" fill="none" marker-end="url(#mpx2velocidade)"/>
+  <circle cx="97.0" cy="56.1" r="3.5" fill="var(--fg)"/>
+  <circle cx="172" cy="186" r="4.5" fill="var(--fg)"/>
+  <circle cx="22" cy="186" r="3.5" fill="var(--fg)"/>
+  <text x="16" y="200" class="sm bd" text-anchor="end">O</text>
+  <text x="97.0" y="48.1" class="sm bd" text-anchor="middle">A</text>
+  <text x="164" y="202" class="sm bd" text-anchor="end">B</text>
+  <text x="194.0" y="202" class="sm bd" text-anchor="start" style="fill:var(--X)">v<tspan dy="3" font-size="9">r</tspan><tspan dy="-3"></tspan></text>
+  <text x="220.0" y="146.0" class="sm bd" text-anchor="end" style="fill:var(--A)">v<tspan dy="3" font-size="9">arr</tspan><tspan dy="-3"></tspan></text>
+  <text x="248.0" y="154.0" class="sm bd" text-anchor="start" style="fill:var(--acc)">v</text>
+  <text x="187" y="94.1" class="sm" text-anchor="middle">v<tspan dy="3" font-size="9">arr</tspan><tspan dy="-3"> ⟂ AB</tspan></text>
+  <text x="165" y="220" class="sm" text-anchor="middle">L = 0,5 m; ω = 2 rad/s; v = 0,3 m/s</text>
+  <text x="165" y="234" class="sm" text-anchor="middle">v<tspan dy="3" font-size="9">arr</tspan><tspan dy="-3"> = 1,0 m/s; |v| = 1,27 m/s</tspan></text>
+</svg>

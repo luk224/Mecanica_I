@@ -1,0 +1,38 @@
+<p class="enun">Una placa cuadrada gira con velocidad angular $\vec\omega$ alrededor de su centro $O$. Sobre dicha placa se mueve un punto $P$ describiendo una circunferencia de radio $R/2$ y centro $O'$, en el mismo sentido del movimiento de la placa, con una velocidad relativa constante $\vec v$. $O'$ está situado a una distancia $R$ de $O$ y se cumple que: lado de la placa $\gt R$. Hallar: a) Valor de la velocidad relativa $v$ para que sea nula la aceleración absoluta del punto cuando se encuentra en su posición más próxima a $O$. b) Aceleración del punto $P$ cuando se encuentre en la posición más alejada de $O$.</p>
+  {{fig:e4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$OO'=R$; radio de la circunferencia $R/2$; $\omega$ constante; módulo de $v$ constante; ambos giros antihorarios</li>
+      <li>Posiciones: $P_1$ a $R-\tfrac R2=\tfrac R2$ de $O$; $P_2$ a $R+\tfrac R2=\tfrac{3R}2$ de $O$</li>
+      <li>«En el mismo sentido»: $v\gt0$ significa recorrer la circunferencia en el sentido de giro de la placa</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.3] $\Rightarrow$ $\vec a_{arr}=-\omega^2\,\overrightarrow{OP}$ (hacia $O$, el centro de giro)</li>
+      <li>Base: aceleración normal $v^2/\rho$ (tema 1) $\Rightarrow$ $a_r=\dfrac{v^2}{R/2}=\dfrac{2v^2}R$ (hacia $O'$)</li>
+      <li>Base: $\vec a_c=2\,\vec\omega\times\vec v_r$</li>
+    </ul></div>
+  <p><b>Planteamiento.</b> Fijo: ejes en $O$. Móvil: ligado a la placa, origen $O$, $\vec\imath$ de $O$ hacia $O'$, $\vec\jmath$ perpendicular, $\vec\omega=\omega\vec k$.</p>
+  <ol class="steps">
+    <li><b>a) Velocidad relativa en $P_1$.</b> $P_1$ está a la izquierda de $O'$; recorriendo la circunferencia en sentido antihorario, ahí el punto baja:
+      $$\vec v_r=-v\,\vec\jmath\qquad(v\gt0)$$</li>
+    <li><b>Los tres términos en $P_1$:</b>
+      $$\vec a_{arr}=-\omega^2\frac R2\,\vec\imath,\qquad\vec a_r=+\frac{2v^2}R\,\vec\imath,\qquad\vec a_c=2\omega\vec k\times(-v\,\vec\jmath)=+2\omega v\,\vec\imath$$
+      <span class="por">El arrastre tira hacia $O$; la relativa, hacia $O'$: aquí van en sentidos contrarios y por eso se pueden compensar.</span></li>
+    <li><b>Condición $\vec a=\vec0$:</b>
+      $$-\frac{\omega^2R}2+\frac{2v^2}R+2\omega v=0$$
+      Multiplicando por $R/2$:
+      $$v^2+\omega R\,v-\frac{\omega^2R^2}4=0$$</li>
+    <li><b>Raíces:</b>
+      $$v=\frac{-\omega R\pm\sqrt{\omega^2R^2+\omega^2R^2}}2=\frac{\omega R}2\left(-1\pm\sqrt2\right)$$</li>
+    <li><b>Elegir la raíz.</b> $v\gt0$ significa «en el sentido de la placa», que es lo que exige el enunciado; la raíz $-\tfrac{\omega R}2(1+\sqrt2)$ es negativa y correspondería a recorrer la circunferencia <b>al revés</b>. Se descarta.
+      $$\boxed{v=\frac{\sqrt2-1}2\,\omega R\approx0{,}207\,\omega R}$$</li>
+    <li><b>b) En $P_2$</b> el punto sube, $\vec v_r=+v\,\vec\jmath$, y los tres términos apuntan hacia $O$:
+      $$\vec a_{arr}=-\frac{3\omega^2R}2\,\vec\imath,\qquad\vec a_r=-\frac{2v^2}R\,\vec\imath,\qquad\vec a_c=-2\omega v\,\vec\imath$$
+      $$\boxed{\vec a_2=-\left(\frac{3\omega^2R}2+\frac{2v^2}R+2\omega v\right)\vec\imath}$$</li>
+    <li><b>Con la $v$ de a).</b> El paso 3 dice que $\tfrac{2v^2}R+2\omega v=\tfrac{\omega^2R}2$; sin más cuentas:
+      $$\vec a_2=-\left(\frac32+\frac12\right)\omega^2R\,\vec\imath=\mathbf{-2\,\omega^2R\,\vec\imath}$$</li>
+  </ol>
+  <p><b>Resultado:</b> a) $v=\tfrac{\sqrt2-1}2\,\omega R$; b) $\vec a_2=-\left(\tfrac{3\omega^2R}2+\tfrac{2v^2}R+2\omega v\right)\vec\imath$, que con esa $v$ vale $-2\omega^2R\,\vec\imath$.</p>
+  <div class="recipe"><b>Receta:</b> dibuja $\vec v_r$ en cada posición <b>antes</b> de calcular Coriolis; escribe los tres términos sobre la misma recta con su signo; impón la condición y quédate con la raíz compatible con el sentido dibujado.</div>
+  <div class="recipe"><b>Error típico:</b> medir el arrastre desde $O'$ (daría $\omega^2R/2$ también en $P_2$): la placa gira alrededor de $O$. Otro: dar las dos raíces sin elegir.</div>

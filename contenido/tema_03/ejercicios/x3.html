@@ -1,0 +1,49 @@
+<p class="enun">El movimiento absoluto de un punto es rectilíneo y uniforme de velocidad $\vec V=V\,\vec\imath$ respecto a unos ejes fijos $OXYZ$. En el instante inicial se encuentra en la posición $X_0$. Calcular: a) La trayectoria en el movimiento relativo respecto a un observador que gira uniformemente con velocidad angular $\omega$ alrededor de un eje perpendicular a la recta descrita por el punto e incidente con ésta. b) Velocidad y aceleración relativas del punto. (3,5 puntos.)</p>
+  {{fig:x3-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$V$, $X_0$ y $\omega$ constantes; «incidente» significa que el eje de giro corta a la recta: el corte es el origen $O$</li>
+      <li>Fijos: $OX$ sobre la recta, $OZ$ sobre el eje de giro. Móviles $Oxyz$ ligados al observador, con $Oz\equiv OZ$; suposición: $Ox$ coincide con $OX$ en $t=0$ y el giro es antihorario (con giro horario basta cambiar el signo de $\omega$)</li>
+      <li>Se llama $r=X_0+Vt$ a la distancia del punto a $O$</li>
+      <li>Incógnitas: trayectoria relativa, $\vec v_r$ y $\vec a_r$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v=\vec v_{arr}+\vec v_r$ y $\vec a=\vec a_{arr}+\vec a_r+\vec a_c$ [2.2], [2.3] (U §2.2-2.3, pp. 75-76)</li>
+      <li>Base: [2.2], [2.3] $\Rightarrow$ problema inverso: $\vec v_r=\vec v-\vec\omega\times\vec r$ y, como $\vec a=\vec0$, $\vec a_r=-\vec a_{arr}-\vec a_c$ (comprobación)</li>
+      <li>Base: polares $x=r\cos\theta$, $y=r\operatorname{sen}\theta$ (tema 1) para escribir la trayectoria</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\omega$ rotación del observador; $\vec r$ posición del punto respecto a $O$.</p></div>
+  <p><b>Planteamiento.</b> Los ejes móviles $Oxy$ giran con el observador: en el instante $t$ han girado $\omega t$ respecto a los fijos $OXY$.</p>
+  <ol class="steps">
+    <li><b>Movimiento absoluto:</b>
+      $$X=X_0+Vt=r,\qquad Y=0,\qquad Z=0$$</li>
+    <li><b>Coordenadas en los ejes móviles.</b> $OP$ forma con $Ox$ el ángulo $-\omega t$ (los ejes se adelantan y el punto se queda atrás). Proyectando:
+      $$x=(X_0+Vt)\cos\omega t,\qquad y=-(X_0+Vt)\operatorname{sen}\omega t,\qquad z=0$$</li>
+    <li><b>a) Paso a polares móviles</b> ($x=r\cos\theta$, $y=r\operatorname{sen}\theta$):
+      $$r=X_0+Vt,\qquad\theta=-\omega t$$</li>
+    <li><b>Eliminar el tiempo</b> con $t=-\theta/\omega$:
+      $$\boxed{r=X_0-\frac V\omega\,\theta}$$
+      <span class="por">Es una <b>espiral de Arquímedes</b>, recorrida en sentido horario ($\theta$ decrece): $r$ crece $2\pi V/\omega$ en cada vuelta.</span></li>
+    <li><b>b) Velocidad relativa.</b> Se derivan $x$ e $y$ (para el observador, sus ejes están quietos):
+      $$\boxed{\begin{aligned}\dot x&=V\cos\omega t-\omega(X_0+Vt)\operatorname{sen}\omega t\\ \dot y&=-V\operatorname{sen}\omega t-\omega(X_0+Vt)\cos\omega t\end{aligned}}$$</li>
+    <li><b>Aceleración relativa.</b> Derivando otra vez (el término $V\omega$ sale dos veces, una de cada sumando):
+      $$\boxed{\begin{aligned}\ddot x&=-2V\omega\operatorname{sen}\omega t-\omega^2(X_0+Vt)\cos\omega t\\ \ddot y&=-2V\omega\cos\omega t+\omega^2(X_0+Vt)\operatorname{sen}\omega t\end{aligned}}$$</li>
+    <li><b>Forma compacta y módulos.</b> Con los unitarios móviles $\vec u_r=\cos\omega t\,\vec\imath-\operatorname{sen}\omega t\,\vec\jmath$ y $\vec u_\theta=\operatorname{sen}\omega t\,\vec\imath+\cos\omega t\,\vec\jmath$:
+      $$\vec v_r=V\,\vec u_r-\omega r\,\vec u_\theta,\qquad|\vec v_r|=\sqrt{V^2+\omega^2r^2}$$
+      $$\vec a_r=-\omega^2r\,\vec u_r-2\omega V\,\vec u_\theta,\qquad|\vec a_r|=\omega\sqrt{4V^2+\omega^2r^2}$$</li>
+    <li><b>Comprobación por composición.</b> $\vec a_{arr}=-\omega^2r\,\vec u_r$ y $\vec a_c=2\omega\vec k\times\vec v_r=2\omega V\,\vec u_\theta+2\omega^2r\,\vec u_r$. Entonces
+      $$-\vec a_{arr}-\vec a_c=-\omega^2r\,\vec u_r-2\omega V\,\vec u_\theta=\vec a_r\ \checkmark$$</li>
+  </ol>
+  {{fig:x3-espiral}}
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X3">P</span>: $V=3$ m/s, $X_0=1$ m, $\omega=2$ rad/s, en $t=1$ s: $r=4$ m, $\theta=-2$ rad; $|\vec v_r|=\sqrt{3^2+8^2}\approx8{,}54$ m/s y $|\vec a_r|=2\sqrt{36+64}=20$ m/s$^2$. La aceleración absoluta sigue siendo nula.</p>
+  <p><b>Resultado:</b> espiral de Arquímedes $r=X_0-\dfrac V\omega\theta$; $\vec v_r=(\dot x,\dot y)$ y $\vec a_r=(\ddot x,\ddot y)$ como arriba, con $|\vec v_r|=\sqrt{V^2+\omega^2r^2}$ y $|\vec a_r|=\omega\sqrt{4V^2+\omega^2r^2}$.</p>
+  <div class="recipe"><b>Receta:</b> escribe la posición absoluta, proyéctala sobre los ejes girados $\omega t$ y ya tienes $x(t),y(t)$. Elimina $t$ (mejor en polares) para la trayectoria y deriva para $\vec v_r$ y $\vec a_r$. Comprueba con las fórmulas de composición.</div>
+  <div class="recipe"><b>Error típico:</b> creer que si $\vec a=\vec0$ también $\vec a_r=\vec0$: el observador que gira no es inercial y ve arrastre y Coriolis cambiados de signo. Otro: poner $\theta=+\omega t$ en lugar de $-\omega t$.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Junio 2012 (1ª semana) P-2 (sin nombrar ejes ni $X_0$: «rectilíneo y uniforme de velocidad $V$») <span class="src" data-l="X" data-ref="Examen Junio 2012 (1ª semana) P-2">X</span>. Es también el ejercicio 2.2 del libro <span class="src" data-l="E" data-ref="U Ejercicio 2.2, p. 81 (sol. pp. 85-87)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> los dos sistemas dibujados y el ángulo $\omega t$ entre ellos.</li><li><b>Trayectoria:</b> $x(t),y(t)$, paso a polares y la espiral con su nombre.</li><li><b>Velocidad y aceleración relativas:</b> primera y segunda derivada con sus componentes (y módulos).</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

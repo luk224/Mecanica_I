@@ -25,5 +25,5 @@
   <text x="162" y="104" class="sm bd" text-anchor="start" style="fill:var(--E)">Ω (hacia el lector)</text>
   <text x="88" y="102" class="sm bd" text-anchor="middle" style="fill:var(--A)">z = 0, y &lt; 0</text>
   <text x="88" y="182" class="sm" text-anchor="middle" style="fill:var(--A)">v paralela a −OZ</text>
-  <text x="268" y="22" class="sm" text-anchor="end">vista desde +OX</text>
+  <text x="280" y="204" class="sm" text-anchor="end">vista desde +OX</text>
 </svg>

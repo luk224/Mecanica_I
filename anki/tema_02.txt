@@ -7,7 +7,7 @@ Poisson	\(d\vec\imath/dt=\vec\omega\times\vec\imath\), \(d\vec\jmath/dt=\vec\ome
 Distribución de velocidades	\(\vec v_P=\vec v_O+\vec\omega\times\vec r\) [1.25]	Mecanica1 Tema02 chuleta
 Distribución de aceleraciones	\(\vec a_P=\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)\) [1.26]	Mecanica1 Tema02 chuleta
 Composición de rotaciones	\(\vec\Omega=\sum\vec\omega_i\) (vectores deslizantes)	Mecanica1 Tema02 chuleta
-Traslación	\(d\overrightarrow{PQ}/dt=\vec0\) en [1.21] \(\Rightarrow\) \(\vec v_P=\vec v_Q\), \(\vec a_P=\vec a_Q\) (es [1.25] con \(\vec\omega=\vec0\))	Mecanica1 Tema02 chuleta
+Traslación	[1.25] con \(\vec\omega=\vec0\) \(\Rightarrow\) \(\vec v_P=\vec v_Q\); derivando, \(\vec a_P=\vec a_Q\)	Mecanica1 Tema02 chuleta
 Equiproyectividad	\(\vec u\cdot\vec v_Q=\vec u\cdot\vec v_P\): se deriva \(|\overrightarrow{PQ}|^2=\text{cte}\) de [1.21]	Mecanica1 Tema02 chuleta
 Cambio de punto	\(\vec v_Q=\vec v_P+\vec\omega\times\overrightarrow{PQ}\): restar [1.25] en \(P\) y en \(Q\)	Mecanica1 Tema02 chuleta
 Grupo cinemático e invariantes	\(\vec\omega\) invariante (cambio de origen en [1.25]); \(\vec v_O\cdot\vec\omega\) invariante (producto escalar con \(\vec\omega\)); \(v_d=\vec v_O\cdot\vec\omega/|\vec\omega|\) (proyección)	Mecanica1 Tema02 chuleta
@@ -19,7 +19,7 @@ Enunciado: Dan el grupo cinemático \((\vec v_O,\vec\omega)\) y piden la velocid
 Enunciado: «El eje instantáneo es la recta…» y dan la velocidad de un punto; piden \(\vec\Omega\), deslizamiento y un lugar geométrico. ¿Qué método?	\(\vec\Omega=\Omega\vec u\), \(\vec v_O=v_d\vec u\); ajusta con el punto dado; impón componentes a \(\vec v_P(x,y,z)\).	Mecanica1 Tema02 decide
 Enunciado: Varias rotaciones aplicadas en puntos distintos; piden rotación instantánea, deslizamiento mínimo y eje. ¿Qué método?	\(\vec\Omega=\sum\vec\omega_i\); \(\vec v_O=\sum\vec\omega_i\times\overrightarrow{A_iO}\); proyecta; \(\vec v_P\parallel\vec\Omega\).	Mecanica1 Tema02 decide
 Enunciado: Se impone que el eje sea una recta dada y falta una rotación por determinar. ¿Qué método?	\(\vec\Omega\) paralela al eje; \(\vec v_P\parallel\vec\Omega\) en un punto del eje.	Mecanica1 Tema02 decide
-Enunciado: Dos rotaciones iguales y opuestas (un par) más otra; «reducir a rotaciones». ¿Qué método?	El par es una traslación \(\omega d\); sustitúyela y compon con las demás.	Mecanica1 Tema02 decide
+Enunciado: Dos rotaciones iguales y opuestas (un par) más otra; «reducir a rotaciones». ¿Qué método?	El par es una traslación \(\omega d\); compón con las demás.	Mecanica1 Tema02 decide
 Enunciado: Rueda o disco que rueda sin deslizar sobre un carril o una superficie fija; ejes, conos de Poinsot. ¿Qué método?	Dos puntos de velocidad nula (contacto y punto fijo) dan el eje; descompón \(\vec\Omega\) en dos giros; conos por ángulos.	Mecanica1 Tema02 decide
 Enunciado: Un cuerpo con giro propio \(\omega\) y el giro \(\Omega\) de su centro, «rodadura pura», distancia del eje y axoides. ¿Qué método?	\(\vec\Omega_T=\vec\omega+\vec\Omega\); \(d=v_C/|\vec\Omega_T|\); ejes que se cortan en el punto fijo; conos.	Mecanica1 Tema02 decide
 Enunciado: Piden la aceleración de un punto de un sólido o «la distribución de aceleraciones». ¿Qué método?	[1.26]: \(\vec a_O+\dot{\vec\omega}\times\vec r+\vec\omega\times(\vec\omega\times\vec r)\).	Mecanica1 Tema02 decide

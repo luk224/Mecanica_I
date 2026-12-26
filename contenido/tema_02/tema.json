@@ -5,7 +5,7 @@
  "descripcion": "Describir cómo se mueve un sólido indeformable: traslación, rotación, grupo cinemático e invariantes, distribución de velocidades y aceleraciones, eje instantáneo de rotación y deslizamiento mínimo, axoides y rodadura. Es la herramienta del movimiento plano y esférico.",
  "chips": [
   "Libro oficial: Artés, Mecánica, cap. 1, §1.8-1.16 (pp. 37-54)",
-  "Ejercicios de examen real: 4 problemas (7 convocatorias) y 5 preguntas de teoría",
+  "Ejercicios de examen real: 4 problemas (7 apariciones en 6 exámenes) y 5 preguntas de teoría",
   "Ejercicios del libro (fin de capítulo): 3 (1.4-1.6)",
   "Ejemplos propios: 3",
   "⏱ ruta rápida ~3 h · completa ~6 h"
@@ -140,7 +140,7 @@
   },
   "pivotamiento-y-rodadura": {
    "w": "330",
-   "h": "190",
+   "h": "205",
    "label": "Rotación de pivotamiento y de rodadura en el contacto de dos superficies",
    "pie": "Dos sólidos con superficies $S_1$ y $S_2$ en contacto en $O$. La velocidad $\\vec v_O$ ha de estar en el plano tangente común (si no, las superficies se penetrarían o se separarían). La rotación $\\vec\\Omega$ (morado) se descompone en la <b>rotación de pivotamiento</b> $\\vec\\Omega_p$ (naranja, según la normal común) y la <b>rotación de rodadura</b> $\\vec\\Omega_r$ (verde, contenida en el plano tangente).",
    "src": {
@@ -153,7 +153,7 @@
    "w": "330",
    "h": "200",
    "label": "Tres rotaciones aplicadas en los puntos A, B y C de los ejes coordenados",
-   "pie": "Datos del enunciado: : tres rotaciones aplicadas en $A(1,0,0)$, $B(0,1,0)$ y $C(0,0,1)$ (las longitudes de las flechas no están a escala). Se piden la rotación resultante $\\vec\\Omega$, la velocidad de deslizamiento mínimo $v_d$ y el eje instantáneo. Ejes fijos $OXYZ$.",
+   "pie": "Datos del enunciado: tres rotaciones aplicadas en $A(1,0,0)$, $B(0,1,0)$ y $C(0,0,1)$ (las longitudes de las flechas no están a escala). Se piden la rotación resultante $\\vec\\Omega$, la velocidad de deslizamiento mínimo $v_d$ y el eje instantáneo. Ejes fijos $OXYZ$.",
    "src": {
     "l": "P",
     "ref": "Esquema de planteamiento propio, como se haría en el examen",
@@ -217,9 +217,9 @@
   },
   "x4-planteamiento": {
    "w": "330",
-   "h": "192",
+   "h": "212",
    "label": "Esfera que gira con omega alrededor de un eje de simetría mientras su centro describe una circunferencia con Omega",
-   "pie": "Datos: la esfera gira con $\\omega$ alrededor de uno de sus ejes de simetría (el giro propio, verde) y su centro $C$ describe una circunferencia de radio $R$ y centro $O$ con velocidad angular $\\Omega$ (morado, según $OZ$); el ángulo entre $\\vec\\omega$ y $\\vec\\Omega$ es $\\theta\\lt90^\\circ$. Corte por el plano $XOZ$ (el dibujo no está a escala).",
+   "pie": "Datos: la esfera gira con $\\omega$ alrededor de uno de sus ejes de simetría (el giro propio, verde) y su centro $C$ describe una circunferencia de radio $R$ y centro $O$ con velocidad angular $\\Omega$ (morado, según $OZ$); el ángulo entre $\\vec\\omega$ y $\\vec\\Omega$ es $\\theta\\lt90^\\circ$. Esquema en perspectiva (no está a escala).",
    "src": {
     "l": "P",
     "ref": "Esquema de planteamiento propio, como se haría en el examen",
@@ -230,7 +230,7 @@
    "w": "330",
    "h": "200",
    "label": "Eje instantáneo y axoides de la esfera con rodadura pura: dos conos de vértice V",
-   "pie": "Con los datos del ejemplo ($\\omega=5$, $\\Omega=3$ rad/s, $\\theta=60^\\circ$, $R=0{,}7$ m; escala 1 m = 150 px) el eje instantáneo (naranja) pasa por el punto fijo $V$ y deja a $C$ a la distancia $d=0{,}3$ m. <b>Axoide fijo</b> (azul): cono de vértice $V$ y eje $OZ$, semiángulo $\\beta\\approx38{,}2^\\circ$. <b>Axoide móvil</b> (verde): cono de vértice $V$ y eje el de la esfera ($VC$), semiángulo $\\gamma\\approx21{,}8^\\circ$. Se tocan a lo largo del eje instantáneo y $\\beta+\\gamma=\\theta$.",
+   "pie": "Con los datos del ejemplo ($\\omega=5$, $\\Omega=3$ rad/s, $\\theta=60^\\circ$, $R=0{,}7$ m) el eje instantáneo (naranja) pasa por el punto fijo $V$ y deja a $C$ a la distancia $d=0{,}3$ m. <b>Axoide fijo</b> (azul): cono de vértice $V$ y eje $OZ$, semiángulo $\\beta\\approx38{,}2^\\circ$. <b>Axoide móvil</b> (verde): cono de vértice $V$ y eje el de la esfera ($VC$), semiángulo $\\gamma\\approx21{,}8^\\circ$. Se tocan a lo largo del eje instantáneo y $\\beta+\\gamma=\\theta$.",
    "src": {
     "l": "P",
     "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X4",
@@ -241,7 +241,7 @@
    "w": "330",
    "h": "205",
    "label": "Dos rotaciones dadas y recta que se quiere como eje instantáneo",
-   "pie": "Datos: $\\vec\\omega_1=(2,-3,0)$ en $(2,0,0)$ y $\\vec\\omega_2=(-2,3,2)$ en $(0,6,0)$ (naranja; flechas a escala reducida). Se quiere que el eje instantáneo sea la recta $x=0$, $y=3$ (verde, paralela a $OZ$). Incógnita: la rotación $\\vec\\omega$ (morado) que hay que aplicar en $O$ y la velocidad de deslizamiento.",
+   "pie": "Datos: $\\vec\\omega_1=(2,-3,0)$ en $(2,0,0)$ y $\\vec\\omega_2=(-2,3,2)$ en $(0,6,0)$ (naranja; flechas a escala reducida). Se quiere que el eje instantáneo sea la recta $x=0$, $y=3$ (verde, paralela a $OZ$). Incógnita: la rotación $\\vec\\omega$ (morado) que hay que aplicar en $O$ (su dirección y módulo no se conocen) y la velocidad de deslizamiento.",
    "src": {
     "l": "P",
     "ref": "Esquema de planteamiento propio, como se haría en el examen",
@@ -334,8 +334,8 @@
    ],
    "src": {
     "l": "U",
-    "ref": "U §1.8, pp. 38-39",
-    "txt": "U p.38"
+    "ref": "U §1.8, pp. 37-39",
+    "txt": "U p.37"
    }
   },
   {
@@ -348,7 +348,7 @@
    "h": "Un sólido libre tiene 6 grados de libertad",
    "html": [
     "<p>La posición del sólido queda fijada si se conocen tres puntos suyos no alineados: son $3\\times3=9$ coordenadas. Pero no son independientes, porque las tres distancias entre ellos son constantes (tres ecuaciones). Quedan $9-3=6$ <b>grados de libertad</b>: son las <b>coordenadas de posición</b> o generalizadas (por ejemplo, tres del origen y tres ángulos). Si el sólido tiene ligaduras, el número de grados de libertad es $6$ menos el número mínimo de ecuaciones que expresan las ligaduras.</p>",
-    "<p>Ejemplos: un sólido con un punto fijo tiene 3 (movimiento esférico, tema 5); uno con un eje fijo, 1 (el ángulo de giro); uno que se mueve apoyado en un plano, 3 ($x$, $y$ y el ángulo: movimiento plano, tema 4).</p>"
+    "<p>Ejemplos <span class=\"src\" data-l=\"P\" data-ref=\"Ejemplos propios sobre U §1.8, p. 39\">P</span>: un sólido con un punto fijo tiene 3 (movimiento esférico, tema 5); uno con un eje fijo, 1 (el ángulo de giro); uno que se mueve apoyado en un plano, 3 ($x$, $y$ y el ángulo: movimiento plano, tema 4).</p>"
    ],
    "src": {
     "l": "U",
@@ -532,7 +532,7 @@
    "html": [
     "<p>Un campo vectorial es <b>equiproyectivo</b> si sus vectores en dos puntos cualesquiera tienen igual proyección sobre la recta que los une. Se demuestra derivando $|\\overrightarrow{PQ}|^2=\\delta^2=\\text{cte}$:</p>",
     "$$\\overrightarrow{PQ}\\cdot\\left(\\vec v_Q-\\vec v_P\\right)=0\\ \\Longrightarrow\\ \\vec u\\cdot\\vec v_Q=\\vec u\\cdot\\vec v_P,\\qquad\\vec u=\\frac{\\overrightarrow{PQ}}{\\delta}$$",
-    "<p>«En el movimiento instantáneo de un sistema indeformable las velocidades de dos puntos cualesquiera tienen proyecciones iguales sobre la recta que los une.»</p>",
+    "<p>«en el movimiento instantáneo de un sistema indeformable las velocidades de dos puntos cualesquiera tienen proyecciones iguales sobre la recta que une los mismos».</p>",
     "<p class=\"sale\"><b>Sale de:</b> la definición de indeformable [1.21]: $|\\overrightarrow{PQ}|^2$ es constante, se deriva y se divide entre $|PQ|$.</p>"
    ],
    "src": {
@@ -726,7 +726,7 @@
    "k": "def",
    "h": "Grupo cinemático",
    "html": [
-    "<p>El par de vectores $(\\vec v_O,\\vec\\omega)$ en un punto $O$ determina la velocidad de <b>todos</b> los puntos del sólido (por [1.25]). Se llama <b>grupo cinemático</b> en $O$. Es el análogo de «resultante y momento» de un sistema de fuerzas.</p>"
+    "<p>El par de vectores $(\\vec v_O,\\vec\\omega)$ en un punto $O$ determina la velocidad de <b>todos</b> los puntos del sólido (por [1.25]). Se llama <b>grupo cinemático</b> en $O$. Es el análogo de «resultante y momento» de un sistema de fuerzas <span class=\"src\" data-l=\"P\" data-ref=\"Analogía propia con los vectores deslizantes (U §1.14, p. 51)\">P</span>.</p>"
    ],
    "src": {
     "l": "U",
@@ -839,7 +839,7 @@
    "prio": 1,
    "src": {
     "l": "U",
-    "ref": "U §1.13, pp. 50-51",
+    "ref": "U §1.13, p. 50",
     "txt": "U p.50"
    }
   },
@@ -966,7 +966,7 @@
    "html": [
     "<p>Se llama <b>par de rotaciones</b> a dos rotaciones de igual módulo, igual dirección y sentidos opuestos: un primer sistema gira con $\\vec\\omega$ y otro gira respecto al anterior con $-\\vec\\omega$. La velocidad de un punto es</p>",
     "$$\\vec v_P=\\vec v_O+(\\vec\\omega-\\vec\\omega)\\times\\vec r=\\vec v_O$$",
-    "<p>la misma para todos: un par de rotaciones aplicado a un sólido <b>equivale a una traslación</b>. Si las líneas de acción están a distancia $d$, la traslación es perpendicular al plano del par y vale $\\omega d$.</p>",
+    "<p>la misma para todos: un par de rotaciones aplicado a un sólido <b>equivale a una traslación</b>. Si las líneas de acción están a distancia $d$, la traslación es perpendicular al plano del par y vale $\\omega d$ <span class=\"src\" data-l=\"P\" data-ref=\"Cálculo propio a partir de [1.23]; ver «Sale de»\">P</span>.</p>",
     "<p class=\"sale\"><b>Sale de:</b> la composición de rotaciones con $\\vec\\Omega=\\vec0$: $\\vec\\omega\\times\\overrightarrow{A_1P}-\\vec\\omega\\times\\overrightarrow{A_2P}=\\vec\\omega\\times\\overrightarrow{A_1A_2}$, constante y de módulo $\\omega d$.</p>"
    ],
    "src": {
@@ -982,9 +982,9 @@
   {
    "t": "caja",
    "k": "thm",
-   "h": "Siempre se reduce a una rotación única",
+   "h": "Siempre se reduce a un conjunto de rotaciones",
    "html": [
-    "<p>Como cada traslación equivale a dos rotaciones, un sistema con $r$ rotaciones y $t$ traslaciones se reduce a $2t+r$ rotaciones, y su resultante es la <b>rotación única</b> $\\vec\\Omega$ a la que está sometido el sistema: siempre se puede reducir el movimiento general de un sólido a un conjunto de rotaciones. La <b>reducción a un punto</b> $P$ consiste en dar $\\vec\\Omega$ y la velocidad de $P$; la de cualquier otro punto $Q$ es</p>",
+    "<p>Como cada traslación equivale a dos rotaciones, un sistema con $r$ rotaciones y $t$ traslaciones se reduce a $2t+r$ rotaciones, cuya resultante es $\\vec\\Omega=\\sum\\vec\\omega_i$: siempre se puede reducir el movimiento general de un sólido a un conjunto de rotaciones. <b>$\\vec\\Omega$ sola no basta</b>: hace falta también la velocidad de un punto, $(\\vec v_O,\\vec\\Omega)$; solo si $\\vec v_O\\cdot\\vec\\Omega=0$ con $\\vec\\Omega\\ne\\vec0$ el conjunto equivale a una única rotación. La <b>reducción a un punto</b> $P$ consiste en dar $\\vec\\Omega$ y la velocidad de $P$; la de cualquier otro punto $Q$ es</p>",
     "$$\\vec v_Q=\\vec v_P+\\vec\\Omega\\times\\overrightarrow{PQ}$$",
     "<p>Para rotaciones $\\vec\\omega_i$ aplicadas en los puntos $A_i$: $\\ \\vec\\Omega=\\sum\\vec\\omega_i\\ $ y $\\ \\vec v_P=\\sum\\vec\\omega_i\\times\\overrightarrow{A_iP}$.</p>",
     "<p class=\"sale\"><b>Sale de:</b> aplicar [1.23] a cada rotación y sumar (superposición); $\\vec v_Q=\\vec v_P+\\vec\\Omega\\times\\overrightarrow{PQ}$ es [1.25] restada entre $P$ y $Q$.</p>"
@@ -1092,7 +1092,7 @@
     "$$\\begin{aligned}v_{0x}+\\Omega_y(z-z_0)-\\Omega_z(y-y_0)&=\\lambda\\,\\Omega_x\\\\v_{0y}+\\Omega_z(x-x_0)-\\Omega_x(z-z_0)&=\\lambda\\,\\Omega_y\\\\v_{0z}+\\Omega_x(y-y_0)-\\Omega_y(x-x_0)&=\\lambda\\,\\Omega_z\\end{aligned}$$",
     "<p>y eliminando $\\lambda$ queda la ecuación canónica:</p>",
     "$$\\frac{v_{0x}+\\Omega_y(z-z_0)-\\Omega_z(y-y_0)}{\\Omega_x}=\\frac{v_{0y}+\\Omega_z(x-x_0)-\\Omega_x(z-z_0)}{\\Omega_y}=\\frac{v_{0z}+\\Omega_x(y-y_0)-\\Omega_y(x-x_0)}{\\Omega_z}$$",
-    "<p>El punto del eje más próximo a $O$ es $\\ \\overrightarrow{OH}=\\dfrac{\\vec\\Omega\\times\\vec v_O}{|\\vec\\Omega|^2}$ (se comprueba tomando $\\vec\\Omega\\times$ de $\\vec v_O+\\vec\\Omega\\times\\overrightarrow{OH}=\\vec v_d$ con $\\overrightarrow{OH}\\perp\\vec\\Omega$).</p>",
+    "<p><span class=\"src\" data-l=\"P\" data-ref=\"Punto H: cálculo propio a partir de U §1.15, p. 52\">P</span> El punto del eje más próximo a $O$ es $\\ \\overrightarrow{OH}=\\dfrac{\\vec\\Omega\\times\\vec v_O}{|\\vec\\Omega|^2}$ (se comprueba tomando $\\vec\\Omega\\times$ de $\\vec v_O+\\vec\\Omega\\times\\overrightarrow{OH}=\\vec v_d$ con $\\overrightarrow{OH}\\perp\\vec\\Omega$).</p>",
     "<p class=\"sale\"><b>Sale de:</b> [1.25] pidiendo que $\\vec v_P$ sea paralela a $\\vec\\Omega$ (velocidad mínima, la proyección de $\\vec v_O$ sobre $\\vec\\Omega$); no es una fórmula nueva, es [1.25] con una condición.</p>"
    ],
    "src": {
@@ -1106,8 +1106,8 @@
    "k": "def",
    "h": "Axoides fijo y móvil",
    "html": [
-    "<p>El eje instantáneo cambia con el tiempo. Al lugar de sus sucesivas posiciones se le llama <b>axoide</b>: es una superficie reglada. Referido a ejes del sistema fijo, <b>axoide fijo</b>; referido a ejes que acompañan al sólido, <b>axoide móvil</b>. En cada instante ambos tienen una <b>tangente común</b>: el eje instantáneo. Es el movimiento del axoide móvil rodando (y deslizando a lo largo de la generatriz común) sobre el fijo.</p>",
-    "<p>Ejemplo: un cilindro rueda sin deslizar sobre un plano. El eje instantáneo es la generatriz de contacto (sus puntos tienen velocidad nula). Visto desde el plano, el axoide fijo es el propio plano; visto desde el cilindro, el axoide móvil es su superficie cilíndrica.</p>"
+    "<p>El eje instantáneo cambia con el tiempo. Al lugar de sus sucesivas posiciones se le llama <b>axoide</b>: es una superficie reglada. Referido a ejes del sistema fijo, <b>axoide fijo</b>; referido a ejes que acompañan al sólido, <b>axoide móvil</b>. En cada instante ambos tienen una <b>tangente común</b>: el eje instantáneo. Es el movimiento del axoide móvil rodando (y deslizando a lo largo de la generatriz común) sobre el fijo <span class=\"src\" data-l=\"P\" data-ref=\"Interpretación propia (U §1.15, p. 53)\">P</span>.</p>",
+    "<p>Ejemplo <span class=\"src\" data-l=\"P\" data-ref=\"Ejemplo propio (aplica U §1.15, p. 53)\">P</span>: un cilindro rueda sin deslizar sobre un plano. El eje instantáneo es la generatriz de contacto (sus puntos tienen velocidad nula). Visto desde el plano, el axoide fijo es el propio plano; visto desde el cilindro, el axoide móvil es su superficie cilíndrica.</p>"
    ],
    "src": {
     "l": "U",
@@ -1251,7 +1251,7 @@
   {
    "t": "h2",
    "id": "ejercicios",
-   "n": "8",
+   "n": "10",
    "titulo": "Ejercicios resueltos",
    "prio": null,
    "src": null
@@ -1336,7 +1336,7 @@
   {
    "t": "h2",
    "id": "chuleta",
-   "n": "9",
+   "n": "11",
    "titulo": "Chuleta, errores frecuentes y lista de comprobación",
    "prio": null,
    "src": null

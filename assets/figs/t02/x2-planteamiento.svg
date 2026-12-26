@@ -11,9 +11,9 @@
   <line x1="172.0" y1="64.0" x2="118.0" y2="102.9" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
   <circle cx="118.0" cy="102.9" r="5" fill="var(--acc)"/>
   <line x1="118.0" y1="102.9" x2="63.0" y2="102.9" stroke="var(--X)" stroke-width="3.4" fill="none" marker-end="url(#mgx2planteamie)"/>
-  <text x="126.0" y="94.9" class="sm bd" text-anchor="start">A(4, 0, 2)</text>
+  <text x="127.0" y="117.9" class="sm bd" text-anchor="start">A(4, 0, 2)</text>
   <text x="67.0" y="94.9" class="sm bd" text-anchor="middle" style="fill:var(--X)">v<tspan dy="3" font-size="9">A</tspan><tspan dy="-3"> = 10 m/s</tspan></text>
-  <text x="126.0" y="136.9" class="sm" text-anchor="start">2</text>
-  <text x="114.5" y="176.6" class="sm bd" text-anchor="start" style="fill:var(--A)">eje instantáneo</text>
+  <text x="112.0" y="136.9" class="sm" text-anchor="end">2</text>
+  <text x="152.2" y="160.3" class="sm bd" text-anchor="start" style="fill:var(--A)">eje instantáneo</text>
   <text x="184.0" y="138.0" class="sm bd" text-anchor="start">O</text>
 </svg>

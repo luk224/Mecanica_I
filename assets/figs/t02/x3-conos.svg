@@ -18,10 +18,11 @@
   <text x="269" y="104" class="sm bd" text-anchor="start">C</text>
   <text x="65" y="188" class="sm bd" text-anchor="middle">M′</text>
   <text x="209" y="107" class="sm bd" text-anchor="start" style="fill:var(--A)">α</text>
-  <text x="173" y="144" class="sm bd" text-anchor="start" style="fill:var(--acc)">β</text>
+  <text x="173" y="156" class="sm bd" text-anchor="start" style="fill:var(--acc)">β</text>
   <text x="129" y="168" class="sm" text-anchor="middle">carril</text>
+  <g transform="rotate(36.87 204.6 147.2)"><text x="204.6" y="147.2" class="sm bd" text-anchor="middle">eje instantáneo</text></g>
   <text x="267" y="70.0" class="sm" text-anchor="start">disco</text>
-  <text x="159" y="76" class="sm" text-anchor="end">OZ (Ω<tspan dy="3" font-size="9">z</tspan><tspan dy="-3">)</tspan></text>
+  <text x="159" y="76" class="sm" text-anchor="end">OZ (ω<tspan dy="3" font-size="9">z</tspan><tspan dy="-3">)</tspan></text>
   <text x="25" y="24" class="sm bd" text-anchor="start" style="fill:var(--acc)">cono fijo: vértice P, eje OZ</text>
   <text x="25" y="40" class="sm bd" text-anchor="start" style="fill:var(--A)">cono móvil: vértice P, eje PC</text>
   <path d="M 165.0 130.0 A 30 30 0 0 0 189.0 118.0" fill="none" stroke="var(--X)" stroke-width="0"/>

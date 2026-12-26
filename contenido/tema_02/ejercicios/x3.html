@@ -4,7 +4,7 @@
     <ul>
       <li>$r$ radio del disco; $R$ radio del carril; $\omega$ giro del disco alrededor de su eje</li>
       <li>El disco es vertical y tangente al carril: su eje es horizontal y corta al eje vertical del carril</li>
-      <li>Incógnitas: eje instantáneo, $\vec\Omega$ y los dos conos. Este mismo enunciado es el ejercicio 3.4 del libro, del tema 5 (movimiento esférico)</li>
+      <li>Incógnitas: eje instantáneo, $\vec\Omega$ y los dos conos</li>
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
@@ -22,9 +22,12 @@
     <li><b>a) Eje instantáneo.</b> Con dos puntos de velocidad nula, la recta que los une es el eje:
       $$\mathbf{\text{recta }MP:\quad y=0,\quad \frac xR+\frac zr=1}$$
       Forma con el eje del disco el ángulo $\alpha$ del triángulo $PCM$ (rectángulo en $C$): $\ \operatorname{tg}\alpha=\dfrac{\overline{CM}}{\overline{PC}}=\dfrac rR$.</li>
-    <li><b>Giro alrededor de $OZ$.</b> El centro $C$ se mueve igual visto desde los dos giros. Desde el contacto, $v_C=\omega r$; desde $OZ$, $v_C=\omega_zR$:
-      $$\omega_zR=\omega r\ \Rightarrow\ \omega_z=\frac{\omega r}{R}$$</li>
-    <li><b>b) Rotación instantánea.</b> Tomando $\vec\omega_z$ hacia arriba, el rodar exige que $\vec\omega$ apunte de $C$ hacia $P$:
+    <li><b>Giro alrededor de $OZ$.</b> Tomamos $\vec\omega=-\omega\,\vec\imath$ (de $C$ hacia $P$) y $\vec\omega_z=\omega_z\,\vec k$, con $\omega_z$ incógnita con su signo. Velocidad del centro $C$ calculada de dos maneras. Desde $M$ (velocidad nula), con $\overrightarrow{MC}=r\,\vec k$: $\vec\omega_z\parallel\overrightarrow{MC}$ no aporta, y
+      $$\vec v_C=(\vec\omega+\vec\omega_z)\times\overrightarrow{MC}=-\omega\,\vec\imath\times r\,\vec k=\omega r\,\vec\jmath$$
+      Desde $OZ$, con $\overrightarrow{OC}$ de componente horizontal $R\,\vec\imath$:
+      $$\vec v_C=\omega_z\,\vec k\times R\,\vec\imath=\omega_zR\,\vec\jmath$$</li>
+    <li><b>b) Rotación instantánea.</b> Igualando las dos expresiones salen a la vez el módulo y el sentido de $\omega_z$ (positivo: hacia arriba):
+      $$\omega_zR=\omega r\ \Rightarrow\ \omega_z=\frac{\omega r}{R}$$
       $$\vec\Omega=\vec\omega+\vec\omega_z\ \Rightarrow\ \mathbf{\vec\Omega=-\omega\,\vec\imath+\frac{\omega r}{R}\,\vec k}$$
       $$\Omega=\sqrt{\omega^2+\frac{\omega^2r^2}{R^2}}\ \Rightarrow\ \mathbf{\Omega=\omega\sqrt{1+\frac{r^2}{R^2}}}$$
       <span class="por">Si el disco recorre el carril al revés cambian los dos signos; el eje y el módulo son los mismos.</span></li>
@@ -44,9 +47,9 @@
   <div class="recipe"><b>Receta:</b> en una rodadura busca dos puntos de velocidad nula (contacto y punto fijo): dan el eje. Descompón $\vec\Omega$ en giro propio y giro alrededor de la vertical (la rodadura fija la relación entre ambos). Los conos salen del ángulo del eje instantáneo con cada eje.</div>
   <div class="recipe"><b>Error típico:</b> responder que la rotación instantánea es $\omega$ y el eje es el del disco: falta $\vec\omega_z$. Otro: tomar $O$ como vértice de los conos; el vértice es $P$, a la altura $r$ del centro del disco.</div>
 
-  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2014 (reserva) P-3 (mismo enunciado, sin la frase del planteamiento) <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-3">X</span>.</p>
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2014 (reserva) P-3 (mismo enunciado, sin la frase del planteamiento) <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-3">X</span>. Es también el ejercicio 3.4 del libro, que se estudia en el tema 5 (movimiento esférico) <span class="src" data-l="E" data-ref="U Ejercicio 3.4, p. 134 (sol. pp. 140-142)">E</span>.</p>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento (0,5) · a) eje (1) · b) rotación (1) · c) conos (1). Dentro de cada apartado conviene cuidar en este orden:</p>
-    <ul><li><b>Planteamiento (≈30 %):</b> ejes, puntos $M$ y $P$ de velocidad nula y las dos rotaciones que se componen.</li><li><b>Ecuaciones (≈40 %):</b> la relación $\omega_zR=\omega r$ y la composición de las rotaciones.</li><li><b>Resultado y unidades (≈30 %):</b> eje $MP$, $\Omega=\omega\sqrt{1+r^2/R^2}$, $\operatorname{tg}\beta=R/r$ y $\operatorname{tg}\alpha=r/R$; comprobar que $\vec\Omega\parallel\overrightarrow{MP}$.</li></ul>
-    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>
+    <ul><li><b>Planteamiento:</b> ejes, puntos $M$ y $P$ de velocidad nula y las dos rotaciones que se componen.</li><li><b>Ecuaciones:</b> la relación $\omega_zR=\omega r$ y la composición de las rotaciones.</li><li><b>Resultado y unidades:</b> eje $MP$, $\Omega=\omega\sqrt{1+r^2/R^2}$, $\operatorname{tg}\beta=R/r$ y $\operatorname{tg}\alpha=r/R$; comprobar que $\vec\Omega\parallel\overrightarrow{MP}$.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

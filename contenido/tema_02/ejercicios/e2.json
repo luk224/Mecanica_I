@@ -7,7 +7,7 @@
  "id": "e2",
  "etiqueta": "E2",
  "titulo": "Rotación que hay que aplicar para que el eje instantáneo sea una recta dada",
- "prio": "<span class=\"prio p2\">🟡</span>",
+ "prio": "<span class=\"prio p1\">🔴</span>",
  "src": {
   "l": "E",
   "ref": "U Ejercicio 1.5, p. 55 (sol. pp. 64-65)",

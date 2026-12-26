@@ -297,3 +297,36 @@ def comprobaciones(c):
     ks = {k9: sp.sqrt(a9 * b9)}
     assert _cero((sp.diff(xs9, tt) - a9 * ys9).subs(ks)) and _cero((sp.diff(ys9, tt) - b9 * xs9).subs(ks))
     assert _cero(sp.simplify((a9 * ys9**2 - b9 * xs9**2 - (a9 * y9**2 - b9 * x9**2)).subs(ks)))
+
+    # ---- x6 (completo): D(φ) = h tan^k(φ/2)/sen φ cumple las ecuaciones Ḋ = v cos φ − kv, D φ̇ = −v sen φ
+    ph_, kk6, h6 = sp.symbols('phi k h', positive=True)
+    D6 = h6 * sp.tan(ph_ / 2)**kk6 / sp.sin(ph_)
+    assert _cero(sp.simplify(sp.diff(D6, ph_) / D6 - (kk6 - sp.cos(ph_)) / sp.sin(ph_)))   # dD/D = (k − cos φ)/sen φ dφ
+    assert _cero(D6.subs(ph_, sp.pi / 2) - h6)                                               # D(π/2) = h
+    # alcance: D → 0 con φ → 0 si k > 1 (k = 2) y D → h/2 si k = 1
+    assert sp.limit(D6.subs(kk6, 2), ph_, 0) == 0 and sp.limit(D6.subs(kk6, 1), ph_, 0) == h6 / 2
+    # impacto de la trayectoria cartesiana para k = 3: x = kh/(k²−1) = 3h/8
+    assert _cero(3 * h6 / (9 - 1) - sp.Rational(3, 8) * h6)
+
+    # ---- x9 con ab < 0: elipse y movimiento periódico
+    a9n, b9n = sp.symbols('a b', real=True)
+    Om = sp.symbols('Omega', positive=True)
+    xs9n = x9 * sp.cos(Om * tt) + a9n * y9 / Om * sp.sin(Om * tt)
+    ys9n = y9 * sp.cos(Om * tt) + b9n * x9 / Om * sp.sin(Om * tt)
+    sol_ab = {b9n: -Om**2 / a9n}
+    assert _cero((sp.diff(xs9n, tt) - a9n * ys9n).subs(sol_ab)) and _cero((sp.diff(ys9n, tt) - b9n * xs9n).subs(sol_ab))
+    assert _cero(sp.simplify((a9n * ys9n**2 - b9n * xs9n**2 - (a9n * y9**2 - b9n * x9**2)).subs(sol_ab)))
+
+    # ---- x10: parábola z = x², v = 5i + 5k  ->  x = 1/2, triedro, ρ = √2
+    X10 = sp.symbols('x', real=True)
+    r10 = sp.Matrix([X10, 0, X10**2]); vx = 5
+    x10 = sp.solve(sp.Eq(sp.diff(X10**2, X10) * vx, 5), X10)[0]
+    assert x10 == sp.Rational(1, 2) and x10**2 == sp.Rational(1, 4)
+    v10 = sp.Matrix([5, 0, 5]); a10 = sp.Matrix([0, 0, 2 * 25])                 # a = z̈ k = 2 ẋ² k
+    tau = v10 / v10.norm(); nu = sp.Matrix([-1, 0, 1]) / sp.sqrt(2); be = tau.cross(nu)
+    assert tau == sp.Matrix([1, 0, 1]) / sp.sqrt(2) and be == sp.Matrix([0, -1, 0])
+    an10 = sp.simplify(v10.cross(a10).norm() / v10.norm())
+    assert _cero(an10 - 25 * sp.sqrt(2)) and _cero(v10.norm()**2 / an10 - sp.sqrt(2))
+    assert _cero((a10 - (a10.dot(tau) * tau + a10.dot(nu) * nu)).norm())        # a en el plano (τ, ν)
+    assert (r10.subs(X10, x10) + sp.sqrt(2) * nu) == sp.Matrix([-sp.Rational(1, 2), 0, sp.Rational(5, 4)])
+    c('x10', 'a_n = 25√2 ≈ 35,4', an10, 1)

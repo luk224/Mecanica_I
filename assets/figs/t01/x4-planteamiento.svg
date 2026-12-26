@@ -1,9 +1,9 @@
 <svg class="fig" viewBox="0 0 330 232" width="100%" role="img" aria-label="Punto P en una circunferencia cuya proyección sobre un diámetro se mueve con velocidad constante">
   <defs><marker id="max4planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx4planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx4planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx4planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx4planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx4planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
   <circle cx="165" cy="100" r="75" fill="var(--mut)" fill-opacity="0.08" stroke="var(--mut)" stroke-width="1.5"/>
-  <line x1="76" y1="100" x2="266" y2="100" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfx4)"/>
+  <line x1="76" y1="100" x2="266" y2="100" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfx4planteamie)"/>
   <text x="266" y="114" class="sm" text-anchor="end">x</text>
-  <line x1="165" y1="187" x2="165" y2="11" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfx4)"/>
+  <line x1="165" y1="187" x2="165" y2="11" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfx4planteamie)"/>
   <text x="173" y="19" class="sm">y</text>
   <line x1="202.5" y1="35.0" x2="202.5" y2="100" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
   <line x1="165" y1="100" x2="202.5" y2="35.0" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
@@ -11,7 +11,7 @@
   <circle cx="202.5" cy="100" r="3.5" fill="var(--X)"/>
   <text x="208.5" y="31.0" class="sm bd" text-anchor="start">P</text>
   <text x="202.5" y="116" class="sm bd" text-anchor="middle">Q</text>
-  <line x1="202.5" y1="92" x2="242.5" y2="92" stroke="var(--X)" stroke-width="2.8" fill="none" marker-end="url(#mgx4)"/>
+  <line x1="202.5" y1="92" x2="242.5" y2="92" stroke="var(--X)" stroke-width="2.8" fill="none" marker-end="url(#mgx4planteamie)"/>
   <text x="246.5" y="88" class="sm bd" text-anchor="start" style="fill:var(--X)">v<tspan dy="3" font-size="9">d</tspan><tspan dy="-3"></tspan></text>
   <text x="159" y="114" class="sm bd" text-anchor="end">O</text>
   <text x="173" y="73.8" class="sm bd" text-anchor="start">R</text>

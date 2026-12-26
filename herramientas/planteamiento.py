@@ -82,6 +82,10 @@ def registrar(num, nombre, label, vb, cuerpo, pie, src=None, k=None):
     k = k or re.sub(r'\W', '', nombre)[:12]
     F = fig(k, vb, label, cuerpo, pie, src or 'Esquema de planteamiento propio, como se haría en el examen')
     svg = re.search(r'<svg.*?</svg>', F, re.S).group(0)
+    # los marcadores de flecha deben tener el mismo id en <defs> y en url(#…): se unifica con la clave definida
+    suf = re.search(r'<marker id="ma(\w+)"', svg)
+    if suf:
+        svg = re.sub(r'url\(#m([a-z])\w*\)', lambda m_: f'url(#m{m_.group(1)}{suf.group(1)})', svg)
     w, h = vb.split()[2:]
     d = RAIZ / 'assets' / 'figs' / f't{num:02d}'
     d.mkdir(parents=True, exist_ok=True)

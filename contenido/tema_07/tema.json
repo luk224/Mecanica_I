@@ -5,7 +5,7 @@
  "descripcion": "Cuándo está en equilibrio un sólido rígido y cuánto valen las reacciones de sus apoyos: seis ecuaciones (tres en el plano), el atajo de las tres fuerzas, apoyos con y sin rozamiento, vuelco, rodadura, vigas y entramados.",
  "chips": [
   "Libro oficial: Artés, Mecánica, cap. 4, §4.9-4.17 (pp. 166-186)",
-  "Ejercicios de examen real: 3 problemas (4 convocatorias); ninguna pregunta de teoría",
+  "Ejercicios de examen real: 3 problemas (4 convocatorias); la teoría «Rozamiento: leyes» (Junio 2026) está catalogada en el tema 6",
   "Ejercicios del libro (fin de capítulo): 2 (4.5 y 4.6)",
   "Ejemplos propios: 4",
   "⏱ ruta rápida ~2,5 h · completa ~5 h"
@@ -167,7 +167,7 @@
    "w": "330",
    "h": "478",
    "label": "Bloque con un disco sobre un plano inclinado, con el disco sujeto por un cable horizontal, y sus diagramas de cuerpo libre",
-   "pie": "Esquema (arriba) y diagramas del cuerpo libre del disco y del bloque. El cable horizontal sale del punto más alto del disco y se ancla en un punto fijo del plano inclinado (el enunciado no trae figura: es la lectura habitual de «tangente al disco»). En el disco: peso, normal $N_1$, rozamiento $f$ con el bloque y tensión $T$. En el bloque: peso, las reacciones del disco ($-N_1$, $-f$) y las del plano ($N_2$, $F_2$). Ejes: $x$ a lo largo del plano, $y$ normal. Sentidos de $f$ y $F_2$ supuestos; el cálculo dirá si son los correctos.",
+   "pie": "Esquema (arriba) y diagramas del cuerpo libre del disco y del bloque. El cable horizontal sale del punto más alto del disco y se ancla en un punto fijo del plano inclinado (el enunciado no trae figura; se toma esta lectura porque una recta horizontal que sale del disco solo corta al plano cuesta arriba, y por el punto más bajo el cable atravesaría el bloque). En el disco: peso, normal $N_1$, rozamiento $f$ con el bloque y tensión $T$. En el bloque: peso, las reacciones del disco ($-N_1$, $-f$) y las del plano ($N_2$, $F_2$). Ejes: $x$ a lo largo del plano, $y$ normal. Sentidos de $f$ y $F_2$ supuestos; el cálculo dirá si son los correctos.",
    "src": {
     "l": "P",
     "ref": "Esquema de planteamiento propio (datos del examen)",
@@ -695,7 +695,7 @@
    "id": "s6",
    "n": "6",
    "titulo": "Cuerpo suspendido de uno o más puntos",
-   "prio": 3,
+   "prio": 2,
    "src": {
     "l": "U",
     "ref": "U §4.15, pp. 176-178",
@@ -733,6 +733,21 @@
    }
   },
   {
+   "t": "caja",
+   "k": "thm",
+   "h": "Sólido apoyado en una superficie curva: estable si $G$ queda por debajo del centro de curvatura",
+   "html": [
+    "<p>Un cuerpo que <b>rueda sin deslizar</b> sobre un plano horizontal con una superficie esférica de radio $R$ (centro $O$) tiene $O$ siempre a la misma altura $R$ sobre el plano. Si $G$ está a una distancia $s$ por debajo de $O$, al girar un ángulo $\\theta$ su altura es $h=R-s\\cos\\theta$.</p>",
+    "$$h''(0)=s:\\quad s\\gt0\\ (G\\ \\text{bajo}\\ O)\\Rightarrow\\text{estable};\\quad s\\lt0\\Rightarrow\\text{inestable};\\quad s=0\\Rightarrow\\text{indiferente}$$",
+    "<p><b>Ejemplo mínimo:</b> la «tentetieso» (semiesfera pesada con una peana ligera) vuelve siempre a la vertical porque $G$ está bajo $O$. Se aplica en el ejercicio X2 (semiesfera con un cubo encima). <b>Error típico:</b> comparar $G$ con el punto de contacto en vez de con $O$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.15, p. 177",
+    "txt": "U p.177"
+   }
+  },
+  {
    "t": "test",
    "titulo": "✍️ Comprueba que lo has entendido (2 min)",
    "items": [
@@ -751,7 +766,7 @@
    "id": "s7",
    "n": "7",
    "titulo": "Rozamiento en el sólido: cono de rozamiento y deslizamiento",
-   "prio": 2,
+   "prio": 1,
    "src": {
     "l": "U",
     "ref": "U §4.6, pp. 160-162",
@@ -1150,7 +1165,7 @@
    "k": "tip",
    "h": "Si te toca una pregunta de teoría: «Condiciones de equilibrio del sólido rígido» o «Sólido apoyado en un plano horizontal»",
    "html": [
-    "<p>Guion propio (en los exámenes catalogados de este tema no ha caído teoría; han salido solo problemas). Estructura que funciona para cualquier pregunta de estática:</p>",
+    "<p>Guion propio (en este tema han caído solo problemas; la pregunta de teoría «Rozamiento: leyes», Junio 2026, está catalogada en el tema 6). Estructura que funciona para cualquier pregunta de estática:</p>",
     "<ol><li>Qué sistema es y qué fuerzas actúan (activas y reacciones, con un dibujo).</li><li>Ecuaciones de equilibrio, diciendo de dónde salen y por qué bastan.</li><li>Consecuencias: grado (iso/hiperestático), condición geométrica (concurrencia, recinto convexo, momento áxico).</li><li>Un ejemplo corto con números o un caso límite (vuelco, deslizamiento).</li></ol>"
    ],
    "src": {

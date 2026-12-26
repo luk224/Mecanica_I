@@ -123,6 +123,7 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <tr><td>Recta fija $AB$ (unitario $\vec u$)</td><td>momento áxico $\sum(\overrightarrow{OP_i},\vec F_i,\vec u)=0$; 5 ecuaciones y 6 incógnitas: hiperestático de 1.er grado</td></tr>
 <tr><td>Apoyo en plano horizontal liso</td><td>$\sum N_i=P$, $\sum N_ix_i=Px_G$, $\sum N_iy_i=Py_G$ [4.9]; $G$ dentro del recinto convexo; isostático con 3 apoyos</td></tr>
 <tr><td>Cuerpo suspendido de un punto</td><td>$\vec R=-\vec P$: la vertical del punto pasa por $G$; estable si $G$ está debajo</td></tr>
+<tr><td>Sólido sobre superficie esférica (rueda sin deslizar)</td><td>$h=R-s\cos\theta$: estable si $G$ está por debajo del centro $O$ ($s\gt0$), inestable por encima</td></tr>
 <tr><td>Rozamiento</td><td>$F_r\le\mu N$; cono $\operatorname{tg}\varphi=\mu$; límite $F_r=\mu N$</td></tr>
 <tr><td>Rodadura y pivotamiento</td><td>$M_r=hF_n$, $M_p=kF_n$ ($h$, $k$ longitudes); $k=\mu\dfrac{\int_0^Rr^2P(r)\,dr}{\int_0^RrP(r)\,dr}$</td></tr>
 <tr><td>Máquinas simples</td><td>$F_pa=F_rb$ (palanca, torno, polea); tornillo $\operatorname{tg}\alpha=\dfrac{h}{2\pi r}$, $F_p=F_r\dfrac{h}{2\pi r}$</td></tr>
@@ -142,7 +143,7 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <p>Derivar la posición da la velocidad ($\vec v=v\vec\tau$, tangente) y la aceleración; en polares los unitarios giran y aparecen $-\rho\dot\theta^2$ y $2\dot\rho\dot\theta$; en intrínsecas $\vec a=\dot v\,\vec\tau+(v^2/\rho)\,\vec\nu$.</p>
 <p class="ojo"><b>Ojo:</b> $a_t=dv/dt$ es la derivada del módulo, no $|\vec a|$; el radio de curvatura no es la coordenada $\rho$; la hodógrafa usa $(\dot x,\dot y)$, no $(x,y)$.</p></div>
 <div class="rcard"><h3><a href="tema_07_estatica_sistemas.html"><span>7</span>Estática de los sistemas</a></h3>
-<p>Sólido rígido en equilibrio: $\sum\vec F=0$ y $\sum\vec M=0$ (tres ecuaciones en el plano), con cada apoyo sustituido por su reacción; momentos donde se cortan más incógnitas; tres fuerzas no paralelas son concurrentes; rozamiento $F_r\le\mu N$ (cono $\operatorname{tg}\varphi=\mu$) y vuelco cuando una normal llega a cero.</p>
+<p>Sólido rígido en equilibrio: $\sum\vec F=0$ y $\sum\vec M=0$ (tres ecuaciones en el plano), con cada apoyo sustituido por su reacción; momentos donde se cortan más incógnitas; tres fuerzas no paralelas son concurrentes; rozamiento $F_r\le\mu N$ (cono $\operatorname{tg}\varphi=\mu$) vuelco cuando una normal llega a cero y, sobre una superficie curva que rueda, equilibrio estable si $G$ está bajo el centro de curvatura.</p>
 <p class="ojo"><b>Ojo:</b> $F_r=\mu N$ solo en el límite de deslizar; una normal negativa significa vuelco; la reacción de una articulación solo va según la barra si esta tiene dos fuerzas; $h$ y $k$ (rodadura, pivotamiento) son longitudes.</p></div>
 </div>
 

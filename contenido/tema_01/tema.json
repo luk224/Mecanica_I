@@ -5,7 +5,7 @@
  "descripcion": "Describir cómo se mueve un punto: posición, velocidad y aceleración en cartesianas, cilíndricas, esféricas y en el triedro intrínseco (aceleración tangencial y normal). Es el lenguaje que usa toda la asignatura.",
  "chips": [
   "Libro oficial: Artés, Mecánica, cap. 1, §1.1-1.7 (pp. 23-37)",
-  "Ejercicios de examen real: 9 problemas (22 convocatorias) y 2 preguntas de teoría",
+  "Ejercicios de examen real: 10 problemas (22 convocatorias) y 2 preguntas de teoría",
   "Ejercicios del libro (fin de capítulo): 3 (1.1-1.3)",
   "Ejemplos propios: 5",
   "⏱ ruta rápida ~3 h · completa ~6 h"
@@ -35,7 +35,9 @@
   "Examen Junio 2018 (1ª semana) P-2",
   "Examen Septiembre 2022 (ordinaria) P-2",
   "Examen Junio 2023 (1ª semana) P-2",
-  "Examen Junio 2025 (2ª semana) P-2"
+  "Examen Junio 2025 (2ª semana) P-2",
+  "Examen Septiembre 2012 (reserva) P-2",
+  "Examen Septiembre 2013 (reserva) P-2"
  ],
  "figuras": {
   "trayectoria-y-ecuacion-horaria": {
@@ -262,7 +264,7 @@
    "w": "330",
    "h": "232",
    "label": "Punto sobre un cilindro de revolución con los ejes móviles radial, tangente y vertical",
-   "pie": "Punto $P$ sobre un cilindro de radio $R$. Ejes móviles con origen $O$ en el plano horizontal de $P$: $OX$ radial, $OY$ tangente al cilindro y $OZ$ vertical (generatriz por $P$). La posición queda fijada por el ángulo $\\varphi$ y la altura $z$.",
+   "pie": "Punto $P$ sobre un cilindro de radio $R$. Ejes móviles con origen $O$ en el plano horizontal dado ($P$ está a altura $z$ sobre él): $OX$ radial, $OY$ tangente al cilindro y $OZ$ vertical (generatriz por $P$). La posición queda fijada por el ángulo $\\varphi$ y la altura $z$.",
    "src": {
     "l": "P",
     "ref": "Esquema de planteamiento propio (datos del examen)",
@@ -277,6 +279,28 @@
    "src": {
     "l": "P",
     "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x10-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Parábola contenida en el plano xz y vector velocidad en un punto",
+   "pie": "El punto recorre la parábola $z=x^2$, contenida en el plano $xz$. En el instante pedido su velocidad es $\\vec v=5\\vec\\imath+5\\vec k$ (la figura muestra la dirección, sin fijar la posición). Incógnitas: posición de $P$ y triedro intrínseco $(\\vec\\tau,\\vec\\nu,\\vec\\beta)$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x10-triedro": {
+   "w": "330",
+   "h": "232",
+   "label": "Triedro intrínseco de la parábola z = x² en el punto (1/2, 0, 1/4)",
+   "pie": "Triedro intrínseco en $P=(\\tfrac12,0,\\tfrac14)$: $\\vec\\tau$ tangente (sentido de $\\vec v$), $\\vec\\nu$ normal principal hacia el lado cóncavo, $\\vec\\beta=\\vec\\tau\\times\\vec\\nu=-\\vec\\jmath$ perpendicular al plano de la curva. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio del triedro intrínseco",
     "txt": "P"
    }
   }
@@ -481,7 +505,7 @@
   {
    "t": "h3",
    "titulo": "Hodógrafa",
-   "prio": 2
+   "prio": 1
   },
   {
    "t": "caja",
@@ -991,7 +1015,7 @@
    "id": "s7",
    "n": "7",
    "titulo": "Velocidad areolar",
-   "prio": 2,
+   "prio": 1,
    "src": {
     "l": "U",
     "ref": "U §1.7, pp. 36-37",
@@ -1005,8 +1029,10 @@
   {
    "t": "caja",
    "k": "intu",
-   "h": "Por qué importa aunque sea 🟡",
-   "html": "<p>En este tema es una definición más, pero es <b>la herramienta del tema 10</b> (movimiento bajo fuerzas centrales: órbitas, leyes de Kepler). Entiéndela ahora y te ahorrarás tiempo allí.</p>",
+   "h": "Por qué importa: cae en examen y es la base del tema 10",
+   "html": [
+    "<p>La velocidad areolar es la herramienta del <b>tema 10</b> (fuerzas centrales: órbitas, leyes de Kepler) y ya ha caído aquí (X7). Entiéndela ahora y te ahorrarás tiempo allí.</p>"
+   ],
    "src": {
     "l": "P",
     "ref": "Explicación propia",
@@ -1112,6 +1138,10 @@
   {
    "t": "ej",
    "ref": "x2"
+  },
+  {
+   "t": "ej",
+   "ref": "x10"
   },
   {
    "t": "ej",

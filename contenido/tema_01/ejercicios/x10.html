@@ -1,0 +1,40 @@
+<p class="enun">Un punto material tiene por trayectoria la parábola $z=x^2$, siendo su vector velocidad en un cierto instante $\vec v=5\,\vec\imath+5\,\vec k$. Se pide: a) ¿cuál es su posición en ese instante?; b) dibujar el triedro intrínseco en ese mismo instante, indicando todos sus elementos. (3,5 puntos.)</p>
+  {{fig:x10-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposición</span>
+    <ul>
+      <li>Trayectoria $z=x^2$, contenida en el plano $y=0$ (la velocidad no tiene componente según $\vec\jmath$)</li>
+      <li>$\vec v=5\vec\imath+5\vec k$, es decir, $\dot x=5$ y $\dot z=5$</li>
+      <li>Incógnitas: coordenadas de $P$ y $(\vec\tau,\vec\nu,\vec\beta)$, con el radio de curvatura</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>La velocidad es tangente a la trayectoria: $\vec\tau=\vec v/|\vec v|$ (U §1.6)</li>
+      <li>Curva plana $z=f(x)$: $\ \dot z=f'(x)\,\dot x$, $\quad\dfrac1{\rho}=\dfrac{|f''|}{(1+f'^2)^{3/2}}$</li>
+      <li>Triedro: $\vec\nu$ hacia el centro de curvatura (lado cóncavo), $\vec\beta=\vec\tau\times\vec\nu$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\tau$ tangente; $\vec\nu$ normal principal; $\vec\beta$ binormal; $\rho$ radio de curvatura.</p></div>
+  <ol class="steps">
+    <li><b>Posición</b> (derivamos la trayectoria respecto del tiempo y sustituimos las componentes de $\vec v$):
+      $$\dot z=2x\,\dot x\ \Rightarrow\ 5=2x\cdot5\ \Rightarrow\ x=\frac12,\qquad z=x^2=\frac14$$
+      $$\mathbf{P=\Big(\frac12,\ 0,\ \frac14\Big)}$$
+      <span class="por">La trayectoria y la velocidad solo son compatibles en un punto: la pendiente de la tangente ($\dot z/\dot x=1$) fija la abscisa.</span></li>
+    <li><b>Tangente</b> (unitario en el sentido de $\vec v$):
+      $$\vec\tau=\frac{\vec v}{|\vec v|}=\mathbf{\frac{\vec\imath+\vec k}{\sqrt2}}\qquad(|\vec v|=5\sqrt2)$$</li>
+    <li><b>Normal principal.</b> Es perpendicular a $\vec\tau$, está en el plano $xz$ y apunta al lado en que se curva la parábola (hacia arriba, porque $z''=2\gt0$):
+      $$\vec\nu=\mathbf{\frac{-\vec\imath+\vec k}{\sqrt2}}$$</li>
+    <li><b>Binormal:</b>
+      $$\vec\beta=\vec\tau\times\vec\nu=\frac12\,(\vec\imath+\vec k)\times(-\vec\imath+\vec k)=\mathbf{-\vec\jmath}$$
+      <span class="por">Es perpendicular al plano de la curva: sale hacia el lector en el dibujo (con $\vec\imath$ a la derecha y $\vec k$ hacia arriba).</span></li>
+    <li><b>Radio de curvatura</b> ($f'=1$, $f''=2$ en $x=\tfrac12$):
+      $$\frac1\rho=\frac{2}{(1+1)^{3/2}}=\frac1{\sqrt2}\ \Rightarrow\ \mathbf{\rho=\sqrt2},\qquad C=P+\rho\,\vec\nu=\Big(-\frac12,\ 0,\ \frac54\Big)$$
+      <span class="por">Con $|\vec v|=5\sqrt2$ la aceleración normal es $a_n=v^2/\rho=25\sqrt2\approx35{,}4$ (en las unidades del enunciado).</span></li>
+  </ol>
+  {{fig:x10-triedro}}
+  <p><b>Resultado:</b> $P=(\tfrac12,0,\tfrac14)$; $\vec\tau=\tfrac{1}{\sqrt2}(\vec\imath+\vec k)$, $\vec\nu=\tfrac1{\sqrt2}(-\vec\imath+\vec k)$, $\vec\beta=-\vec\jmath$; $\rho=\sqrt2$.</p>
+  <div class="recipe"><b>Receta:</b> «posición a partir de la velocidad»: deriva la ecuación de la trayectoria y sustituye las componentes de $\vec v$ para despejar la coordenada. El triedro sale de $\vec\tau=\vec v/v$, $\vec\nu$ en el plano de la curva hacia el lado cóncavo y $\vec\beta=\vec\tau\times\vec\nu$ (comprueba que los tres son unitarios y perpendiculares).</div>
+  <div class="recipe"><b>Error típico:</b> dibujar $\vec\nu$ hacia el lado convexo (el triedro quedaría a izquierdas) o dar un binormal contenido en el plano de la curva; $\vec\beta$ siempre es perpendicular a ese plano.</div>
+<p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2012 (reserva) P-2 <span class="src" data-l="X" data-ref="Examen Septiembre 2012 (reserva) P-2">X</span>.</p>
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): a) posición (1,5) · b) triedro (2). Dentro de cada apartado conviene cuidar en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> relacionar $\dot z$ con $\dot x$ a través de la trayectoria y tomar $\vec\tau=\vec v/v$.</li><li><b>Ecuaciones (≈40 %):</b> $x=\tfrac12$ y los tres vectores del triedro.</li><li><b>Resultado y dibujo (≈30 %):</b> $P$ y el triedro dibujado con sus tres unitarios y su orientación correcta (derecho).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes y relaciones que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>

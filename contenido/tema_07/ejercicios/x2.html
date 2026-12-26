@@ -8,13 +8,13 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Centro de masas de un conjunto: $z_G=\dfrac{\sum m_iz_i}{\sum m_i}$ (U §4.15)</li>
-      <li>Cuerpo apoyado por una superficie esférica de radio $R$ en un plano horizontal: el centro $O$ de la esfera está siempre a altura $R$, y la altura de $G$ al rodar un ángulo $\theta$ es $h(\theta)=R-s\cos\theta$, con $s$ la distancia de $G$ a $O$ medida hacia abajo. El equilibrio es estable si la energía potencial $Mg\,h$ tiene un mínimo: $h''(0)=s\gt0$</li>
+      <li>Centro de masas de un conjunto: $z_G=\dfrac{\sum m_iz_i}{\sum m_i}$ (media ponderada)</li>
+      <li>Cuerpo apoyado por una superficie esférica de radio $R$ en un plano horizontal: el centro $O$ de la esfera está siempre a altura $R$, y la altura de $G$ al rodar un ángulo $\theta$ es $h(\theta)=R-s\cos\theta$, con $s$ la distancia de $G$ a $O$ medida hacia abajo. El equilibrio es estable si la energía potencial $Mg\,h$ tiene un mínimo: $h''(0)=s\gt0$ (U §4.15, p. 177)</li>
     </ul>
     <p class="donde"><b>Donde:</b> $O$ centro de la cara plana (centro de la esfera completa); $z$ eje vertical hacia arriba con origen en $O$; $s=-z_G$.</p></div>
   <ol class="steps">
     <li><b>Posición de equilibrio.</b> Con el eje del sólido vertical, el peso (en $G$) y la reacción (en el contacto $C$, en la vertical de $O$) son colineales: es una posición de equilibrio. Falta ver si es estable.
-      <span class="por">El rozamiento hace que la semiesfera ruede sin deslizar al desplazarla; sin rozamiento resbalaría y el razonamiento sería otro.</span></li>
+      <span class="por">El rozamiento hace que la semiesfera ruede sin deslizar; no realiza trabajo y la altura de $G$ solo depende del ángulo girado, así que basta estudiar la energía potencial.</span></li>
     <li><b>Altura del centro de masas del conjunto</b> (origen en $O$, $z$ hacia arriba; el cubo está arriba, la semiesfera abajo):
       $$z_G=\frac{L^3\cdot\frac L2-\frac23\pi R^3\cdot\frac{3R}{8}}{L^3+\frac23\pi R^3}=\frac{\frac{L^4}{2}-\frac{\pi R^4}{4}}{L^3+\frac23\pi R^3}$$</li>
     <li><b>Condición de estabilidad.</b> Al rodar $\theta$ sobre el suelo, $O$ no cambia de altura y $G$ pasa a $h(\theta)=R-s\cos\theta$ con $s=-z_G$. Es un mínimo ($h$ crece al separarnos de $\theta=0$) si $s\gt0$, es decir, si $G$ queda <b>por debajo de $O$</b>:
@@ -28,6 +28,6 @@
   <div class="recipe"><b>Error típico:</b> comparar $G$ con el punto de contacto (en vez de con $O$) o con el centro del cubo, o sumar las alturas del cubo y la semiesfera sin ponderar por las masas (volúmenes) y sin el signo de la semiesfera.</div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3,5 puntos por problema">P</span>
-    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento y centro de masas (1,5) · condición de estabilidad (1,5) · relación $R/L$ (0,5). Dentro de cada apartado suele valorarse en este orden:</p>
+    <p>Reparto orientativo (el enunciado solo fija 3,5 puntos): planteamiento y centro de masas (1,5) · condición de estabilidad (1,5) · relación $R/L$ (0,5). Dentro de cada apartado conviene cuidar en este orden:</p>
     <ul><li><b>Planteamiento (≈30 %):</b> elegir el eje con origen en $O$, colocar $G_1$ y $G_2$ y justificar que $G$ debe quedar bajo $O$.</li><li><b>Ecuaciones (≈40 %):</b> $z_G=\sum m_iz_i/\sum m_i$ con $m\propto V$ y la condición $z_G\lt0$.</li><li><b>Resultado y unidades (≈30 %):</b> $R/L\gt(2/\pi)^{1/4}\approx0{,}893$.</li></ul>
-    <p>El enunciado pide un breve planteamiento (sistema de referencia, teoremas utilizados): escríbelo siempre; un resultado sin planteamiento rara vez puntúa, y un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): un planteamiento correcto con un fallo de cuentas conserva buena parte de la nota.</p></div>

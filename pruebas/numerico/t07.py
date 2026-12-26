@@ -180,13 +180,15 @@ def comprobaciones(c):
     assert sol[T_].subs({}) == M * g_ * sa / (1 + ca)                               # T = Mg sen / (1 + cos)
     # deslizamiento del disco: f = T = Mg/3 ≤ μ1 N1 = μ1 Mg  <=> μ1 ≥ 1/3
     assert sp.solve(sp.Eq(sol[f_], mu1 * sol[N1]), mu1) == [sp.Rational(1, 3)]
-    # disco deslizando: f = μ1 N1; el bloque no se mueve si F2 ≤ μ2 N2
-    sol2 = sp.solve([T_ * ca + mu1 * N1 - M * g_ * sa, N1 - T_ * sa - M * g_ * ca], [T_, N1], dict=True)[0]
-    mu2min = sp.simplify((mu1 * sol2[N1] + M * g_ * sa) / (sol2[N1] + M * g_ * ca))
-    assert sp.simplify(mu2min - (12 + 34 * mu1) / (41 + 12 * mu1)) == 0
-    assert sp.simplify(mu2min.subs(mu1, sp.Rational(1, 3)) - sp.Rational(14, 27)) == 0
+    # el bloque no se mueve si μ2 ≥ F2/N2 = sen α (2 + cos α)/(1 + cos α)² (con los valores de b))
+    assert sol[F2] / sol[N2] == sp.Rational(14, 27)
+    assert sp.Rational(3, 5) * (2 + sp.Rational(4, 5)) / (1 + sp.Rational(4, 5))**2 == sp.Rational(14, 27)
+    # lectura alternativa (cable paralelo al plano): T = f = 0,3 Mg, N1 = 0,8 Mg, N2 = 1,6 Mg, μ1 < 3/8, μ2 ≥ 9/16
+    sol_alt = sp.solve([T_ + f_ - M * g_ * sa, N1 - M * g_ * ca, f_ - T_, F2 - f_ - M * g_ * sa, N2 - N1 - M * g_ * ca], [T_, f_, N1, F2, N2], dict=True)[0]
+    assert sol_alt[T_] == sp.Rational(3, 10) * M * g_ and sol_alt[N1] == sp.Rational(4, 5) * M * g_ and sol_alt[N2] == sp.Rational(8, 5) * M * g_
+    assert sol_alt[f_] / sol_alt[N1] == sp.Rational(3, 8) and sol_alt[F2] / sol_alt[N2] == sp.Rational(9, 16)
     c('x1', 'N2 = 1,8 Mg', sol[N2] / (M * g_), 1)
-    c('x1', 'μ2 mínimo en μ1 = 1/3: 14/27 ≈ 0,52', sp.Rational(14, 27), 2)
+    c('x1', 'μ2 mínimo 14/27 ≈ 0,52', sp.Rational(14, 27), 2)
 
     # x2: semiesfera (volumen 2πR³/3, G a 3R/8 bajo O) + cubo (L³, G a L/2 sobre O)
     Rr, Ll = sp.symbols('R L', positive=True)

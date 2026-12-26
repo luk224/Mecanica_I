@@ -7,17 +7,17 @@
   <line x1="165" y1="150" x2="208.5" y2="165.7" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
   <circle cx="165" cy="150" r="2.5" fill="var(--fg)"/>
   <text x="155" y="154" class="sm" text-anchor="end">eje</text>
-  <line x1="208.5" y1="165.7" x2="229.6" y2="181.6" stroke="var(--fg)" stroke-width="2" fill="none" marker-end="url(#mfx8)"/>
+  <line x1="208.5" y1="165.7" x2="229.6" y2="181.6" stroke="var(--fg)" stroke-width="2" fill="none" marker-end="url(#mfx8planteamie)"/>
   <text x="233.6" y="191.6" class="sm bd" text-anchor="start">X</text>
-  <line x1="208.5" y1="165.7" x2="174.0" y2="173.5" stroke="var(--fg)" stroke-width="2" fill="none" marker-end="url(#mfx8)"/>
-  <text x="170.0" y="177.5" class="sm bd" text-anchor="end">Y</text>
-  <line x1="208.5" y1="165.7" x2="208.5" y2="58.7" stroke="var(--fg)" stroke-width="2" fill="none" marker-end="url(#mfx8)"/>
+  <line x1="208.5" y1="165.7" x2="243.0" y2="157.9" stroke="var(--fg)" stroke-width="2" fill="none" marker-end="url(#mfx8planteamie)"/>
+  <text x="249.0" y="155.9" class="sm bd" text-anchor="start">Y</text>
+  <line x1="208.5" y1="165.7" x2="208.5" y2="58.7" stroke="var(--fg)" stroke-width="2" fill="none" marker-end="url(#mfx8planteamie)"/>
   <text x="214.5" y="66.7" class="sm bd" text-anchor="start">Z</text>
   <circle cx="208.5" cy="165.7" r="3.5" fill="var(--fg)"/>
-  <text x="218.5" y="159.7" class="sm bd" text-anchor="start">O</text>
+  <text x="200.5" y="159.7" class="sm bd" text-anchor="end">O</text>
   <circle cx="208.5" cy="115.7" r="4.5" fill="var(--A)"/>
   <text x="216.5" y="111.7" class="sm bd" text-anchor="start">P</text>
   <text x="99" y="9" class="sm" text-anchor="start">cilindro de radio R</text>
   <text x="8" y="206" class="sm" text-anchor="start">φ = ángulo de OX con un plano fijo; φ̇ = ω = cte;</text>
-  <text x="8" y="222" class="sm" text-anchor="start">z = R sen 2ωt. Pedido: a<tspan dy="3" font-size="9">n</tspan><tspan dy="-3"> y ρ en t = π/6.</tspan></text>
+  <text x="8" y="222" class="sm" text-anchor="start">z = R sen 2ωt. Pedido: a<tspan dy="3" font-size="9">n</tspan><tspan dy="-3"> y ρ</tspan><tspan dy="3" font-size="9">c</tspan><tspan dy="-3"> en t = π/6.</tspan></text>
 </svg>

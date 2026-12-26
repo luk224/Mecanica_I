@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc.",
+  "tipo": "Posición y triedro intrínseco de una trayectoria dada",
+  "metodo": "Derivar la trayectoria con las componentes de $\\vec v$ ⇒ posición; $\\vec\\tau=\\vec v/v$, $\\vec\\nu$ al lado cóncavo, $\\vec\\beta=\\vec\\tau\\times\\vec\\nu$"
+ },
+ "id": "x10",
+ "etiqueta": "X10",
+ "titulo": "Posición y triedro intrínseco en una parábola",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2013 (reserva) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Deriva $z=x^2$ respecto del tiempo: ¿qué relación hay entre $\\dot z$ y $\\dot x$?",
+  "La tangente es $\\vec v/|\\vec v|$; la normal está en el plano de la curva y apunta al lado cóncavo.",
+  "La binormal es $\\vec\\tau\\times\\vec\\nu$."
+ ]
+}

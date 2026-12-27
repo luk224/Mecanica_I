@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "3 convoc. · U 3.5",
+  "tipo": "Cono que rueda sobre un plano: velocidad de un punto",
+  "metodo": "Generatriz de contacto = eje; sumar giro propio y precesión anulando la componente fuera del eje; $\\vec v=\\vec\\Omega\\times\\overrightarrow{OA}$"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Cono de 45° que rueda sobre un plano: velocidad del extremo que se acerca",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2017 (ordinaria) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "El vértice es fijo y el contacto no desliza: toda la generatriz de contacto está quieta. Esa generatriz es el eje instantáneo y $\\vec\\Omega$ va sobre ella.",
+  "Suma el giro propio $\\omega\\,\\vec u$ (con $\\vec u$ el eje del cono) y una precesión $\\omega_z\\vec k$ desconocida; impón que $\\vec\\Omega$ no tenga componente $\\vec k$.",
+  "El diámetro horizontal va según $\\vec\\imath$. El extremo que se acerca al plano es el de $v_z\\lt0$; comprueba su signo antes de dar el vector."
+ ]
+}

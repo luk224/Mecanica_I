@@ -1,0 +1,53 @@
+<p class="enun">Un disco de radio $r$ gira sin deslizar sobre un carril circular de radio $R$ situado en un plano horizontal, manteniéndose vertical. La velocidad de rotación del disco alrededor de su eje es $\omega$. Calcular: a) Eje instantáneo de rotación del sistema. b) Rotación instantánea del sistema. c) Conos de Poinsot del movimiento. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+  {{fig:x1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$r$ radio del disco; $R$ radio del carril; $\omega$ giro del disco alrededor de su eje (giro propio)</li>
+      <li>El disco es vertical y tangente al carril: su eje es horizontal y corta a la vertical por el centro del carril</li>
+      <li>Suposición: el centro $C$ avanza hacia $+OY$; si va al revés cambian los signos de $\vec\Omega$, no el eje ni el módulo</li>
+      <li>Incógnitas: eje instantáneo, $\vec\Omega$ y los dos conos de Poinsot</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_Q=\vec\Omega\times\overrightarrow{PQ}$ desde el punto fijo $P$ (U §3.13, p. 127) $\Rightarrow$ si $\vec v_M=\vec0$, entonces $\vec\Omega\parallel\overrightarrow{PM}$</li>
+      <li>Base: $\vec\Omega=\vec\omega+\vec\omega_z$ (rotaciones concurrentes, U §3.14, p. 130)</li>
+      <li>Conos de Poinsot: lugar del eje en ejes fijos y en ejes del sólido (U §3.12.2, p. 126)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec\omega$ giro propio del disco; $\vec\omega_z$ giro del disco alrededor de $OZ$; $M$ punto de contacto; $P$ punto de corte del eje del disco con $OZ$.</p></div>
+  <p><b>Planteamiento.</b> $O$ centro del carril, $OZ$ vertical hacia arriba, $OX$ hacia el contacto en el instante considerado, $OY$ en el sentido de avance: contacto $M(R,0,0)$, centro del disco $C(R,0,r)$ y $P(0,0,r)$. El movimiento es esférico de centro $P$ (ver <a href="tema_02_cinematica_sistemas.html#x3">el mismo ejercicio en el tema 2</a>, resuelto allí igualando la velocidad del centro).</p>
+  <ol class="steps">
+    <li><b>$P$ está quieto.</b> Está en los dos ejes de giro (el del disco y $OZ$): ninguna rotación lo mueve.
+      $$\vec v_P=\vec0$$</li>
+    <li><b>$M$ está quieto.</b> Rodar sin deslizar significa que el punto del disco que toca el carril tiene la velocidad del carril:
+      $$\vec v_M=\vec0$$</li>
+    <li><b>a) Eje instantáneo.</b> La recta que une los dos puntos de velocidad nula:
+      $$\mathbf{\text{recta }PM:\quad y=0,\quad \frac xR+\frac zr=1}$$
+      <span class="por">Con el eje del disco forma el ángulo $\alpha$ del triángulo $PCM$ (recto en $C$): $\operatorname{tg}\alpha=r/R$.</span></li>
+    <li><b>Las dos rotaciones.</b> El giro propio apunta de $C$ hacia $P$ y la vuelta al carril va sobre $OZ$ con valor $\omega_z$ por determinar:
+      $$\vec\Omega=-\omega\,\vec\imath+\omega_z\,\vec k$$</li>
+    <li><b>Condición de rodadura.</b> Con $\overrightarrow{PM}=R\,\vec\imath-r\,\vec k$:
+      $$\vec v_M=\vec\Omega\times\overrightarrow{PM}=(\omega_zR-\omega r)\,\vec\jmath=\vec0\ \Rightarrow\ \omega_z=\frac{\omega r}R$$</li>
+    <li><b>b) Rotación instantánea:</b>
+      $$\mathbf{\vec\Omega=-\omega\,\vec\imath+\frac{\omega r}{R}\,\vec k},\qquad\mathbf{\Omega=\omega\sqrt{1+\frac{r^2}{R^2}}}$$
+      <span class="por">Comprobación: $\vec\Omega=\tfrac\omega R\overrightarrow{MP}$, está sobre el eje; y $\vec v_C=\vec\Omega\times R\,\vec\imath=\omega r\,\vec\jmath$, como una rueda.</span></li>
+    <li><b>c) Conos de Poinsot</b> (los dos con vértice $P$, tangentes por $PM$). El semiángulo de cada uno es el que forma $PM$ con su eje:
+      <ul>
+        <li><b>Cono fijo</b> (visto desde el suelo): $M$ recorre el carril; eje $OZ$, base el carril, altura $r$:
+          $$\mathbf{\operatorname{tg}\beta=\frac Rr},\qquad x^2+y^2=\frac{R^2}{r^2}(z-r)^2$$</li>
+        <li><b>Cono móvil</b> (visto desde el disco): $M$ recorre el borde; eje $PC$, base el disco, altura $R$:
+          $$\mathbf{\operatorname{tg}\alpha=\frac rR}$$</li>
+      </ul>
+      <span class="por">$\alpha+\beta=90^\circ$: los conos se tocan por fuera (con $\theta=90^\circ$ siempre son exteriores: precesión progresiva) y el móvil rueda sobre el fijo.</span></li>
+    <li><b>Ejemplo numérico</b> (propio; $R=4$ m, $r=3$ m, $\omega=2$ rad/s): $\omega_z=1{,}5$ rad/s, $\Omega=\sqrt{2^2+1{,}5^2}=2{,}5$ rad/s, $\alpha\approx36{,}87^\circ$, $\beta\approx53{,}13^\circ$. El punto más alto del disco va a $2\omega r=12$ m/s, el doble que $C$.</li>
+  </ol>
+  {{fig:x1-conos}}
+  <p><b>Resultado:</b> eje: recta $PM$ ($y=0$, $x/R+z/r=1$); $\vec\Omega=-\omega\vec\imath+(\omega r/R)\vec k$, $\Omega=\omega\sqrt{1+r^2/R^2}$; cono fijo de semiángulo $\beta=\operatorname{arctg}(R/r)$ y cono móvil de semiángulo $\alpha=\operatorname{arctg}(r/R)$, ambos de vértice $P$.</p>
+  <div class="recipe"><b>Receta:</b> busca dos puntos quietos (el corte de los dos ejes de giro y el contacto): dan el eje. Impón $\vec v_M=\vec0$ para hallar la precesión. Cada semiángulo es el que forma el eje instantáneo con el eje de ese cono.</div>
+  <div class="recipe"><b>Error típico:</b> responder $\Omega=\omega$ con el eje del disco: falta $\vec\omega_z$. Otro: poner el vértice de los conos en $O$; está en $P$, a la altura del centro del disco.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2014 (reserva) P-3, con el mismo enunciado y sin la frase del planteamiento <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-3">X</span>. Es también el ejercicio 3.4 del libro <span class="src" data-l="E" data-ref="U Ejercicio 3.4, p. 134 (sol. pp. 140-142)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y por qué $P$ y $M$ están quietos.</li><li><b>Apartado a):</b> la recta $PM$ con su ecuación.</li><li><b>Apartado b):</b> la composición $\vec\omega+\vec\omega_z$, la condición $\vec v_M=\vec0$ y $\Omega$.</li><li><b>Apartado c):</b> los dos conos con vértice, eje y semiángulo.</li></ul>
+    <p>Escribe siempre el planteamiento (sistema, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

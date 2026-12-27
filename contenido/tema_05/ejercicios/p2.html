@@ -1,0 +1,26 @@
+<p class="enun">En el cono del ejercicio X2, con $\omega$ constante, calcular la aceleración a) del punto $A$ (el extremo del diámetro horizontal que se acerca al plano); b) del punto $B(0,l,0)$ de la base que está en contacto con el plano.</p>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul><li>Los de X2: $\vec\Omega=\tfrac{\sqrt2}2\omega\vec\jmath$, $\vec\omega_z=-\tfrac{\sqrt2}2\omega\vec k$, $\overrightarrow{OA}=\tfrac l{\sqrt2}\vec\imath+\tfrac l2\vec\jmath+\tfrac l2\vec k$, $\vec v_A=\tfrac{\omega l}2(\tfrac{\sqrt2}2\vec\imath-\vec k)$; $\omega$ constante</li></ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec a_P=\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times(\vec\Omega\times\overrightarrow{OP})$ $\Rightarrow$ con $\vec v_P=\vec\Omega\times\overrightarrow{OP}$, $\vec a_P=\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times\vec v_P$ (U §3.13, pp. 127-128)</li>
+      <li>Poisson (tema 2): $\vec\Omega$ de módulo constante que gira con $\vec\omega_z$ $\Rightarrow$ $\dot{\vec\Omega}=\vec\omega_z\times\vec\Omega$</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Aceleración angular.</b>
+      $$\dot{\vec\Omega}=\vec\omega_z\times\vec\Omega=-\frac{\omega^2}2\,\vec k\times\vec\jmath\ \Rightarrow\ \mathbf{\dot{\vec\Omega}=\frac{\omega^2}2\,\vec\imath}$$
+      <span class="por">No es nula aunque $\omega$ sea constante: cambia la <b>dirección</b> de $\vec\Omega$.</span></li>
+    <li><b>a) Primer sumando para $A$:</b>
+      $$\dot{\vec\Omega}\times\overrightarrow{OA}=\frac{\omega^2l}4(-\vec\jmath+\vec k)$$</li>
+    <li><b>Segundo sumando:</b>
+      $$\vec\Omega\times\vec v_A=\frac{\sqrt2}2\omega\,\vec\jmath\times\frac{\omega l}2\left(\frac{\sqrt2}2\vec\imath-\vec k\right)=-\frac{\omega^2l}4\left(\sqrt2\,\vec\imath+\vec k\right)$$</li>
+    <li><b>Suma:</b>
+      $$\mathbf{\vec a_A=-\frac{\omega^2l}4\left(\sqrt2\,\vec\imath+\vec\jmath\right)},\qquad\mathbf{|\vec a_A|=\frac{\sqrt3}4\,\omega^2l}$$</li>
+    <li><b>b) Punto de contacto.</b> $\vec v_B=\vec0$: sólo queda el primer término,
+      $$\vec a_B=\frac{\omega^2}2\,\vec\imath\times l\,\vec\jmath\ \Rightarrow\ \mathbf{\vec a_B=\frac{\omega^2l}2\,\vec k}$$
+      <span class="por">Está quieto, pero su aceleración lo «despega» del plano.</span></li>
+    <li><b>Ejemplo numérico</b> ($l=2$ m, $\omega=3$ rad/s): $\dot\Omega=4{,}5$ rad/s$^2$, $\vec a_A\approx-6{,}364\,\vec\imath-4{,}5\,\vec\jmath$ m/s$^2$, $|\vec a_A|\approx7{,}794$ m/s$^2$ y $a_B=9$ m/s$^2$.</li>
+  </ol>
+  <p><b>Resultado:</b> $\dot{\vec\Omega}=\tfrac{\omega^2}2\vec\imath$; $\vec a_A=-\tfrac{\omega^2l}4(\sqrt2\vec\imath+\vec\jmath)$, $|\vec a_A|=\tfrac{\sqrt3}4\omega^2l$; $\vec a_B=\tfrac{\omega^2l}2\vec k$.</p>
+  <div class="recipe"><b>Receta:</b> origen en el punto <b>fijo</b> $O$. Si la precesión es uniforme, $\dot{\vec\Omega}=\vec\omega_z\times\vec\Omega$. Suma los dos términos.</div>
+  <div class="recipe"><b>Error típico:</b> poner $\dot{\vec\Omega}=\vec0$ porque $\omega$ es constante. Otro: dar aceleración nula a los puntos del eje instantáneo: lo que se anula es su velocidad.</div>

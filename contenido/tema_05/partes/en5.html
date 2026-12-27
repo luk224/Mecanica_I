@@ -1,0 +1,43 @@
+<section class="en5" id="en5" aria-labelledby="en5-t">
+<h2 id="en5-t" style="display:block">El tema en 5 minutos <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §3.12-3.15 y en los ejercicios de este tema">P</span></h2>
+<p><b>Un sólido con un punto $O$ clavado</b> (una rótula, la punta de una peonza, el vértice de un cono que rueda) sólo puede <i>girar</i> alrededor de $O$. En cada instante gira con una rotación $\vec\Omega$ alrededor de una <b>recta por $O$</b> (el eje instantáneo) y la velocidad de cualquier punto es $\vec v_P=\vec\Omega\times\overrightarrow{OP}$. Casi todo el tema es <b>hallar $\vec\Omega$</b>: o bien porque conoces <b>dos puntos quietos</b> (el punto fijo y el contacto, que dan la dirección) o bien sumando las rotaciones de <b>Euler</b> (precesión, nutación y giro propio).</p>
+<p><b>Necesitas:</b> producto vectorial y suma de vectores (rotaciones concurrentes), el campo de velocidades de un sólido (tema 2) y algo de geometría de conos. Las matrices de Euler se leen, no se memorizan.</p>
+
+<h3>El método en 4 pasos (úsalo siempre, en este orden)</h3>
+<div class="dcev">
+  <div><b>1 · Pon el origen en el punto fijo</b>Ejes con origen $O$ (el vértice, la rótula). Dibuja el sólido en el instante pedido y marca los puntos que sabes quietos: $O$ y, si rueda sin deslizar, el contacto $M$.</div>
+  <div><b>2 · Halla la dirección del eje</b>Dos puntos quietos dan la recta ($\vec\Omega\parallel\overrightarrow{OM}$). Si no, suma las rotaciones: $\vec\Omega=\dot{\vec\psi}+\dot{\vec\theta}+\dot{\vec\varphi}$ (precesión: $\dot{\vec\psi}+\dot{\vec\varphi}$).</div>
+  <div><b>3 · Fija el módulo</b>Con un dato (el giro propio $\omega$, o la velocidad de un punto, o $\vec v_M=\vec0$ en una componente). Comprueba que $\vec\Omega$ queda sobre el eje.</div>
+  <div><b>4 · Calcula lo que piden</b>$\vec v_P=\vec\Omega\times\overrightarrow{OP}$ desde el punto fijo; aceleración $\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times\vec v_P$ (con $\dot{\vec\Omega}\neq\vec0$ si el eje gira); conos por el ángulo del eje con cada eje.</div>
+</div>
+
+<h3>Las 3 fórmulas que hay que saber (el resto se deduce de ellas)</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U sólo enumera epígrafes)</th></tr>
+<tr><td>$\vec v_P=\vec\Omega\times\overrightarrow{OP}$ [3.8]</td><td>Siempre que pidan la velocidad de un punto (o la de otro conocida una, para hallar $\vec\Omega$).</td></tr>
+<tr><td>$\vec a_P=\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times(\vec\Omega\times\overrightarrow{OP})$</td><td>Aceleración de un punto con $O$ fijo. Derivar [3.8].</td></tr>
+<tr><td>$\vec\Omega=\dot{\vec\psi}+\dot{\vec\theta}+\dot{\vec\varphi}$</td><td>Cuando el movimiento viene dado por ángulos de Euler: suma de rotaciones concurrentes.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$\vec\Omega=\dot{\vec\psi}+\dot{\vec\varphi}$ (precesión, $\dot\theta=0$)</td><td>La tercera base con $\dot\theta=0$. Conos de revolución: cono que rueda, disco por un carril, peonza.</td></tr>
+<tr><td>$\Omega_X=\cos\psi\,\dot\theta+\operatorname{sen}\psi\operatorname{sen}\theta\,\dot\varphi$; $\Omega_Y=\operatorname{sen}\psi\,\dot\theta-\cos\psi\operatorname{sen}\theta\,\dot\varphi$; $\Omega_Z=\dot\psi+\cos\theta\,\dot\varphi$ [3.12]</td><td>La tercera base proyectada sobre $XYZ$ (componentes de $\vec K,\vec n,\vec k'$): las matrices se leen, no se memorizan.</td></tr>
+<tr><td>Eje por dos puntos quietos; $\vec\Omega\parallel\overrightarrow{OM}$</td><td>De [3.8]: $\vec v_M=\vec\Omega\times\overrightarrow{OM}=\vec0$ sólo si son paralelos.</td></tr>
+<tr><td>$\vec v_P=\vec\Omega\times\overrightarrow{IP}$; $|\vec v_P|=\Omega\,d$ ($d$: distancia de $P$ al eje)</td><td>[3.8] con $\overrightarrow{OP}=\overrightarrow{OI}+\overrightarrow{IP}$ y $\vec\Omega\times\overrightarrow{OI}=\vec0$ ($I$ en el eje); $|\vec v_P|=\Omega\cdot IP$ si $I$ es el pie de la perpendicular desde $P$.</td></tr>
+<tr><td>$\dot{\vec\Omega}=\vec\omega_z\times\vec\Omega$</td><td>$\vec\Omega$ de módulo cte. que gira con la precesión: Poisson (tema 2).</td></tr>
+<tr><td>$\vec n=\dfrac{\vec K\times\vec k'}{|\vec K\times\vec k'|}$; $\cos\theta=\vec K\cdot\vec k'$; descomponer $\vec\Omega$ en $\vec K,\vec n,\vec k'$</td><td>Definición de la línea de nodos; [3.12] es esa descomposición proyectada sobre $XYZ$.</td></tr>
+<tr><td>Inversa: $\dot\theta=\Omega_X\cos\psi+\Omega_Y\operatorname{sen}\psi$; $\dot\varphi=\dfrac{\Omega_X\operatorname{sen}\psi-\Omega_Y\cos\psi}{\operatorname{sen}\theta}$; $\dot\psi=\Omega_Z-\dot\varphi\cos\theta$</td><td>Despejar de [3.12].</td></tr>
+<tr><td>$\Omega^2=\dot\psi^2+\dot\varphi^2+2\dot\psi\dot\varphi\cos\theta$; $\cos\beta=\dfrac{|\dot\psi+\dot\varphi\cos\theta|}{\Omega}$; $\cos\alpha=\dfrac{|\dot\varphi+\dot\psi\cos\theta|}{\Omega}$</td><td>Módulo y proyecciones de la suma de la precesión. Tipo por los conos: exteriores (progresiva) $\alpha+\beta=\theta$ (mismo signo) o $180^\circ-\theta$; fijo dentro (retrógrada) $\alpha-\beta=\theta$; móvil dentro $\beta-\alpha=\theta$ (§6).</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $O$ punto fijo; $\vec\Omega$ rotación instantánea; $I$ punto del eje; $M$ contacto; $\psi,\theta,\varphi$ precesión, nutación y rotación propia; $OZ$ y $Oz$ terceros ejes fijo y móvil; $ON$ línea de nodos; $\beta,\alpha$ semiángulos de los conos fijo y móvil; $\vec\omega_z$ giro del sólido alrededor de la vertical.</p>
+
+<h3>Qué cae en examen</h3>
+<p><b>Sí hay exámenes catalogados:</b> 10 apariciones (2011-2026) de 4 problemas y 3 preguntas de teoría. <b>Teoría (P-1, 3 puntos):</b> «Velocidades y aceleraciones en el movimiento esférico» <span class="src" data-l="X" data-ref="Examen Septiembre 2011 (reserva) P-1">X</span>, «Cinemática del movimiento esférico» <span class="src" data-l="X" data-ref="Examen Septiembre 2016 (ordinaria) P-1">X</span> y «Ángulos y rotaciones de Euler» <span class="src" data-l="X" data-ref="Examen Junio 2022 (2ª semana) P-1">X</span>. <b>Problemas (3,5 puntos):</b> <b>(1)</b> un disco que rueda por un carril circular: eje, $\vec\Omega$ y conos (X1, dos convocatorias); <b>(2)</b> un cono de $45^\circ$ que rueda sobre un plano: velocidad de un punto (X2, tres convocatorias); <b>(3)</b> un cono unido a un poste por una rótula: $\vec\Omega$, eje y velocidad de un punto (X3); <b>(4)</b> línea de nodos y rotaciones de Euler dado $\vec\omega$ (X4). Los problemas de X1 a X3 son todos <b>«rodadura con un punto fijo»</b>: se resuelven con el mismo método. También interviene aquí una esfera que rueda cuyo centro describe una circunferencia (<span class="src" data-l="X" data-ref="Examen Septiembre 2015 (reserva) P-2">X</span>), que está resuelta en el <a href="tema_02_cinematica_sistemas.html#x4">tema 2 (ejercicio X4)</a>: es una precesión con $\theta$ constante.</p>
+
+<p><b>Por qué estas prioridades.</b> <span class="prio p1">🔴</span> Secciones 1-5: son el método de los cuatro problemas (eje por dos puntos quietos y $\vec\Omega\times\overrightarrow{OP}$ en X1-X3; conos de Poinsot en el apartado c de X1; línea de nodos y rotaciones de Euler en X4) y de las tres teorías (§3 la de velocidades y aceleraciones, §1-2 la de cinemática esférica y §4-5 la de Euler). <span class="prio p2">🟡</span> Sección 6 (precesión con números): es la forma de $\vec\Omega=\dot{\vec\psi}+\dot{\vec\varphi}$ que usan X1 y X2 sin nombrarla, y su clasificación (progresiva, retrógrada) no se ha pedido. <span class="prio p3">⚪</span> Perfiles conjugados (§2): aparecen en el libro, no en examen.</p>
+<h3>Elige tu ruta</h3>
+<div class="rutas">
+  <div><b>Ruta rápida</b><br>Esta página + secciones 1 a 5 (🔴: esfera fija y móvil, conos de Poinsot, velocidades y aceleraciones, ángulos y rotaciones de Euler) + los cuatro ejercicios del Núcleo y los tres guiones de teoría.</div>
+  <div><b>Ruta completa</b><br>Todo lo anterior + precesión (sección 6), la inversión de Euler y «Práctica» (precesión con números y aceleraciones) + «Encuentra el error».</div>
+  <div><b>Repaso final</b><br>Chuleta, errores frecuentes, lista de comprobación y los ejercicios del Núcleo sin mirar la solución.</div>
+</div>
+<div class="leyprio"><span><span class="prio p1">🔴 imprescindible</span> cae o hace falta para resolver lo que cae</span><span><span class="prio p2">🟡 conveniente</span> refuerza, aparece en el libro</span><span><span class="prio p3">⚪ extra</span> cultura, no suele pedirse</span></div>
+</section>

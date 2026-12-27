@@ -1,0 +1,23 @@
+<svg class="fig" viewBox="0 0 330 246" width="100%" role="img" aria-label="Las tres rotaciones de Euler sobre OZ, ON y Oz y su suma vectorial, la rotacion instantanea">
+  <defs><marker id="maeulerrotacio" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbeulerrotacio" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmeulerrotacio" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgeulerrotacio" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpeulerrotacio" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfeulerrotacio" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="178.0" y1="193.0" x2="178.0" y2="43.0" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  <line x1="182.6" y1="154.2" x2="163.4" y2="211.8" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  <line x1="199.0" y1="183.0" x2="46.8" y2="74.2" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  <line x1="178.0" y1="168.0" x2="178.0" y2="80.5" stroke="var(--E)" stroke-width="3" fill="none" marker-end="url(#mpeulerrotacio)"/>
+  <line x1="178.0" y1="80.5" x2="162.7" y2="126.6" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbeulerrotacio)"/>
+  <line x1="162.7" y1="126.6" x2="97.6" y2="80.1" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgeulerrotacio)"/>
+  <line x1="178.0" y1="168.0" x2="97.6" y2="80.1" stroke="var(--acc)" stroke-width="3.6" fill="none" marker-end="url(#maeulerrotacio)"/>
+  <circle cx="178.0" cy="168.0" r="3.5" fill="var(--fg)"/>
+  <text x="187.0" y="183.0" class="sm bd" text-anchor="start">O</text>
+  <text x="172.0" y="47.0" class="sm" text-anchor="end">Z</text>
+  <text x="159.4" y="223.8" class="sm" text-anchor="end">N</text>
+  <text x="40.8" y="78.2" class="sm" text-anchor="end">z</text>
+  <text x="186.0" y="128.2" class="sm bd" text-anchor="start" style="fill:var(--E)">ψ̇</text>
+  <text x="179.3" y="111.5" class="sm bd" text-anchor="start" style="fill:var(--A)">θ̇</text>
+  <text x="137.1" y="105.3" class="sm bd" text-anchor="start" style="fill:var(--X)">φ̇</text>
+  <text x="129.8" y="130.0" class="sm bd" text-anchor="end" style="fill:var(--acc)">Ω</text>
+  <text x="324" y="24" class="sm bd" text-anchor="end">Ω = ψ̇ + θ̇ + φ̇</text>
+  <text x="324" y="42" class="sm" text-anchor="end" style="fill:var(--E)">ψ̇ sobre OZ (fijo)</text>
+  <text x="324" y="56" class="sm" text-anchor="end" style="fill:var(--A)">θ̇ sobre ON (nodos)</text>
+  <text x="324" y="70" class="sm" text-anchor="end" style="fill:var(--X)">φ̇ sobre Oz (móvil)</text>
+</svg>

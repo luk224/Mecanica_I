@@ -1,0 +1,1061 @@
+{
+ "num": 5,
+ "kick": "Bloque 3 · Tema 5",
+ "titulo": "Movimiento esférico",
+ "descripcion": "Sólido con un punto fijo: eje instantáneo por ese punto, conos de Poinsot (polodia y herpolodia), velocidades y aceleraciones, ángulos y rotaciones de Euler y movimiento de precesión (progresiva y retrógrada).",
+ "chips": [
+  "Libro oficial: Artés, Mecánica, cap. 3, §3.12-3.15 (pp. 125-133)",
+  "Ejercicios de examen real: 4 problemas distintos (7 convocatorias) y 3 preguntas de teoría",
+  "Ejercicios del libro (fin de capítulo): 3.4 y 3.5 son los problemas X1 y X2 (los 3.1-3.3 son del tema 4)",
+  "Ejemplos propios: 2, con números sobre precesión y aceleraciones",
+  "⏱ ruta rápida ~2 h · completa ~4 h"
+ ],
+ "pie": "Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U.",
+ "titulo_pagina": "Mecánica I · Tema 5 Movimiento esférico",
+ "archivo": "tema_05_movimiento_esferico.html",
+ "examenes_requeridos": [
+  "Examen Septiembre 2011 (ordinaria) P-2",
+  "Examen Septiembre 2011 (reserva) P-1",
+  "Examen Septiembre 2016 (ordinaria) P-1",
+  "Examen Junio 2017 (1ª semana) P-2",
+  "Examen Septiembre 2017 (ordinaria) P-2",
+  "Examen Septiembre 2018 (ordinaria) P-3",
+  "Examen Junio 2022 (2ª semana) P-1",
+  "Examen Junio 2026 (2ª semana) P-3",
+  "Examen Septiembre 2014 (reserva) P-3",
+  "Examen Junio 2024 (2ª semana) P-2"
+ ],
+ "figuras": {
+  "esferas-fija-movil": {
+   "w": "330",
+   "h": "288",
+   "label": "Esfera fija y esfera móvil con el mismo centro y dos puntos alineados con O cuyas trayectorias son homotéticas",
+   "pie": "Movimiento esférico: dos esferas imaginarias de igual centro $O$ e igual radio; la <b>fija</b> (trazo neutro) no se mueve y la <b>móvil</b> (azul, con su ecuador y un meridiano) acompaña al sólido deslizando sobre ella. Los puntos $P$ y $P'$ alineados con $O$ describen, uno en cada esfera concéntrica, trayectorias <b>homotéticas</b> (verde y naranja, de razón $OP/OP'$ respecto de $O$): basta estudiar los puntos de <b>una</b> esfera. La rotación instantánea $\\vec\\Omega$ (morado) pasa siempre por $O$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.22 de U, p. 125)",
+    "txt": "P"
+   }
+  },
+  "conos-poinsot": {
+   "w": "330",
+   "h": "252",
+   "label": "Conos de Poinsot: cono fijo y cono movil con vertice O, tangentes a lo largo del eje instantaneo, y su interseccion con la esfera",
+   "pie": "Los axoides del movimiento esférico son dos <b>conos de Poinsot</b> de vértice común $O$, tangentes a lo largo de la generatriz que es el <b>eje instantáneo de rotación</b> (naranja). Al cortarlos con una esfera de centro $O$ (trazo discontinuo) salen la <b>herpolodia</b> (cono fijo, azul: análoga a la base) y la <b>polodia</b> (cono móvil, verde: análoga a la ruleta). El cono móvil rueda sin deslizar sobre el fijo arrastrando al sólido. Aquí, conos de revolución de ejes $OZ$ y $Oz$ (como en la precesión). No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.23 de U, p. 126)",
+    "txt": "P"
+   }
+  },
+  "velocidad-esfera": {
+   "w": "330",
+   "h": "270",
+   "label": "Velocidad de un punto P de la esfera: perpendicular al plano que forman el eje instantaneo y OP, de modulo Omega por la distancia al eje",
+   "pie": "Con $\\vec\\Omega$ (morado) sobre el eje instantáneo, la velocidad de $P$ es $\\vec v_P=\\vec\\Omega\\times\\overrightarrow{OP}=\\vec\\Omega\\times\\overrightarrow{IP}$ [3.8], donde $I$ es un punto del eje (vale cualquiera, porque $\\overrightarrow{OI}\\parallel\\vec\\Omega$; en el dibujo, el pie de la perpendicular desde $P$). Es <b>perpendicular al meridiano</b> que pasa por $P$ y por $I$ (y por tanto tangente a la esfera) y su módulo es $\\Omega\\,d$, con $d=IP$ la distancia de $P$ al eje: <b>el mismo en toda la circunferencia</b> (verde, de centro $I$) que $P$ recorre. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.25 de U, p. 128)",
+    "txt": "P"
+   }
+  },
+  "euler-angulos": {
+   "w": "330",
+   "h": "236",
+   "label": "Angulos de Euler: precesion psi alrededor de OZ, nutacion theta alrededor de la linea de nodos ON y rotacion propia phi alrededor de Oz",
+   "pie": "Los tres ángulos que llevan el triedro fijo $OXYZ$ al móvil $Oxyz$. El plano móvil $Oxy$ (azul) corta al plano fijo $OXY$ en la <b>línea de nodos</b> $ON$ (naranja). <b>Precesión</b> $\\psi$ (morado): de $OX$ a $ON$, alrededor de $OZ$. <b>Nutación</b> $\\theta$ (verde): de $OZ$ a $Oz$, alrededor de $ON$. <b>Rotación propia</b> $\\varphi$ (naranja): de $ON$ a $Ox$, alrededor de $Oz$. Los tres giros son antihorarios (regla del sacacorchos). Se dibuja con $\\psi=35^\\circ$, $\\theta=40^\\circ$, $\\varphi=50^\\circ$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.26 de U, p. 129)",
+    "txt": "P"
+   }
+  },
+  "euler-rotaciones": {
+   "w": "330",
+   "h": "246",
+   "label": "Las tres rotaciones de Euler sobre OZ, ON y Oz y su suma vectorial, la rotacion instantanea",
+   "pie": "Las <b>rotaciones de Euler</b> son vectores situados sobre tres ejes distintos que <b>no</b> son perpendiculares entre sí: $\\dot{\\vec\\psi}$ sobre $OZ$ (morado), $\\dot{\\vec\\theta}$ sobre la línea de nodos $ON$ (naranja) y $\\dot{\\vec\\varphi}$ sobre $Oz$ (verde). La rotación instantánea es su <b>suma vectorial</b> $\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\theta}+\\dot{\\vec\\varphi}$ (azul), con los ejes de la figura anterior. Por eso <b>no</b> se puede obtener cada una proyectando $\\vec\\Omega$ sobre su eje: hay que igualar componentes. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.27 de U, p. 131)",
+    "txt": "P"
+   }
+  },
+  "precesion-tipos": {
+   "w": "330",
+   "h": "524",
+   "label": "Precesion progresiva y retrograda: suma de la precesion y la rotacion propia y posicion de los conos fijo y movil en el plano OZ-Oz",
+   "pie": "Cortes por el plano que contiene a $OZ$ y a $Oz$ (con $\\theta=30^\\circ$ y $\\dot\\psi=3$ rad/s; escala de $20$ px por rad/s). $\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\varphi}$ (azul) es la diagonal del paralelogramo de las dos rotaciones y marca la generatriz de contacto (naranja). <b>Progresiva</b> (arriba, $\\dot\\varphi=+2$): $\\vec\\Omega$ queda <b>entre</b> los dos ejes y los conos son exteriores, $\\alpha+\\beta=\\theta$. <b>Retrógrada</b> (abajo, $\\dot\\varphi=-2$, con $|\\dot\\varphi|\\lt\\dot\\psi\\cos\\theta$): $\\vec\\Omega$ queda al otro lado de $OZ$ y el cono fijo queda dentro del móvil, $\\alpha-\\beta=\\theta$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.28 de U, p. 132)",
+    "txt": "P"
+   }
+  },
+  "omega-gira": {
+   "w": "330",
+   "h": "276",
+   "label": "Vista desde arriba: la rotacion instantanea gira alrededor de la vertical con la precesion, de modo que su derivada es perpendicular a ella",
+   "pie": "Aunque $|\\vec\\Omega|$ sea constante, si el eje instantáneo <b>cambia de dirección</b> entonces $\\dot{\\vec\\Omega}\\neq\\vec0$. Cuando $\\vec\\Omega$ gira con velocidad angular $\\vec\\omega_z$ (por ejemplo la precesión de un cono que rueda), su derivada es $\\dot{\\vec\\Omega}=\\vec\\omega_z\\times\\vec\\Omega$: <b>perpendicular a $\\vec\\Omega$</b> (naranja) y de módulo $|\\omega_z|\\,\\Omega\\operatorname{sen}\\gamma$ ($\\gamma=90^\\circ$ en el dibujo, donde $\\vec\\Omega$ es horizontal; aquí $\\omega_z$ es negativa: el giro es horario visto desde arriba). Es la aceleración angular que hay que usar en $\\vec a_P=\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}+\\dots$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (§3.13, p. 128)",
+    "txt": "P"
+   }
+  },
+  "x1-planteamiento": {
+   "w": "330",
+   "h": "190",
+   "label": "Disco vertical que rueda sin deslizar sobre un carril circular horizontal",
+   "pie": "Datos: disco de radio $r$ que gira con $\\omega$ alrededor de su eje horizontal $PC$ y rueda sin deslizar sobre un carril circular de radio $R$ y centro $O$ (el dibujo no está a escala). Ejes: $OZ$ vertical y $OX$ hacia el punto de contacto $M$; el eje del disco corta a $OZ$ en $P$ (a altura $r$). Incógnitas: eje instantáneo, rotación instantánea y conos de Poinsot.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x1-conos": {
+   "w": "330",
+   "h": "192",
+   "label": "Conos de Poinsot del disco en el carril circular: cono fijo y cono movil tangentes a lo largo del eje instantaneo",
+   "pie": "Corte por el plano $XOZ$ con $R=4$ y $r=3$ (en cualquier unidad). El eje instantáneo es la recta $MP$. <b>Cono fijo</b> (azul): vértice $P$, eje $OZ$, base el carril, de semiángulo $\\beta$ con $\\operatorname{tg}\\beta=R/r$. <b>Cono móvil</b> (naranja): vértice $P$, eje $PC$, base el disco, de semiángulo $\\alpha$ con $\\operatorname{tg}\\alpha=r/R$. Se tocan a lo largo de $MP$ y $\\alpha+\\beta=90^\\circ$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X1",
+    "txt": "P"
+   }
+  },
+  "x2-planteamiento": {
+   "w": "330",
+   "h": "274",
+   "label": "Cono de revolucion de semiangulo 45 grados con el vertice fijo en un plano, la generatriz de contacto OY y el diametro de la base paralelo al plano",
+   "pie": "Datos: cono de revolución de semiángulo $45^\\circ$ y generatrices de longitud $l$, con el vértice $O$ en el plano fijo $z=0$, que rueda sin deslizar sobre él con rotación $\\omega$ respecto de su eje (morado), dirigida desde el vértice hacia la base. Ejes: origen en el vértice, $OY$ según la generatriz de contacto, $OZ$ vertical hacia arriba, $OX$ completa el triedro. $A$ y $A'$ son los extremos del diámetro de la base paralelo al plano. Incógnita: la velocidad del extremo que se acerca al plano. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x2-solucion": {
+   "w": "330",
+   "h": "274",
+   "label": "Cono sobre el plano con la rotacion instantanea sobre la generatriz de contacto y las velocidades de los dos extremos del diametro horizontal",
+   "pie": "La rotación instantánea $\\vec\\Omega$ (morado) va sobre la generatriz de contacto $OY$ y todos sus puntos están quietos. $A$ es el extremo que se <b>acerca</b> al plano: $\\vec v_A=\\vec\\Omega\\times\\overrightarrow{OA}$ (verde) tiene componentes $+\\tfrac{\\sqrt2}{4}\\omega l$ según $\\vec\\imath$ y $-\\tfrac12\\omega l$ según $\\vec k$. El otro extremo $A'$ (gris) sube: su componente vertical es la opuesta. Las velocidades son perpendiculares al radio al eje $OY$. Se dibuja a escala entre sí (en unidades de $\\omega l$).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X2",
+    "txt": "P"
+   }
+  },
+  "x2-corte": {
+   "w": "330",
+   "h": "272",
+   "label": "Corte del cono por el plano YZ: la rotacion propia mas la precesion dan una rotacion instantanea sobre OY",
+   "pie": "Corte por el plano $YZ$. El cono (azul) tiene su generatriz de contacto $OB$ sobre $OY$. La rotación propia $\\vec\\omega$ (morado) va sobre el eje del cono, a $45^\\circ$ con $OY$. Para que la rotación instantánea $\\vec\\Omega$ (azul) <b>quede sobre $OY$</b> (rodadura sin deslizar), la precesión $\\vec\\omega_z$ (verde, según $-\\vec k$) debe anular la componente vertical de $\\vec\\omega$: $\\omega_z=-\\tfrac{\\sqrt2}{2}\\omega$ y $\\Omega=\\tfrac{\\sqrt2}{2}\\omega$. Se dibuja a escala (en unidades de $\\omega$).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X2",
+    "txt": "P"
+   }
+  },
+  "x3-planteamiento": {
+   "w": "330",
+   "h": "314",
+   "label": "Cono con junta de bola en su vertice sobre un poste que rueda sobre el suelo: alzado y vista de la base con el punto A",
+   "pie": "Datos: cono de radio $R$ y altura $4R$ con la junta de bola en su vértice $O$ (en lo alto de un poste de altura $R$), eje horizontal; su base rueda sin deslizar sobre el suelo y el centro $C$ de la base se mueve con velocidad $v$. Ejes: origen en $O$, $OX$ según el eje del cono hacia la base, $OZ$ vertical hacia arriba y $OY$ en el sentido de $\\vec v$ (hacia dentro del papel en el alzado, a la derecha en la vista de la base). $A$ está en el borde de la base, con el radio $CA$ formando el ángulo $\\alpha$ con la horizontal. Incógnitas: $\\vec\\Omega$, eje instantáneo y $\\vec v_A$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x3-solucion": {
+   "w": "330",
+   "h": "314",
+   "label": "Eje instantaneo OM y rotacion instantanea del cono y velocidad del punto A proyectada sobre la base",
+   "pie": "El eje instantáneo es la recta $OM$ (naranja): pasa por los dos puntos quietos, el vértice $O$ y el contacto $M$. $\\vec\\Omega=\\lambda\\,\\overrightarrow{OM}$ (morado) tiene la dirección de $OM$; con $\\vec v_C$ hacia $+OY$ el sentido es el de $\\overrightarrow{MO}$ ($\\lambda\\lt0$): hacia atrás y hacia arriba. Abajo, la proyección de $\\vec v_A$ sobre la base (componentes $v(1+\\operatorname{sen}\\alpha)$ en $Y$ y $-v\\cos\\alpha$ en $Z$; la componente según $X$, $-\\tfrac14v\\cos\\alpha$, no se ve). $\\alpha=35^\\circ$ es solo ilustrativo. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X3",
+    "txt": "P"
+   }
+  },
+  "x4-planteamiento": {
+   "w": "330",
+   "h": "296",
+   "label": "Triedro fijo i j k y triedro movil i prima j prima k prima con el mismo origen y la rotacion omega",
+   "pie": "Datos: triedro fijo $Ox_1y_1z_1$ (trazo neutro, base $\\vec\\imath,\\vec\\jmath,\\vec k$) y móvil $Oxyz$ (azul, base $\\vec\\imath',\\vec\\jmath',\\vec k'$) con $\\vec\\jmath'=\\vec\\jmath$, $\\vec k'=\\tfrac{\\sqrt2}2(\\vec\\imath+\\vec k)$ y terna directa, y la rotación del móvil $\\vec\\omega=5\\vec\\imath+7\\vec\\jmath+9\\vec k$ (morado, rad/s). Incógnitas: la posición de la línea de nodos y las rotaciones de Euler (referidas al triedro fijo). No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x4-solucion": {
+   "w": "330",
+   "h": "296",
+   "label": "Linea de nodos coincidente con el eje Oy y angulos de precesion 90 grados y nutacion 45 grados en el triedro fijo y movil",
+   "pie": "La <b>línea de nodos</b> es la intersección de los planos $Oxy$ y $Ox_1y_1$: perpendicular a $\\vec k$ y a $\\vec k'$, es el eje $Oy_1$ (naranja), con sentido $\\vec k\\times\\vec k'\\propto+\\vec\\jmath$. <b>Precesión</b> $\\psi=90^\\circ$ (morado): de $Ox_1$ a $ON$ alrededor de $Oz_1$. <b>Nutación</b> $\\theta=45^\\circ$ (verde): de $Oz_1$ a $Oz$ alrededor de $ON$. La rotación propia es $\\varphi=270^\\circ$ (de $ON=Oy$ a $Ox$ alrededor de $Oz$, en sentido antihorario). No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X4",
+    "txt": "P"
+   }
+  },
+  "x4-suma": {
+   "w": "330",
+   "h": "270",
+   "label": "Las tres rotaciones de Euler 4k, 7j y 5i+5k sumadas dan la rotacion omega",
+   "pie": "Las tres rotaciones de Euler del ejercicio, sumadas punta con cola: $\\dot{\\vec\\psi}=4\\,\\vec k$ (morado), $\\dot{\\vec\\theta}=7\\,\\vec\\jmath$ (naranja) y $\\dot{\\vec\\varphi}=5\\,\\vec\\imath+5\\,\\vec k=5\\sqrt2\\,\\vec k'$ (verde) dan $\\vec\\omega=5\\vec\\imath+7\\vec\\jmath+9\\vec k$ (azul), en rad/s. Dibujada a escala (1 rad/s $\\to$ 11 px por unidad).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X4",
+    "txt": "P"
+   }
+  }
+ },
+ "bloques": [
+  {
+   "t": "parte",
+   "archivo": "en5.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "decide.html"
+  },
+  {
+   "t": "h2",
+   "id": "s1",
+   "n": "1",
+   "titulo": "El movimiento esférico: un sólido con un punto fijo",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.1, p. 125",
+    "txt": "U p.125"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s1.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Antes de empezar: las matemáticas que vas a usar",
+   "html": [
+    "<p>Casi todo el tema es <b>vectores en el espacio</b>: el <b>producto vectorial</b> $\\vec a\\times\\vec b$ (perpendicular a ambos, de módulo $|\\vec a||\\vec b|\\operatorname{sen}\\varphi$ y sentido de la mano derecha; no es conmutativo), la <b>suma de vectores</b> (las rotaciones que comparten un punto se suman como vectores) y la velocidad de un punto de un sólido, $\\vec v_P=\\vec v_A+\\vec\\Omega\\times\\overrightarrow{AP}$ (tema 2). Para Euler basta saber <b>leer</b> un producto de matrices $3\\times3$ y manejar senos y cosenos; para las aceleraciones, derivar un vector que gira (fórmulas de Poisson). Un poco de geometría (ángulos entre rectas, cono de revolución) ahorra muchas cuentas.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Prerrequisitos (explicación propia)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: una bola en su rótula",
+   "html": [
+    "<p>En el movimiento plano, el sólido gira alrededor de un eje de <b>dirección fija</b> (perpendicular al plano) que se desplaza paralelo a sí mismo. Aquí cambia una cosa: se <b>clava un punto $O$</b> del sólido, como la bola de una rótula o la punta de una peonza apoyada en el suelo, y se deja que el sólido gire como quiera alrededor de él. Ahora el eje de giro <b>cambia de dirección</b> a cada instante, pero siempre pasa por $O$. Ese es el <b>movimiento esférico</b>: todos los puntos se mueven sobre esferas con centro en $O$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.1, p. 125",
+    "txt": "U p.125"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Movimiento esférico, esfera fija y esfera móvil",
+   "html": [
+    "<p>Un sólido ejecuta un <b>movimiento esférico</b> cuando uno de sus puntos, $O$, permanece fijo. Igual que en el plano había un plano fijo y otro móvil que deslizaba sobre él, ahora se consideran dos <b>esferas imaginarias de igual radio e igual centro $O$</b>: la <b>esfera fija</b>, cuya posición no cambia, y la <b>esfera móvil</b>, que acompaña a los puntos del sólido y se desliza sobre la fija.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.1, p. 125",
+    "txt": "U p.125"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Todo se reduce a un eje instantáneo que pasa por $O$",
+   "html": [
+    "<p>Las rotaciones que obran sobre el sistema son <b>concurrentes</b> (todas pasan por $O$). El segundo invariante del sistema de rotaciones es nulo, así que también lo es la velocidad de deslizamiento mínima: <b>todos los ejes centrales pasan por el punto de concurrencia $O$</b>, que es fijo, y el <b>eje instantáneo de rotación</b> (e.i.r.) tiene la dirección de la resultante $\\vec\\Omega$ de las rotaciones. En cada instante el movimiento es una rotación pura de velocidad angular $\\vec\\Omega$ alrededor de una recta que pasa por $O$; todos los puntos de esa recta tienen velocidad nula.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> el tema 2: $\\vec v\\cdot\\vec\\Omega=0$ (segundo invariante) y los puntos del eje central tienen velocidad mínima, aquí nula; como $O$ está quieto, el eje pasa por $O$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.1, p. 125",
+    "txt": "U p.125"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "esferas-fija-movil"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Basta estudiar los puntos de una esfera",
+   "html": [
+    "<p>Sean $P$ y $P'$ dos puntos alineados con $O$. Como el sólido es indeformable, la recta $OPP'$ barre una superficie cónica de vértice $O$ (en general no de revolución) y las trayectorias de $P$ y $P'$ son las intersecciones de ese cono con las esferas de radio $OP$ y $OP'$: son <b>homotéticas</b> (de centro $O$). Por eso se estudia el movimiento de los puntos de una esfera y luego se generaliza a todos.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.1, p. 126",
+    "txt": "U p.126"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: un cono clavado por su vértice que rueda",
+   "html": [
+    "<p>Un cono apoyado en el suelo con su vértice sujeto por una rótula en $O$ gira sobre sí mismo y da vueltas alrededor de la rótula. $O$ está quieto (rótula) y, si rueda sin deslizar, también lo está el punto $M$ de la base que toca el suelo. Dos puntos de velocidad nula: el e.i.r. es la recta $OM$ y $\\vec\\Omega$ va sobre ella (es el esquema de los ejercicios X1-X3).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.12.1, p. 125)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Pensar que hay <b>un solo punto</b> de velocidad nula (el centro instantáneo del movimiento plano): aquí es una <b>recta</b> de puntos, el e.i.r., que pasa por $O$ y cambia de dirección con el tiempo. Y dar por supuesto que $\\vec\\Omega$ tiene la dirección del eje de la peonza o del disco: es la resultante de <b>todas</b> las rotaciones (giro propio y giro alrededor de otro eje).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un sólido tiene fijo el punto $O$ y se mueve. ¿Por qué punto pasa seguro el eje instantáneo de rotación?",
+     "a": "Por $O$: es un punto de velocidad nula y todo punto del eje la tiene nula."
+    },
+    {
+     "q": "Un cono rueda sin deslizar con el vértice $O$ fijo. ¿Qué dos puntos tienen velocidad nula y qué recta es el eje instantáneo?",
+     "a": "El vértice $O$ y el punto $M$ de la base que toca el suelo (o cualquier punto de la generatriz de contacto): el e.i.r. es la recta $OM$."
+    },
+    {
+     "q": "¿Qué relación hay entre las trayectorias de dos puntos alineados con $O$?",
+     "a": "Son <b>homotéticas</b> de centro $O$ (una es la otra a escala $OP'/OP$)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s2",
+   "n": "2",
+   "titulo": "Conos de Poinsot, polodia y herpolodia",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.2, pp. 126-127",
+    "txt": "U p.126"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s2.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: la base y la ruleta, ahora en tres dimensiones",
+   "html": [
+    "<p>En el plano, el centro instantáneo recorría una curva en el plano fijo (la <b>base</b>) y otra en el móvil (la <b>ruleta</b>), y la ruleta rodaba sobre la base. Aquí el eje instantáneo es una <b>recta por $O$</b>: en el espacio fijo barre un <b>cono</b> y en el sólido barre otro <b>cono</b>, y el segundo rueda sobre el primero sin deslizar. En cada instante están en contacto a lo largo de una generatriz: el e.i.r.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.2, p. 126",
+    "txt": "U p.126"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Conos de Poinsot",
+   "html": [
+    "<p>En el movimiento esférico el e.i.r. pasa siempre por un punto fijo, de modo que el <b>axoide fijo</b> y el <b>axoide móvil</b> son superficies regladas con un punto de concurrencia de las generatrices: dos <b>superficies cónicas</b> llamadas <b>conos de Poinsot</b>. Tienen un <b>vértice común $O$</b> y son <b>tangentes a lo largo de una generatriz</b>, que es el e.i.r. El cono fijo es el lugar del e.i.r. en el espacio; el móvil, el lugar del e.i.r. en el sólido.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.2, p. 126",
+    "txt": "U p.126"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Polodia y herpolodia",
+   "html": [
+    "<p>Las intersecciones de los axoides con una esfera de centro $O$ son dos curvas: la <b>polodia</b> (intersección del axoide <b>móvil</b>), análoga a la <b>ruleta</b> del movimiento plano, y la <b>herpolodia</b> (intersección del axoide <b>fijo</b>), análoga a la <b>base</b>. El movimiento puede estudiarse como la <b>rodadura sin deslizamiento de la polodia</b> (de la esfera móvil) <b>sobre la herpolodia</b> (de la esfera fija). El punto de tangencia es el punto donde el e.i.r. corta a la esfera.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.2, p. 126",
+    "txt": "U p.126"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "conos-poinsot"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Perfiles conjugados en el movimiento esférico <span class=\"prio p3\">⚪</span>",
+   "html": [
+    "<p>Igual que en el movimiento plano, pueden definirse <b>perfiles conjugados</b> fijo y móvil (curvas de la esfera fija y de la móvil que permanecen en contacto). En el caso sencillo de la fig. 3.24 de U, la herpolodia coincide con el <b>ecuador</b> de la esfera y el perfil conjugado fijo es un <b>paralelo</b>. No suelen pedirse en examen.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.12.2, p. 127",
+    "txt": "U p.127"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: cómo se leen los semiángulos",
+   "html": [
+    "<p>Cada cono tiene el <b>vértice en $O$</b>, el <b>eje</b> en el eje de simetría del objeto fijo o móvil y el <b>semiángulo</b> igual al ángulo que forma el e.i.r. con ese eje. En un disco vertical que rueda por un carril circular de radio $R$ (disco de radio $r$), el e.i.r. va del punto $P$ (donde el eje del disco corta a la vertical del carril) al contacto $M$: el cono fijo tiene eje vertical y $\\operatorname{tg}\\beta=R/r$; el móvil tiene el eje del disco y $\\operatorname{tg}\\alpha=r/R$ (es el ejercicio X1).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.12.2, p. 126, al ejercicio X1)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Poner el vértice de los conos en el centro del disco o en el contacto: el vértice es el <b>punto fijo</b>, común a los dos conos. Y medir el semiángulo de cada cono respecto a un eje que no es el suyo: el del cono fijo se mide con un eje fijo, el del móvil con un eje ligado al sólido. No confundir tampoco la polodia (curva del sólido) con la herpolodia (curva del espacio): la «ruleta» es la polodia y la «base», la herpolodia.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Qué tienen en común los conos de Poinsot y cómo se tocan?",
+     "a": "Un punto, el vértice $O$ (el punto fijo), y, en cada instante, una recta, la generatriz común: el e.i.r. Son tangentes a lo largo de ella."
+    },
+    {
+     "q": "¿A qué curva del movimiento plano es análoga la polodia? ¿Y la herpolodia?",
+     "a": "La polodia a la ruleta (curva del sólido); la herpolodia a la base (curva del espacio fijo)."
+    },
+    {
+     "q": "En el cono que rueda sobre el plano horizontal con el vértice fijo, ¿qué cono fijo tiene?",
+     "a": "Un cono de semiángulo $90^\\circ$: el propio plano horizontal (con el e.i.r. como generatriz de contacto)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s3",
+   "n": "3",
+   "titulo": "Velocidades y aceleraciones de los puntos del sólido",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.13, pp. 127-128",
+    "txt": "U p.127"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s3.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Velocidad de un punto [3.8]",
+   "html": [
+    "<p>Sea $I$ un punto cualquiera del e.i.r. Como $\\overrightarrow{OI}$ y $\\vec\\Omega$ son colineales:</p>",
+    "$$\\boxed{\\vec v_P=\\vec\\Omega\\times\\overrightarrow{OP}=\\vec\\Omega\\times(\\overrightarrow{OI}+\\overrightarrow{IP})=\\vec\\Omega\\times\\overrightarrow{IP}}\\qquad\\text{[3.8]}$$",
+    "<p>De aquí: la velocidad de un punto $P$ es <b>perpendicular al meridiano</b> que pasa por $P$ y por $I$ (y tangente a la esfera); en los puntos de una recta por $O$ <b>crece linealmente</b> con la distancia a $O$; y es <b>de módulo constante</b> en las circunferencias de la esfera cuyo centro está en el e.i.r., porque el movimiento es una rotación pura alrededor de él: $|\\vec v_P|=\\Omega\\,d$, con $d$ la distancia de $P$ al eje (el módulo de $\\vec\\Omega\\times\\overrightarrow{IP}$ es $\\Omega\\cdot IP$ cuando $I$ es el pie de la perpendicular desde $P$; el vector $\\vec\\Omega\\times\\overrightarrow{IP}$ vale con cualquier $I$ del eje).</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\vec v_P=\\vec v_O+\\vec\\Omega\\times\\overrightarrow{OP}$ del tema 2 con $\\vec v_O=\\vec0$; basta descomponer $\\overrightarrow{OP}=\\overrightarrow{OI}+\\overrightarrow{IP}$ con $\\vec\\Omega\\times\\overrightarrow{OI}=\\vec0$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.13, p. 127, [3.8]",
+    "txt": "U p.127"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "velocidad-esfera"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Aceleración de un punto",
+   "html": [
+    "<p>Derivando [3.8] respecto al tiempo, con $O$ fijo y $d\\overrightarrow{OP}/dt=\\vec v_P=\\vec\\Omega\\times\\overrightarrow{OP}$:</p>",
+    "$$\\boxed{\\vec a_P=\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}+\\vec\\Omega\\times(\\vec\\Omega\\times\\overrightarrow{OP})}$$",
+    "<p>Hace falta conocer la <b>aceleración angular instantánea</b> $\\dot{\\vec\\Omega}=d\\vec\\Omega/dt$ para obtener la aceleración de un punto. Son dos sumandos que se calculan por separado: uno <b>debido a la variación de $\\vec\\Omega$</b> ($\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}$) y otro <b>centrípeto</b> hacia el e.i.r. ($\\vec\\Omega\\times\\vec v_P$). Con origen en el punto fijo $O$ no hay que sumar aceleración de ningún origen.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\dfrac{d}{dt}(\\vec\\Omega\\times\\overrightarrow{OP})=\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}+\\vec\\Omega\\times\\dfrac{d\\overrightarrow{OP}}{dt}$ y $\\dfrac{d\\overrightarrow{OP}}{dt}=\\vec\\Omega\\times\\overrightarrow{OP}$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.13, pp. 127-128",
+    "txt": "U p.128"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cuidado: $\\dot{\\vec\\Omega}$ no es nula si el eje cambia de dirección",
+   "html": [
+    "<p>En el movimiento plano $\\vec\\Omega$ tiene dirección fija y $\\dot{\\vec\\Omega}$ es solo $\\dot\\omega\\vec k$. Aquí el <b>eje se mueve</b>: aunque $|\\vec\\Omega|$ sea constante, si $\\vec\\Omega$ gira con velocidad angular $\\vec\\omega_z$ (por ejemplo la precesión uniforme de un cono que rueda), su derivada es</p>",
+    "$$\\dot{\\vec\\Omega}=\\vec\\omega_z\\times\\vec\\Omega$$",
+    "<p>perpendicular a $\\vec\\Omega$. Es la aceleración angular que hay que usar en $\\vec a_P$ (ejercicio P2). El punto de contacto de un cono que rueda, por ejemplo, está quieto ($\\vec v=\\vec0$) pero <b>no tiene aceleración nula</b>.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> las fórmulas de Poisson: un vector que gira con $\\vec\\omega_z$ varía como $d\\vec A/dt=\\vec\\omega_z\\times\\vec A$ (tema 2).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia (aplica U §3.13, pp. 127-128)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "omega-gira"
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: velocidad y aceleración del punto de contacto",
+   "html": [
+    "<p>Para el cono del ejercicio X2 con $\\omega$ constante, $l=2$ m y $\\omega=3$ rad/s, el contacto $B$ (sobre $OY$, a distancia $l$ de $O$) cumple $\\vec v_B=\\vec\\Omega\\times\\overrightarrow{OB}=\\vec0$ porque está en el e.i.r.; pero $\\dot{\\vec\\Omega}=\\tfrac{\\omega^2}2\\,\\vec\\imath$ no es nula y $\\vec a_B=\\dot{\\vec\\Omega}\\times\\overrightarrow{OB}=\\tfrac{\\omega^2l}2\\,\\vec k$, de módulo $9$ m/s$^2$ y dirigida hacia arriba (lo «despega» del plano). Es el ejercicio P2.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.13, pp. 127-128, al ejercicio P2)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Dar aceleración nula a los puntos del e.i.r. (lo que se anula es la velocidad), o escribir $\\vec a_P=\\vec\\Omega\\times(\\vec\\Omega\\times\\overrightarrow{OP})$ olvidando $\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}$ porque «$\\omega$ es constante»: lo que cambia es la <b>dirección</b> de $\\vec\\Omega$. Y calcular $\\vec\\Omega\\times\\overrightarrow{OP}$ con $\\overrightarrow{OP}$ medido desde otro punto que no sea el fijo (o un punto del e.i.r. para la velocidad).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto $P$ está a $0{,}5$ m del e.i.r. y $\\Omega=4$ rad/s. ¿Cuánto vale $|\\vec v_P|$ y qué dirección tiene?",
+     "a": "$|\\vec v_P|=\\Omega\\cdot IP=2$ m/s; es perpendicular al plano que forman el e.i.r. y $P$ (tangente a la esfera)."
+    },
+    {
+     "q": "Un sólido con un punto fijo gira con $\\vec\\Omega$ de módulo constante. ¿Es $\\dot{\\vec\\Omega}=\\vec0$?",
+     "a": "Solo si el e.i.r. no cambia de dirección. Si gira con $\\vec\\omega_z$, $\\dot{\\vec\\Omega}=\\vec\\omega_z\\times\\vec\\Omega\\neq\\vec0$."
+    },
+    {
+     "q": "¿Por qué en $\\vec v_P=\\vec\\Omega\\times\\overrightarrow{IP}$ vale cualquier punto $I$ del e.i.r.?",
+     "a": "Porque $\\overrightarrow{OI}\\parallel\\vec\\Omega$ y $\\vec\\Omega\\times\\overrightarrow{OI}=\\vec0$: no cambia el resultado."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s4",
+   "n": "4",
+   "titulo": "Ángulos de Euler: posición del sólido con un punto fijo",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.14, pp. 128-130",
+    "txt": "U p.128"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s4.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: tres números bastan",
+   "html": [
+    "<p>La posición de un triedro móvil respecto a otro fijo (con el mismo origen $O$) la dan nueve cosenos directores, pero hay seis relaciones de ligadura (ejes perpendiculares y de módulo unidad): <b>sólo tres parámetros son independientes</b>. Los más útiles para el sólido con un punto fijo son los <b>ángulos de Euler</b>, porque tienen una interpretación física inmediata: los de una peonza, que da vueltas alrededor de la vertical (precesión), se inclina más o menos (nutación) y gira sobre su propio eje (rotación propia).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.14, p. 128",
+    "txt": "U p.128"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Los tres giros de Euler",
+   "html": [
+    "<p>Sean $OXYZ$ el triedro fijo y $Oxyz$ el móvil. Se pasa de la posición en que coinciden a otra cualquiera con <b>tres giros alrededor de ejes concurrentes</b>, todos en sentido contrario a las agujas del reloj:</p>",
+    "<ol><li>Un ángulo $\\psi$ alrededor del tercer eje fijo $OZ$: se obtiene la terna $ONQZ$.</li><li>Un ángulo $\\theta$ alrededor de $ON$, la <b>línea de nodos</b>: se obtiene la terna $ONSz$.</li><li>Un ángulo $\\varphi$ alrededor de $Oz$, hasta hacer coincidir la terna con el triedro móvil $Oxyz$.</li></ol>",
+    "<p>$\\psi$, $\\theta$ y $\\varphi$ son los ángulos de <b>precesión</b>, <b>nutación</b> y <b>rotación propia</b>.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.14, p. 129",
+    "txt": "U p.129"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Línea de nodos y definición precisa de cada ángulo",
+   "html": [
+    "<p>La <b>línea de nodos</b> es la intersección del plano móvil $Oxy$ con el plano fijo $OXY$. Su <b>semilínea positiva</b> es la que forma con el tercer eje fijo y el tercer eje móvil un triedro a derechas; con los unitarios, $\\vec n=\\dfrac{\\vec K\\times\\vec k'}{|\\vec K\\times\\vec k'|}$.</p>",
+    "<ul><li><b>Precesión $\\psi$:</b> acimut de la línea de nodos respecto al primer eje fijo ($OX$). Sentido positivo: sacacorchos que avanza según $OZ$. Varía de $0$ a $2\\pi$.</li><li><b>Nutación $\\theta$:</b> el ángulo que forman los dos terceros ejes, fijo y móvil. Sentido positivo: sacacorchos que avanza por la semilínea de nodos positiva. Varía de $0$ a $\\pi$.</li><li><b>Rotación propia $\\varphi$:</b> acimut del primer eje móvil respecto a la línea de nodos. Sentido positivo: sacacorchos que avanza según $Oz$. Varía de $0$ a $2\\pi$.</li></ul>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\cos\\theta=\\vec K\\cdot\\vec k'$ y $\\vec K\\times\\vec k'=\\operatorname{sen}\\theta\\,\\vec n$; con $\\vec n$ ya conocido, $\\psi$ y $\\varphi$ son los ángulos de $\\vec I$ a $\\vec n$ (alrededor de $\\vec K$) y de $\\vec n$ a $\\vec\\imath'$ (alrededor de $\\vec k'$).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.14, pp. 129-130",
+    "txt": "U p.130"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "euler-angulos"
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: posición de la línea de nodos",
+   "html": [
+    "<p>Si el tercer eje móvil es $\\vec k'=\\tfrac{\\sqrt2}2(\\vec\\imath+\\vec k)$ y el fijo es $\\vec k$: $\\cos\\theta=\\vec k\\cdot\\vec k'=\\tfrac{\\sqrt2}2$, luego $\\theta=45^\\circ$, y $\\vec k\\times\\vec k'=\\tfrac{\\sqrt2}2\\,\\vec\\jmath$, así que la línea de nodos va según $+\\vec\\jmath$ (es el esquema del ejercicio X4).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.14, p. 129, al ejercicio X4)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Creer que los tres giros son sobre ejes perpendiculares entre sí: $OZ$, $ON$ y $Oz$ <b>no lo son</b> (salvo $ON\\perp OZ$ y $ON\\perp Oz$ por separado). También: olvidar que la línea de nodos <b>cambia</b> con $\\psi$; tomar $\\vec k'\\times\\vec K$ (da el sentido negativo de la línea de nodos); o dar $\\theta$ fuera de $[0,\\pi]$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Cuántos parámetros independientes definen la posición de un triedro con origen fijo? ¿Por qué?",
+     "a": "Tres: los nueve cosenos directores están ligados por seis relaciones (ejes perpendiculares y de módulo 1)."
+    },
+    {
+     "q": "¿Sobre qué eje se mide cada ángulo de Euler?",
+     "a": "$\\psi$ alrededor de $OZ$ (tercer eje fijo), $\\theta$ alrededor de $ON$ (línea de nodos) y $\\varphi$ alrededor de $Oz$ (tercer eje móvil)."
+    },
+    {
+     "q": "¿Cuándo no está definida la línea de nodos?",
+     "a": "Cuando $\\operatorname{sen}\\theta=0$, es decir $\\theta=0$ o $\\pi$: los planos $Oxy$ y $OXY$ coinciden (o $OZ$ y $Oz$ son paralelos)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s5",
+   "n": "5",
+   "titulo": "Rotaciones de Euler y rotación instantánea",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.14, pp. 130-132",
+    "txt": "U p.130"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s5.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Rotaciones de Euler",
+   "html": [
+    "<p>Al moverse el triedro móvil, los ángulos de Euler varían; sus derivadas respecto al tiempo son las <b>rotaciones de Euler</b>. $\\dot\\psi$ es la <b>rotación de precesión</b>, localizada en el tercer eje fijo $OZ$; $\\dot\\theta$ es la <b>rotación de nutación</b>, localizada en la línea de nodos $ON$; $\\dot\\varphi$ es la <b>rotación propia</b>, localizada en el tercer eje móvil $Oz$. La <b>rotación instantánea</b> del cuerpo es la resultante de las tres:</p>",
+    "$$\\boxed{\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\theta}+\\dot{\\vec\\varphi}}$$"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.14, p. 130",
+    "txt": "U p.130"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "euler-rotaciones"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Componentes de $\\vec\\Omega$ en el triedro fijo [3.9]-[3.12]",
+   "html": [
+    "<p>Para pasar de la terna fija $XYZ$ a la $NQZ$ y de ésta a la de Euler $NZz$ se usan las matrices de los cosenos de los ángulos que forman los ejes:</p>",
+    "$$\\begin{pmatrix}X\\\\Y\\\\Z\\end{pmatrix}=\\begin{pmatrix}\\cos\\psi&-\\operatorname{sen}\\psi&0\\\\\\operatorname{sen}\\psi&\\cos\\psi&0\\\\0&0&1\\end{pmatrix}\\begin{pmatrix}N\\\\Q\\\\Z\\end{pmatrix}\\ \\text{[3.9]},\\qquad\\begin{pmatrix}N\\\\Q\\\\Z\\end{pmatrix}=\\begin{pmatrix}0&1&0\\\\0&0&-\\operatorname{sen}\\theta\\\\1&0&\\cos\\theta\\end{pmatrix}\\begin{pmatrix}Z\\\\N\\\\z\\end{pmatrix}\\ \\text{[3.10]}$$",
+    "<p>Sustituyendo [3.10] en [3.9] y llamando $\\Omega_X,\\Omega_Y,\\Omega_Z$ a las proyecciones de $\\vec\\Omega$ sobre el triedro fijo:</p>",
+    "$$\\begin{pmatrix}\\Omega_X\\\\\\Omega_Y\\\\\\Omega_Z\\end{pmatrix}=\\begin{pmatrix}0&\\cos\\psi&\\operatorname{sen}\\psi\\operatorname{sen}\\theta\\\\0&\\operatorname{sen}\\psi&-\\cos\\psi\\operatorname{sen}\\theta\\\\1&0&\\cos\\theta\\end{pmatrix}\\begin{pmatrix}\\dot\\psi\\\\\\dot\\theta\\\\\\dot\\varphi\\end{pmatrix}\\quad\\text{[3.11]}$$",
+    "$$\\boxed{\\ \\begin{aligned}\\Omega_X&=\\cos\\psi\\,\\dot\\theta+\\operatorname{sen}\\psi\\operatorname{sen}\\theta\\,\\dot\\varphi\\\\\\Omega_Y&=\\operatorname{sen}\\psi\\,\\dot\\theta-\\cos\\psi\\operatorname{sen}\\theta\\,\\dot\\varphi\\\\\\Omega_Z&=\\dot\\psi+\\cos\\theta\\,\\dot\\varphi\\end{aligned}\\ }\\qquad\\text{[3.12]}$$",
+    "<p class=\"sale\"><b>Sale de:</b> proyectar cada rotación sobre $OXYZ$ (fig. 3.27 de U): $\\dot{\\vec\\psi}=(0,0,\\dot\\psi)$; $\\dot{\\vec\\theta}=\\dot\\theta\\,(\\cos\\psi,\\operatorname{sen}\\psi,0)$ (sobre $ON$); $\\dot{\\vec\\varphi}=\\dot\\varphi\\,(\\operatorname{sen}\\psi\\operatorname{sen}\\theta,\\,-\\cos\\psi\\operatorname{sen}\\theta,\\,\\cos\\theta)$ (sobre $Oz$). Las columnas de [3.11] son esos tres vectores.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.14, pp. 130-131, [3.9]-[3.12]",
+    "txt": "U p.131"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Relación inversa: de $\\vec\\Omega$ a las rotaciones de Euler",
+   "html": [
+    "<p>De [3.12], despejando (se puede invertir mientras $\\operatorname{sen}\\theta\\neq0$, pues $\\det M=-\\operatorname{sen}\\theta$):</p>",
+    "$$\\dot\\theta=\\Omega_X\\cos\\psi+\\Omega_Y\\operatorname{sen}\\psi,\\qquad\\dot\\varphi=\\frac{\\Omega_X\\operatorname{sen}\\psi-\\Omega_Y\\cos\\psi}{\\operatorname{sen}\\theta},\\qquad\\dot\\psi=\\Omega_Z-\\dot\\varphi\\cos\\theta$$",
+    "<p>Si $\\theta=0$ o $\\pi$, $OZ$ y $Oz$ coinciden y sólo se conoce $\\dot\\psi+\\dot\\varphi$ (o la diferencia): no hay línea de nodos y el sistema no se puede resolver.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Deducción propia a partir de [3.12] (U §3.14, p. 132, la escribe como [M]⁻¹)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Truco de examen: sin matrices, por componentes",
+   "html": [
+    "<p>Para hallar las rotaciones de Euler de una $\\vec\\Omega$ dada (ejercicio X4) no hace falta recordar la matriz. Escribe <b>$\\vec\\Omega=\\dot\\psi\\,\\vec K+\\dot\\theta\\,\\vec n+\\dot\\varphi\\,\\vec k'$</b> con los tres vectores unitarios <b>en la base fija</b> y <b>iguala componentes</b>: tres ecuaciones con tres incógnitas. Es la misma [3.12] sin memorizarla.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Método propio (aplica U §3.14, p. 130, al ejercicio X4)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: una configuración sencilla",
+   "html": [
+    "<p>Con $\\psi=0$ (la línea de nodos es $OX$) y $\\theta=90^\\circ$ ($Oz$ queda horizontal, según $-OY$), [3.12] da $\\Omega_X=\\dot\\theta$, $\\Omega_Y=-\\dot\\varphi$, $\\Omega_Z=\\dot\\psi$. Con $\\dot\\psi=1$, $\\dot\\theta=2$, $\\dot\\varphi=3$ rad/s: $\\vec\\Omega=(2,\\,-3,\\,1)$ rad/s.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.14, p. 131, [3.12])",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Proyectar $\\vec\\Omega$ sobre cada eje para obtener su rotación de Euler: sólo vale para $\\dot\\theta$ (porque $ON$ es perpendicular a $OZ$ y a $Oz$). $\\dot\\psi\\neq\\vec\\Omega\\cdot\\vec K$ y $\\dot\\varphi\\neq\\vec\\Omega\\cdot\\vec k'$, porque $OZ$ y $Oz$ <b>no son perpendiculares</b>. Otro: sumar $\\dot\\psi+\\dot\\varphi$ como números en lugar de vectores.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Dónde está localizada cada rotación de Euler?",
+     "a": "$\\dot\\psi$ en $OZ$ (tercer eje fijo), $\\dot\\theta$ en $ON$ (línea de nodos) y $\\dot\\varphi$ en $Oz$ (tercer eje móvil)."
+    },
+    {
+     "q": "Con $\\theta=0$, ¿se pueden hallar $\\dot\\psi$ y $\\dot\\varphi$ a partir de $\\vec\\Omega$?",
+     "a": "No: $OZ$ y $Oz$ coinciden y sólo se conoce su suma; $\\operatorname{sen}\\theta=0$ anula el determinante."
+    },
+    {
+     "q": "¿Por qué $\\dot\\theta=\\vec\\Omega\\cdot\\vec n$ sí, pero $\\dot\\psi\\neq\\vec\\Omega\\cdot\\vec K$?",
+     "a": "Porque $\\vec n$ es perpendicular a $\\vec K$ y a $\\vec k'$, y $\\vec K$ no es perpendicular a $\\vec k'$ (forman $\\theta$)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s6",
+   "n": "6",
+   "titulo": "Movimiento de precesión",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §3.15, pp. 132-133",
+    "txt": "U p.132"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s6.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: la peonza que no se inclina más ni menos",
+   "html": [
+    "<p>Es el caso más sencillo e importante: el sólido es de revolución, su eje $Oz$ forma siempre el <b>mismo ángulo $\\theta$</b> con la vertical $OZ$ y da vueltas alrededor de ella (precesión) mientras el sólido gira sobre su eje (rotación propia). No hay nutación. Es el movimiento de un cono que rueda sobre un plano, de un disco que recorre un carril circular, de una peonza: casi todo lo que se pregunta en examen.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.15, p. 132",
+    "txt": "U p.132"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Movimiento de precesión",
+   "html": [
+    "<p>Es el movimiento de un sólido con un punto fijo en el que los <b>conos de Poinsot son de revolución</b> y sus ejes de simetría coinciden con los terceros ejes fijo y móvil, $OZ$ y $Oz$. El e.i.r. es la generatriz de contacto de ambos conos y está situado en el plano que definen $OZ$ y $Oz$. La rotación de nutación es nula ($\\theta$ constante, $\\dot\\theta=0$), de modo que la rotación instantánea es la suma de la precesión y la rotación propia:</p>",
+    "$$\\boxed{\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\varphi}}$$",
+    "<p>Si el cono fijo es <b>exterior</b> al móvil se dice que la precesión es <b>progresiva</b>; si el cono fijo es <b>interior</b> al móvil, <b>retrógrada</b>.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.15, pp. 132-133",
+    "txt": "U p.133"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "precesion-tipos"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Módulo de $\\vec\\Omega$ y semiángulos de los conos",
+   "html": [
+    "<p>Como $\\dot{\\vec\\psi}$ va sobre $OZ$ y $\\dot{\\vec\\varphi}$ sobre $Oz$, que forman el ángulo $\\theta$, la rotación instantánea y los semiángulos $\\beta$ (cono fijo: ángulo de $\\vec\\Omega$ con el eje $OZ$) y $\\alpha$ (cono móvil: ángulo con $Oz$) son:</p>",
+    "$$\\Omega^2=\\dot\\psi^2+\\dot\\varphi^2+2\\dot\\psi\\dot\\varphi\\cos\\theta,\\qquad\\cos\\beta=\\frac{|\\dot\\psi+\\dot\\varphi\\cos\\theta|}{\\Omega},\\qquad\\cos\\alpha=\\frac{|\\dot\\varphi+\\dot\\psi\\cos\\theta|}{\\Omega}$$",
+    "<p>El valor absoluto da el semiángulo (agudo) de cada cono; el signo de la proyección sólo dice en qué hoja del cono cae $\\vec\\Omega$. Cuál es el <b>tipo</b> lo decide la posición de los conos (U, p. 133), y se lee así (con $\\theta\\lt90^\\circ$):</p>",
+    "<ul><li><b>$\\dot\\psi$ y $\\dot\\varphi$ del mismo signo:</b> $\\vec\\Omega$ queda entre los dos ejes, los conos son exteriores y $\\alpha+\\beta=\\theta$: <b>progresiva</b>.</li><li><b>Signos opuestos</b>, tres casos: si $|\\dot\\varphi|\\lt|\\dot\\psi|\\cos\\theta$, el cono fijo queda dentro del móvil y $\\alpha-\\beta=\\theta$: <b>retrógrada</b>; si $|\\dot\\psi|\\cos\\theta\\lt|\\dot\\varphi|\\lt|\\dot\\psi|/\\cos\\theta$, los conos son exteriores y se tocan por la hoja opuesta, $\\alpha+\\beta=180^\\circ-\\theta$: <b>progresiva</b>; si $|\\dot\\varphi|\\gt|\\dot\\psi|/\\cos\\theta$, el móvil queda dentro del fijo, $\\beta-\\alpha=\\theta$ (caso sin nombre en U).</li><li><b>$\\theta=90^\\circ$</b> (disco de X1): los conos son siempre exteriores, $\\alpha+\\beta=90^\\circ$: progresiva, con cualquier signo.</li></ul>",
+    "<p>Además, el cono móvil rueda sin deslizar sobre el fijo: la polodia y la herpolodia recorren arcos iguales, $|\\dot\\varphi|\\operatorname{sen}\\alpha=|\\dot\\psi|\\operatorname{sen}\\beta$. Caso límite: si $\\dot\\psi+\\dot\\varphi\\cos\\theta=0$, es $\\beta=90^\\circ$ y el cono fijo es un <b>plano</b> (el cono que rueda sobre el suelo de X2).</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\Omega^2=\\vec\\Omega\\cdot\\vec\\Omega$ con $\\vec\\Omega=\\dot\\psi\\,\\vec K+\\dot\\varphi\\,\\vec k'$ y $\\vec K\\cdot\\vec k'=\\cos\\theta$; el semiángulo de cada cono es el ángulo (agudo) de $\\vec\\Omega$ con su eje, y $\\Omega\\cos\\beta=|\\vec\\Omega\\cdot\\vec K|$, $\\Omega\\cos\\alpha=|\\vec\\Omega\\cdot\\vec k'|$. Los tres casos salen de los signos de $\\vec\\Omega\\cdot\\vec K=\\Omega\\,(\\dot\\psi+\\dot\\varphi\\cos\\theta)/\\Omega$ y de $\\vec\\Omega\\cdot\\vec k'$ (qué hoja de cada cono contiene a $\\vec\\Omega$). La rodadura es la ley de los senos en el triángulo de rotaciones.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Deducción propia (aplica U §3.15, pp. 132-133)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: peonza con $\\theta=30^\\circ$",
+   "html": [
+    "<p>$\\theta=30^\\circ$, $\\dot\\psi=3$ rad/s. Con $\\dot\\varphi=+2$ rad/s: $\\Omega=\\sqrt{9+4+12\\cos30^\\circ}\\approx4{,}837$ rad/s, $\\beta\\approx11{,}93^\\circ$, $\\alpha\\approx18{,}07^\\circ$, $\\alpha+\\beta=30^\\circ$: <b>progresiva</b>. Con $\\dot\\varphi=-2$ rad/s: $\\Omega\\approx1{,}615$ rad/s, $\\beta\\approx38{,}26^\\circ$, $\\alpha\\approx68{,}26^\\circ$, $\\alpha-\\beta=30^\\circ$: <b>retrógrada</b>. Es el ejercicio P1.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.15, pp. 132-133, al ejercicio P1)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Dónde aparece en los ejercicios",
+   "html": [
+    "<p>El disco que rueda por el carril circular (X1) es precesión <b>progresiva</b> con $\\theta=90^\\circ$ (los conos son exteriores y $\\alpha+\\beta=90^\\circ$, sea cual sea el signo de $\\dot\\varphi$). El cono de $45^\\circ$ que rueda sobre el plano (X2) es un caso límite: su cono fijo es el propio plano (semiángulo $90^\\circ$, porque $\\dot\\psi+\\dot\\varphi\\cos\\theta=0$), por lo que no se clasifica. La esfera de la que habla el tema 2 (Septiembre 2015, reserva, P-2, <a href=\"tema_02_cinematica_sistemas.html#x4\">X4 del tema 2</a>) es el mismo movimiento: precesión progresiva en la que $\\Omega_{enunc}=\\dot\\psi$, $\\omega_{enunc}=\\dot\\varphi$ y $\\theta$ es la nutación constante; con $\\theta=90^\\circ$ se recupera X1.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia (aplica U §3.15 a X1, X2 y al ejercicio X4 del tema 2)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "interactivo-precesion-conos.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Sumar $\\dot\\psi+\\dot\\varphi$ como números ($3+2=5$ rad/s): los dos ejes forman $\\theta$, no son paralelos. Cambiar los conos de sitio: el <b>fijo</b> tiene su eje en $OZ$ y el <b>móvil</b> en el eje del sólido, $Oz$. Y clasificar la precesión por el signo de $\\dot\\psi$ y $\\dot\\varphi$ o porque el sólido «va hacia atrás»: se define por la posición de los conos (fijo exterior al móvil: progresiva; fijo interior: retrógrada). Con el mismo signo, progresiva; con signos opuestos, hay que mirar los conos.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Qué vale $\\dot\\theta$ en un movimiento de precesión y qué consecuencia tiene sobre $\\vec\\Omega$?",
+     "a": "$\\dot\\theta=0$ ($\\theta$ constante): $\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\varphi}$, contenida en el plano $OZ$-$Oz$."
+    },
+    {
+     "q": "Con $\\theta=30^\\circ$, $\\dot\\psi=3$ y $\\dot\\varphi=2$ rad/s, ¿es progresiva o retrógrada? ¿Cuánto vale $\\alpha+\\beta$?",
+     "a": "Progresiva (mismo sentido): $\\alpha+\\beta=\\theta=30^\\circ$."
+    },
+    {
+     "q": "¿Dónde está el eje de cada cono de Poinsot en la precesión?",
+     "a": "El del cono fijo es $OZ$ (tercer eje fijo) y el del móvil $Oz$ (eje del sólido); el vértice es $O$ para los dos."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "ejercicios",
+   "n": "7",
+   "titulo": "Ejercicios resueltos",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "ejercicios-intro.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-nucleo.html"
+  },
+  {
+   "t": "metodos"
+  },
+  {
+   "t": "ej",
+   "ref": "x1"
+  },
+  {
+   "t": "ej",
+   "ref": "x2"
+  },
+  {
+   "t": "ej",
+   "ref": "x3"
+  },
+  {
+   "t": "ej",
+   "ref": "x4"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-practica.html"
+  },
+  {
+   "t": "ej",
+   "ref": "p1"
+  },
+  {
+   "t": "ej",
+   "ref": "p2"
+  },
+  {
+   "t": "parte",
+   "archivo": "encuentra-error.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-teoria.html"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Si te toca una pregunta de teoría: movimiento esférico",
+   "html": [
+    "<p>Han caído como teoría (3 puntos): <b>Velocidades y aceleraciones en el movimiento esférico</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Septiembre 2011 (reserva) P-1\">X</span>, <b>Cinemática del movimiento esférico</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Septiembre 2016 (ordinaria) P-1\">X</span> y <b>Ángulos y rotaciones de Euler</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Junio 2022 (2ª semana) P-1\">X</span>. Estructura que funciona para cualquiera de ellas:</p>",
+    "<ol><li>Definición: punto fijo, esferas fija y móvil, eje instantáneo por $O$.</li><li>Dibujo: esferas y conos de Poinsot (<a href=\"#s1\">§1</a>, <a href=\"#s2\">§2</a>), la velocidad de un punto (<a href=\"#s3\">§3</a>) o los tres giros de Euler (<a href=\"#s4\">§4</a>).</li><li>Deducción: $\\vec v=\\vec\\Omega\\times\\overrightarrow{OP}$ y su derivada, o los tres giros de Euler y $\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\theta}+\\dot{\\vec\\varphi}$.</li><li>Resultado recuadrado e interpretación (conos de Poinsot, precesión).</li><li>Un caso particular o ejemplo con números.</li></ol>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Guion propio basado en U §3.12-3.15",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "respuesta-modelo.html"
+  },
+  {
+   "t": "h2",
+   "id": "chuleta",
+   "n": "8",
+   "titulo": "Chuleta, errores frecuentes y lista de comprobación",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "chuleta-tabla.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Otros errores frecuentes",
+   "html": [
+    "<ul><li>Pensar que hay un único punto de velocidad nula, como en el plano: aquí es una recta por $O$.</li><li>Poner el vértice de los conos en el centro del disco o en el contacto, en vez de en el punto fijo.</li><li>Sumar módulos de rotaciones cuyos ejes no son paralelos.</li><li>Olvidar $\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}$ porque «$\\omega$ es constante».</li><li>Proyectar $\\vec\\Omega$ sobre $OZ$ y $Oz$ para obtener $\\dot\\psi$ y $\\dot\\varphi$.</li><li>Tomar $\\vec k'\\times\\vec K$ para la línea de nodos (da el sentido contrario).</li><li>No comprobar el signo de la componente que decide qué punto «se acerca» o «se aleja».</li><li>Intercambiar el cono fijo (eje $OZ$) y el móvil (eje $Oz$).</li></ul>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Resumen propio de errores del tema 5",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "lista-comprobacion.html"
+  },
+  {
+   "t": "h2",
+   "id": "fuentes",
+   "n": "★",
+   "titulo": "Fuentes de este tema",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "panel-fuentes.html"
+  }
+ ]
+}

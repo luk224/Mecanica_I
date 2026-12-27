@@ -1,0 +1,32 @@
+<svg class="fig" viewBox="0 0 330 274" width="100%" role="img" aria-label="Cono de revolucion de semiangulo 45 grados con el vertice fijo en un plano, la generatriz de contacto OY y el diametro de la base paralelo al plano">
+  <defs><marker id="max2planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx2planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx2planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx2planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx2planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx2planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 92.8 140.6 L -9.2 192.1 L 189.8 212.1 L 291.8 160.5 Z" fill="var(--mut)" fill-opacity="0.07" stroke="none"/>
+  <path d="M 67.1 60.4 L 67.6 56.1 L 68.6 52.2 L 70.2 48.8 L 72.3 45.8 L 74.9 43.3 L 78.0 41.4 L 81.5 40.0 L 85.5 39.1 L 89.9 38.8 L 94.6 39.1 L 99.7 39.9 L 105.1 41.2 L 110.7 43.1 L 116.5 45.5 L 122.5 48.4 L 128.6 51.8 L 134.8 55.7 L 141.0 60.0 L 147.2 64.6 L 153.4 69.6 L 159.4 75.0 L 165.2 80.6 L 170.9 86.5 L 176.3 92.6 L 181.4 98.8 L 186.2 105.1 L 190.6 111.4 L 194.6 117.8 L 198.2 124.1 L 201.3 130.3 L 204.0 136.4 L 206.1 142.2 L 207.8 147.9 L 208.9 153.3 L 209.5 158.4 L 209.5 163.1 L 209.0 167.4 L 207.9 171.3 L 206.4 174.7 L 204.3 177.7 L 201.7 180.1 L 198.6 182.1 L 195.0 183.5 L 191.1 184.3 L 186.7 184.6 L 182.0 184.4 L 78.0 170.0 L 67.1 65.1 Z" fill="var(--acc)" fill-opacity="0.1" stroke="none"/>
+  
+  <line x1="104.8" y1="156.4" x2="29.7" y2="194.4" stroke="var(--fg)" stroke-width="1.2"/>
+  <line x1="29.7" y1="194.4" x2="24.3" y2="197.1" stroke="var(--fg)" stroke-width="1.2" fill="none" marker-end="url(#mfx2planteamie)"/>
+  <line x1="78.0" y1="170.0" x2="216.7" y2="183.9" stroke="var(--A)" stroke-width="1.6" stroke-dasharray="4 3"/>
+  
+  <line x1="78.0" y1="170.0" x2="78.0" y2="31.1" stroke="var(--fg)" stroke-width="1.4" fill="none" marker-end="url(#mfx2planteamie)"/>
+  <path d="M 100.3 130.9 L 105.7 137.0 L 111.4 142.8 L 117.2 148.5 L 123.2 153.8 L 129.4 158.8 L 135.6 163.5 L 141.8 167.8 L 148.0 171.6 L 154.1 175.0 L 160.1 177.9 L 165.9 180.4 L 171.5 182.2 L 176.9 183.6 L 182.0 184.4 L 186.7 184.6 L 191.1 184.3 L 195.0 183.5 L 198.6 182.1 L 201.7 180.1 L 204.3 177.7 L 206.4 174.7 L 207.9 171.3 L 209.0 167.4 L 209.5 163.1 L 209.5 158.4 L 208.9 153.3 L 207.8 147.9 L 206.1 142.3 L 204.0 136.4 L 201.3 130.3 L 198.2 124.1 L 194.6 117.8 L 190.6 111.4 L 186.2 105.1 L 181.4 98.8 L 176.3 92.5 L 170.9 86.5 L 165.2 80.6 L 159.4 75.0 L 153.3 69.6 L 147.2 64.6 L 141.0 59.9 L 134.8 55.7 L 128.6 51.8 L 122.5 48.4 L 116.5 45.5 L 110.7 43.1 L 105.1 41.2 L 99.7 39.9 L 94.6 39.1 L 89.9 38.8 L 85.5 39.1 L 81.5 40.0 L 78.0 41.4 L 74.9 43.3 L 72.3 45.8 L 70.2 48.7 L 68.7 52.2 L 67.6 56.1 L 67.1 60.4 L 67.1 65.1 L 67.7 70.2 L 68.8 75.6 L 70.5 81.2 L 72.6 87.1 L 75.3 93.2 L 78.4 99.4 L 82.0 105.7 L 86.0 112.1 L 90.4 118.4 L 95.2 124.7 L 100.3 130.9" fill="none" stroke="var(--acc)" stroke-width="2.0"/>
+  <line x1="78.0" y1="170.0" x2="182.0" y2="184.4" stroke="var(--acc)" stroke-width="2.0"/>
+  <line x1="78.0" y1="170.0" x2="67.1" y2="65.1" stroke="var(--acc)" stroke-width="2.0"/>
+  <line x1="100.3" y1="130.9" x2="176.3" y2="92.5" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="78.0" y1="170.0" x2="138.3" y2="111.7" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="138.3" y1="111.7" x2="185.2" y2="66.4" stroke="var(--E)" stroke-width="3" fill="none" marker-end="url(#mpx2planteamie)"/>
+  <circle cx="78.0" cy="170.0" r="4" fill="var(--fg)"/>
+  <circle cx="100.3" cy="130.9" r="4.5" fill="var(--fg)"/>
+  <circle cx="176.3" cy="92.5" r="4.5" fill="var(--fg)"/>
+  <circle cx="138.3" cy="111.7" r="3" fill="var(--fg)"/>
+  <text x="70.0" y="184.0" class="sm bd" text-anchor="end">O</text>
+  <text x="222.7" y="191.9" class="sm" text-anchor="start">Y</text>
+  <text x="84.0" y="33.1" class="sm" text-anchor="start">Z</text>
+  <text x="25.7" y="206.4" class="sm" text-anchor="end">X</text>
+  <text x="108.3" y="136.9" class="sm bd" text-anchor="start">A</text>
+  <text x="185.3" y="96.5" class="sm bd" text-anchor="start">A′</text>
+  <text x="191.2" y="62.4" class="sm bd" text-anchor="start" style="fill:var(--E)">ω</text>
+  
+  <text x="10" y="236" class="sm" text-anchor="start">Plano fijo z = 0; vértice O fijo; generatrices l.</text>
+  <text x="10" y="250" class="sm" text-anchor="start">OY según la generatriz de contacto.</text>
+  <text x="10" y="264" class="sm" text-anchor="start">A y A′: extremos del diámetro paralelo al plano.</text>
+</svg>

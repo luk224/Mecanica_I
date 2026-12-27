@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Aceleraciones en un sólido con un punto fijo",
+  "metodo": "$\\dot{\\vec\\Omega}=\\vec\\omega_z\\times\\vec\\Omega$; $\\vec a_P=\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}+\\vec\\Omega\\times\\vec v_P$ (el contacto, quieto, sí acelera)"
+ },
+ "id": "p2",
+ "etiqueta": "P2",
+ "titulo": "Aceleraciones en el cono que rueda: un punto de la base y el contacto",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §3.13, pp. 127-128, al cono del ejercicio X2)",
+  "txt": "P"
+ },
+ "pistas": [
+  "De X2: $\\vec\\omega_z=-\\tfrac{\\sqrt2}2\\omega\\vec k$ y $\\vec\\Omega=\\tfrac{\\sqrt2}2\\omega\\vec\\jmath$. $\\vec\\Omega$ tiene módulo constante pero gira con la precesión: $\\dot{\\vec\\Omega}=\\vec\\omega_z\\times\\vec\\Omega$.",
+  "Aceleración con origen en el punto fijo: $\\vec a_P=\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}+\\vec\\Omega\\times\\vec v_P$; no hay aceleración de ningún origen que sumar.",
+  "El contacto $B$ está quieto ($\\vec v_B=\\vec0$) pero su aceleración no es nula: sólo queda $\\dot{\\vec\\Omega}\\times\\overrightarrow{OB}$."
+ ]
+}

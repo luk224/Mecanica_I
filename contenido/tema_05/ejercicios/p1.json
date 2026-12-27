@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Precesión progresiva y retrógrada con números",
+  "metodo": "$\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\varphi}$; $\\Omega^2$, $\\cos\\beta$ y $\\cos\\alpha$ (en valor absoluto) por proyección; tipo por los conos: exteriores $\\alpha+\\beta=\\theta$ progresiva, fijo dentro $\\alpha-\\beta=\\theta$ retrógrada"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "Peonza con $\\theta=30^\\circ$: precesión progresiva y retrógrada",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §3.15, pp. 132-133)",
+  "txt": "P"
+ },
+ "pistas": [
+  "$\\theta$ es constante, así que $\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\varphi}$: dos vectores que forman $\\theta$, no se suman como números.",
+  "$\\Omega^2=\\dot\\psi^2+\\dot\\varphi^2+2\\dot\\psi\\dot\\varphi\\cos\\theta$; proyecta $\\vec\\Omega$ sobre $OZ$ (cono fijo) y sobre $Oz$ (cono móvil) para $\\beta$ y $\\alpha$.",
+  "Compara: conos exteriores, $\\alpha+\\beta=\\theta$ (progresiva), o cono fijo dentro del móvil, $\\alpha-\\beta=\\theta$ (retrógrada). Rodadura: $|\\dot\\varphi|\\operatorname{sen}\\alpha=\\dot\\psi\\operatorname{sen}\\beta$."
+ ]
+}

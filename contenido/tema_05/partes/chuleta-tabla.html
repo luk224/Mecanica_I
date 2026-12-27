@@ -1,0 +1,19 @@
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, pp. 95-96, sólo enumera epígrafes)</th></tr>
+<tr><td>Velocidad</td><td>$\vec v_P=\vec\Omega\times\overrightarrow{OP}$ [3.8] ($O$ punto fijo)</td></tr>
+<tr><td>Aceleración</td><td>$\vec a_P=\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times(\vec\Omega\times\overrightarrow{OP})$</td></tr>
+<tr><td>Rotación instantánea (Euler)</td><td>$\vec\Omega=\dot{\vec\psi}+\dot{\vec\theta}+\dot{\vec\varphi}$, $\dot{\vec\psi}$ en $OZ$, $\dot{\vec\theta}$ en $ON$, $\dot{\vec\varphi}$ en $Oz$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Componentes fijas [3.12]</td><td>$\Omega_X=\cos\psi\,\dot\theta+\operatorname{sen}\psi\operatorname{sen}\theta\,\dot\varphi$; $\Omega_Y=\operatorname{sen}\psi\,\dot\theta-\cos\psi\operatorname{sen}\theta\,\dot\varphi$; $\Omega_Z=\dot\psi+\cos\theta\,\dot\varphi$ (la suma de Euler proyectada sobre $XYZ$, con $\vec n=(\cos\psi,\operatorname{sen}\psi,0)$ y $\vec k'=(\operatorname{sen}\psi\operatorname{sen}\theta,-\cos\psi\operatorname{sen}\theta,\cos\theta)$)</td></tr>
+<tr><td>Precesión</td><td>La suma de Euler con $\dot\theta=0$: $\vec\Omega=\dot{\vec\psi}+\dot{\vec\varphi}$; conos de revolución de ejes $OZ$ (fijo) y $Oz$ (móvil)</td></tr>
+<tr><td>Eje instantáneo</td><td>Dos puntos de velocidad nula ($O$ y $M$): $\vec\Omega\parallel\overrightarrow{OM}$ (de [3.8])</td></tr>
+<tr><td>$\vec v_P=\vec\Omega\times\overrightarrow{IP}$</td><td>$I$ del eje: $\vec\Omega\times\overrightarrow{OI}=\vec0$; $|\vec v_P|=\Omega\,d$ con $d$ la distancia de $P$ al eje</td></tr>
+<tr><td>$\dot{\vec\Omega}=\vec\omega_z\times\vec\Omega$</td><td>$\vec\Omega$ de módulo cte. que gira con la precesión $\vec\omega_z$ (Poisson, tema 2); $\vec a_B=\dot{\vec\Omega}\times\overrightarrow{OB}$ si $\vec v_B=\vec0$</td></tr>
+<tr><td>Línea de nodos</td><td>$\vec n=\dfrac{\vec K\times\vec k'}{|\vec K\times\vec k'|}$; $\cos\theta=\vec K\cdot\vec k'$; $\vec\Omega=\dot\psi\vec K+\dot\theta\vec n+\dot\varphi\vec k'$ e igualar componentes</td></tr>
+<tr><td>Euler inversa</td><td>$\dot\theta=\Omega_X\cos\psi+\Omega_Y\operatorname{sen}\psi$; $\dot\varphi=\dfrac{\Omega_X\operatorname{sen}\psi-\Omega_Y\cos\psi}{\operatorname{sen}\theta}$; $\dot\psi=\Omega_Z-\dot\varphi\cos\theta$ (despejar [3.12]; $\det=-\operatorname{sen}\theta$)</td></tr>
+<tr><td>Conos en precesión</td><td>$\Omega^2=\dot\psi^2+\dot\varphi^2+2\dot\psi\dot\varphi\cos\theta$; $\cos\beta=\dfrac{|\dot\psi+\dot\varphi\cos\theta|}\Omega$; $\cos\alpha=\dfrac{|\dot\varphi+\dot\psi\cos\theta|}\Omega$; tipo por los conos ($\theta\lt90^\circ$): exteriores (progresiva) $\alpha+\beta=\theta$ (mismo signo) o $180^\circ-\theta$ (signos opuestos, $|\dot\psi|\cos\theta\lt|\dot\varphi|\lt|\dot\psi|/\cos\theta$); fijo dentro (retrógrada) $\alpha-\beta=\theta$ si $|\dot\varphi|\lt|\dot\psi|\cos\theta$; móvil dentro $\beta-\alpha=\theta$ si $|\dot\varphi|\gt|\dot\psi|/\cos\theta$; $\theta=90^\circ$: siempre exteriores; rodadura $|\dot\varphi|\operatorname{sen}\alpha=|\dot\psi|\operatorname{sen}\beta$</td></tr>
+<tr><th colspan="2">Conceptos (definiciones, no hay fórmula que memorizar)</th></tr>
+<tr><td>Conos de Poinsot</td><td>Axoides fijo y móvil, vértice $O$, tangentes por el e.i.r.; polodia (móvil, como la ruleta) y herpolodia (fija, como la base)</td></tr>
+<tr><td>Ángulos de Euler</td><td>$\psi$ precesión (alrededor de $OZ$), $\theta$ nutación (alrededor de $ON$, $[0,\pi]$), $\varphi$ rotación propia (alrededor de $Oz$)</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $O$ punto fijo; $\vec K,\vec k'$ terceros ejes fijo y móvil; $\vec n$ unitario de la línea de nodos; $\beta,\alpha$ semiángulos de los conos fijo y móvil; $\vec\omega_z$ giro alrededor de la vertical.</p>

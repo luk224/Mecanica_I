@@ -1,0 +1,52 @@
+<svg class="fig" viewBox="0 0 330 272" width="100%" role="img" aria-label="Corte del cono por el plano YZ: la rotacion propia mas la precesion dan una rotacion instantanea sobre OY">
+  <defs><marker id="max2corte" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx2corte" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx2corte" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx2corte" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx2corte" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx2corte" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="30" y1="196" x2="310" y2="196" stroke="var(--fg)" stroke-width="1.6"/>
+  <line x1="30" y1="196" x2="22" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="42" y1="196" x2="34" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="54" y1="196" x2="46" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="66" y1="196" x2="58" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="78" y1="196" x2="70" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="90" y1="196" x2="82" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="102" y1="196" x2="94" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="114" y1="196" x2="106" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="126" y1="196" x2="118" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="138" y1="196" x2="130" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="150" y1="196" x2="142" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="162" y1="196" x2="154" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="174" y1="196" x2="166" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="186" y1="196" x2="178" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="198" y1="196" x2="190" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="210" y1="196" x2="202" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="222" y1="196" x2="214" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="234" y1="196" x2="226" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="246" y1="196" x2="238" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="258" y1="196" x2="250" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="270" y1="196" x2="262" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="282" y1="196" x2="274" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="294" y1="196" x2="286" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="306" y1="196" x2="298" y2="204" stroke="var(--mut)" stroke-width="1"/>
+  <path d="M 60 196 L 134 196 L 60 122 Z" fill="var(--acc)" fill-opacity="0.12" stroke="none"/>
+  <line x1="60" y1="196" x2="134" y2="196" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="60" y1="196" x2="60" y2="122" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="134" y1="196" x2="60" y2="122" stroke="var(--acc)" stroke-width="2"/>
+  <line x1="60" y1="196" x2="60" y2="76" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  <line x1="60" y1="196" x2="210" y2="196" stroke="var(--A)" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="60" y1="196" x2="146.3" y2="109.7" stroke="var(--E)" stroke-width="3" fill="none" marker-end="url(#mpx2corte)"/>
+  <line x1="146.3" y1="109.7" x2="146.3" y2="196" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgx2corte)"/>
+  <line x1="60" y1="196" x2="146.3" y2="196" stroke="var(--acc)" stroke-width="3.6" fill="none" marker-end="url(#max2corte)"/>
+  
+  <circle cx="60" cy="196" r="4" fill="var(--fg)"/>
+  <circle cx="134" cy="196" r="3.5" fill="var(--fg)"/>
+  <circle cx="60" cy="122" r="3.5" fill="var(--fg)"/>
+  <text x="52" y="210" class="sm bd" text-anchor="end">O</text>
+  <text x="130" y="180" class="sm" text-anchor="end">B</text>
+  <text x="54" y="118" class="sm" text-anchor="end">D</text>
+  <text x="82.8" y="151.2" class="sm bd" text-anchor="end" style="fill:var(--E)">ω</text>
+  <text x="154.3" y="152.9" class="sm bd" text-anchor="start" style="fill:var(--X)">ω<tspan dy="3" font-size="9">z</tspan><tspan dy="-3"></tspan></text>
+  <text x="103.1" y="210" class="sm bd" text-anchor="middle" style="fill:var(--acc)">Ω</text>
+  <text x="260" y="188" class="sm" text-anchor="start">Y</text>
+  <text x="64" y="62" class="sm" text-anchor="start">Z</text>
+  <text x="10" y="232" class="sm bd" text-anchor="start">Corte por el plano YZ: Ω = ω + ω<tspan dy="3" font-size="9">z</tspan><tspan dy="-3"></tspan></text>
+  <text x="10" y="246" class="sm" text-anchor="start">está sobre OY (generatriz de contacto);</text>
+  <text x="10" y="260" class="sm" text-anchor="start">ω<tspan dy="3" font-size="9">z</tspan><tspan dy="-3"> cancela la componente vertical de ω.</tspan></text>
+</svg>

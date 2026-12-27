@@ -1,0 +1,40 @@
+<p class="enun">Considérense dos triedros con el mismo origen, $O$, uno fijo, $Ox_1y_1z_1$, y otro móvil $Oxyz$. Sobre el triedro fijo se tiene la base ortonormal $(\vec\imath,\vec\jmath,\vec k)$ y el triedro móvil está definido por la base $(\vec\imath',\vec\jmath',\vec k')$ que viene dada por las siguientes relaciones: $\vec\jmath'=\vec\jmath$, $\vec k'=\tfrac{\sqrt2}2(\vec\imath+\vec k)$, $(\vec\imath',\vec\jmath',\vec k')=(\vec\imath,\vec\jmath,\vec k)$, en donde la última expresión representa el producto mixto de los tres vectores. Si la velocidad de rotación del triedro móvil en un instante dado es $\vec\omega=5\,\vec\imath+7\,\vec\jmath+9\,\vec k$, calcular: a) Posición de la línea de nodos. b) Rotaciones de Euler, referidas al triedro fijo. (3,5 puntos.)</p>
+  {{fig:x4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$\vec\jmath'=\vec\jmath$, $\vec k'=\tfrac{\sqrt2}2(\vec\imath+\vec k)$, terna móvil directa (producto mixto $+1$); $\vec\omega=(5,7,9)$ en el triedro fijo</li>
+      <li>El enunciado no da unidades: se toma rad/s. «Referidas al triedro fijo»: se dan las tres rotaciones como escalares y como vectores en la base fija</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega=\dot\psi\,\vec K+\dot\theta\,\vec n+\dot\varphi\,\vec k'$ (U §3.14, p. 130): $\dot{\vec\psi}$ sobre el tercer eje fijo, $\dot{\vec\theta}$ sobre la línea de nodos y $\dot{\vec\varphi}$ sobre el tercer eje móvil</li>
+      <li>Definición de $\vec n$ (U §3.14, p. 129) $\Rightarrow$ $\vec n=\dfrac{\vec K\times\vec k'}{|\vec K\times\vec k'|}$; $\cos\theta=\vec K\cdot\vec k'$</li>
+      <li>Base: [3.12] $\Rightarrow$ es esa misma igualdad de vectores proyectada sobre los ejes fijos</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Primer vector móvil.</b> El producto mixto vale $+1$ (terna directa):
+      $$\vec\imath'=\vec\jmath'\times\vec k'=\vec\jmath\times\frac{\sqrt2}2(\vec\imath+\vec k)=\frac{\sqrt2}2(\vec\imath-\vec k)$$</li>
+    <li><b>a) Línea de nodos.</b> Es la intersección de $Oxy$ con $Ox_1y_1$: perpendicular a $\vec k'$ y a $\vec k$.
+      $$\vec k\times\vec k'=\frac{\sqrt2}2\,\vec\jmath\ \Rightarrow\ \vec n=\vec\jmath$$
+      $$\mathbf{\text{Línea de nodos: el eje }Oy_1\ (x_1=0,\ z_1=0),\ \text{sentido positivo }\vec\jmath}$$
+      <span class="por">Coincide con $Oy$ móvil, porque $\vec\jmath'=\vec\jmath$ está en los dos planos.</span></li>
+    <li><b>Ángulos de Euler.</b> Precesión: de $\vec\imath$ a $\vec n=\vec\jmath$ alrededor de $\vec k$, $\psi=90^\circ$. Nutación: $\cos\theta=\vec k\cdot\vec k'=\tfrac{\sqrt2}2$, $\theta=45^\circ$. Rotación propia: de $\vec n=\vec\jmath'$ a $\vec\imath'$ alrededor de $\vec k'$, $-90^\circ$, es decir $\varphi=270^\circ$.</li>
+    <li><b>b) Descomponer $\vec\omega$ sobre los tres ejes de Euler:</b>
+      $$5\,\vec\imath+7\,\vec\jmath+9\,\vec k=\dot\psi\,\vec k+\dot\theta\,\vec\jmath+\dot\varphi\,\frac{\sqrt2}2(\vec\imath+\vec k)$$</li>
+    <li><b>Igualar componentes</b> (son las [3.12] con $\psi=90^\circ$, $\theta=45^\circ$):
+      $$\vec\imath:\ \tfrac{\sqrt2}2\dot\varphi=5\ \Rightarrow\ \dot\varphi=5\sqrt2;\qquad\vec\jmath:\ \dot\theta=7;\qquad\vec k:\ \dot\psi+\tfrac{\sqrt2}2\dot\varphi=9\ \Rightarrow\ \dot\psi=4$$
+      $$\mathbf{\dot\psi=4\ \text{rad/s},\qquad\dot\theta=7\ \text{rad/s},\qquad\dot\varphi=5\sqrt2\approx7{,}071\ \text{rad/s}}$$</li>
+    <li><b>Como vectores en el triedro fijo:</b>
+      $$\mathbf{\dot{\vec\psi}=4\,\vec k,\qquad\dot{\vec\theta}=7\,\vec\jmath,\qquad\dot{\vec\varphi}=5\,\vec\imath+5\,\vec k}$$
+      <span class="por">Comprobación: $4\vec k+7\vec\jmath+5\vec\imath+5\vec k=5\vec\imath+7\vec\jmath+9\vec k$.</span></li>
+  </ol>
+  {{fig:x4-solucion}}
+  {{fig:x4-suma}}
+  <p><b>Resultado:</b> línea de nodos $Oy_1$ (sentido $+\vec\jmath$); $\psi=90^\circ$, $\theta=45^\circ$, $\varphi=270^\circ$; $\dot\psi=4$, $\dot\theta=7$, $\dot\varphi=5\sqrt2$ rad/s.</p>
+  <div class="recipe"><b>Receta:</b> $\vec n$ según $\vec k\times\vec k'$. Escribe $\vec\Omega=\dot\psi\vec k+\dot\theta\vec n+\dot\varphi\vec k'$ e iguala componentes: tres ecuaciones con tres incógnitas. No hace falta recordar la matriz.</div>
+  <div class="recipe"><b>Error típico:</b> proyectar $\vec\omega$ sobre cada eje: $\vec\omega\cdot\vec k=9$ y $\vec\omega\cdot\vec k'=7\sqrt2\approx9{,}899$ <b>no</b> son $\dot\psi$ ni $\dot\varphi$, porque $\vec k$ y $\vec k'$ no son perpendiculares. Sólo $\dot\theta$ se proyecta. Otro: tomar $\vec k'\times\vec k$, que da el sentido negativo de la línea de nodos.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Posición de la línea de nodos:</b> $\vec\imath'$, $\vec n$ con su criterio de sentido.</li><li><b>Ecuación vectorial:</b> $\vec\omega=\dot\psi\vec k+\dot\theta\vec n+\dot\varphi\vec k'$.</li><li><b>Resultado:</b> las tres rotaciones y la comprobación de la suma.</li></ul>
+    <p>Escribe siempre el planteamiento (sistema, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

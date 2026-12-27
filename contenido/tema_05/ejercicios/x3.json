@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc.",
+  "tipo": "Cono con junta de bola: $\\vec\\Omega$, eje y velocidad de un punto",
+  "metodo": "Punto fijo y contacto dan $\\vec\\Omega=\\lambda\\overrightarrow{OM}$; $\\lambda$ con la velocidad conocida; luego $\\vec\\Omega\\times\\overrightarrow{OA}$"
+ },
+ "id": "x3",
+ "etiqueta": "X3",
+ "titulo": "Cono unido a un poste por una junta de bola: rotación, eje y velocidad de un punto",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2026 (2ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "La junta de bola deja fijo el vértice $O$ y el cono no desliza en el suelo: son dos puntos quietos, $O$ y el contacto $M$. $\\vec\\Omega$ es paralela a $\\overrightarrow{OM}$.",
+  "Escribe $\\vec\\Omega=\\lambda\\overrightarrow{OM}$ y obtén $\\lambda$ imponiendo que el centro $C$ de la base vaya a $v$ (con $\\vec v_C=\\vec\\Omega\\times\\overrightarrow{OC}$).",
+  "El punto $A$ está en la periferia de la base: $\\overrightarrow{OA}=(4R,\\,R\\cos\\alpha,\\,R\\operatorname{sen}\\alpha)$. Comprueba con $\\alpha=-90^\\circ$ (contacto: $\\vec v=\\vec0$)."
+ ]
+}

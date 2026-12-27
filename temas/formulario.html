@@ -243,6 +243,48 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 </details>
 <p class="ir"><a href="tema_04_movimiento_plano.html">→ Abrir el tema 4 completo</a></p>
 </section>
+<section class="form-tema" id="f5">
+<h2 id="f5-t"><span class="n">5</span> Movimiento esférico</h2>
+<p class="lema">Movimiento esférico</p>
+<h3>Lo imprescindible y cuándo se usa</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U sólo enumera epígrafes)</th></tr>
+<tr><td>$\vec v_P=\vec\Omega\times\overrightarrow{OP}$ [3.8]</td><td>Siempre que pidan la velocidad de un punto (o la de otro conocida una, para hallar $\vec\Omega$).</td></tr>
+<tr><td>$\vec a_P=\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times(\vec\Omega\times\overrightarrow{OP})$</td><td>Aceleración de un punto con $O$ fijo. Derivar [3.8].</td></tr>
+<tr><td>$\vec\Omega=\dot{\vec\psi}+\dot{\vec\theta}+\dot{\vec\varphi}$</td><td>Cuando el movimiento viene dado por ángulos de Euler: suma de rotaciones concurrentes.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$\vec\Omega=\dot{\vec\psi}+\dot{\vec\varphi}$ (precesión, $\dot\theta=0$)</td><td>La tercera base con $\dot\theta=0$. Conos de revolución: cono que rueda, disco por un carril, peonza.</td></tr>
+<tr><td>$\Omega_X=\cos\psi\,\dot\theta+\operatorname{sen}\psi\operatorname{sen}\theta\,\dot\varphi$; $\Omega_Y=\operatorname{sen}\psi\,\dot\theta-\cos\psi\operatorname{sen}\theta\,\dot\varphi$; $\Omega_Z=\dot\psi+\cos\theta\,\dot\varphi$ [3.12]</td><td>La tercera base proyectada sobre $XYZ$ (componentes de $\vec K,\vec n,\vec k'$): las matrices se leen, no se memorizan.</td></tr>
+<tr><td>Eje por dos puntos quietos; $\vec\Omega\parallel\overrightarrow{OM}$</td><td>De [3.8]: $\vec v_M=\vec\Omega\times\overrightarrow{OM}=\vec0$ sólo si son paralelos.</td></tr>
+<tr><td>$\vec v_P=\vec\Omega\times\overrightarrow{IP}$; $|\vec v_P|=\Omega\,d$ ($d$: distancia de $P$ al eje)</td><td>[3.8] con $\overrightarrow{OP}=\overrightarrow{OI}+\overrightarrow{IP}$ y $\vec\Omega\times\overrightarrow{OI}=\vec0$ ($I$ en el eje); $|\vec v_P|=\Omega\cdot IP$ si $I$ es el pie de la perpendicular desde $P$.</td></tr>
+<tr><td>$\dot{\vec\Omega}=\vec\omega_z\times\vec\Omega$</td><td>$\vec\Omega$ de módulo cte. que gira con la precesión: Poisson (tema 2).</td></tr>
+<tr><td>$\vec n=\dfrac{\vec K\times\vec k'}{|\vec K\times\vec k'|}$; $\cos\theta=\vec K\cdot\vec k'$; descomponer $\vec\Omega$ en $\vec K,\vec n,\vec k'$</td><td>Definición de la línea de nodos; [3.12] es esa descomposición proyectada sobre $XYZ$.</td></tr>
+<tr><td>Inversa: $\dot\theta=\Omega_X\cos\psi+\Omega_Y\operatorname{sen}\psi$; $\dot\varphi=\dfrac{\Omega_X\operatorname{sen}\psi-\Omega_Y\cos\psi}{\operatorname{sen}\theta}$; $\dot\psi=\Omega_Z-\dot\varphi\cos\theta$</td><td>Despejar de [3.12].</td></tr>
+<tr><td>$\Omega^2=\dot\psi^2+\dot\varphi^2+2\dot\psi\dot\varphi\cos\theta$; $\cos\beta=\dfrac{|\dot\psi+\dot\varphi\cos\theta|}{\Omega}$; $\cos\alpha=\dfrac{|\dot\varphi+\dot\psi\cos\theta|}{\Omega}$</td><td>Módulo y proyecciones de la suma de la precesión. Tipo por los conos: exteriores (progresiva) $\alpha+\beta=\theta$ (mismo signo) o $180^\circ-\theta$; fijo dentro (retrógrada) $\alpha-\beta=\theta$; móvil dentro $\beta-\alpha=\theta$ (§6).</td></tr>
+</table>
+<details class="chul" open><summary>Chuleta completa del tema 5</summary>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, pp. 95-96, sólo enumera epígrafes)</th></tr>
+<tr><td>Velocidad</td><td>$\vec v_P=\vec\Omega\times\overrightarrow{OP}$ [3.8] ($O$ punto fijo)</td></tr>
+<tr><td>Aceleración</td><td>$\vec a_P=\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times(\vec\Omega\times\overrightarrow{OP})$</td></tr>
+<tr><td>Rotación instantánea (Euler)</td><td>$\vec\Omega=\dot{\vec\psi}+\dot{\vec\theta}+\dot{\vec\varphi}$, $\dot{\vec\psi}$ en $OZ$, $\dot{\vec\theta}$ en $ON$, $\dot{\vec\varphi}$ en $Oz$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Componentes fijas [3.12]</td><td>$\Omega_X=\cos\psi\,\dot\theta+\operatorname{sen}\psi\operatorname{sen}\theta\,\dot\varphi$; $\Omega_Y=\operatorname{sen}\psi\,\dot\theta-\cos\psi\operatorname{sen}\theta\,\dot\varphi$; $\Omega_Z=\dot\psi+\cos\theta\,\dot\varphi$ (la suma de Euler proyectada sobre $XYZ$, con $\vec n=(\cos\psi,\operatorname{sen}\psi,0)$ y $\vec k'=(\operatorname{sen}\psi\operatorname{sen}\theta,-\cos\psi\operatorname{sen}\theta,\cos\theta)$)</td></tr>
+<tr><td>Precesión</td><td>La suma de Euler con $\dot\theta=0$: $\vec\Omega=\dot{\vec\psi}+\dot{\vec\varphi}$; conos de revolución de ejes $OZ$ (fijo) y $Oz$ (móvil)</td></tr>
+<tr><td>Eje instantáneo</td><td>Dos puntos de velocidad nula ($O$ y $M$): $\vec\Omega\parallel\overrightarrow{OM}$ (de [3.8])</td></tr>
+<tr><td>$\vec v_P=\vec\Omega\times\overrightarrow{IP}$</td><td>$I$ del eje: $\vec\Omega\times\overrightarrow{OI}=\vec0$; $|\vec v_P|=\Omega\,d$ con $d$ la distancia de $P$ al eje</td></tr>
+<tr><td>$\dot{\vec\Omega}=\vec\omega_z\times\vec\Omega$</td><td>$\vec\Omega$ de módulo cte. que gira con la precesión $\vec\omega_z$ (Poisson, tema 2); $\vec a_B=\dot{\vec\Omega}\times\overrightarrow{OB}$ si $\vec v_B=\vec0$</td></tr>
+<tr><td>Línea de nodos</td><td>$\vec n=\dfrac{\vec K\times\vec k'}{|\vec K\times\vec k'|}$; $\cos\theta=\vec K\cdot\vec k'$; $\vec\Omega=\dot\psi\vec K+\dot\theta\vec n+\dot\varphi\vec k'$ e igualar componentes</td></tr>
+<tr><td>Euler inversa</td><td>$\dot\theta=\Omega_X\cos\psi+\Omega_Y\operatorname{sen}\psi$; $\dot\varphi=\dfrac{\Omega_X\operatorname{sen}\psi-\Omega_Y\cos\psi}{\operatorname{sen}\theta}$; $\dot\psi=\Omega_Z-\dot\varphi\cos\theta$ (despejar [3.12]; $\det=-\operatorname{sen}\theta$)</td></tr>
+<tr><td>Conos en precesión</td><td>$\Omega^2=\dot\psi^2+\dot\varphi^2+2\dot\psi\dot\varphi\cos\theta$; $\cos\beta=\dfrac{|\dot\psi+\dot\varphi\cos\theta|}\Omega$; $\cos\alpha=\dfrac{|\dot\varphi+\dot\psi\cos\theta|}\Omega$; tipo por los conos ($\theta\lt90^\circ$): exteriores (progresiva) $\alpha+\beta=\theta$ (mismo signo) o $180^\circ-\theta$ (signos opuestos, $|\dot\psi|\cos\theta\lt|\dot\varphi|\lt|\dot\psi|/\cos\theta$); fijo dentro (retrógrada) $\alpha-\beta=\theta$ si $|\dot\varphi|\lt|\dot\psi|\cos\theta$; móvil dentro $\beta-\alpha=\theta$ si $|\dot\varphi|\gt|\dot\psi|/\cos\theta$; $\theta=90^\circ$: siempre exteriores; rodadura $|\dot\varphi|\operatorname{sen}\alpha=|\dot\psi|\operatorname{sen}\beta$</td></tr>
+<tr><th colspan="2">Conceptos (definiciones, no hay fórmula que memorizar)</th></tr>
+<tr><td>Conos de Poinsot</td><td>Axoides fijo y móvil, vértice $O$, tangentes por el e.i.r.; polodia (móvil, como la ruleta) y herpolodia (fija, como la base)</td></tr>
+<tr><td>Ángulos de Euler</td><td>$\psi$ precesión (alrededor de $OZ$), $\theta$ nutación (alrededor de $ON$, $[0,\pi]$), $\varphi$ rotación propia (alrededor de $Oz$)</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $O$ punto fijo; $\vec K,\vec k'$ terceros ejes fijo y móvil; $\vec n$ unitario de la línea de nodos; $\beta,\alpha$ semiángulos de los conos fijo y móvil; $\vec\omega_z$ giro alrededor de la vertical.</p>
+</details>
+<p class="ir"><a href="tema_05_movimiento_esferico.html">→ Abrir el tema 5 completo</a></p>
+</section>
 <p class="form-bloque">Bloque 4. Estática del punto y de los sistemas · Temas 6-7</p>
 <section class="form-tema" id="f7">
 <h2 id="f7-t"><span class="n">7</span> Estática de los sistemas</h2>
@@ -309,6 +351,9 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <div class="rcard"><h3><a href="tema_04_movimiento_plano.html"><span>4</span>Movimiento plano</a></h3>
 <p>Todo movimiento plano es, en cada instante, una rotación $\vec\omega\perp$ plano alrededor del centro instantáneo $I$ (corte de las normales a las velocidades): $\vec v_P=\vec\omega\times\overrightarrow{IP}$. La base (lugar de $I$ en el plano fijo) y la ruleta (en el móvil) ruedan sin deslizar con $v_s=\omega/(1/\rho_b-1/\rho_r)$, y $\vec a_I=\vec v_s\times\vec\omega\neq\vec0$, de modo que $\vec a_P=\vec a_I+\dot{\vec\omega}\times\overrightarrow{IP}-\omega^2\overrightarrow{IP}$.</p>
 <p class="ojo"><b>Ojo:</b> $\omega=|\vec v_B-\vec v_A|/AB$ (diferencia, no la velocidad de un punto); $\vec a_I\neq\vec0$ aunque $\vec v_I=\vec0$; la ruleta se da en ejes ligados al sólido; en una varilla que desliza sobre una curva el contacto no es el centro instantáneo.</p></div>
+<div class="rcard"><h3><a href="tema_05_movimiento_esferico.html"><span>5</span>Movimiento esférico</a></h3>
+<p>Un sólido con un punto fijo $O$ gira en cada instante alrededor de una recta por $O$ (eje instantáneo): $\vec v_P=\vec\Omega\times\overrightarrow{OP}$ y $\vec a_P=\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times(\vec\Omega\times\overrightarrow{OP})$. Si rueda sin deslizar, $O$ y el contacto $M$ dan el eje ($\vec\Omega\parallel\overrightarrow{OM}$). Con Euler, $\vec\Omega=\dot{\vec\psi}+\dot{\vec\theta}+\dot{\vec\varphi}$ ($\dot{\vec\psi}$ en $OZ$, $\dot{\vec\theta}$ en la línea de nodos, $\dot{\vec\varphi}$ en $Oz$); en la precesión ($\dot\theta=0$), $\vec\Omega=\dot{\vec\psi}+\dot{\vec\varphi}$ y los conos de Poinsot son de revolución.</p>
+<p class="ojo"><b>Ojo:</b> Las rotaciones se suman como vectores (los ejes forman $\theta$); el vértice de los conos es el punto fijo, no el centro del disco; $\dot{\vec\Omega}\neq\vec0$ si el eje gira y el contacto, quieto, sí acelera; $\dot\psi$ y $\dot\varphi$ no son las proyecciones de $\vec\Omega$ sobre $OZ$ y $Oz$.</p></div>
 <div class="rcard"><h3><a href="tema_07_estatica_sistemas.html"><span>7</span>Estática de los sistemas</a></h3>
 <p>Sólido rígido en equilibrio: $\sum\vec F=0$ y $\sum\vec M=0$ (tres ecuaciones en el plano), con cada apoyo sustituido por su reacción; momentos donde se cortan más incógnitas; tres fuerzas no paralelas son concurrentes; rozamiento $F_r\le\mu N$ (cono $\operatorname{tg}\varphi=\mu$) vuelco cuando una normal llega a cero y, sobre una superficie curva que rueda, equilibrio estable si $G$ está bajo el centro de curvatura.</p>
 <p class="ojo"><b>Ojo:</b> $F_r=\mu N$ solo en el límite de deslizar; una normal negativa significa vuelco; la reacción de una articulación solo va según la barra si esta tiene dos fuerzas; $h$ y $k$ (rodadura, pivotamiento) son longitudes.</p></div>

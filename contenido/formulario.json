@@ -23,8 +23,8 @@
   },
   "5": {
    "lema": "Movimiento esférico",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "Un sólido con un punto fijo $O$ gira en cada instante alrededor de una recta por $O$ (eje instantáneo): $\\vec v_P=\\vec\\Omega\\times\\overrightarrow{OP}$ y $\\vec a_P=\\dot{\\vec\\Omega}\\times\\overrightarrow{OP}+\\vec\\Omega\\times(\\vec\\Omega\\times\\overrightarrow{OP})$. Si rueda sin deslizar, $O$ y el contacto $M$ dan el eje ($\\vec\\Omega\\parallel\\overrightarrow{OM}$). Con Euler, $\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\theta}+\\dot{\\vec\\varphi}$ ($\\dot{\\vec\\psi}$ en $OZ$, $\\dot{\\vec\\theta}$ en la línea de nodos, $\\dot{\\vec\\varphi}$ en $Oz$); en la precesión ($\\dot\\theta=0$), $\\vec\\Omega=\\dot{\\vec\\psi}+\\dot{\\vec\\varphi}$ y los conos de Poinsot son de revolución.",
+   "ojo": "Las rotaciones se suman como vectores (los ejes forman $\\theta$); el vértice de los conos es el punto fijo, no el centro del disco; $\\dot{\\vec\\Omega}\\neq\\vec0$ si el eje gira y el contacto, quieto, sí acelera; $\\dot\\psi$ y $\\dot\\varphi$ no son las proyecciones de $\\vec\\Omega$ sobre $OZ$ y $Oz$."
   },
   "6": {
    "lema": "Estática del punto",

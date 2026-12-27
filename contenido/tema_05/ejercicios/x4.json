@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc.",
+  "tipo": "Línea de nodos y rotaciones de Euler dado $\\vec\\omega$",
+  "metodo": "$\\vec n\\propto\\vec K\\times\\vec k'$; $\\vec\\omega=\\dot\\psi\\vec K+\\dot\\theta\\vec n+\\dot\\varphi\\vec k'$ e igualar componentes"
+ },
+ "id": "x4",
+ "etiqueta": "X4",
+ "titulo": "Línea de nodos y rotaciones de Euler de dos triedros con el mismo origen",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2017 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Con $\\vec\\jmath'=\\vec\\jmath$ y $\\vec k'$ dado, completa la terna directa: $\\vec\\imath'=\\vec\\jmath'\\times\\vec k'$.",
+  "La línea de nodos es perpendicular a los terceros ejes: $\\vec n\\propto\\vec k\\times\\vec k'$ (sentido por la mano derecha, no al revés).",
+  "No proyectes $\\vec\\omega$ sobre $\\vec k$ y $\\vec k'$ (no son perpendiculares): escribe $\\vec\\omega=\\dot\\psi\\vec k+\\dot\\theta\\vec n+\\dot\\varphi\\vec k'$ e iguala componentes."
+ ]
+}

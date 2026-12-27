@@ -37,6 +37,15 @@ class Contenido(unittest.TestCase):
                 malos.append(str(f.relative_to(CONTENIDO)))
         self.assertFalse(malos, f'«\\,^» en fórmulas: {malos}')
 
+    def test_sin_apostrofos_escapados_en_formulas(self):
+        """`\\vec k\\,'` (apóstrofo tras un espacio fino) y `P\\'` (apóstrofo escapado) rompen KaTeX:
+        escribir `\\vec k\\,^{\\prime}` y `P'`."""
+        malos = []
+        for f in CONTENIDO.rglob('*'):
+            if f.suffix in ('.html', '.json') and re.search(r"\\+,\s*\\*'|\\+'", f.read_text(encoding='utf8')):
+                malos.append(str(f.relative_to(CONTENIDO)))
+        self.assertFalse(malos, f"«\\,'» o «\\'» en fórmulas: {malos}")
+
     def test_sin_acentos_latex_dentro_de_text(self):
         """\\acute, \\tilde o \\' dentro de \\text{} dan error en KaTeX: escribir la letra acentuada (á, é, ñ…)."""
         malos = []

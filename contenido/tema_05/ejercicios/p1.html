@@ -1,0 +1,26 @@
+<p class="enun">El eje de una peonza forma un ángulo constante $\theta=30^\circ$ con la vertical y da vueltas alrededor de ella con $\dot\psi=3$ rad/s. Hallar la rotación instantánea, los semiángulos de los conos de Poinsot y el tipo de precesión cuando el giro propio es a) $\dot\varphi=+2$ rad/s; b) $\dot\varphi=-2$ rad/s.</p>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul><li>$\theta=30^\circ$ constante ($\dot\theta=0$), $\dot\psi=3$ rad/s; a) $\dot\varphi=2$ rad/s, b) $\dot\varphi=-2$ rad/s</li>
+    <li>$\beta$: semiángulo del cono fijo (eje $OZ$); $\alpha$: del cono móvil (eje $Oz$)</li></ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega=\dot{\vec\psi}+\dot{\vec\varphi}$ ($\dot\theta=0$, U §3.15, p. 133) $\Rightarrow$ elevando al cuadrado, $\Omega^2=\dot\psi^2+\dot\varphi^2+2\dot\psi\dot\varphi\cos\theta$</li>
+      <li>Base $\Rightarrow$ proyectando sobre cada eje: $\cos\beta=\dfrac{|\dot\psi+\dot\varphi\cos\theta|}{\Omega}$, $\cos\alpha=\dfrac{|\dot\varphi+\dot\psi\cos\theta|}{\Omega}$ (el valor absoluto da el semiángulo agudo)</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>a) Rotación instantánea:</b>
+      $$\Omega=\sqrt{9+4+12\cos30^\circ}\ \Rightarrow\ \mathbf{\Omega\approx4{,}837\ \text{rad/s}}$$</li>
+    <li><b>Semiángulos:</b>
+      $$\cos\beta=\frac{4{,}732}{4{,}837}\Rightarrow\mathbf{\beta\approx11{,}93^\circ},\qquad\cos\alpha=\frac{4{,}598}{4{,}837}\Rightarrow\mathbf{\alpha\approx18{,}07^\circ}$$</li>
+    <li><b>Tipo.</b> $\alpha+\beta=30^\circ=\theta$: el eje instantáneo está <b>entre</b> $OZ$ y $Oz$ y los conos son exteriores: <b>precesión progresiva</b>.</li>
+    <li><b>b) Rotación instantánea:</b>
+      $$\Omega=\sqrt{9+4-12\cos30^\circ}\ \Rightarrow\ \mathbf{\Omega\approx1{,}615\ \text{rad/s}}$$</li>
+    <li><b>Semiángulos:</b>
+      $$\cos\beta=\frac{1{,}268}{1{,}615}\Rightarrow\mathbf{\beta\approx38{,}26^\circ},\qquad\cos\alpha=\frac{0{,}598}{1{,}615}\Rightarrow\mathbf{\alpha\approx68{,}26^\circ}$$</li>
+    <li><b>Tipo.</b> $\alpha-\beta=30^\circ=\theta$: el eje instantáneo está al <b>otro lado</b> de $OZ$ y el cono fijo queda dentro del móvil: <b>precesión retrógrada</b>.</li>
+    <li><b>Comprobación de la rodadura.</b> Sobre la esfera de radio $1$, la polodia tiene radio $\operatorname{sen}\alpha$ y la herpolodia $\operatorname{sen}\beta$, y deben recorrer arcos iguales: $|\dot\varphi|\operatorname{sen}\alpha=\dot\psi\operatorname{sen}\beta$. En a) los dos valen $\approx0{,}620$; en b), $\approx1{,}858$.</li>
+    <li><b>Otro caso.</b> Con $\dot\psi=2$ y $\dot\varphi=-3$ rad/s (giro propio mayor y de signo contrario, $|\dot\varphi|\gt|\dot\psi|/\cos\theta=2{,}31$): $\Omega\approx1{,}615$ rad/s, $\beta\approx68{,}26^\circ$ y $\alpha\approx38{,}26^\circ$. El cono móvil queda <b>dentro</b> del fijo, $\beta-\alpha=\theta$ (caso sin nombre en U); puedes comprobarlo con el interactivo.</li>
+  </ol>
+  <p><b>Resultado:</b> a) $\Omega\approx4{,}837$ rad/s, $\beta\approx11{,}93^\circ$, $\alpha\approx18{,}07^\circ$ (progresiva); b) $\Omega\approx1{,}615$ rad/s, $\beta\approx38{,}26^\circ$, $\alpha\approx68{,}26^\circ$ (retrógrada).</p>
+  <div class="recipe"><b>Receta:</b> suma vectorial de $\dot{\vec\psi}$ y $\dot{\vec\varphi}$; el ángulo de $\vec\Omega$ con cada eje es el semiángulo de su cono. Conos exteriores ($\alpha+\beta=\theta$ con el mismo signo): progresiva; fijo dentro del móvil ($\alpha-\beta=\theta$): retrógrada.</div>
+  <div class="recipe"><b>Error típico:</b> sumar $3+2=5$ rad/s como números (los ejes no son paralelos). Otro: intercambiar los conos; el fijo tiene su eje en $OZ$.</div>

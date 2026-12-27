@@ -1,0 +1,47 @@
+<p class="enun">Un cono de revolución, que tiene generatrices de longitud $l$ y un semiángulo de abertura de $45^\circ$, rueda sin deslizar sobre un plano fijo con una velocidad angular constante $\omega$ respecto de su eje y cuyo sentido va dirigido desde el vértice del cono hacia la base. Suponiendo situado el origen de un sistema de coordenadas cartesianas en el vértice del cono, determinar la velocidad del punto extremo del diámetro de la circunferencia base del cono, paralelo al plano fijo, que se acerca al plano. (3,5 puntos.)</p>
+  {{fig:x2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$l$ generatriz, semiángulo $45^\circ$, $\omega$ constante: <b>giro propio</b> alrededor del eje, del vértice hacia la base</li>
+      <li>Ejes: $O$ en el vértice, plano fijo $z=0$, $OZ$ hacia arriba, $OY$ sobre la generatriz de contacto (del vértice a la base); el eje del cono queda en el plano $YZ$ a $45^\circ$ de $OY$: $\vec u=\tfrac{\sqrt2}2(\vec\jmath+\vec k)$</li>
+      <li>Incógnita: $\vec v_A$ del extremo $A$ del diámetro horizontal que se acerca al plano</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec\Omega=\vec\omega+\vec\omega_z$ (precesión sobre $OZ$ más giro propio, U §3.15, p. 133)</li>
+      <li>Rodadura $\Rightarrow$ la generatriz de contacto está quieta, el e.i.r. es $OY$ y $\vec\Omega\parallel\vec\jmath$ (de [3.8])</li>
+      <li>Base: $\vec v_A=\vec\Omega\times\overrightarrow{OA}$ (U §3.13, p. 127, [3.8])</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Eje instantáneo.</b> El vértice es fijo y el contacto no desliza: toda la generatriz de contacto está quieta. El eje es $OY$ y $\vec\Omega$ no tiene componente $\vec k$.</li>
+    <li><b>Precesión.</b> Se suman las dos rotaciones y se anula la componente $\vec k$:
+      $$\vec\Omega=\omega\frac{\sqrt2}2(\vec\jmath+\vec k)+\omega_z\,\vec k,\qquad\omega\frac{\sqrt2}2+\omega_z=0\ \Rightarrow\ \mathbf{\omega_z=-\frac{\sqrt2}2\,\omega}$$
+      <span class="por">El signo menos: el cono da la vuelta en sentido horario visto desde arriba.</span></li>
+    <li><b>Rotación instantánea:</b>
+      $$\mathbf{\vec\Omega=\frac{\sqrt2}2\,\omega\,\vec\jmath}$$</li>
+    <li><b>Centro de la base.</b> El cono mide $l\cos45^\circ$ de altura y su base tiene radio $l\operatorname{sen}45^\circ$: los dos valen $l/\sqrt2$. El centro está sobre el eje:
+      $$\overrightarrow{OC}=\frac l{\sqrt2}\,\vec u=\frac l2\,\vec\jmath+\frac l2\,\vec k$$</li>
+    <li><b>Extremos del diámetro horizontal.</b> Es perpendicular al eje del cono y paralelo al plano, luego va según $\vec\imath$:
+      $$\overrightarrow{OA}=\pm\frac l{\sqrt2}\,\vec\imath+\frac l2\,\vec\jmath+\frac l2\,\vec k$$</li>
+    <li><b>Cuál se acerca.</b> Para un punto de abscisa $x$, $v_z=(\vec\Omega\times\overrightarrow{OA})_z=-\Omega\,x$: es negativa si $x\gt0$. El punto es $A\left(\tfrac l{\sqrt2},\tfrac l2,\tfrac l2\right)$.</li>
+    <li><b>Velocidad de $A$:</b>
+      $$\vec v_A=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\0&\frac{\sqrt2}2\omega&0\\\frac l{\sqrt2}&\frac l2&\frac l2\end{vmatrix}\ \Rightarrow\ \mathbf{\vec v_A=\frac{\omega l}2\left(\frac{\sqrt2}2\,\vec\imath-\vec k\right)}$$</li>
+    <li><b>Módulo:</b>
+      $$|\vec v_A|=\frac{\omega l}2\sqrt{\frac12+1}\ \Rightarrow\ \mathbf{|\vec v_A|=\frac{\sqrt6}4\,\omega l\approx0{,}612\,\omega l}$$
+      <span class="por">Comprobación: $A$ dista $\tfrac{\sqrt3}2l$ del eje $OY$ y $\Omega\cdot\tfrac{\sqrt3}2l=\tfrac{\sqrt6}4\omega l$.</span></li>
+    <li><b>Con los datos de Septiembre 2018</b> (radio de la base $R$, giro propio $\omega_1$): $l=R\sqrt2$ y
+      $$\mathbf{\vec v_A=\frac{\omega_1R}2\left(\vec\imath-\sqrt2\,\vec k\right)},\qquad\mathbf{|\vec v_A|=\frac{\sqrt3}2\,\omega_1R\approx0{,}866\,\omega_1R}$$</li>
+    <li><b>Ejemplo numérico</b> (propio; $l=2$ m, $\omega=3$ rad/s): $\Omega\approx2{,}121$ rad/s, $\vec v_A\approx2{,}121\,\vec\imath-3\,\vec k$ m/s y $|\vec v_A|\approx3{,}674$ m/s.</li>
+  </ol>
+  {{fig:x2-corte}}
+  {{fig:x2-solucion}}
+  <p><b>Resultado:</b> $\vec\Omega=\tfrac{\sqrt2}2\omega\vec\jmath$, $\vec v_A=\tfrac{\omega l}2(\tfrac{\sqrt2}2\vec\imath-\vec k)$ y $|\vec v_A|=\tfrac{\sqrt6}4\omega l$.</p>
+  <div class="recipe"><b>Receta:</b> la rodadura da la <b>dirección</b> de $\vec\Omega$ (la generatriz de contacto). Suma giro propio y precesión y anula la componente que se sale de esa dirección. Después, $\vec v=\vec\Omega\times\overrightarrow{OA}$ y el signo de $v_z$ dice quién baja.</div>
+  <div class="recipe"><b>Error típico:</b> usar $\vec\omega$ en lugar de $\vec\Omega$ en el producto vectorial (se olvida la precesión). Otro: no comprobar el signo de $v_z$ y dar el extremo que se aleja.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Septiembre 2011 (ordinaria) P-2 <span class="src" data-l="X" data-ref="Examen Septiembre 2011 (ordinaria) P-2">X</span> (mismo enunciado, sin «constante») y Septiembre 2018 (ordinaria) P-3 <span class="src" data-l="X" data-ref="Examen Septiembre 2018 (ordinaria) P-3">X</span> (con el radio $R$ de la base y el giro $\omega_1$). Es también el ejercicio 3.5 del libro <span class="src" data-l="E" data-ref="U Ejercicio 3.5, pp. 134-135 (sol. pp. 142-144)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y por qué la generatriz de contacto está quieta.</li><li><b>Rotación:</b> $\omega_z$ con su signo y $\vec\Omega$ sobre $OY$.</li><li><b>Punto $A$:</b> coordenadas y por qué ese extremo (signo de $v_z$).</li><li><b>Resultado:</b> $\vec v_A$ vectorial y su módulo.</li></ul>
+    <p>Escribe siempre el planteamiento (sistema, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

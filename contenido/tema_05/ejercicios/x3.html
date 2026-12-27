@@ -1,0 +1,43 @@
+<p class="enun">Un cono de radio $R$ y altura $4R$ está conectado a un poste vertical de altura $R$ por una junta de bola y cuenca en su vértice $O$. El eje del cono está horizontalmente y la base del cono rueda sin deslizar sobre el suelo horizontal. La velocidad del centro de la base es $v$. Determinar: a) Rotación instantánea del sistema. b) Eje instantáneo de rotación del sistema. c) Velocidad de un punto $A$, que se encuentra en la periferia de la base del cono formando un ángulo $\alpha$ con la horizontal. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+  {{fig:x3-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$R$ radio de la base, altura del cono $4R$, poste de altura $R$, $v$ velocidad del centro $C$ de la base</li>
+      <li>La junta de bola deja fijo el vértice $O$ y permite cualquier giro: movimiento esférico. La base rueda sin deslizar: $\vec v_M=\vec0$</li>
+      <li><b>Lectura (el enunciado no trae figura):</b> $OX$ según el eje del cono hacia la base, $OZ$ vertical hacia arriba y $OY$ en el sentido de $\vec v$ ($\vec v_C=v\,\vec\jmath$). $\alpha$ se mide desde el radio horizontal del lado hacia el que avanza la base, hacia arriba: $\overrightarrow{CA}=R(\cos\alpha\,\vec\jmath+\operatorname{sen}\alpha\,\vec k)$. Si se mide del lado contrario cambian de signo las componentes $\vec\imath$ y $\vec k$ de $\vec v_A$ (el módulo no). Si $\vec v$ va hacia $-OY$ cambian de signo $\vec\Omega$ y $\vec v_A$ completos; el eje no</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_P=\vec\Omega\times\overrightarrow{OP}$ (U §3.13, p. 127, [3.8])</li>
+      <li>Base [3.8] $\Rightarrow$ con $O$ y $M$ quietos, $\vec\Omega\parallel\overrightarrow{OM}$: $\vec\Omega=\lambda\,\overrightarrow{OM}$</li>
+    </ul></div>
+  <p><b>Planteamiento.</b> Origen en el vértice $O$ (a la altura $R$ del suelo). Centro de la base $C(4R,0,0)$, contacto con el suelo $M(4R,0,-R)$ y $A(4R,\,R\cos\alpha,\,R\operatorname{sen}\alpha)$.</p>
+  <ol class="steps">
+    <li><b>Dos puntos quietos.</b> $O$ por la junta y $M$ porque no desliza: $\vec\Omega$ va sobre $OM$.
+      $$\vec\Omega=\lambda\,\overrightarrow{OM}=\lambda\,(4R\,\vec\imath-R\,\vec k)$$</li>
+    <li><b>Hallar $\lambda$ con el dato $\vec v_C=v\,\vec\jmath$</b> (con $\vec k\times\vec\imath=\vec\jmath$):
+      $$\vec v_C=\vec\Omega\times\overrightarrow{OC}=\lambda(4R\,\vec\imath-R\,\vec k)\times4R\,\vec\imath=-4\lambda R^2\,\vec\jmath\ \Rightarrow\ \lambda=-\frac v{4R^2}$$</li>
+    <li><b>a) Rotación instantánea:</b>
+      $$\mathbf{\vec\Omega=-\frac vR\,\vec\imath+\frac v{4R}\,\vec k},\qquad\mathbf{|\vec\Omega|=\frac{\sqrt{17}}4\,\frac vR\approx1{,}031\,\frac vR}$$
+      <span class="por">$v/R$ es el giro propio alrededor del eje del cono; $v/4R$, la vuelta del cono alrededor del poste.</span></li>
+    <li><b>b) Eje instantáneo.</b> Es la recta $OM$, la generatriz que toca el suelo:
+      $$\mathbf{y=0,\quad z=-\frac x4}$$
+      <span class="por">Baja desde $O$ con un ángulo $\delta$ bajo la horizontal, $\operatorname{tg}\delta=\tfrac14$, $\delta\approx14{,}04^\circ$.</span></li>
+    <li><b>c) Velocidad de $A$:</b>
+      $$\vec v_A=\vec\Omega\times\overrightarrow{OA}=\begin{vmatrix}\vec\imath&\vec\jmath&\vec k\\-\frac vR&0&\frac v{4R}\\4R&R\cos\alpha&R\operatorname{sen}\alpha\end{vmatrix}$$
+      $$\mathbf{\vec v_A=v\left[-\frac{\cos\alpha}4\,\vec\imath+(1+\operatorname{sen}\alpha)\,\vec\jmath-\cos\alpha\,\vec k\right]}$$</li>
+    <li><b>Módulo:</b>
+      $$\mathbf{|\vec v_A|=v\sqrt{(1+\operatorname{sen}\alpha)^2+\tfrac{17}{16}\cos^2\alpha}}$$</li>
+    <li><b>Comprobación.</b> $\alpha=-90^\circ$ es el contacto: $\vec v_A=\vec0$. $\alpha=90^\circ$ es el punto más alto: $\vec v_A=2v\,\vec\jmath$, el doble que el centro.</li>
+    <li><b>Ampliación (no se pide): conos de Poinsot</b> de vértice $O$. El móvil es el propio cono, de semiángulo $\delta\approx14{,}04^\circ$; el fijo tiene eje vertical, se abre hacia el suelo y su semiángulo es $\operatorname{arctg}4\approx75{,}96^\circ$. Es el disco de X1 con carril de radio $4R$ y $\omega=v/R$.</li>
+    <li><b>Ejemplo numérico</b> (propio; $R=0{,}5$ m, $v=2$ m/s, $\alpha=30^\circ$): $\vec\Omega=-4\,\vec\imath+1\,\vec k$ rad/s, $|\vec\Omega|\approx4{,}123$ rad/s; $\vec v_A\approx-0{,}433\,\vec\imath+3\,\vec\jmath-1{,}732\,\vec k$ m/s, $|\vec v_A|\approx3{,}491$ m/s.</li>
+  </ol>
+  {{fig:x3-solucion}}
+  <p><b>Resultado:</b> $\vec\Omega=-\tfrac vR\vec\imath+\tfrac v{4R}\vec k$, $|\vec\Omega|=\tfrac{\sqrt{17}}4\tfrac vR$; eje $y=0$, $z=-x/4$; $\vec v_A=v[-\tfrac{\cos\alpha}4\vec\imath+(1+\operatorname{sen}\alpha)\vec\jmath-\cos\alpha\,\vec k]$.</p>
+  <div class="recipe"><b>Receta:</b> punto fijo + contacto $\Rightarrow$ dirección de $\vec\Omega$. La velocidad conocida de un punto da su valor. Con $\vec\Omega$, cualquier velocidad es un producto vectorial desde el punto fijo.</div>
+  <div class="recipe"><b>Error típico:</b> tomar sólo $\vec\Omega=-\tfrac vR\vec\imath$, como si la base rodase en línea recta: se pierde la vuelta alrededor del poste y la componente $\vec\imath$ de $\vec v_A$. Otro: creer que el cono apoya toda la generatriz; sólo toca el suelo en $M$.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes, sentido de $\vec v$ y por qué $O$ y $M$ están quietos.</li><li><b>Apartado a):</b> $\vec\Omega$ vector y módulo.</li><li><b>Apartado b):</b> ecuación del eje.</li><li><b>Apartado c):</b> $\vec v_A$ en función de $\alpha$ y una comprobación.</li></ul>
+    <p>Escribe siempre el planteamiento (sistema, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

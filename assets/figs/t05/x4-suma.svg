@@ -1,0 +1,16 @@
+<svg class="fig" viewBox="0 0 330 270" width="100%" role="img" aria-label="Las tres rotaciones de Euler 4k, 7j y 5i+5k sumadas dan la rotacion omega">
+  <defs><marker id="max4suma" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx4suma" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx4suma" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx4suma" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx4suma" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx4suma" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="84.0" y1="205.0" x2="84.0" y2="145.0" stroke="var(--E)" stroke-width="3" fill="none" marker-end="url(#mpx4suma)"/>
+  <line x1="84.0" y1="145.0" x2="189.0" y2="145.0" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbx4suma)"/>
+  <line x1="189.0" y1="145.0" x2="151.5" y2="97.0" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgx4suma)"/>
+  <line x1="84.0" y1="205.0" x2="151.5" y2="97.0" stroke="var(--acc)" stroke-width="3.6" fill="none" marker-end="url(#max4suma)"/>
+  
+  <circle cx="84.0" cy="205.0" r="3.5" fill="var(--fg)"/>
+  <text x="76.0" y="219.0" class="sm bd" text-anchor="end">O</text>
+  <text x="78.0" y="179.0" class="sm bd" text-anchor="end" style="fill:var(--E)">ψ̇ = 4 k</text>
+  <text x="136.5" y="161.0" class="sm bd" text-anchor="middle" style="fill:var(--A)">θ̇ = 7 j</text>
+  <text x="180.2" y="139.0" class="sm bd" text-anchor="start" style="fill:var(--X)">φ̇ = 5 i + 5 k</text>
+  <text x="159.5" y="97.0" class="sm bd" text-anchor="start" style="fill:var(--acc)">ω = 5 i + 7 j + 9 k</text>
+  <text x="10" y="246" class="sm" text-anchor="start">ψ̇ sobre OZ, θ̇ sobre ON (= Oy), φ̇ sobre Oz.</text>
+  <text x="10" y="260" class="sm" text-anchor="start">4 k + 7 j + (5 i + 5 k) = ω; φ̇ = 5√2 k′.</text>
+</svg>

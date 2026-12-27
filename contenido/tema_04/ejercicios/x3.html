@@ -1,0 +1,48 @@
+<p class="enun">Un disco de radio $R$ rueda, sin deslizar, sobre un plano horizontal con velocidad angular de módulo $\omega$ y con una aceleración angular de módulo $\alpha$ y de sentido contrario al de la velocidad angular. Determinar: a) La base y ruleta del movimiento. b) La velocidad del punto $P$ de la periferia del disco en que ésta es máxima. c) La aceleración del centro instantáneo. d) La aceleración del punto $P$. (3,5 puntos.)</p>
+  {{fig:x3-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$R$, $\omega$ y $\alpha$ (módulos); el disco avanza hacia $+x$, luego gira en sentido horario y, al ser $\alpha$ contraria a $\omega$, <b>frena</b></li>
+      <li>Origen en el contacto $I$, $OX$ horizontal en el sentido de avance, $OY$ hacia arriba, $\vec k$ hacia el lector: $\vec\omega=-\omega\,\vec k$, $\dot{\vec\omega}=+\alpha\,\vec k$ ($\alpha\gt0$ es el módulo de la aceleración angular, de sentido contrario a $\vec\omega$)</li>
+      <li>Incógnitas: base y ruleta, $P$ y $\vec v_P$, $\vec a_I$ y $\vec a_P$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $v_P=\omega\,IP$ (U §3.2, p. 101)</li>
+      <li>Base: $\vec a_I=\vec v_s\times\vec\omega$ [3.2] (U §3.3, p. 105)</li>
+      <li>Base: $\vec a_P=\vec a_I+\dot{\vec\omega}\times\overrightarrow{IP}+\vec\omega\times(\vec\omega\times\overrightarrow{IP})$ $\Rightarrow$ con $\vec\omega\perp\overrightarrow{IP}$ el último término vale $-\omega^2\,\overrightarrow{IP}$ (U §3.10, p. 119)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $I$ centro instantáneo; $\vec v_s$ velocidad de sucesión; $\overrightarrow{IP}$ de $I$ al punto.</p></div>
+  <ol class="steps">
+    <li><b>Centro instantáneo.</b> Sin deslizar, el punto del disco que toca el suelo tiene la velocidad del suelo: cero. Ese punto es $I$.</li>
+    <li><b>a) Base y ruleta.</b> En el plano fijo, los sucesivos contactos forman la <b>recta del suelo</b>; en el disco, forman su borde:
+      <b>Base:</b> la recta $\boxed{y=0}$. <b>Ruleta:</b> la circunferencia de radio $R$ del disco.</li>
+    <li><b>b) Punto de velocidad máxima.</b> $v=\omega\,IP$ es proporcional a la distancia a $I$; el punto del borde más alejado es el diametralmente opuesto, el más alto, con $IP=2R$:
+      $$\vec v_P=-\omega\vec k\times2R\,\vec\jmath\ \Rightarrow\ \boxed{\vec v_P=2\omega R\,\vec\imath}\qquad(\vec k\times\vec\jmath=-\vec\imath)$$</li>
+    <li><b>c) Velocidad de sucesión.</b> El contacto está siempre bajo el centro, así que avanza como él:
+      $$\vec v_s=\vec v_O=\omega R\,\vec\imath$$
+      <span class="por">También por [3.1]: base recta ($1/\rho_b=0$) y ruleta de radio $R$ con centro del lado $-y$ de los ejes del libro ($\rho_r=-R$): $v_s=\omega/(1/R)=\omega R$.</span></li>
+    <li><b>Aceleración del centro instantáneo:</b>
+      $$\vec a_I=\vec v_s\times\vec\omega=\omega R\,\vec\imath\times(-\omega\,\vec k)\ \Rightarrow\ \boxed{\vec a_I=\omega^2R\,\vec\jmath}\qquad(\vec\imath\times\vec k=-\vec\jmath)$$
+      <span class="por">Va hacia el centro del disco y no depende de $\alpha$.</span></li>
+    <li><b>d) Los otros dos términos para $P$,</b> con $\overrightarrow{IP}=2R\,\vec\jmath$:
+      $$\dot{\vec\omega}\times\overrightarrow{IP}=\alpha\vec k\times2R\,\vec\jmath=-2\alpha R\,\vec\imath,\qquad -\omega^2\,\overrightarrow{IP}=-2\omega^2R\,\vec\jmath$$</li>
+    <li><b>Suma:</b>
+      $$\boxed{\vec a_P=-2\alpha R\,\vec\imath-\omega^2R\,\vec\jmath},\qquad |\vec a_P|=R\sqrt{4\alpha^2+\omega^4}$$
+      <span class="por">La componente $\vec\imath$ es contraria a $\vec v_P$: el disco frena ✓. La vertical es $\omega^2R$ y no $2\omega^2R$ porque se suma $\vec a_I=\omega^2R\,\vec\jmath$.</span></li>
+    <li><b>Comprobación desde el centro.</b> $\vec v_O=\omega R\,\vec\imath$ y el centro frena, $\Rightarrow$ $\vec a_O=-\alpha R\,\vec\imath$. Entonces
+      $$\vec a_P=\vec a_O+\alpha\vec k\times R\,\vec\jmath-\omega^2R\,\vec\jmath=-2\alpha R\,\vec\imath-\omega^2R\,\vec\jmath\ ✓$$</li>
+  </ol>
+  {{fig:x3-velocidades}}
+  {{fig:x3-aceleraciones}}
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X3">P</span>: $R=0{,}4$ m, $\omega=5$ rad/s, $\alpha=10$ rad/s$^2$. $v_P=2\omega R=4$ m/s; $a_I=\omega^2R=10$ m/s$^2$; $\vec a_P=-8\,\vec\imath-10\,\vec\jmath$ m/s$^2$, $|\vec a_P|\approx12{,}81$ m/s$^2$.</p>
+  <p><b>Resultado:</b> a) base: la recta del suelo; ruleta: la circunferencia del disco; b) $\vec v_P=2\omega R\,\vec\imath$ en el punto más alto; c) $\vec a_I=\omega^2R\,\vec\jmath$; d) $\vec a_P=-2\alpha R\,\vec\imath-\omega^2R\,\vec\jmath$, $|\vec a_P|=R\sqrt{4\alpha^2+\omega^4}$.</p>
+  <div class="recipe"><b>Receta:</b> en una rodadura, $I$ es el contacto. Velocidades con $\omega\,IP$; aceleraciones desde $I$ <b>sumando</b> $\vec a_I=\omega^2R$ hacia el centro, o desde el centro del disco con $\vec a_O=\dot\omega R$.</div>
+  <div class="recipe"><b>Error típico:</b> poner $\vec a_I=\vec0$ porque $\vec v_I=\vec0$: saldría $-2\omega^2R\,\vec\jmath$ en $P$, el doble. Otro: dibujar $\dot{\vec\omega}$ en el sentido de $\vec\omega$.</div>
+
+  <p class="tambien"><b>Es también el ejercicio 3.1 del libro:</b> mismo enunciado <span class="src" data-l="E" data-ref="U Ejercicio 3.1, p. 134 (sol. pp. 136-137)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Base y ruleta:</b> con el porqué (contacto sin deslizar): la recta y la circunferencia del disco.</li><li><b>Apartado b):</b> justificar que $P$ es el punto más alto ($IP=2R$) y $\vec v_P$ con su sentido.</li><li><b>Apartados c) y d):</b> $\vec a_I$ con dirección y sentido, y los tres sumandos de $\vec a_P$ con el módulo.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

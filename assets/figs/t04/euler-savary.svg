@@ -1,0 +1,29 @@
+<svg class="fig" viewBox="0 0 330 246" width="100%" role="img" aria-label="Formula de Euler-Savary: centros de curvatura de base, ruleta y de los perfiles conjugados fijo y movil">
+  <defs><marker id="maeulersavary" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbeulersavary" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmeulersavary" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgeulersavary" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpeulersavary" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfeulersavary" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 24.0 184.6 L 26.4 187.2 L 28.8 189.6 L 31.4 192.0 L 34.2 194.1 L 37.0 196.1 L 40.0 198.0 L 43.1 199.6 L 46.2 201.1 L 49.5 202.4 L 52.8 203.5 L 56.2 204.4 L 59.6 205.1 L 63.0 205.6 L 66.5 205.9 L 70.0 206.0 L 73.5 205.9 L 77.0 205.6 L 80.4 205.1 L 83.8 204.4 L 87.2 203.5 L 90.5 202.4 L 93.8 201.1 L 96.9 199.6 L 100.0 198.0 L 103.0 196.1 L 105.8 194.1 L 108.6 192.0 L 111.2 189.6 L 113.6 187.2 L 116.0 184.6" fill="none" stroke="var(--fg)" stroke-width="2.4"/>
+  <path d="M 17.4 193.9 L 20.7 195.4 L 24.0 196.8 L 27.4 198.2 L 30.8 199.4 L 34.2 200.6 L 37.7 201.6 L 41.2 202.5 L 44.8 203.3 L 48.3 204.0 L 51.9 204.6 L 55.5 205.1 L 59.1 205.5 L 62.7 205.8 L 66.4 205.9 L 70.0 206.0 L 73.6 205.9 L 77.3 205.8 L 80.9 205.5 L 84.5 205.1 L 88.1 204.6 L 91.7 204.0 L 95.2 203.3 L 98.8 202.5 L 102.3 201.6 L 105.8 200.6 L 109.2 199.4 L 112.6 198.2 L 116.0 196.8 L 119.3 195.4 L 122.6 193.9" fill="none" stroke="var(--mut)" stroke-width="2.2"/>
+  <path d="M 116.8 86.4 L 117.3 87.7 L 117.9 88.9 L 118.5 90.2 L 119.2 91.4 L 119.9 92.6 L 120.7 93.7 L 121.6 94.8 L 122.5 95.9 L 123.4 96.9 L 124.4 97.9 L 125.5 98.9 L 126.5 99.7 L 127.7 100.6 L 128.8 101.4 L 130.0 102.1 L 131.2 102.7 L 132.5 103.4 L 133.8 103.9 L 135.1 104.4 L 136.4 104.8 L 137.7 105.2 L 139.1 105.5 L 140.5 105.8 L 141.9 105.9 L 143.3 106.0 L 144.7 106.1 L 146.0 106.1 L 147.4 106.0 L 148.8 105.9 L 150.2 105.6" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+  <path d="M 112.4 87.3 L 113.4 88.5 L 114.5 89.6 L 115.5 90.8 L 116.6 91.9 L 117.7 92.9 L 118.8 94.0 L 120.0 95.0 L 121.2 96.0 L 122.4 96.9 L 123.6 97.9 L 124.8 98.8 L 126.1 99.6 L 127.4 100.5 L 128.7 101.3 L 130.0 102.1 L 131.3 102.8 L 132.7 103.6 L 134.1 104.2 L 135.5 104.9 L 136.9 105.5 L 138.3 106.1 L 139.7 106.7 L 141.1 107.2 L 142.6 107.7 L 144.1 108.1 L 145.5 108.6 L 147.0 109.0 L 148.5 109.3 L 150.0 109.6 L 151.5 109.9" fill="none" stroke="var(--acc)" stroke-width="2.0"/>
+  <line x1="30" y1="206" x2="190" y2="206" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="70" y1="206" x2="163.0" y2="44.9" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="74" y1="228" x2="134" y2="228" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbeulersavary)"/>
+  <text x="138" y="232" class="sm bd" text-anchor="start" style="fill:var(--A)">v<tspan dy="3" font-size="9">s</tspan><tspan dy="-3"></tspan></text>
+  <circle cx="70" cy="206" r="5" fill="var(--E)"/>
+  <circle cx="130.0" cy="102.1" r="4.5" fill="var(--fg)"/>
+  <circle cx="70" cy="146" r="3" fill="var(--fg)"/>
+  <circle cx="70" cy="86" r="3" fill="var(--mut)"/>
+  <circle cx="145.0" cy="76.1" r="3" fill="var(--fg)"/>
+  <circle cx="163.0" cy="44.9" r="3" fill="var(--acc)"/>
+  <text x="63" y="220" class="sm bd" text-anchor="end">I</text>
+  <text x="121.0" y="106.1" class="sm bd" text-anchor="end">P</text>
+  <text x="63" y="150" class="sm bd" text-anchor="end">C<tspan dy="3" font-size="9">b</tspan><tspan dy="-3"></tspan></text>
+  <text x="63" y="90" class="sm bd" text-anchor="end">C<tspan dy="3" font-size="9">r</tspan><tspan dy="-3"></tspan></text>
+  <text x="153.0" y="88.1" class="sm bd" text-anchor="start">C<tspan dy="3" font-size="9">f</tspan><tspan dy="-3"></tspan></text>
+  <text x="171.0" y="56.9" class="sm bd" text-anchor="start" style="fill:var(--acc)">C<tspan dy="3" font-size="9">m</tspan><tspan dy="-3"></tspan></text>
+  <text x="102" y="192" class="sm bd" text-anchor="start">φ</text>
+  <path d="M 100.0 206.0 A 30 30 0 0 0 85.0 180.0" fill="none" stroke="var(--mut)" stroke-width="1.3"/>
+  <text x="108.0" y="168.0" class="sm bd" text-anchor="start">r</text>
+  <text x="196" y="112" class="sm bd" text-anchor="start">1/ρ<tspan dy="3" font-size="9">b</tspan><tspan dy="-3"> − 1/ρ</tspan><tspan dy="3" font-size="9">r</tspan><tspan dy="-3"> =</tspan></text>
+  <text x="196" y="128" class="sm bd" text-anchor="start">sen φ [1/(r+ρ<tspan dy="3" font-size="9">f</tspan><tspan dy="-3">)</tspan></text>
+  <text x="196" y="144" class="sm bd" text-anchor="start">− 1/(r+ρ<tspan dy="3" font-size="9">m</tspan><tspan dy="-3">)]</tspan></text>
+</svg>

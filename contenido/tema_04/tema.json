@@ -1,0 +1,1482 @@
+{
+ "num": 4,
+ "kick": "Bloque 3 · Tema 4",
+ "titulo": "Movimiento plano",
+ "descripcion": "Movimiento de un sólido cuyos puntos se mueven en planos paralelos: centro instantáneo de rotación, base y ruleta, velocidad de sucesión y aceleración del centro instantáneo, método de Hartman, perfiles conjugados, Euler-Savary y polo de aceleraciones.",
+ "chips": [
+  "Libro oficial: Artés, Mecánica, cap. 3, §3.1-3.11 (pp. 97-124)",
+  "Ejercicios de examen real: 6 problemas distintos (8 convocatorias) y 5 preguntas de teoría",
+  "Ejercicios del libro (fin de capítulo): 3.1 y 3.3 son los problemas X3 y X6; el 3.2 propio (los 3.4 y 3.5 son del tema 5)",
+  "Ejemplos propios: polo de aceleraciones de la rueda que frena, más numéricos",
+  "⏱ ruta rápida ~3 h · completa ~6 h"
+ ],
+ "pie": "Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U.",
+ "titulo_pagina": "Mecánica I · Tema 4 Movimiento plano",
+ "archivo": "tema_04_movimiento_plano.html",
+ "examenes_requeridos": [
+  "Examen Junio 2010 (2ª semana) P-1",
+  "Examen Junio 2011 (1ª semana) P-2",
+  "Examen Septiembre 2012 (reserva) P-1",
+  "Examen Septiembre 2013 (ordinaria) P-2",
+  "Examen Septiembre 2013 (reserva) P-1",
+  "Examen Junio 2014 (1ª semana) P-2",
+  "Examen Junio 2014 (2ª semana) P-2",
+  "Examen Junio 2015 (1ª semana) P-1",
+  "Examen Septiembre 2017 (reserva) P-2",
+  "Examen Junio 2018 (1ª semana) P-3",
+  "Examen Junio 2019 (2ª semana) P-2",
+  "Examen Septiembre 2023 (ordinaria) P-1",
+  "Examen Septiembre 2023 (ordinaria) P-2"
+ ],
+ "figuras": {
+  "plano-omega": {
+   "w": "330",
+   "h": "200",
+   "label": "Movimiento plano: plano fijo pi, rotación perpendicular y velocidades contenidas en el plano",
+   "pie": "Plano $\\pi$ que se mantiene fijo: la rotación instantánea $\\vec\\omega$ (morado) es <b>perpendicular</b> a él y las velocidades de todos los puntos (aquí $\\vec v_O$ y $\\vec v_P=\\vec v_O+\\vec\\omega\\times\\overrightarrow{OP}$) están <b>contenidas</b> en $\\pi$. Un punto $Q$ de la perpendicular al plano por $O$ tiene la misma velocidad que $O$, porque $\\vec\\omega\\times\\overrightarrow{OQ}=\\vec0$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (figs. 3.1-3.3 de U, pp. 97-99)",
+    "txt": "P"
+   }
+  },
+  "cir-dos-velocidades": {
+   "w": "330",
+   "h": "262",
+   "label": "Centro instantaneo de rotacion como corte de las perpendiculares a las velocidades de dos puntos",
+   "pie": "Si se conocen las <b>direcciones</b> de las velocidades de dos puntos $A$ y $B$ de la figura, el centro instantáneo $I$ está en el corte de las <b>perpendiculares</b> a ellas por $A$ y por $B$. Desde $I$ el movimiento es una rotación pura: $\\vec v_P=\\vec\\omega\\times\\overrightarrow{IP}$, de módulo $\\omega\\,IP$ y perpendicular a $IP$; por eso $v_A\\lt v_B$ si $IA\\lt IB$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §3.2, pp. 100-102)",
+    "txt": "P"
+   }
+  },
+  "base-ruleta": {
+   "w": "330",
+   "h": "238",
+   "label": "Base fija y ruleta movil que rueda sobre ella sin deslizar, con el centro instantaneo I",
+   "pie": "La <b>base</b> (negro) es el lugar de los centros instantáneos en el plano fijo y la <b>ruleta</b> (gris) el lugar de los mismos puntos en el plano móvil. La ruleta rueda sobre la base sin deslizar; en cada instante el punto de contacto $I$ es el centro instantáneo (velocidad nula) y su posición avanza sobre la base con la <b>velocidad de sucesión</b> $\\vec v_s$ (naranja). En trazos, la ruleta un instante después, con contacto en $I_1$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (figs. 3.4-3.5 de U, pp. 100-101)",
+    "txt": "P"
+   }
+  },
+  "velocidad-sucesion": {
+   "w": "330",
+   "h": "206",
+   "label": "Velocidad de sucesion del centro instantaneo: arcos iguales sobre base y ruleta y radios de curvatura",
+   "pie": "Una ruleta de radio pequeño rueda dentro de una base cóncava. Los <b>ejes</b> son los del libro: origen en $I$, $x$ según $\\vec v_s$, $z$ según $\\vec\\omega$ (hacia dentro del papel, símbolo ⊗) e $y=z\\times x$ hacia abajo. Radios de curvatura con signo: positivo si el centro está del lado $+y$ (aquí $\\rho_b\\lt0$ y $\\rho_r\\lt0$). Al rodar, el arco $\\widehat{II_1}$ sobre la base y el correspondiente sobre la ruleta son iguales (a $\\Delta s$), y el ángulo girado por el plano móvil es $\\Delta\\theta=\\Delta\\alpha_b-\\Delta\\alpha_r$, de donde sale $\\omega=v_s\\,(1/\\rho_b-1/\\rho_r)$ [3.1]. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.6a de U, p. 104)",
+    "txt": "P"
+   }
+  },
+  "aceleracion-cir": {
+   "w": "330",
+   "h": "238",
+   "label": "Aceleracion del centro instantaneo de rotacion: perpendicular a la tangente comun y hacia la ruleta",
+   "pie": "Caso de una rueda que rueda sobre una recta ($\\rho_b=\\infty$): el contacto $I$ tiene <b>velocidad nula</b> pero <b>aceleración no nula</b>, $\\vec a_I=\\vec v_s\\times\\vec\\omega$ [3.2], de módulo $\\omega v_s$, perpendicular a la tangente común y dirigida hacia el lado de la ruleta (aquí, hacia el centro de la rueda, donde $\\omega v_s=\\omega^2R$). Con $\\omega$ horaria y $\\vec v_s$ hacia la derecha, $\\vec v_s\\times\\vec\\omega$ apunta hacia arriba.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.6b de U, p. 104, y [3.2], p. 105)",
+    "txt": "P"
+   }
+  },
+  "hartman": {
+   "w": "330",
+   "h": "252",
+   "label": "Metodo de Hartman: relacion entre la velocidad de A, el radio de curvatura de su trayectoria y la velocidad de sucesion",
+   "pie": "Si $A$ describe una trayectoria de centro de curvatura $C$ y radio $\\rho$, y $I$ es el centro instantáneo, los triángulos semejantes $AA'C$ e $IMC$ (con $IM\\parallel AA'$) dan $\\dfrac{ds}{ds_I\\cos\\varphi}=\\dfrac{\\rho}{IC}$, con $IC=\\rho-r$ y $r=IA$. Dividiendo por $dt$: $v_A/(v_s\\cos\\varphi)=\\rho/(\\rho-r)$ [3.3], donde $\\varphi$ es el ángulo entre la tangente común (dirección de $\\vec v_s$) y $IM$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.10 de U, p. 108, y [3.3], p. 109)",
+    "txt": "P"
+   }
+  },
+  "perfiles-conjugados": {
+   "w": "330",
+   "h": "246",
+   "label": "Perfiles conjugados fijo y movil en contacto en P: tangentes entre si y perpendiculares a IP",
+   "pie": "Dos curvas, una fija y otra móvil, que permanecen en contacto sin penetrarse ni separarse. En el punto de contacto $P$ son <b>tangentes</b> y su normal común es la recta $IP$; la velocidad de deslizamiento $\\vec v_P=\\vec\\omega\\times\\overrightarrow{IP}$ (naranja) va según la tangente común. Si cortan a la base y a la ruleta en $C$ y $C'$, en esos puntos la velocidad de deslizamiento es nula (allí el contacto es el centro instantáneo). No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.12 de U, p. 110)",
+    "txt": "P"
+   }
+  },
+  "euler-savary": {
+   "w": "330",
+   "h": "246",
+   "label": "Formula de Euler-Savary: centros de curvatura de base, ruleta y de los perfiles conjugados fijo y movil",
+   "pie": "Base (negro) y ruleta (gris) tangentes en $I$ con centros de curvatura $C_b$ y $C_r$ sobre la normal. Los perfiles conjugados (fijo en negro, móvil en azul) se tocan en $P$, de coordenadas polares $(r,\\varphi)$ respecto a $I$; sus centros de curvatura $C_f$ y $C_m$ están sobre la normal común $IP$, y $\\rho_f$, $\\rho_m$ se miden desde $P$. Euler-Savary [3.5] relaciona las curvaturas de los cuatro. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.18 de U, p. 117, y [3.5], p. 118)",
+    "txt": "P"
+   }
+  },
+  "polo-aceleraciones": {
+   "w": "330",
+   "h": "258",
+   "label": "Polo de aceleraciones y circunferencias de las inflexiones y de las inversiones de un disco que rueda y frena",
+   "pie": "Disco que rueda sobre una recta y <b>frena</b> (datos del ejercicio X3 con $R=0{,}4$ m, $\\omega=5$ rad/s, $\\alpha=10$ rad/s$^2$; $v_s=\\omega R=2$ m/s; escala: $150$ px por m). La circunferencia de las <b>inflexiones</b> (azul, $a_n=0$) pasa por $I$ y por el centro del disco, que va en línea recta, y tiene diámetro $v_s/\\omega=0{,}4$ m. La de las <b>inversiones</b> (verde, $a_t=0$) tiene diámetro $\\omega v_s/\\dot\\omega=1$ m y queda <b>detrás</b> de $I$ porque el disco frena. Se cortan en $I$ y en el <b>polo de aceleraciones</b> $O$ (naranja), el único punto del sólido con $\\vec a=\\vec0$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.19 de U, p. 118, con los datos del ejercicio X3)",
+    "txt": "P"
+   }
+  },
+  "cinema-velocidades": {
+   "w": "330",
+   "h": "248",
+   "label": "Cinema de velocidades: el triangulo abc es semejante al ABC girado 90 grados",
+   "pie": "A la izquierda, un sólido con centro instantáneo $I$ y rotación $\\omega$ (antihoraria): $v_A=\\omega\\,IA$, $v_B=\\omega\\,IB$, $v_C=\\omega\\,IC$, cada una perpendicular a su radio. A la derecha, el <b>cinema</b>: desde un polo $o$ se llevan vectores equipolentes a esas velocidades y sus extremos $a,b,c$ forman un triángulo <b>semejante al $ABC$, de razón $\\omega$ (a la escala elegida) y girado $90^\\circ$</b>. Los lados del cinema son las velocidades relativas: $\\overrightarrow{ac}=\\vec v_C-\\vec v_A$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.20 de U, p. 122)",
+    "txt": "P"
+   }
+  },
+  "cinema-aceleraciones": {
+   "w": "330",
+   "h": "258",
+   "label": "Cinema de aceleraciones: triangulo semejante al del solido, de razon raiz de omega a la cuarta mas omega punto al cuadrado, girado un angulo constante",
+   "pie": "Con origen en el polo de aceleraciones $O$, la aceleración de cada punto es $\\vec a_P=\\dot{\\vec\\omega}\\times\\overrightarrow{OP}+\\vec\\omega\\times(\\vec\\omega\\times\\overrightarrow{OP})$: sus dos componentes son proporcionales a $OP$, así que $|\\vec a_P|=OP\\sqrt{\\omega^4+\\dot\\omega^2}$ y forma con $PO$ (desde la recta que va de $P$ al polo) el mismo ángulo $\\alpha=\\operatorname{arctg}\\,(\\dot\\omega/\\omega^2)$ para todos los puntos (aquí $\\omega^2=1$, $\\dot\\omega=0{,}6$). El cinema de aceleraciones es entonces un triángulo <b>semejante</b> al del sólido, de razón $\\sqrt{\\omega^4+\\dot\\omega^2}$ y girado $\\alpha$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.21b de U, p. 123, y p. 124)",
+    "txt": "P"
+   }
+  },
+  "x1-planteamiento": {
+   "w": "330",
+   "h": "244",
+   "label": "Varilla AB apoyada en una pared vertical y en el suelo, con B moviendose con velocidad constante",
+   "pie": "Datos: la varilla $AB$ de longitud $L$ apoya su extremo $A$ en la pared y su extremo $B$ en el suelo; $B$ se mueve con velocidad constante $v$ (azul, alejándose de la pared). Ejes fijos $OXY$ con origen en la esquina; $P$ (naranja) es el punto medio y $d=OB$. Incógnitas: la trayectoria de $P$ y su velocidad cuando $B$ está a distancia $d\\lt L$ de la pared.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x1-solucion": {
+   "w": "330",
+   "h": "244",
+   "label": "Escalera: centro instantaneo I, rectangulo OAIB y trayectoria circular del punto medio con su velocidad",
+   "pie": "Con $L=5$ m, $d=3$ m y $v=2$ m/s (ejemplo propio): el centro instantáneo $I$ está en el corte de las normales a las trayectorias de $A$ (la horizontal por $A$) y de $B$ (la vertical por $B$), y $OAIB$ es un rectángulo cuyas diagonales miden $L$ y se cortan en $P$. Por eso $P$ está siempre a $L/2$ de $O$ (circunferencia morada) y $\\vec v_P$ (verde, $|\\vec v_P|=1{,}25$ m/s) es tangente a ella, perpendicular a $IP$. Escala de velocidades: $26$ px por m/s.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X1",
+    "txt": "P"
+   }
+  },
+  "x2-planteamiento": {
+   "w": "330",
+   "h": "214",
+   "label": "Rodillo de radio R/2 entre dos cilindros concentricos de radios R y 2R que giran en sentidos opuestos",
+   "pie": "Datos: dos cilindros concéntricos de centro $O_1$, el interior de radio $R$ con $3\\omega$ en sentido horario y el exterior de radio $2R$ con $2\\omega$ en sentido antihorario (morado); entre ambos el rodillo, de radio $R/2$ y centro $O$, que toca a los dos en $M$ y $N$ (alineados con $O_1$ y $O$). Se supone que el rodillo <b>rueda sin deslizar</b> sobre ambos. Ejes: $\\vec u_r$ de $O_1$ hacia $O$, $\\vec u_\\theta$ perpendicular (antihorario). Incógnitas: la rotación instantánea del rodillo y $\\vec v_O$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x2-perfil": {
+   "w": "330",
+   "h": "236",
+   "label": "Perfil lineal de velocidades en el diametro MN del rodillo con el centro instantaneo I",
+   "pie": "El rodillo, visto con su diámetro $MN$ (de longitud $R$) horizontal: $\\vec v_M=-3\\omega R\\,\\vec u_\\theta$ (hacia abajo) y $\\vec v_N=+4\\omega R\\,\\vec u_\\theta$ (hacia arriba). Las velocidades de los puntos de un diámetro varían linealmente (trazo discontinuo); el punto donde cambian de sentido es el centro instantáneo $I$, a $3R/7$ de $M$, y en el centro $O$ resulta $\\vec v_O=\\tfrac12\\omega R\\,\\vec u_\\theta$ (naranja). Escala vertical: $16$ px por unidad de $\\omega R$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X2",
+    "txt": "P"
+   }
+  },
+  "x3-planteamiento": {
+   "w": "330",
+   "h": "226",
+   "label": "Disco de radio R que rueda sin deslizar con velocidad angular y aceleracion angular de sentidos contrarios",
+   "pie": "Datos: disco de radio $R$ que rueda <b>sin deslizar</b> sobre el suelo hacia $+x$ con velocidad angular de módulo $\\omega$ (morado, sentido horario) y aceleración angular de módulo $\\alpha$ y sentido contrario, antihorario (verde): el disco frena. Origen en el contacto $I$, $x$ en el sentido de avance, $y$ hacia arriba, $\\vec k$ hacia el lector ($\\vec\\omega=-\\omega\\vec k$, $\\dot{\\vec\\omega}=+\\alpha\\vec k$). Incógnitas: base y ruleta, el punto $P$ de la periferia de velocidad máxima y su velocidad, $\\vec a_I$ y $\\vec a_P$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x3-velocidades": {
+   "w": "330",
+   "h": "240",
+   "label": "Velocidades del centro y del punto mas alto de un disco que rueda sin deslizar",
+   "pie": "Velocidades con el ejemplo propio ($R=0{,}4$ m, $\\omega=5$ rad/s; escala de $20$ px por m/s). El contacto $I$ no se mueve; $\\vec v_O=\\omega R$ (verde) y $\\vec v_P=\\omega\\cdot IP=2\\omega R$ (azul) son horizontales, porque $\\vec v\\perp\\overrightarrow{IP}$, y la de $P$ es la máxima porque $P$ es el punto más alejado de $I$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X3",
+    "txt": "P"
+   }
+  },
+  "x3-aceleraciones": {
+   "w": "330",
+   "h": "240",
+   "label": "Aceleracion del centro instantaneo y del punto mas alto de un disco que rueda y frena",
+   "pie": "Aceleraciones con el ejemplo propio ($R=0{,}4$ m, $\\omega=5$ rad/s, $\\alpha=10$ rad/s$^2$; escala de $4$ px por m/s$^2$). $\\vec a_I=\\omega^2R\\,\\vec\\jmath$ (azul) apunta al centro. En $P$, $\\vec a_P=\\vec a_I+\\dot{\\vec\\omega}\\times\\overrightarrow{IP}-\\omega^2\\overrightarrow{IP}$: la componente horizontal $-2\\alpha R=-8$ m/s$^2$ (hacia atrás: el disco frena) y la vertical $-\\omega^2R=-10$ m/s$^2$ (hacia el centro).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X3",
+    "txt": "P"
+   }
+  },
+  "x4-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Varilla AB de longitud L cuyos extremos recorren los ejes OX y OY, con ejes fijos y ejes moviles ligados a ella",
+   "pie": "Datos: la varilla $AB$, de longitud $L$, se mueve con $A$ sobre $OX$ y $B$ sobre $OY$; se dibuja con $\\theta=\\widehat{OAB}=35^\\circ$. Ejes fijos $OXY$ y ejes móviles $AX'Y'$ <b>ligados a la varilla</b> (origen en $A$, $AX'$ de $A$ hacia $B$, $AY'$ perpendicular hacia el lado de $I$). Incógnitas: la polar fija o base y la polar móvil o ruleta.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x4-solucion": {
+   "w": "330",
+   "h": "244",
+   "label": "Base y ruleta de la varilla cuyos extremos recorren los ejes: circunferencia de radio L y circunferencia de diametro AB",
+   "pie": "El centro instantáneo $I$ es el corte de las normales a las trayectorias (vertical por $A$ y horizontal por $B$), de modo que $OAIB$ es un rectángulo y $OI=AB=L$: la <b>base</b> (negro) es la circunferencia de centro $O$ y radio $L$. Visto desde la varilla, $\\widehat{AIB}=90^\\circ$, luego $I$ está en la circunferencia de <b>diámetro $AB$</b>: la <b>ruleta</b> (azul). Es tangente a la base en $I$ y rueda por dentro de ella.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X4",
+    "txt": "P"
+   }
+  },
+  "x5-planteamiento": {
+   "w": "330",
+   "h": "226",
+   "label": "Varilla AB que pasa siempre por el punto O de una circunferencia mientras su extremo A recorre la circunferencia",
+   "pie": "Datos: circunferencia de radio $R$ y centro $C$; la varilla $AB$ (con $AB\\gt2R$) pasa siempre por el punto fijo $O$ de la circunferencia y su extremo $A$ la recorre. Ejes fijos con origen en $O$ y $OX$ hacia $C$; $\\varphi$ es el ángulo de $OA$ con $OX$ (aquí $30^\\circ$). Ejes móviles $AX'Y'$ ligados a la varilla ($AX'$ de $A$ hacia $O$). Incógnitas: base (polar fija) y ruleta (polar móvil).",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x5-solucion": {
+   "w": "330",
+   "h": "226",
+   "label": "Base y ruleta de la varilla que pasa por O con A sobre la circunferencia: I es el punto diametralmente opuesto a A",
+   "pie": "$I$ es el corte de la normal en $A$ (el radio $AC$) y de la normal en $O$ (la perpendicular a la varilla, porque ahí la varilla solo puede deslizar). Como $\\widehat{AOI}=90^\\circ$ y $A$, $C$, $I$ están alineados, $AI$ es un <b>diámetro</b>: $I$ es el punto diametralmente opuesto a $A$. Por eso la <b>base</b> es la propia circunferencia (centro $C$, radio $R$) y la <b>ruleta</b> la circunferencia de centro $A$ y radio $AI=2R$ (azul, solo se dibuja el arco próximo a $I$).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X5",
+    "txt": "P"
+   }
+  },
+  "x6-planteamiento": {
+   "w": "330",
+   "h": "244",
+   "label": "Varilla AB siempre tangente a una circunferencia fija con su extremo A sobre una recta tangente",
+   "pie": "Datos: circunferencia fija de radio $R$ y centro $C$, tangente en $O$ a la recta $Ox$; el extremo $A$ de la varilla recorre esa recta y la varilla $AB$ es siempre tangente a la circunferencia (en $T$, que cambia de posición). Ejes fijos $Oxy$ con origen en $O$; $\\varphi$ es el ángulo de $CT$ con la horizontal (aquí $30^\\circ$); ejes móviles $AXY$ ligados a la varilla ($AX$ de $A$ hacia $T$). Incógnitas: base y ruleta.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "x6-solucion": {
+   "w": "330",
+   "h": "244",
+   "label": "Base y ruleta de la varilla tangente a una circunferencia: dos parabolas iguales tangentes en I",
+   "pie": "El centro instantáneo $I$ es el corte de la vertical por $A$ (normal a la recta) y de la recta $CT$ (normal en el contacto). Como $IC=IA$, $I$ equidista del punto $C$ y de la recta $Ox$: la <b>base</b> (negro) es la <b>parábola</b> de foco $C$ y directriz $Ox$, $x^2=2R(y-R/2)$. Vista desde la varilla es la misma parábola con foco $A$, $X^2=2R(Y+R/2)$ (azul): la <b>ruleta</b>. Son tangentes en $I$. Con $\\varphi=30^\\circ$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio X6",
+    "txt": "P"
+   }
+  },
+  "e2-planteamiento": {
+   "w": "330",
+   "h": "224",
+   "label": "Espiral logaritmica que rueda sobre una recta: base recta, ruleta espiral de polo O y centro instantaneo I",
+   "pie": "Datos: la <b>base</b> es una recta (el eje $x$) y la <b>ruleta</b> una espiral logarítmica $r=Re^{k\\theta}$ de polo $O$ que rueda sobre ella sin deslizar; $I$ es el contacto (centro instantáneo). Se dibuja con $k=0{,}5$ y $R=1$ (tangente a la base en $I$). Incógnitas: el ángulo $\\alpha$ que forma el radio polar $IO$ con la tangente a las curvas en $I$ y la trayectoria del polo $O$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio, como se haría en el examen",
+    "txt": "P"
+   }
+  },
+  "e2-solucion": {
+   "w": "330",
+   "h": "224",
+   "label": "Trayectoria del polo de la espiral: una recta que forma con la base el angulo beta, con tangente de beta igual a k",
+   "pie": "Con $k=0{,}5$ y $R=1$: el radio $IO$ forma con la base el ángulo constante $\\alpha=\\operatorname{arctg}(1/k)\\approx63{,}4^\\circ$, y como $\\vec v_O\\perp IO$ tiene siempre la dirección que forma con la base $\\beta=90^\\circ-\\alpha\\approx26{,}6^\\circ$ ($\\operatorname{tg}\\beta=k$). La trayectoria del polo es la <b>recta</b> $y=kx$ (verde) que pasa por el punto $V$ al que tiende el contacto cuando $r\\to0$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio con los valores del cálculo verificado del ejercicio E2",
+    "txt": "P"
+   }
+  },
+  "hartman-dos-puntos": {
+   "w": "330",
+   "h": "292",
+   "label": "Metodo de Hartman con las trayectorias de dos puntos A y B: construccion de la velocidad de sucesion",
+   "pie": "Construcción con dos puntos. (1) $I$ es el corte de las normales $AC_A$ y $BC_B$. (2) Las paralelas por $I$ a $\\vec v_A$ y $\\vec v_B$ cortan (verde) a las rectas que unen el extremo de cada velocidad con su centro de curvatura en $M_2$ y $M_1$. (3) Las paralelas por $M_2$ y $M_1$ a $AC_A$ y $BC_B$ se cortan en el extremo de $\\vec v_s$ (azul). Los valores son coherentes: $\\vec v_s=(1{,}2;\\,0{,}15)$ y cada punto cumple [3.3]. No está a escala de la trayectoria real.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (fig. 3.11 de U, p. 109)",
+    "txt": "P"
+   }
+  }
+ },
+ "bloques": [
+  {
+   "t": "parte",
+   "archivo": "en5.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "decide.html"
+  },
+  {
+   "t": "h2",
+   "id": "s1",
+   "n": "1",
+   "titulo": "El movimiento plano: la rotación es perpendicular al plano",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.1, pp. 97-100",
+    "txt": "U p.97"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s1.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Antes de empezar: las matemáticas que vas a usar",
+   "html": [
+    "<p>Casi todo el tema es <b>geometría con vectores en un plano</b>. Necesitas: el <b>producto vectorial</b> $\\vec a\\times\\vec b$ (perpendicular a ambos, módulo $|\\vec a||\\vec b|\\operatorname{sen}\\varphi$, sentido de la mano derecha; no es conmutativo); la velocidad de un punto de un sólido, $\\vec v_B=\\vec v_A+\\vec\\omega\\times\\overrightarrow{AB}$, y la aceleración $\\vec a_P=\\vec a_O+\\dot{\\vec\\omega}\\times\\overrightarrow{OP}+\\vec\\omega\\times(\\vec\\omega\\times\\overrightarrow{OP})$ (tema 2); derivar posiciones respecto al tiempo (regla de la cadena y derivación implícita) para pasar de coordenadas a velocidades; y <b>eliminar un parámetro</b> entre dos coordenadas (con $\\cos^2\\theta+\\operatorname{sen}^2\\theta=1$ o $1+\\operatorname{tg}^2\\varphi=1/\\cos^2\\varphi$) para obtener la ecuación de una curva. Un poco de geometría elemental (ángulo inscrito, tangentes a una circunferencia, parábola) ahorra muchas cuentas.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Prerrequisitos (explicación propia)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: una hoja de papel que se desliza sobre la mesa",
+   "html": [
+    "<p>Pon una hoja sobre la mesa y muévela como quieras sin levantarla: un lápiz clavado en cualquier punto de la hoja dibuja una curva sobre la mesa, y todos los puntos de la hoja se mueven en planos <b>paralelos</b> al de la mesa. Eso es un <b>movimiento plano</b>: basta estudiar un solo plano (el de la hoja). Su gran ventaja es que, <b>en cada instante, la hoja gira como si estuviera clavada en un punto</b> (el «alfiler» del que hablamos en la sección siguiente). Un sistema articulado, una escalera que resbala o una rueda que rueda sin deslizar son movimientos planos.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.1, p. 97",
+    "txt": "U p.97"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Movimiento plano",
+   "html": [
+    "<p>Un sistema indeformable ejecuta un <b>movimiento plano</b> cuando la distancia de cada uno de sus puntos a un cierto plano fijo en el espacio permanece constante. Es equivalente a decir que todos los puntos se mueven en <b>planos paralelos</b>, o que un cierto plano del sistema coincide consigo mismo en todo instante. Se estudia el plano $\\pi$ en el que se mueve la «hoja».</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.1, p. 97",
+    "txt": "U p.97"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Tres consecuencias que se usan siempre",
+   "html": [
+    "<ol><li><b>Las velocidades de todos los puntos del plano están en el plano.</b> Si un punto tuviese componente perpendicular, saldría del plano.</li><li><b>La rotación instantánea $\\vec\\omega$ es perpendicular al plano.</b> Con $\\vec v_O=v_x\\vec\\imath+v_y\\vec\\jmath$ y $\\vec\\omega=(\\omega_x,\\omega_y,\\omega_z)$, en un punto $P(x,y,0)$ del plano: $\\vec v_P=\\vec v_O+\\vec\\omega\\times\\vec r$ tiene componente $\\vec k$ igual a $\\omega_xy-\\omega_yx$, que debe ser nula <b>para todo punto</b>; luego $\\omega_x=\\omega_y=0$ y solo queda $\\omega_z$.</li><li><b>Todos los puntos de una perpendicular al plano tienen la misma velocidad:</b> $\\vec\\omega\\times\\overrightarrow{OP}=\\vec0$ porque $\\vec\\omega\\parallel\\overrightarrow{OP}$.</li></ol>",
+    "<p>Por tanto en el plano $\\vec\\omega=\\omega\\,\\vec k$ con un único escalar $\\omega$ (positivo si gira en sentido antihorario) y todo lo que se pide es <b>escalar o con vectores del plano</b>.</p>",
+    "<p><b>Recíproco</b> (U lo demuestra en la p. 99): si las velocidades de <b>tres puntos no alineados</b> de un sistema indeformable son vectores situados en el plano que esos puntos determinan, el movimiento es plano. Idea: restando $\\vec v_A$ el sistema gira alrededor de $A$ con una $\\vec\\omega$ perpendicular al plano $ABC$ (porque $\\vec v_B-\\vec v_A$ y $\\vec v_C-\\vec v_A$ están en él), y entonces todas las velocidades son perpendiculares a $\\vec\\omega$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> la velocidad de un punto de un sólido, $\\vec v_P=\\vec v_O+\\vec\\omega\\times\\overrightarrow{OP}$ (tema 2); aquí solo se exige que $\\vec v_P$ no salga del plano.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.1, pp. 97-99",
+    "txt": "U p.98"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "plano-omega"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cómo se calcula $\\omega$ a partir de dos velocidades",
+   "html": [
+    "<p>Si se conocen las velocidades de dos puntos $A$ y $B$ del sólido, su diferencia es una velocidad relativa de giro:</p>",
+    "$$\\vec v_B'=\\vec v_B-\\vec v_A=\\overrightarrow{BA}\\times\\vec\\omega\\ \\Rightarrow\\ |\\vec\\omega|=\\frac{|\\vec v_B'|}{|\\overrightarrow{BA}|}$$",
+    "<p>donde $\\vec v_B'\\perp\\overrightarrow{AB}$ siempre, porque $\\vec\\omega\\perp\\pi$. <b>Ojo:</b> es la diferencia de velocidades entre $|AB|$, no la velocidad de un punto entre su distancia al otro.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\vec v_B=\\vec v_A+\\vec\\omega\\times\\overrightarrow{AB}$ (base); $\\overrightarrow{AB}=-\\overrightarrow{BA}$ y se pasa $\\vec v_A$ al primer miembro.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.1, pp. 99-100",
+    "txt": "U p.100"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo",
+   "html": [
+    "<p>Una barra $AB$ de $2$ m, con $B$ justo encima de $A$, tiene $\\vec v_A=3\\,\\vec\\imath$ m/s y $\\vec v_B=1\\,\\vec\\imath$ m/s. La diferencia es $\\vec v_B-\\vec v_A=-2\\,\\vec\\imath$ m/s, perpendicular a $AB$ como debe ser, y</p>",
+    "$$\\omega=\\frac{|\\vec v_B-\\vec v_A|}{AB}=\\frac{2}{2}=1\\ \\text{rad/s}\\quad(\\text{antihorario, porque }3-2\\omega=1\\text{ con }\\vec\\omega=\\omega\\vec k)$$"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.1, p. 100)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Dividir la velocidad de <b>un</b> punto entre la distancia al otro punto ($\\omega=v_B/AB=0{,}5$ en el ejemplo, mal): solo vale si el otro punto está en reposo. Y poner $\\vec\\omega$ en el plano: es siempre perpendicular a él.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Una escalera resbala en un plano vertical. ¿Qué dirección tiene su $\\vec\\omega$?",
+     "a": "Perpendicular al plano en el que se mueve (horizontal, entrando o saliendo de la pared): $\\vec\\omega=\\omega\\vec k$."
+    },
+    {
+     "q": "Dos puntos $A$ y $B$ a $0{,}5$ m de distancia tienen velocidades $\\vec v_A=2\\,\\vec\\imath$ y $\\vec v_B=3\\,\\vec\\imath$ m/s y $\\overrightarrow{AB}$ es vertical. ¿Cuánto vale $|\\omega|$?",
+     "a": "$|\\omega|=|\\vec v_B-\\vec v_A|/AB=1/0{,}5=2$ rad/s."
+    },
+    {
+     "q": "¿Por qué los puntos de una perpendicular al plano tienen la misma velocidad?",
+     "a": "Porque $\\vec\\omega\\times\\overrightarrow{OP}=\\vec0$ cuando $\\overrightarrow{OP}\\parallel\\vec\\omega$; el término de giro no suma nada."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s2",
+   "n": "2",
+   "titulo": "Centro instantáneo de rotación, base y ruleta",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.2, pp. 100-102",
+    "txt": "U p.100"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s2.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: un alfiler que cambia de sitio",
+   "html": [
+    "<p>Como $\\vec\\omega\\perp\\pi$, en cada instante hay <b>un punto del plano con velocidad nula</b>: es como si la hoja estuviera clavada con un alfiler en él y girase alrededor. Un instante después el alfiler está en otro punto. Cuando una rueda rueda sin deslizar, el alfiler es el punto de contacto con el suelo: ese punto del neumático está un instante quieto. Si encuentras ese punto, cada velocidad es «solo» una rotación: perpendicular a la recta que lo une con el punto y proporcional a la distancia.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.2, p. 100",
+    "txt": "U p.100"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Centro instantáneo de rotación $I$, base y ruleta",
+   "html": [
+    "<p>Como $\\vec v\\cdot\\vec\\omega=0$ (el segundo invariante), no hay deslizamiento en la dirección de $\\vec\\omega$: el movimiento es en cada instante una <b>rotación pura</b> alrededor del eje instantáneo de rotación. El <b>centro instantáneo de rotación</b> $I$ es el punto en el que ese eje corta al plano: es el único punto con velocidad nula (si hubiera otro, el sistema estaría inmóvil). Los ejes instantáneos generan dos superficies cilíndricas, el <b>axoide fijo</b> y el <b>axoide móvil</b>, que cortan al plano en dos curvas: la <b>base</b> o <b>polar fija</b> (lugar de $I$ en el plano fijo) y la <b>ruleta</b> o <b>polar móvil</b> (lugar de $I$ en el plano móvil). Son tangentes en $I$ y <b>la ruleta rueda sin deslizar sobre la base</b>, arrastrando al plano móvil.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.2, pp. 100-101",
+    "txt": "U p.100"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "base-ruleta"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Velocidad de cualquier punto desde $I$",
+   "html": [
+    "<p>Con $\\vec v_I=\\vec0$ y $\\vec\\omega\\perp\\overrightarrow{IP}$:</p>",
+    "$$\\vec v_P=\\vec v_I+\\vec\\omega\\times\\overrightarrow{IP}=\\vec\\omega\\times\\overrightarrow{IP}\\quad\\Rightarrow\\quad\\boxed{v_P=\\omega\\,r},\\ \\ r=IP,\\ \\ \\vec v_P\\perp\\overrightarrow{IP}$$",
+    "<p>La velocidad de un punto es <b>perpendicular a $IP$</b> y <b>proporcional a su distancia a $I$</b> (el factor es la misma $\\omega$ para todos). El punto más alejado de $I$ es el más rápido.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\vec v_P=\\vec v_A+\\vec\\omega\\times\\overrightarrow{AP}$ tomando $A=I$, donde $\\vec v_I=\\vec0$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.2, p. 101",
+    "txt": "U p.101"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cómo se encuentra $I$",
+   "html": [
+    "<p>Como $\\vec v_P\\perp\\overrightarrow{IP}$, <b>$I$ está en la perpendicular a la velocidad de cada punto</b>. Conocidas las direcciones de las velocidades (o las tangentes a las trayectorias) de dos puntos, $I$ es el <b>corte de las dos perpendiculares</b> trazadas por ellos. Tres situaciones frecuentes:</p>",
+    "<table><tr><th>El punto…</th><th>La perpendicular es…</th></tr><tr><td>recorre una curva fija (recta, circunferencia…)</td><td>la <b>normal a la curva</b> en ese punto</td></tr><tr><td>es de una varilla que pasa siempre por un punto fijo $O$</td><td>la <b>perpendicular a la varilla</b> por $O$ (el punto de la varilla que está en $O$ solo puede deslizar a lo largo de ella)</td></tr><tr><td>es el contacto de una varilla siempre tangente a una curva fija</td><td>la <b>normal común</b> (el radio, si es una circunferencia)</td></tr></table>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.2, p. 102, y §3.7, pp. 110-111",
+    "txt": "U p.102"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "cir-dos-velocidades"
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: la escalera",
+   "html": [
+    "<p>Una escalera de $5$ m tiene el extremo $B$ en el suelo, a $3$ m de la pared, y se aleja con $v_B=2$ m/s; $A$ está en la pared. Las normales son la vertical por $B$ y la horizontal por $A$: $I$ está a $3$ m de la pared y a $\\sqrt{5^2-3^2}=4$ m del suelo, y</p>",
+    "$$\\omega=\\frac{v_B}{IB}=\\frac{2}{4}=0{,}5\\ \\text{rad/s}$$"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.2, pp. 101-102)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Tomar como $I$ la esquina de la pared y el suelo «porque ahí se cortan» (daría $\\omega=2/3$, mal), o el punto de apoyo de una varilla que <b>desliza</b>. $I$ es siempre el corte de las perpendiculares a las <b>velocidades</b>. Otro error: creer que $I$ es un punto fijo del sólido; recorre la base y la ruleta.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Qué velocidad tiene el centro instantáneo de rotación?",
+     "a": "Nula, y es el único punto del plano con velocidad nula."
+    },
+    {
+     "q": "Una rueda rueda sin deslizar sobre el suelo con $\\omega=4$ rad/s y radio $0{,}3$ m. ¿Cuánto vale la velocidad del punto más alto?",
+     "a": "$I$ es el contacto; el punto más alto está a $2R=0{,}6$ m: $v=\\omega\\cdot2R=2{,}4$ m/s."
+    },
+    {
+     "q": "La velocidad de un punto $P$ es horizontal. ¿Dónde está $I$?",
+     "a": "En la vertical por $P$ (perpendicular a $\\vec v_P$); con otro punto se obtiene su posición exacta."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s3",
+   "n": "3",
+   "titulo": "Velocidad de sucesión y aceleración del centro instantáneo",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.3, pp. 102-105",
+    "txt": "U p.102"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s3.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: el alfiler corre por la base",
+   "html": [
+    "<p>El centro instantáneo $I$ <b>no está quieto</b>: se desplaza sobre la base. La rapidez con la que lo hace es la <b>velocidad de sucesión</b>. No es la velocidad de ningún punto del sólido (el punto del sólido que está en $I$ está parado en ese instante); es la velocidad de un punto <i>ficticio</i> que viaja por la base y coincide en cada instante con $I$. Por eso, aunque $\\vec v_I=\\vec0$, la <b>aceleración de $I$ no es nula</b>: el punto del sólido que está en $I$ pasa a tener velocidad en cuanto $I$ se desplaza.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.3, p. 102",
+    "txt": "U p.102"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Velocidad de sucesión y convenio de ejes y signos",
+   "html": [
+    "<p>Si $I$ e $I_1$ son los centros instantáneos en $t$ y $t+\\Delta t$, la <b>velocidad de sucesión</b> es $\\vec v_s=\\lim_{\\Delta t\\to0}\\overrightarrow{II_1}/\\Delta t$; es tangente a la base. Para calcular su módulo se usan los ejes: <b>origen en $I$</b>, eje $x$ según $\\vec v_s$, eje $z$ según $\\vec\\omega$ y eje $y$ para que el triedro sea directo ($y=z\\times x$). Los <b>radios de curvatura</b> de base y ruleta $\\rho_b$ y $\\rho_r$ se miden desde $I$ hacia el centro de curvatura: son <b>positivos si el centro está del lado $+y$</b> y negativos si no (una recta tiene $\\rho=\\infty$).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.3, pp. 102-103",
+    "txt": "U p.102"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Velocidad de sucesión [3.1]",
+   "html": [
+    "<p>El plano móvil gira un ángulo $\\Delta\\theta$ que es la diferencia entre los ángulos girados por los radios de curvatura de base y ruleta, $\\Delta\\theta=\\Delta\\alpha_b-\\Delta\\alpha_r$. Como la ruleta rueda sin deslizar, los arcos $\\widehat{II_1}=\\widehat{I I_1^{\\prime}}=\\Delta s$ son iguales, y $\\Delta\\alpha_b=\\Delta s/\\rho_b$, $\\Delta\\alpha_r=\\Delta s/\\rho_r$. Dividiendo por $\\Delta t$:</p>",
+    "$$\\omega=v_s\\left(\\frac1{\\rho_b}-\\frac1{\\rho_r}\\right)\\quad\\Rightarrow\\quad\\boxed{v_s=\\frac{\\omega}{\\dfrac1{\\rho_b}-\\dfrac1{\\rho_r}}}\\qquad\\text{[3.1]}$$",
+    "<p>Casos útiles: <b>base recta</b> ($1/\\rho_b=0$) y ruleta circular de radio $R$ con el centro del lado $-y$ ($\\rho_r=-R$): $v_s=\\omega R$, la velocidad del centro del disco. Ruleta que rueda por <b>dentro</b> de una base circular: $v_s=\\omega\\,R_bR_r/(R_b-R_r)$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.3, pp. 102-103, [3.1]",
+    "txt": "U p.103"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "velocidad-sucesion"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Aceleración del centro instantáneo [3.2]",
+   "html": [
+    "<p>El punto $I$ del sólido tiene velocidad nula, pero en $t+\\Delta t$ el nuevo centro instantáneo es $I^{\\prime}$ y $I$ gira alrededor de él con velocidad $|\\omega+\\Delta\\omega|\\,|II^{\\prime}|\\approx\\omega\\Delta s$, perpendicular a la tangente común y dirigida <b>hacia el lado de la ruleta</b> (si fuese al revés, penetraría en la base). Dividiendo por $\\Delta t$:</p>",
+    "$$\\boxed{\\vec a_I=\\vec v_s\\times\\vec\\omega}\\qquad a_I=\\omega\\,v_s\\qquad\\text{[3.2]}$$",
+    "<p>Con la regla de la mano derecha: $\\vec a_I$ es perpendicular a la tangente común y apunta hacia el lado en que está la ruleta respecto de la base ($-y$ en los ejes de [3.1]); en una rueda, hacia su centro.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.3, pp. 104-105, [3.2]",
+    "txt": "U p.105"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "aceleracion-cir"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Aceleración de cualquier punto desde $I$",
+   "html": [
+    "<p>Se toma $I$ como origen móvil (con $\\vec v_r=\\vec0$, y la aceleración del origen es $\\vec a_I$):</p>",
+    "$$\\vec a_P=\\vec a_I+\\dot{\\vec\\omega}\\times\\overrightarrow{IP}+\\vec\\omega\\times(\\vec\\omega\\times\\overrightarrow{IP})=\\vec a_I+\\dot{\\vec\\omega}\\times\\overrightarrow{IP}-\\omega^2\\,\\overrightarrow{IP}$$",
+    "<p>La última igualdad usa $\\vec\\omega\\perp\\overrightarrow{IP}$ (todo ocurre en el plano). Son <b>tres sumandos que se calculan por separado</b>: el del centro instantáneo, el tangencial $\\dot\\omega\\,IP$ (perpendicular a $IP$) y el centrípeto $\\omega^2IP$ (hacia $I$).</p>",
+    "<p class=\"sale\"><b>Sale de:</b> la aceleración de un punto de un sólido (tema 2) con origen en $I$; $\\vec\\omega\\times(\\vec\\omega\\times\\vec r)=(\\vec\\omega\\cdot\\vec r)\\vec\\omega-\\omega^2\\vec r$ y $\\vec\\omega\\cdot\\overrightarrow{IP}=0$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.10, p. 119, y §3.11, p. 123",
+    "txt": "U p.119"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: una rueda que rueda sobre una recta",
+   "html": [
+    "<p>Rueda de $R=0{,}4$ m con $\\omega=5$ rad/s. Base recta, ruleta circular con $\\rho_r=-R$: $v_s=\\omega R=2$ m/s y $a_I=\\omega\\,v_s=\\omega^2R=10$ m/s$^2$, dirigida hacia el centro de la rueda. Es el mismo número que la aceleración centrípeta de un punto de la rueda visto desde el centro (que avanza con velocidad uniforme).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.3, pp. 103-105)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Poner $\\vec a_I=\\vec0$ porque $\\vec v_I=\\vec0$: la aceleración de $I$ vale $\\omega v_s\\neq0$ y, olvidada, falla la aceleración de todos los demás puntos: en el punto más alto de la rueda la componente vertical sale $2\\omega^2R$ en lugar de $\\omega^2R$, el doble (ejercicio X3). Otro: tomar $\\vec v_s$ por la velocidad del punto del sólido que coincide con $I$ (es nula). Y no confundir $v_s$ (de la base) con la velocidad del centro de la rueda, aunque coincidan en una rueda sobre una recta.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Una rueda de radio $R$ rueda sobre una recta con velocidad angular $\\omega$. ¿Cuánto vale $v_s$ y cuánto $a_I$?",
+     "a": "$v_s=\\omega R$ (base recta, $\\rho_r=-R$) y $a_I=\\omega v_s=\\omega^2R$, hacia el centro de la rueda."
+    },
+    {
+     "q": "¿Es $\\vec v_s$ la velocidad de algún punto del sólido?",
+     "a": "No: el punto del sólido que está en $I$ tiene velocidad nula; $\\vec v_s$ es la de un punto ficticio que recorre la base."
+    },
+    {
+     "q": "Si $\\omega$ cambia de sentido pero $\\vec v_s$ se mantiene, ¿qué le pasa a $\\vec a_I=\\vec v_s\\times\\vec\\omega$?",
+     "a": "Cambia de sentido (producto vectorial): apunta hacia el otro lado de la tangente común."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s4",
+   "n": "4",
+   "titulo": "Base y ruleta de un movimiento: cómo se calculan (y trazados)",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §3.4-3.5, pp. 105-107",
+    "txt": "U p.105"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s4.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Base y ruleta conocidas las trayectorias de dos puntos",
+   "html": [
+    "<p>Sean $T_A$ y $T_B$ las trayectorias de dos puntos $A$ y $B$. La <b>base</b> es el lugar geométrico de las intersecciones de las normales a las trayectorias en cada par de puntos homólogos $A_i,B_i$. La <b>ruleta</b> es el lugar de los vértices $I_i^{\\prime}$ de los triángulos $A_iB_iI_i^{\\prime}$ transportados rígidamente sobre el lado inicial $A_1B_1$: su forma solo depende de las trayectorias y de la distancia $AB$, no del instante.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.5, p. 107",
+    "txt": "U p.107"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Método analítico (el que se pide en los problemas)",
+   "html": [
+    "<ol><li>Elige un <b>parámetro</b> (un ángulo, $\\theta$ o $\\varphi$) y dos sistemas de ejes: <b>fijos</b> $OXY$ y <b>móviles</b> ligados al sólido (origen en un punto del sólido, por ejemplo un extremo de la varilla).</li><li>Halla $I$ como corte de las normales a las trayectorias (tabla de la sección anterior).</li><li><b>Base:</b> coordenadas de $I$ en los ejes <b>fijos</b>, eliminando el parámetro.</li><li><b>Ruleta:</b> coordenadas de $I$ en los ejes <b>móviles</b>, eliminando el parámetro. Su ecuación solo tiene sentido en los ejes ligados al sólido.</li></ol>",
+    "<p>Atajo geométrico: si $I$ equidista de un punto fijo (o forma ángulo recto con dos puntos fijos), la curva es una circunferencia (o una parábola, si equidista de un punto y de una recta) sin necesidad de cuentas.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Método propio (aplica U §3.5, p. 107, a los problemas X4-X6)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: varilla con los extremos en los ejes",
+   "html": [
+    "<p>$A=(L\\cos\\theta,0)$ y $B=(0,L\\operatorname{sen}\\theta)$: las normales son la vertical por $A$ y la horizontal por $B$, luego $I=(L\\cos\\theta,L\\operatorname{sen}\\theta)$. Base: $x^2+y^2=L^2$ (circunferencia de centro $O$ y radio $L$). Ruleta: como $\\widehat{AIB}=90^\\circ$, $I$ está en la circunferencia de diámetro $AB$. Es el ejercicio X4.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (U §3.5, p. 107; ver X4)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Trazado de la trayectoria de un punto (conocidas base y ruleta)",
+   "html": [
+    "<p>Dos métodos gráficos. <b>Por puntos:</b> se marcan puntos $I_1,I_2,\\dots$ en la base y los $I_1^{\\prime},I_2^{\\prime},\\dots$ de la ruleta a la misma distancia de arco; la posición de $P$ respecto a cada $I_i^{\\prime}$ de la ruleta (coordenadas polares $\\alpha_i,d_i$) es la misma que respecto a $I_i$ en la base, y esas posiciones sucesivas dan la trayectoria. <b>Por envolventes:</b> se trazan arcos de centro $I_i$ y radio $d_i=I_iP$; su envolvente es la trayectoria, pues la velocidad en cada punto es perpendicular al radio $I_iP$. Son construcciones de dibujo y no suelen pedirse con números.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.4, pp. 105-107",
+    "txt": "U p.105"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Dar la ruleta en ejes fijos (no tiene sentido: la ruleta se mueve) o confundir la trayectoria de un punto con la base. Ejemplo: la base de la escalera es la circunferencia de radio $L$; el punto medio recorre la de radio $L/2$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "interactivo-escalera-cir.html"
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿En qué sistema de ejes se da la ecuación de la base y en cuál la de la ruleta?",
+     "a": "La base, en ejes fijos; la ruleta, en ejes ligados al sólido móvil."
+    },
+    {
+     "q": "Una varilla pasa siempre por un punto fijo $O$. ¿Qué recta es la normal para el punto de la varilla que está en $O$?",
+     "a": "La perpendicular a la varilla por $O$: ese punto solo puede deslizar a lo largo de la varilla."
+    },
+    {
+     "q": "En la varilla con extremos en los ejes, ¿por qué es circunferencia la base?",
+     "a": "Porque $OAIB$ es un rectángulo: $OI=AB=L$ constante."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s5",
+   "n": "5",
+   "titulo": "Método de Hartman para la velocidad de sucesión",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §3.6, pp. 108-110",
+    "txt": "U p.108"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s5.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea",
+   "html": [
+    "<p>Si conoces las trayectorias de uno o dos puntos y sus velocidades, [3.3] te da la velocidad de sucesión sin necesidad de conocer base ni ruleta. Se obtiene con una construcción de triángulos semejantes y solo se usa, con números, en casos con trayectorias rectas o circulares.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.6, p. 108",
+    "txt": "U p.108"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Fórmula de Hartman [3.3]",
+   "html": [
+    "<p>Sea $A$ un punto cuya trayectoria tiene centro de curvatura $C$ y radio $\\rho$, y sea $r=IA$. Para dos posiciones próximas $A,A^{\\prime}$ las normales se cortan en $C$; la paralela a $AA^{\\prime}$ por $I$ corta a $CA^{\\prime}$ en $M$. La semejanza de los triángulos $AA^{\\prime}C$ e $IMC$ da $\\dfrac{AA^{\\prime}}{IM}=\\dfrac{AC}{IC}$. Con $AA^{\\prime}=ds$ (arco de la trayectoria), $II^{\\prime}=ds_I$ (arco de la base), $IM=ds_I\\cos\\varphi$, $AC=\\rho$ y $IC=\\rho-r$:</p>",
+    "$$\\frac{ds}{ds_I\\cos\\varphi}=\\frac{\\rho}{\\rho-r}\\ \\xrightarrow{\\ \\div dt\\ }\\ \\boxed{\\frac{v_A}{v_s\\cos\\varphi}=\\frac{\\rho}{\\rho-r}}\\qquad\\text{[3.3]}$$",
+    "<p>$\\varphi$ es el ángulo entre la tangente común (dirección de $\\vec v_s$) y la recta $IM$ (paralela a $\\vec v_A$). Como $v_s\\cos\\varphi$ es la <b>proyección</b> de $\\vec v_s$ sobre $IM$, [3.3] solo fija esa proyección: con la trayectoria de <b>un solo punto</b>, $\\vec v_s$ queda indeterminada (puede ser cualquier vector con origen en $I$ cuya proyección sobre $\\vec v_A$ sea la que da [3.3]).</p>",
+    "<p><b>Signo de $r$:</b> $IC=\\rho-r$ cuando $I$ está entre $A$ y $C$ (como en la figura); si $I$ no está entre $A$ y $C$ (queda al otro lado de $A$), $IC=\\rho+r$. Si la trayectoria es recta ($\\rho=\\infty$), el cociente vale $1$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> la semejanza de triángulos $AA'C\\sim IMC$ (arriba); basta dividir por $dt$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.6, pp. 108-109, [3.3]",
+    "txt": "U p.109"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "hartman"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Hartman con las trayectorias de dos puntos: construcción",
+   "html": [
+    "<p>Si se conocen las trayectorias de <b>dos</b> puntos $A$ y $B$ (con centros de curvatura $C_A$, $C_B$) y sus velocidades $\\vec v_A$, $\\vec v_B$, la velocidad de sucesión sale con la regla y el compás:</p>",
+    "<ol><li>$I$ es el corte de las <b>normales</b> a las dos trayectorias ($AC_A$ y $BC_B$).</li><li>Por $I$ se trazan paralelas a $\\vec v_A$ y a $\\vec v_B$. La recta que une el extremo de $\\vec v_A$ con $C_A$ corta a la primera en $M_2$; la que une el extremo de $\\vec v_B$ con $C_B$ corta a la segunda en $M_1$ (así se aplica [3.3] a cada punto: $IM_2=v_s\\cos\\varphi_A$, $IM_1=v_s\\cos\\varphi_B$).</li><li>Por $M_2$ se traza la paralela a $AC_A$ (perpendicular a $\\vec v_A$) y por $M_1$ la paralela a $BC_B$. <b>Su corte es el extremo de $\\vec v_s$</b>, con origen en $I$: da el módulo, la tangente común a base y ruleta (perpendicular a la dirección $\\vec v_s$ marcada por su normal) y el ángulo $\\varphi$.</li></ol>",
+    "<p>Es la construcción de la fig. 3.11 de U (derecha): cada punto aporta una recta en la que debe estar el extremo de $\\vec v_s$, y dos rectas se cortan en un punto.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.6, pp. 109-110, fig. 3.11",
+    "txt": "U p.110"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "hartman-dos-puntos"
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo mínimo: trayectorias rectas (escalera)",
+   "html": [
+    "<p>Si las trayectorias son <b>rectas</b>, $\\rho=\\infty$ y [3.3] se reduce a $v_A=v_s\\cos\\varphi_A$ y $v_B=v_s\\cos\\varphi_B$: $v_A$ y $v_B$ son las <b>proyecciones</b> de $\\vec v_s$ sobre las direcciones de movimiento. Si además las rectas son perpendiculares, $\\vec v_s=\\vec v_A+\\vec v_B$. En la escalera de $5$ m con $v_B=2$ m/s y $B$ a $3$ m de la pared: $v_A=2\\cdot3/4=1{,}5$ m/s, y $v_s=2{,}5$ m/s $=\\omega L=0{,}5\\cdot5$ (y vale [3.1] con base y ruleta de radios $L$ y $L/2$).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.6, p. 109, a la escalera del ejercicio X1)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Sumar $\\vec v_A+\\vec v_B$ para obtener $\\vec v_s$ en cualquier caso: solo vale con <b>trayectorias rectas y perpendiculares</b>. Y confundir $r=IA$ con $\\rho$, el radio de curvatura de la trayectoria de $A$ (que no es $IA$ salvo casos particulares), o olvidar que $r$ lleva signo ($IC=\\rho-r$ si $I$ está entre $A$ y $C$ y $IC=\\rho+r$ si no).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Si $A$ y $B$ recorren rectas perpendiculares con $v_A=3$ y $v_B=4$ m/s, ¿cuánto vale $v_s$?",
+     "a": "$|\\vec v_s|=\\sqrt{3^2+4^2}=5$ m/s (suma vectorial de proyecciones perpendiculares)."
+    },
+    {
+     "q": "¿Cuándo se simplifica [3.3] a $v_A=v_s\\cos\\varphi$?",
+     "a": "Cuando la trayectoria de $A$ es una recta ($\\rho=\\infty$)."
+    },
+    {
+     "q": "¿Qué dos datos de $A$ hacen falta para aplicar [3.3]?",
+     "a": "Su velocidad $v_A$ y el radio de curvatura $\\rho$ de su trayectoria (más la distancia $r=IA$)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s6",
+   "n": "6",
+   "titulo": "Perfiles conjugados y métodos gráficos para trazarlos",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §3.7-3.8, pp. 110-116",
+    "txt": "U p.110"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s6.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Perfiles conjugados",
+   "html": [
+    "<p>Dos curvas, una en el plano fijo y otra en el móvil, son <b>perfiles conjugados</b> cuando permanecen en contacto sin penetrarse ni separarse. El movimiento es, en general, <b>rodar deslizando</b>; base y ruleta son perfiles conjugados <i>sin</i> deslizamiento. La velocidad de deslizamiento de un punto de contacto $P$ es $\\vec v_P=\\vec\\omega\\times\\overrightarrow{IP}$, <b>tangente a ambos perfiles</b>, porque no puede haber componente normal.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.7, p. 110",
+    "txt": "U p.110"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "perfiles-conjugados"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Propiedades de los perfiles conjugados",
+   "html": [
+    "<ol><li>En un instante, los perfiles son <b>tangentes en el punto de contacto $P$</b> y <b>perpendiculares a la recta $IP$</b>: la normal común pasa por $I$.</li><li>Si cortan a la base y a la ruleta en $C$ y $C^{\\prime}$, en esos puntos la velocidad de deslizamiento es nula (allí el contacto es el centro instantáneo); en general los arcos $PC$ y $PC^{\\prime}$ no son iguales.</li><li>El ángulo del perfil móvil con la ruleta es igual al que forma el perfil fijo con la base.</li></ol>",
+    "<p>La 1.ª es la que se usa en problemas: es lo que permite encontrar $I$ cuando una varilla desliza sobre una curva fija (ejercicio X6).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.7, p. 111",
+    "txt": "U p.111"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Métodos gráficos (§3.8; no suelen caer en examen)",
+   "html": [
+    "<ul><li><b>Por puntos o de Reuleaux:</b> conocidos base, ruleta y un perfil (el móvil), las perpendiculares al perfil móvil por puntos $A_i$ cortan a la ruleta en $I_i$; se llevan arcos iguales sobre la base, y en cada $I_i^{\\prime}$ de la base se levantan ángulos $\\alpha_i$ y radios $\\rho_i$ iguales a los de la ruleta; los puntos así obtenidos forman el perfil fijo (§3.8.1).</li><li><b>Por envolventes o de Poncelet:</b> el perfil fijo es la envolvente de los arcos de centro $I_i^{\\prime}$ (sobre la base) y radio $I_iA_i$ (§3.8.2).</li><li><b>De las ruletas:</b> una circunferencia auxiliar tangente en $I$ se hace rodar sobre la base y sobre la ruleta; un punto $P$ de ella traza los dos perfiles conjugados (§3.8.3).</li><li><b>De la evolvente:</b> para engranajes. Con circunferencias auxiliares de radios $r_1,r_2$ tales que $R_1/r_1=R_2/r_2=k$ (siendo $R_1,R_2$ los radios de ruleta y base) se toman como perfiles las evolventes de circunferencia; el contacto se produce a lo largo de la tangente común a las auxiliares, y cualquier otra rueda con $R_3/r_3=k$ engrana con ellas (§3.8.4).</li></ul>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.8, pp. 111-116",
+    "txt": "U p.111"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo: varilla tangente a una circunferencia",
+   "html": [
+    "<p>En el ejercicio X6 la varilla es tangente a la circunferencia fija y <b>desliza</b> sobre ella: circunferencia y varilla son perfiles conjugados, con contacto en $T$. Su normal común es el radio $CT$, que pasa por $I$; pero $I\\neq T$, porque en $T$ la velocidad de deslizamiento $\\omega\\cdot IT$ no es nula.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.7, p. 111, al ejercicio X6)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Tomar el punto de contacto de los perfiles como centro instantáneo: solo lo es si no hay deslizamiento (base y ruleta). En general el contacto <b>desliza</b> con $\\omega\\cdot IP$ y la recta $IP$ es la normal común.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Qué dirección tiene la velocidad de deslizamiento en el contacto de dos perfiles conjugados?",
+     "a": "La tangente común a los dos perfiles (perpendicular a $IP$)."
+    },
+    {
+     "q": "¿Por dónde pasa la normal común a los perfiles en el punto de contacto $P$?",
+     "a": "Por el centro instantáneo $I$ (la recta $IP$)."
+    },
+    {
+     "q": "¿Qué son base y ruleta, vistas como perfiles conjugados?",
+     "a": "Un caso particular de perfiles conjugados sin deslizamiento, que ruedan una sobre otra."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s7",
+   "n": "7",
+   "titulo": "Fórmula de Euler-Savary",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §3.9, pp. 116-118",
+    "txt": "U p.116"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s7.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Convenio de signos de los perfiles",
+   "html": [
+    "<p>Se llaman $C_b,C_r$ los centros de curvatura de base y ruleta y $C_f,C_m$ los de los perfiles conjugado fijo y móvil, de radios $\\rho_b,\\rho_r,\\rho_f,\\rho_m$. Los radios de los perfiles se miden <b>desde $P$ hacia el centro de curvatura</b> y son positivos si $\\overrightarrow{PC}$ tiene el sentido del unitario $\\vec u_r$ del radio vector $\\overrightarrow{IP}$ ($r=IP$, y $\\varphi$ es el ángulo de $\\vec v_s$ con $\\overrightarrow{IP}$).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.9, p. 116",
+    "txt": "U p.116"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Euler-Savary [3.5]",
+   "html": [
+    "<p>Mientras la ruleta rueda un arco $\\Delta s$, el plano gira $\\Delta\\theta=\\Delta\\beta_f-\\Delta\\beta_m=\\Delta\\alpha_b-\\Delta\\alpha_r$ [3.4], donde los $\\Delta\\beta$ son los ángulos girados por las rectas $IC_f$ e $IC_m$. Con $IC_f\\,\\Delta\\beta_f=\\Delta s\\operatorname{sen}\\varphi$, $IC_m\\,\\Delta\\beta_m=\\Delta s\\operatorname{sen}\\varphi$ (siendo $IC_f=r+\\rho_f$, $IC_m=r+\\rho_m$) y $\\Delta\\alpha_b=\\Delta s/\\rho_b$, $\\Delta\\alpha_r=\\Delta s/\\rho_r$, se llega a</p>",
+    "$$\\boxed{\\frac1{\\rho_b}-\\frac1{\\rho_r}=\\operatorname{sen}\\varphi\\left(\\frac1{r+\\rho_f}-\\frac1{r+\\rho_m}\\right)}\\qquad\\text{[3.5]}$$"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.9, pp. 117-118, [3.4] y [3.5]",
+    "txt": "U p.118"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "euler-savary"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Para qué sirve: radio de curvatura de una trayectoria",
+   "html": [
+    "<p>Se toma un <b>punto</b> $P$ del plano móvil como «perfil móvil» ($\\rho_m=0$); entonces $\\rho_f$ es el radio de curvatura de su trayectoria. Con la rueda de radio $R$ sobre una recta ($1/\\rho_b=0$, $\\rho_r=-R$, así $1/\\rho_b-1/\\rho_r=1/R$) y $P$ el punto más alto, a $r=2R$ de $I$ y en la dirección $\\varphi=-90^\\circ$ (ejes de [3.1], con $y$ hacia abajo):</p>",
+    "$$\\frac1R=-\\left(\\frac1{2R+\\rho_f}-\\frac1{2R}\\right)\\ \\Rightarrow\\ \\rho_f=-4R$$",
+    "<p>El radio de curvatura de la trayectoria de $P$ es $4R=1{,}6$ m (con $R=0{,}4$ m) y su centro está del lado de $I$, en la línea $IP$. Coincide con $v_P^2/a_n=(2\\omega R)^2/(\\omega^2R)=4R$, calculado con las velocidades y aceleraciones del ejercicio X3.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.9, p. 118, al disco del ejercicio X3)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Aplicarla con signos al azar. Antes de sustituir, dibuja ejes ($x$ según $\\vec v_s$, $z$ según $\\vec\\omega$), los radios con signo según el lado de su centro y el ángulo $\\varphi$ medido desde $\\vec v_s$ hasta $\\overrightarrow{IP}$. Y no olvides que $\\rho_f$ se mide desde $P$, no desde $I$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Qué representa $\\rho_f$ en Euler-Savary cuando el perfil móvil se reduce a un punto $P$?",
+     "a": "El radio de curvatura de la trayectoria de $P$ en el plano fijo."
+    },
+    {
+     "q": "En la rueda sobre una recta, ¿cuánto vale $1/\\rho_b-1/\\rho_r$?",
+     "a": "$0-1/(-R)=1/R$."
+    },
+    {
+     "q": "¿Desde dónde se miden $\\rho_b$ y $\\rho_r$, y desde dónde $\\rho_f$ y $\\rho_m$?",
+     "a": "Los dos primeros, desde $I$; los otros dos, desde $P$ (hacia el centro de curvatura)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s8",
+   "n": "8",
+   "titulo": "Polo de aceleraciones, circunferencias de las inflexiones y de las inversiones",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §3.10, pp. 118-121",
+    "txt": "U p.118"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s8.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Polo de aceleraciones",
+   "html": [
+    "<p>El <b>polo de aceleraciones</b> $O$ es el punto del sistema móvil cuya aceleración es nula en el instante considerado. Es a la aceleración lo que $I$ es a la velocidad (pero no son el mismo punto). Para buscarlo se usan coordenadas polares con <b>origen en $I$</b> y eje polar la tangente común: $O=(\\rho,\\theta)$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.10, pp. 118-119",
+    "txt": "U p.118"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Coordenadas del polo [3.6]-[3.8]",
+   "html": [
+    "<p>Con $I$ de origen, $\\vec a_O=\\vec a_I+\\dot{\\vec\\omega}\\times\\overrightarrow{IO}+\\vec\\omega\\times(\\vec\\omega\\times\\overrightarrow{IO})=\\vec v_s\\times\\vec\\omega-\\dot\\omega\\,\\rho\\,\\vec u_\\theta-\\omega^2\\rho\\,\\vec u_\\rho$. Proyectando sobre el radio vector y su normal:</p>",
+    "$$a_n=-\\omega^2\\rho+\\omega v_s\\cos(90^\\circ-\\theta)\\quad[3.6],\\qquad a_t=-\\dot\\omega\\,\\rho+\\omega v_s\\cos\\theta\\quad[3.7]$$",
+    "<p>Igualando a cero ($\\dot\\omega=d\\omega/dt$):</p>",
+    "$$\\operatorname{sen}\\theta=\\frac{\\rho\\,\\omega}{v_s},\\quad\\cos\\theta=\\frac{\\dot\\omega\\,\\rho}{\\omega v_s}\\ \\ [3.8]\\ \\Rightarrow\\ \\boxed{\\rho=\\frac{\\omega\\,v_s}{\\sqrt{\\omega^4+\\dot\\omega^2}}},\\quad\\theta=\\operatorname{arctg}\\frac{\\omega^2}{\\dot\\omega}$$",
+    "<p>($\\theta$ en el cuadrante que den los signos de $\\operatorname{sen}\\theta$ y $\\cos\\theta$.) <b>Signos:</b> las fórmulas [3.6]-[3.8] están escritas para la figura 3.19b del libro ($\\vec\\omega$ horaria, $\\vec a_I$ hacia $+y$, $\\dot\\omega$ positiva si acelera); no las mezcles con otra orientación. <b>Dónde queda:</b> como $\\operatorname{sen}\\theta=\\rho\\,\\omega/v_s\\gt0$, el polo está <b>siempre del lado hacia el que apunta $\\vec a_I$</b> (en la rueda, por encima de $I$). A lo largo de la tangente común depende de $\\dot\\omega$: si el giro se acelera, el polo queda <b>adelantado</b> (en el sentido de $\\vec v_s$); si frena, <b>retrasado</b>; y si $\\dot\\omega=0$ está sobre la normal por $I$ (en la rueda, su centro).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.10, pp. 119-120, [3.6]-[3.8]",
+    "txt": "U p.120"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Circunferencias de las inflexiones y de las inversiones",
+   "html": [
+    "<p>La <b>circunferencia de las inflexiones</b> es el lugar de los puntos con $a_n=0$: sus trayectorias tienen allí un punto de inflexión ($\\rho=\\infty$). Despejando $\\rho$ en $a_n=0$: $\\rho=\\dfrac{v_s}{\\omega}\\operatorname{sen}\\theta$, una circunferencia que pasa por $I$, con centro en la normal por $I$ (del lado de $\\vec a_I$) y <b>diámetro $D_{inf}=v_s/\\omega$</b>.</p>",
+    "<p>La <b>circunferencia de las inversiones</b> es el lugar de los puntos con $a_t=0$ (donde el módulo de la velocidad pasa por un máximo o mínimo): $\\rho=\\dfrac{\\omega v_s}{\\dot\\omega}\\cos\\theta$, otra circunferencia que pasa por $I$, con centro sobre el eje polar y <b>diámetro $D_{inv}=\\omega v_s/\\dot\\omega$</b>. Se cortan en $I$ y en el polo $O$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.10.1, pp. 120-121",
+    "txt": "U p.121"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "polo-aceleraciones"
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo: la rueda que frena (datos del ejercicio X3)",
+   "html": [
+    "<p>$R=0{,}4$ m, $\\omega=5$ rad/s horaria y $\\alpha=10$ rad/s$^2$ antihoraria (frena): $v_s=\\omega R=2$ m/s. Diámetros: inflexiones $v_s/\\omega=0{,}4$ m ($=R$: pasa por el centro de la rueda, que va en línea recta); inversiones $\\omega v_s/\\alpha=1$ m, hacia atrás porque frena. Polo: $\\rho=\\dfrac{\\omega v_s}{\\sqrt{\\omega^4+\\alpha^2}}=\\dfrac{10}{\\sqrt{725}}\\approx0{,}371$ m, a $\\theta=180^\\circ-\\operatorname{arctg}(\\omega^2/\\alpha)\\approx111{,}8^\\circ$ de $\\vec v_s$. Con $\\alpha=0$ el polo es el centro de la rueda. En coordenadas con $x$ en la marcha e $y$ hacia arriba: $O\\approx(-0{,}138;\\,0{,}345)$ m.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.10, pp. 119-121, al disco del ejercicio X3)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Mezclar las orientaciones de la figura 3.19a (con $\\vec\\omega$ antihoraria) y la 3.19b al aplicar [3.6]-[3.8], o creer que el polo de aceleraciones es el centro instantáneo (éste tiene velocidad nula y $a_I\\neq0$; el polo tiene $a=0$ y velocidad no nula).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Cuánto vale la aceleración del polo de aceleraciones? ¿Y su velocidad?",
+     "a": "La aceleración es nula; su velocidad no (solo $I$ tiene velocidad nula)."
+    },
+    {
+     "q": "Si el movimiento es uniforme ($\\dot\\omega=0$), ¿cuánto vale $\\rho$ del polo?",
+     "a": "$\\rho=\\omega v_s/\\omega^2=v_s/\\omega$: el polo está sobre la circunferencia de las inflexiones, en el extremo de su diámetro (es el centro de la rueda en el rodar sobre una recta)."
+    },
+    {
+     "q": "¿Qué distingue a los puntos de la circunferencia de las inflexiones?",
+     "a": "Su aceleración normal es nula: sus trayectorias tienen allí un punto de inflexión."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s9",
+   "n": "9",
+   "titulo": "Cinemas de velocidades y de aceleraciones",
+   "prio": 3,
+   "src": {
+    "l": "U",
+    "ref": "U §3.11, pp. 121-124",
+    "txt": "U p.121"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s9.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Cinema de velocidades",
+   "html": [
+    "<p>Un <b>cinema</b> es una construcción geométrica para calcular gráficamente velocidades o aceleraciones. Desde un punto $o$ (polo del cinema) se llevan vectores equipolentes a las velocidades de los puntos $A,B,C\\dots$ del sólido; sus extremos $a,b,c\\dots$ forman la figura llamada cinema. Como $v_A=\\omega\\,IA$, $v_B=\\omega\\,IB$, $v_C=\\omega\\,IC$, el triángulo $abc$ es <b>semejante al $ABC$, de razón $\\omega$ y girado $90^\\circ$</b>. Conocidas las velocidades de $A$ y $B$ se obtiene la de $C$ construyendo sobre $ab$ un triángulo homotético al $ABC$. Los lados del cinema son las velocidades relativas: $\\vec v_{C/A}=\\vec v_C-\\vec v_A=\\overrightarrow{ac}$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.11.1, pp. 121-123",
+    "txt": "U p.122"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "cinema-velocidades"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Cinema de aceleraciones",
+   "html": [
+    "<p>Con origen en el <b>polo de aceleraciones</b> $O$ del sistema móvil, $\\vec a_P=\\dot{\\vec\\omega}\\times\\overrightarrow{OP}+\\vec\\omega\\times(\\vec\\omega\\times\\overrightarrow{OP})$: sus dos componentes son proporcionales a $OP$, luego</p>",
+    "$$|\\vec a_P|=OP\\sqrt{\\omega^4+\\dot\\omega^2},\\qquad \\alpha=\\operatorname{arctg}\\frac{\\dot\\omega}{\\omega^2}$$",
+    "<p>con $\\alpha$ el ángulo que forma $\\vec a_P$ con $PO$ (se mide a partir de la recta que va de $P$ hacia el polo), <b>el mismo para todos los puntos</b>; con $\\dot\\omega=0$ la aceleración es solo centrípeta, es decir, opuesta a $\\overrightarrow{OP}$. El cinema de aceleraciones es entonces un triángulo semejante al del sólido, de razón $k=\\sqrt{\\omega^4+\\dot\\omega^2}$ y girado $\\alpha$. Si $\\lambda$ es la escala de longitudes y $\\beta$ la de velocidades, la escala de aceleraciones es $\\beta^2/\\lambda$ (dimensiones $[V]^2/[L]$). Para hallar la aceleración de $C$ conocidas las de $A$ y $B$ se construye un triángulo semejante al $ABC$ sobre los extremos de $\\vec a_A$ y $\\vec a_B$.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> $\\vec a_P=\\vec a_O+\\dot{\\vec\\omega}\\times\\overrightarrow{OP}+\\vec\\omega\\times(\\vec\\omega\\times\\overrightarrow{OP})$ con $\\vec a_O=\\vec0$ y $\\vec\\omega\\perp\\overrightarrow{OP}$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §3.11.2, pp. 123-124",
+    "txt": "U p.124"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "cinema-aceleraciones"
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo: la rueda que frena",
+   "html": [
+    "<p>Con $\\omega=5$ rad/s y $\\dot\\omega=10$ rad/s$^2$ (en módulo): $k=\\sqrt{\\omega^4+\\dot\\omega^2}=\\sqrt{725}\\approx26{,}93$ s$^{-2}$. El polo está a $OP\\approx0{,}4756$ m del punto más alto $P$: $|\\vec a_P|=0{,}4756\\cdot26{,}93\\approx12{,}81$ m/s$^2$, el valor obtenido en el ejercicio X3 componiendo desde $I$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Ejemplo propio (aplica U §3.11, p. 124, al disco del ejercicio X3)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico",
+   "html": [
+    "<p>Pensar que el cinema de aceleraciones es el de velocidades girado $90^\\circ$: el giro es el ángulo $\\alpha=\\operatorname{arctg}(\\dot\\omega/\\omega^2)$, que vale $90^\\circ$ solo si $\\omega=0$, y vale $0$ (o $180^\\circ$) si $\\dot\\omega=0$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Qué relación hay entre el triángulo $abc$ del cinema de velocidades y el $ABC$ del sólido?",
+     "a": "Son semejantes, de razón $\\omega$ (a la escala elegida) y el del cinema está girado $90^\\circ$."
+    },
+    {
+     "q": "Con $\\dot\\omega=0$, ¿qué ángulo forma $\\vec a_P$ con $OP$?",
+     "a": "$\\alpha=\\operatorname{arctg}0=0$: la aceleración es centrípeta, según $PO$ (hacia el polo), de módulo $\\omega^2\\,OP$."
+    },
+    {
+     "q": "¿Qué representan los lados del cinema de velocidades?",
+     "a": "Las velocidades relativas entre los puntos que unen ($\\overrightarrow{ac}=\\vec v_C-\\vec v_A$)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "ejercicios",
+   "n": "10",
+   "titulo": "Ejercicios resueltos",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "ejercicios-intro.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-nucleo.html"
+  },
+  {
+   "t": "metodos"
+  },
+  {
+   "t": "ej",
+   "ref": "x1"
+  },
+  {
+   "t": "ej",
+   "ref": "x2"
+  },
+  {
+   "t": "ej",
+   "ref": "x3"
+  },
+  {
+   "t": "ej",
+   "ref": "x4"
+  },
+  {
+   "t": "ej",
+   "ref": "x5"
+  },
+  {
+   "t": "ej",
+   "ref": "x6"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-practica.html"
+  },
+  {
+   "t": "ej",
+   "ref": "e2"
+  },
+  {
+   "t": "ej",
+   "ref": "p1"
+  },
+  {
+   "t": "parte",
+   "archivo": "encuentra-error.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-teoria.html"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Si te toca una pregunta de teoría: movimiento plano, CIR, velocidad de sucesión, Hartman, perfiles conjugados",
+   "html": [
+    "<p>Han caído como teoría (3 puntos): <b>Movimiento plano</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Junio 2010 (2ª semana) P-1\">X</span>, <b>Método de Hartman</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Septiembre 2012 (reserva) P-1\">X</span>, <b>Perfiles conjugados</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Septiembre 2013 (reserva) P-1\">X</span>, <b>Velocidad de sucesión del centro instantáneo</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Junio 2015 (1ª semana) P-1\">X</span> y <b>Centro instantáneo de rotación. Base y ruleta</b> <span class=\"src\" data-l=\"X\" data-ref=\"Examen Septiembre 2023 (ordinaria) P-1\">X</span>. Estructura que funciona:</p>",
+    "<ol><li>Definición y condiciones (sistema indeformable, planos paralelos, $\\vec\\omega\\perp$ plano) y, si cabe, el recíproco de §3.1.</li><li><b>Dibujo obligatorio:</b> el enunciado de «Centro instantáneo de rotación. Base y ruleta» pide adjuntar un gráfico con los sistemas de referencia (base, ruleta, $I$, ejes fijos y móviles, $\\omega$ y $\\vec v_P\\perp\\overrightarrow{IP}$; ver la figura de la <a href=\"#s2\">sección 2</a>).</li><li>Convenio de ejes y signos si hay curvaturas.</li><li>Deducción corta (derivar, semejanza de triángulos, arcos iguales).</li><li>Resultado recuadrado e interpretación, y un ejemplo con números (rueda, escalera).</li></ol>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Guion propio basado en U §3.1-3.9",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "respuesta-modelo.html"
+  },
+  {
+   "t": "h2",
+   "id": "chuleta",
+   "n": "11",
+   "titulo": "Chuleta, errores frecuentes y lista de comprobación",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "chuleta-tabla.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Otros errores frecuentes",
+   "html": [
+    "<ul><li>Decir que $\\vec a_I=\\vec0$ por ser $\\vec v_I=\\vec0$.</li><li>Calcular $\\omega$ con la velocidad de un solo punto en lugar de la diferencia de dos.</li><li>Tomar la esquina de los ejes (o el punto fijo por el que pasa la varilla) como centro instantáneo.</li><li>Dar la ruleta en ejes fijos, o confundirla con la trayectoria de un punto.</li><li>Olvidar que $\\dot{\\vec\\omega}$ y $\\vec\\omega$ tienen sentidos opuestos cuando la rueda frena.</li><li>Tomar el punto de contacto de una varilla que desliza sobre una curva como centro instantáneo.</li><li>No decir qué sentido se supone para $B$ o para el giro cuando el enunciado no lo da.</li></ul>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Resumen propio de errores del tema 4",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "lista-comprobacion.html"
+  },
+  {
+   "t": "h2",
+   "id": "fuentes",
+   "n": "★",
+   "titulo": "Fuentes de este tema",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "panel-fuentes.html"
+  }
+ ]
+}

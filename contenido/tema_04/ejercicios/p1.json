@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Polo de aceleraciones, inflexiones e inversiones con números",
+  "metodo": "Componentes de $\\vec a(x,y)$ desde $I$: $\\vec a\\cdot\\vec r=0$ (inflexiones), $\\vec a\\cdot(\\vec k\\times\\vec r)=0$ (inversiones), $\\vec a=\\vec0$ (polo)"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "Polo de aceleraciones de la rueda que frena",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §3.10, pp. 118-121, al disco del ejercicio X3)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Ejes $x$ en la marcha, $y$ hacia arriba, origen en $I$. $\\vec a_I=\\omega^2R\\,\\vec\\jmath$, $\\dot{\\vec\\omega}=+\\alpha\\vec k$ y, con $\\vec r=(x,y)$, $\\vec a=\\vec a_I+\\alpha\\vec k\\times\\vec r-\\omega^2\\vec r$.",
+  "Componentes: $a_x=-\\alpha y-\\omega^2x$ y $a_y=\\omega^2R+\\alpha x-\\omega^2y$. Inflexiones: $\\vec a\\cdot\\vec r=0$; inversiones: $\\vec a\\cdot(\\vec k\\times\\vec r)=0$; polo: $a_x=a_y=0$.",
+  "Comprueba con el cinema: $|\\vec a_P|=OP\\sqrt{\\omega^4+\\alpha^2}$ para el punto más alto, que debe dar los $12{,}81$ m/s$^2$ del ejercicio X3."
+ ]
+}

@@ -1,0 +1,41 @@
+<p class="enun">Una varilla $AB$ de longitud $L$ se mueve de forma que en todo instante su extremo $A$ recorre el eje $OX$ y su extremo $B$ el eje $OY$ de unos ejes cartesianos $OXY$. Calcular: a) Polar fija o base del movimiento. b) Polar móvil o ruleta del movimiento. (3,5 puntos.)</p>
+  {{fig:x4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$L$ constante; $A$ recorre $OX$ y $B$ recorre $OY$ (dos rectas perpendiculares)</li>
+      <li>Ejes fijos $OXY$; ejes móviles $AX'Y'$ ligados a la varilla: origen en $A$, $AX'$ de $A$ hacia $B$ y $AY'$ perpendicular hacia el lado de $I$; parámetro $\theta=\widehat{OAB}$</li>
+      <li>Incógnitas: base (en ejes fijos) y ruleta (en ejes de la varilla)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_P\perp\overrightarrow{IP}$ (U §3.2, p. 102) $\Rightarrow$ $I$ es el corte de las normales a las trayectorias de $A$ y $B$</li>
+      <li>Base: base = lugar de $I$ en el plano fijo; ruleta = lugar de $I$ en el plano de la varilla (U §3.2 y §3.5, pp. 100 y 107)</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Extremos:</b>
+      $$A=(L\cos\theta,\,0),\qquad B=(0,\,L\operatorname{sen}\theta)$$</li>
+    <li><b>Centro instantáneo.</b> $\vec v_A$ es horizontal: la normal en $A$ es vertical, $x=L\cos\theta$. $\vec v_B$ es vertical: la normal en $B$ es horizontal, $y=L\operatorname{sen}\theta$.
+      $$I=(L\cos\theta,\,L\operatorname{sen}\theta)$$</li>
+    <li><b>a) Base.</b> Se elimina $\theta$ con $\cos^2\theta+\operatorname{sen}^2\theta=1$:
+      $$\boxed{x^2+y^2=L^2}$$
+      <span class="por">Circunferencia de centro $O$ y radio $L$. Sin cuentas: $OAIB$ es un rectángulo y sus diagonales son iguales, $OI=AB=L$.</span></li>
+    <li><b>b) Coordenadas de $I$ en la varilla.</b> $AI=L\operatorname{sen}\theta$ y forma con $AB$ el ángulo $90^\circ-\theta$:
+      $$x'=AI\operatorname{sen}\theta=L\operatorname{sen}^2\theta,\qquad y'=AI\cos\theta=L\operatorname{sen}\theta\cos\theta$$</li>
+    <li><b>Eliminar $\theta$.</b> $x'^2+y'^2=AI^2=L^2\operatorname{sen}^2\theta=L\,x'$:
+      $$x'^2+y'^2=L\,x'\ \Rightarrow\ \boxed{\left(x'-\frac L2\right)^2+y'^2=\frac{L^2}4}$$
+      <span class="por">Circunferencia de <b>diámetro $AB$</b>: centro en el punto medio y radio $L/2$. Sin cuentas: $\widehat{AIB}$ es recto, luego $I$ está en la circunferencia de diámetro $AB$.</span></li>
+    <li><b>Comprobación.</b> La ruleta (radio $L/2$) rueda por dentro de la base (radio $L$), tangentes en $I$: su centro, el punto medio, está siempre a $L-\tfrac L2=\tfrac L2$ de $O$ ✓ (es la trayectoria de la escalera del ejercicio X1).</li>
+  </ol>
+  {{fig:x4-solucion}}
+  <p><b>Ampliación</b> (no se pide): con [3.1], $\left|\tfrac1L-\tfrac2L\right|=\tfrac1L$, luego $v_s=\omega L$ y $a_I=\omega^2L$. Todos los puntos de la ruleta describen rectas que pasan por $O$, no solo $A$ y $B$.</p>
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X4">P</span>: $L=2$ m, $\theta=30^\circ$. $I=(1{,}732;\,1)$ m y $OI=2$ m ✓. En ejes de la varilla: $x'=0{,}5$ m, $y'=+0{,}866$ m (el eje $AY'$ apunta hacia el lado de $I$), a $1$ m del punto medio ✓.</p>
+  <p><b>Resultado:</b> a) base: $x^2+y^2=L^2$; b) ruleta: $\left(x'-\dfrac L2\right)^2+y'^2=\dfrac{L^2}4$ (circunferencia de diámetro $AB$, en ejes de la varilla).</p>
+  <div class="recipe"><b>Receta:</b> (1) normales a las dos trayectorias $\Rightarrow$ $I$; (2) $I$ en ejes fijos, eliminar el parámetro $\Rightarrow$ base; (3) $I$ en ejes de la varilla, eliminar el parámetro $\Rightarrow$ ruleta. Si aparece un ángulo recto fijo ($\widehat{AIB}$), piensa en la circunferencia de ese diámetro.</div>
+  <div class="recipe"><b>Error típico:</b> dar la ruleta en ejes fijos (solo tiene sentido en ejes ligados a la varilla), o decir que la base tiene radio $L/2$ (esa es la trayectoria del punto medio).</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Junio 2014 (2ª semana) P-2 (mismo texto) <span class="src" data-l="X" data-ref="Examen Junio 2014 (2ª semana) P-2">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> dos sistemas de ejes (fijos y de la varilla) y el parámetro.</li><li><b>Centro instantáneo:</b> las dos normales justificadas y $I$.</li><li><b>Base y ruleta:</b> dos ecuaciones con centro y radio, y un dibujo con las curvas tangentes.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

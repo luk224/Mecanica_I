@@ -18,8 +18,8 @@
   },
   "4": {
    "lema": "Movimiento plano",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "Todo movimiento plano es, en cada instante, una rotación $\\vec\\omega\\perp$ plano alrededor del centro instantáneo $I$ (corte de las normales a las velocidades): $\\vec v_P=\\vec\\omega\\times\\overrightarrow{IP}$. La base (lugar de $I$ en el plano fijo) y la ruleta (en el móvil) ruedan sin deslizar con $v_s=\\omega/(1/\\rho_b-1/\\rho_r)$, y $\\vec a_I=\\vec v_s\\times\\vec\\omega\\neq\\vec0$, de modo que $\\vec a_P=\\vec a_I+\\dot{\\vec\\omega}\\times\\overrightarrow{IP}-\\omega^2\\overrightarrow{IP}$.",
+   "ojo": "$\\omega=|\\vec v_B-\\vec v_A|/AB$ (diferencia, no la velocidad de un punto); $\\vec a_I\\neq\\vec0$ aunque $\\vec v_I=\\vec0$; la ruleta se da en ejes ligados al sólido; en una varilla que desliza sobre una curva el contacto no es el centro instantáneo."
   },
   "5": {
    "lema": "Movimiento esférico",

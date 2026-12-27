@@ -1,0 +1,27 @@
+<svg class="fig" viewBox="0 0 330 244" width="100%" role="img" aria-label="Varilla AB siempre tangente a una circunferencia fija con su extremo A sobre una recta tangente">
+  <defs><marker id="max6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="14" y1="212" x2="322" y2="212" stroke="var(--fg)" stroke-width="2.4"/>
+  <circle cx="96" cy="162" r="50" fill="var(--mut)" fill-opacity="0.07" stroke="var(--mut)" stroke-width="1.5"/>
+  <line x1="182.6" y1="212" x2="117.3" y2="98.9" stroke="var(--fg)" stroke-width="3.2"/>
+  <circle cx="96" cy="212" r="4" fill="var(--fg)"/>
+  <circle cx="96" cy="162" r="3" fill="var(--fg)"/>
+  <circle cx="182.6" cy="212" r="5" fill="var(--acc)"/>
+  <circle cx="139.3" cy="137.0" r="4.5" fill="var(--A)"/>
+  <circle cx="117.3" cy="98.9" r="4" fill="var(--fg)"/>
+  <text x="90" y="228" class="sm bd" text-anchor="end">O</text>
+  <text x="88" y="166" class="sm bd" text-anchor="end">C</text>
+  <text x="186.6" y="228" class="sm bd" text-anchor="start" style="fill:var(--acc)">A</text>
+  <text x="147.3" y="149.0" class="sm bd" text-anchor="start" style="fill:var(--A)">T</text>
+  <text x="111.3" y="94.9" class="sm bd" text-anchor="end">B</text>
+  <line x1="96" y1="162" x2="139.3" y2="137.0" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 116.0 162.0 A 20 20 0 0 0 113.3 152.0" fill="none" stroke="var(--mut)" stroke-width="1.3"/>
+  <text x="120" y="158" class="sm bd" text-anchor="start">φ</text>
+  <text x="318" y="206" class="sm bd" text-anchor="end">x</text>
+  <line x1="182.6" y1="212" x2="164.6" y2="180.8" stroke="var(--X)" stroke-width="1.8" fill="none" marker-end="url(#mgx6planteamie)"/>
+  <text x="159.6" y="174.8" class="sm bd" text-anchor="end" style="fill:var(--X)">X</text>
+  <line x1="182.6" y1="212" x2="213.8" y2="194.0" stroke="var(--X)" stroke-width="1.8" fill="none" marker-end="url(#mgx6planteamie)"/>
+  <text x="219.8" y="198.0" class="sm bd" text-anchor="start" style="fill:var(--X)">Y</text>
+  <text x="10" y="20" class="sm" text-anchor="start">A recorre la recta Ox (tangente a la circunferencia)</text>
+  <text x="10" y="36" class="sm" text-anchor="start">la varilla AB es siempre tangente a ella, en T</text>
+  <text x="10" y="52" class="sm" text-anchor="start">ejes móviles AXY ligados a la varilla</text>
+</svg>

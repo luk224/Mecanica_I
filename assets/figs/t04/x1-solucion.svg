@@ -1,0 +1,43 @@
+<svg class="fig" viewBox="0 0 330 244" width="100%" role="img" aria-label="Escalera: centro instantaneo I, rectangulo OAIB y trayectoria circular del punto medio con su velocidad">
+  <defs><marker id="max1solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx1solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx1solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx1solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx1solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx1solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="46" y1="18" x2="46" y2="204" stroke="var(--fg)" stroke-width="2.4"/>
+  <line x1="46" y1="204" x2="296" y2="204" stroke="var(--fg)" stroke-width="2.4"/>
+  <line x1="46" y1="190" x2="37" y2="199" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="46" y1="152" x2="37" y2="161" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="46" y1="114" x2="37" y2="123" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="46" y1="76" x2="37" y2="85" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="46" y1="38" x2="37" y2="47" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="56" y1="204" x2="47" y2="213" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="92" y1="204" x2="83" y2="213" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="128" y1="204" x2="119" y2="213" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="164" y1="204" x2="155" y2="213" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="200" y1="204" x2="191" y2="213" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="236" y1="204" x2="227" y2="213" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="272" y1="204" x2="263" y2="213" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="46" y1="60" x2="154" y2="204" stroke="var(--fg)" stroke-width="3.4"/>
+  <line x1="160" y1="192" x2="204" y2="192" stroke="var(--acc)" stroke-width="3" fill="none" marker-end="url(#max1solucion)"/>
+  <text x="208" y="188" class="sm bd" text-anchor="start" style="fill:var(--acc)">v</text>
+  <circle cx="46" cy="60" r="4.5" fill="var(--fg)"/>
+  <circle cx="154" cy="204" r="4.5" fill="var(--fg)"/>
+  <circle cx="100.0" cy="132.0" r="5" fill="var(--A)"/>
+  <circle cx="46" cy="204" r="3.5" fill="var(--fg)"/>
+  <text x="38" y="220" class="sm bd" text-anchor="end">O</text>
+  <text x="38" y="64" class="sm bd" text-anchor="end">A</text>
+  <text x="158" y="220" class="sm bd" text-anchor="start">B</text>
+  <text x="108.0" y="126.0" class="sm bd" text-anchor="start" style="fill:var(--A)">P</text>
+  <text x="77.6" y="84.8" class="sm bd" text-anchor="start">L</text>
+  <line x1="46" y1="226" x2="154" y2="226" stroke="var(--mut)" stroke-width="1.2" fill="none" marker-end="url(#mmx1solucion)"/>
+  <text x="100.0" y="240" class="sm bd" text-anchor="middle">d</text>
+  <text x="302" y="208" class="sm bd" text-anchor="start">X</text>
+  <text x="40" y="14" class="sm bd" text-anchor="end">Y</text>
+  <path d="M 46 204 L 46 60 L 154 60 L 154 204" fill="none" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <path d="M 136.0 204.0 L 136.0 201.2 L 135.8 198.3 L 135.6 195.5 L 135.3 192.7 L 134.9 189.9 L 134.4 187.1 L 133.8 184.4 L 133.2 181.6 L 132.4 178.9 L 131.6 176.2 L 130.7 173.5 L 129.7 170.9 L 128.6 168.3 L 127.4 165.7 L 126.2 163.1 L 124.9 160.6 L 123.5 158.2 L 122.0 155.8 L 120.4 153.4 L 118.8 151.1 L 117.1 148.8 L 115.3 146.6 L 113.5 144.5 L 111.6 142.4 L 109.6 140.4 L 107.6 138.4 L 105.5 136.5 L 103.4 134.7 L 101.2 132.9 L 98.9 131.2 L 96.6 129.6 L 94.2 128.0 L 91.8 126.5 L 89.4 125.1 L 86.9 123.8 L 84.3 122.6 L 81.7 121.4 L 79.1 120.3 L 76.5 119.3 L 73.8 118.4 L 71.1 117.6 L 68.4 116.8 L 65.6 116.2 L 62.9 115.6 L 60.1 115.1 L 57.3 114.7 L 54.5 114.4 L 51.7 114.2 L 48.8 114.0 L 46.0 114.0" fill="none" stroke="var(--E)" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <circle cx="154" cy="60" r="5.5" fill="var(--E)"/>
+  <text x="162" y="54" class="sm bd" text-anchor="start" style="fill:var(--E)">I</text>
+  <line x1="100.0" y1="132.0" x2="126.0" y2="151.5" stroke="var(--X)" stroke-width="3.4" fill="none" marker-end="url(#mgx1solucion)"/>
+  <text x="130.0" y="165.5" class="sm bd" text-anchor="start" style="fill:var(--X)">v<tspan dy="3" font-size="9">P</tspan><tspan dy="-3"></tspan></text>
+  <text x="196" y="40" class="sm" text-anchor="start">OAIB: rectángulo</text>
+  <text x="196" y="56" class="sm" text-anchor="start">IP = OP = L/2</text>
+  <text x="196" y="72" class="sm" text-anchor="start">trayectoria de P:</text>
+  <text x="196" y="86" class="sm bd" text-anchor="start">x² + y² = L²/4</text>
+</svg>

@@ -48,7 +48,7 @@ def leer(p):
 
 def tabla_6(en5):
     """Tabla «Las 6 fórmulas que hay que saber» del apartado «El tema en 5 minutos»."""
-    m = re.search(r'<h3>Las 6[^<]*</h3>\s*(<table>.*?</table>)', en5, re.S)
+    m = re.search(r'<h3>Las \d+[^<]*</h3>\s*(<table>.*?</table>)', en5, re.S)
     return re.sub(r'<span class="src".*?</span>', '', m.group(1), flags=re.S)
 
 

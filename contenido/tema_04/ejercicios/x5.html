@@ -1,0 +1,35 @@
+<p class="enun">En un movimiento plano, una varilla $AB$ ($AB\gt2R$) se mueve pasando constantemente por un punto $O$ de una circunferencia de radio $R$ de forma que su extremo $A$ se desplaza siempre sobre la circunferencia. Calcular: a) Polar fija o base del movimiento. b) Polar móvil o ruleta del movimiento. (3,5 puntos.)</p>
+  {{fig:x5-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$R$; $O$ fijo sobre la circunferencia (de centro $C$); $A$ la recorre; $AB\gt2R$ garantiza que la varilla llega a $O$ en cualquier posición (la mayor cuerda mide $2R$)</li>
+      <li>Ejes fijos con origen $O$, $OX$ hacia $C=(R,0)$: la circunferencia es $x^2+y^2=2Rx$. Ejes móviles $AX'Y'$: origen $A$, $AX'$ de $A$ hacia $O$, $AY'$ perpendicular hacia el lado de $I$. Parámetro $\varphi$, ángulo de $OA$ con $OX$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_P\perp\overrightarrow{IP}$ (U §3.2, p. 102) $\Rightarrow$ dos normales dan $I$</li>
+      <li>Base: base = lugar de $I$ en ejes fijos; ruleta = lugar de $I$ en ejes de la varilla (U §3.2 y §3.5)</li>
+      <li>Geometría: un ángulo inscrito recto abarca un diámetro</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Normal en $A$.</b> $A$ recorre la circunferencia: su normal es el radio, la recta $AC$.</li>
+    <li><b>Normal en $O$.</b> La varilla solo puede deslizar a través de $O$: el punto de la varilla que está en $O$ tiene la velocidad <b>según la varilla</b>. La normal es la perpendicular a $AO$ en $O$.</li>
+    <li><b>Dónde se cortan.</b> El ángulo $\widehat{AOI}$ es recto y $A$, $C$, $I$ están alineados. Un ángulo recto con vértice $O$ en la circunferencia abarca un diámetro que sale de $A$; ese diámetro está en la recta $AC$, así que $I$ es el punto <b>diametralmente opuesto a $A$</b>.</li>
+    <li><b>a) Base.</b> $I$ está siempre sobre la circunferencia dada y, al moverse $A$, la recorre:
+      <b>Base:</b> la propia circunferencia, $\boxed{x^2+y^2=2Rx}$ (centro $C$, radio $R$).</li>
+    <li><b>b) Ruleta.</b> $A$ es un punto de la varilla y $AI$ es un diámetro, de longitud constante:
+      $$AI=2R\ \Rightarrow\ \boxed{x'^2+y'^2=4R^2}$$ <span class="por">Circunferencia de centro $A$ y radio $2R$.</span></li>
+    <li><b>Comprobación con coordenadas.</b> De $x^2+y^2=2Rx$ en polares, $OA=2R\cos\varphi$; y $OI=2R\operatorname{sen}\varphi$, perpendicular:
+      $$A=2R\cos\varphi\,(\cos\varphi,\operatorname{sen}\varphi),\qquad I=2R\operatorname{sen}\varphi\,(\operatorname{sen}\varphi,-\cos\varphi)$$
+      Base: $x^2+y^2=4R^2\operatorname{sen}^2\varphi=2R\cdot2R\operatorname{sen}^2\varphi=2Rx$ ✓. En la varilla: $x'=AO=2R\cos\varphi$, $y'=OI=2R\operatorname{sen}\varphi$ $\Rightarrow$ $x'^2+y'^2=4R^2$ ✓</li>
+  </ol>
+  {{fig:x5-solucion}}
+  <p><b>Ampliación</b> (no se pide): aquí la curva grande es la móvil: la ruleta (radio $2R$) rueda envolviendo a la base (radio $R$), al revés que en X4. $\left|\tfrac1R-\tfrac1{2R}\right|=\tfrac1{2R}$ $\Rightarrow$ $v_s=2\omega R$. Como $O$ queda siempre en la varilla ($x'\ge0$), solo se usa media ruleta, que mide $2\pi R$, igual que la base entera.</p>
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X5">P</span>: $R=1$ m, $\varphi=30^\circ$. $A=(1{,}5;\,0{,}866)$ m, $I=(0{,}5;\,-0{,}866)$ m; el punto medio de $AI$ es $(1,0)=C$ ✓; $OA=1{,}732$ m, $OI=1$ m, $AI=2$ m ✓.</p>
+  <p><b>Resultado:</b> a) base: $x^2+y^2=2Rx$ (la propia circunferencia); b) ruleta: $x'^2+y'^2=4R^2$ (centro $A$, radio $2R$, en ejes de la varilla).</p>
+  <div class="recipe"><b>Receta:</b> varilla que pasa por un punto fijo: la normal es la perpendicular a la varilla en ese punto. Si las distancias de $I$ a un punto fijo o a un punto de la varilla son constantes, la curva es una circunferencia y no hacen falta cuentas.</div>
+  <div class="recipe"><b>Error típico:</b> pensar que $O$ es el centro instantáneo porque «la varilla siempre pasa por ahí»: $O$ es fijo en el plano, pero la varilla <b>desliza</b> por él, así que el punto de la varilla que está en $O$ tiene velocidad.</div>
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Normales:</b> las dos justificadas (en $A$ el radio; en $O$ la perpendicular a la varilla).</li><li><b>Centro instantáneo:</b> el razonamiento del diámetro, o las coordenadas.</li><li><b>Base y ruleta:</b> ecuaciones con centro, radio y ejes.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

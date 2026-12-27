@@ -1,0 +1,23 @@
+<svg class="fig" viewBox="0 0 330 236" width="100%" role="img" aria-label="Perfil lineal de velocidades en el diametro MN del rodillo con el centro instantaneo I">
+  <defs><marker id="max2perfil" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx2perfil" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx2perfil" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx2perfil" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx2perfil" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx2perfil" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <circle cx="130.0" cy="120" r="80.0" fill="var(--acc)" fill-opacity="0.08" stroke="var(--acc)" stroke-width="1.5"/>
+  <line x1="50" y1="120" x2="210" y2="120" stroke="var(--fg)" stroke-width="2.0"/>
+  <line x1="50" y1="120" x2="50" y2="168" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgx2perfil)"/>
+  <line x1="210" y1="120" x2="210" y2="56" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgx2perfil)"/>
+  <line x1="130.0" y1="120" x2="130.0" y2="112.0" stroke="var(--A)" stroke-width="3.2" fill="none" marker-end="url(#mbx2perfil)"/>
+  <path d="M 50 168 L 210 56" fill="none" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="50" cy="120" r="4.5" fill="var(--fg)"/>
+  <circle cx="210" cy="120" r="4.5" fill="var(--fg)"/>
+  <circle cx="130.0" cy="120" r="4.5" fill="var(--fg)"/>
+  <circle cx="118.6" cy="120" r="6" fill="var(--E)"/>
+  <text x="44" y="112" class="sm bd" text-anchor="end">M</text>
+  <text x="218" y="136" class="sm bd" text-anchor="start">N</text>
+  <text x="137.0" y="138" class="sm bd" text-anchor="start">O</text>
+  <text x="116.6" y="138" class="sm bd" text-anchor="middle" style="fill:var(--E)">I</text>
+  <text x="56" y="172" class="sm bd" text-anchor="start" style="fill:var(--X)">v<tspan dy="3" font-size="9">M</tspan><tspan dy="-3"> = 3ωR</tspan></text>
+  <text x="202" y="52" class="sm bd" text-anchor="end" style="fill:var(--X)">v<tspan dy="3" font-size="9">N</tspan><tspan dy="-3"> = 4ωR</tspan></text>
+  <text x="140.0" y="106.0" class="sm bd" text-anchor="start" style="fill:var(--A)">v<tspan dy="3" font-size="9">O</tspan><tspan dy="-3"> = ωR/2</tspan></text>
+  <text x="232" y="40" class="sm bd" text-anchor="start" style="fill:var(--E)">Ω = 7ω</text>
+  <text x="232" y="56" class="sm" text-anchor="start">(antihorario)</text>
+  <text x="12" y="226" class="sm" text-anchor="start">MI = 3R/7, IO = R/14, v<tspan dy="3" font-size="9">O</tspan><tspan dy="-3"> = Ω IO = ωR/2</tspan></text>
+</svg>

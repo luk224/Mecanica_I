@@ -1,0 +1,33 @@
+<p class="enun">La polar fija o base en un movimiento plano es una recta y la polar móvil o ruleta una espiral logarítmica de polo $O$ cuya ecuación es $r=Re^{k\theta}$. Determinar: a) El ángulo que forma el radio polar con la tangente a las curvas polares en el centro instantáneo de rotación. b) La trayectoria que describe el polo de la espiral.</p>
+  {{fig:e2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$R$ y $k\gt0$ constantes (con $k\lt0$ la figura es la simétrica); la espiral rueda sin deslizar sobre la recta (eje $x$)</li>
+      <li>$I$ es el punto de contacto; el polo $O$ es un punto fijo del plano móvil e $IO=r$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_O\perp\overrightarrow{IO}$ (U §3.2, p. 101)</li>
+      <li>Base: polares (tema 1) $\vec v=\dot r\,\vec u_r+r\dot\theta\,\vec u_\theta$ $\Rightarrow$ el ángulo $\alpha$ entre el radio y la tangente cumple $\operatorname{tg}\alpha=\dfrac{r\dot\theta}{\dot r}=\dfrac{r\,d\theta}{dr}$</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>a) Derivar la espiral:</b>
+      $$\frac{dr}{d\theta}=kRe^{k\theta}=k\,r$$</li>
+    <li><b>Ángulo entre el radio y la tangente:</b>
+      $$\operatorname{tg}\alpha=\frac r{dr/d\theta}=\frac r{k\,r}\ \Rightarrow\ \boxed{\operatorname{tg}\alpha=\frac1k}\quad(\text{constante})$$
+      <span class="por">No depende de $\theta$: la espiral corta a todos sus radios con el mismo ángulo.</span></li>
+    <li><b>b) Dirección de $\vec v_O$.</b> $IO$ forma siempre el ángulo $\alpha$ con la base, y $\vec v_O$ es perpendicular a $IO$. Luego $\vec v_O$ forma con la base el ángulo constante
+      $$\beta=90^\circ-\alpha,\qquad \operatorname{tg}\beta=\frac1{\operatorname{tg}\alpha}=k$$</li>
+    <li><b>Trayectoria.</b> Si la velocidad tiene siempre la misma dirección, la trayectoria es una recta:
+      Recta que forma con la base el ángulo $\boxed{\beta=\operatorname{arctg}k}$</li>
+    <li><b>Ecuación.</b> El arco de espiral desde el polo hasta $I$ mide $s=\displaystyle\int_{-\infty}^{\theta}\sqrt{r^2+k^2r^2}\,d\theta=\frac{\sqrt{1+k^2}}k\,r$. Al rodar sin deslizar, $I$ está a esa distancia del punto $V$ de la base al que tiende el contacto cuando $r\to0$. Con origen en $V$, y $\cos\alpha=\tfrac k{\sqrt{1+k^2}}$, $\operatorname{sen}\alpha=\tfrac1{\sqrt{1+k^2}}$:
+      $$x_O=s-r\cos\alpha=\frac r{k\sqrt{1+k^2}},\qquad y_O=r\operatorname{sen}\alpha=\frac r{\sqrt{1+k^2}}\ \Rightarrow\ \boxed{y=k\,x}$$</li>
+    <li><b>Caso límite.</b> Si $k\to0$ la espiral es una circunferencia de radio $R$: $\alpha=90^\circ$, $\beta=0$ y $O$ se mueve paralelo a la base, como el centro de una rueda ✓.</li>
+  </ol>
+  {{fig:e2-solucion}}
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio E2">P</span>: $k=0{,}5$, $R=1$ m. $\alpha\approx63{,}4^\circ$ y $\beta\approx26{,}6^\circ$. Con $\theta=0$ ($r=1$ m): $O=(1{,}789;\,0{,}894)$ m e $I=(2{,}236;\,0)$ m; $0{,}894/1{,}789=0{,}5=k$ ✓.</p>
+  <p><b>Resultado:</b> a) $\operatorname{tg}\alpha=1/k$ (constante); b) la trayectoria del polo es una recta que forma con la base el ángulo $\beta=\operatorname{arctg}k$ ($y=kx$ con origen en $V$).</p>
+  <div class="recipe"><b>Receta:</b> dadas base y ruleta, la velocidad de un punto es perpendicular a la recta que lo une con el contacto $I$. Estudia cómo cambia la dirección de $IP$: si no cambia, la trayectoria es una recta.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $\operatorname{tg}\alpha=k$ (es $dr/(r\,d\theta)$, la inversa). Otro: decir que $O$ se mueve horizontalmente «como el centro de una rueda»: su altura $r\operatorname{sen}\alpha$ cambia.</div>
+
+  <p class="tambien"><b>Fuente:</b> ejercicio 3.2 del libro, reescrito con más pasos <span class="src" data-l="E" data-ref="U Ejercicio 3.2, p. 134 (sol. pp. 137-138)">E</span>.</p>

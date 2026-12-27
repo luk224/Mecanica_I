@@ -193,6 +193,56 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <p class="ir"><a href="tema_03_movimiento_relativo.html">→ Abrir el tema 3 completo</a></p>
 </section>
 <p class="form-bloque">Bloque 3. Movimiento plano y esférico · Temas 4-5</p>
+<section class="form-tema" id="f4">
+<h2 id="f4-t"><span class="n">4</span> Movimiento plano</h2>
+<p class="lema">Movimiento plano</p>
+<h3>Lo imprescindible y cuándo se usa</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (propias: el Esquema-resumen del capítulo de U, pp. 95-96, solo trae epígrafes)</th></tr>
+<tr><td>$\vec v_B=\vec v_A+\vec\omega\times\overrightarrow{AB}$, con $\vec\omega\perp$ plano</td><td>Dos puntos del sólido: de $\vec v_A$ y $\omega$ sale $\vec v_B$, o de $\vec v_A$ y $\vec v_B$ sale $\omega$ (U §3.1, p. 98).</td></tr>
+<tr><td>$\vec v_P=\vec\omega\times\overrightarrow{IP}$, $\ v_P=\omega\,IP$</td><td>Cualquier velocidad una vez encontrado $I$ (perpendicular a $IP$, proporcional a su distancia; U §3.2, p. 101).</td></tr>
+<tr><td>$v_s=\dfrac{\omega}{1/\rho_b-1/\rho_r}$ [3.1]</td><td>Si piden velocidad de sucesión y se conocen los radios de base y ruleta (U §3.3, p. 103).</td></tr>
+<tr><td>$\vec a_I=\vec v_s\times\vec\omega$ [3.2]</td><td>Aceleración del centro instantáneo; hace falta para cualquier aceleración «desde $I$» (U §3.3, p. 105).</td></tr>
+<tr><td>$\vec a_P=\vec a_I+\dot{\vec\omega}\times\overrightarrow{IP}+\vec\omega\times(\vec\omega\times\overrightarrow{IP})$</td><td>Aceleración de cualquier punto (U §3.10, p. 119; es la del tema 2 con origen en $I$).</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$|\vec\omega|=|\vec v_B-\vec v_A|/AB$</td><td>De la 1.ª: pasar $\vec v_A$ al otro miembro y tomar módulos.</td></tr>
+<tr><td>$\vec a_P=\vec a_I+\dot{\vec\omega}\times\overrightarrow{IP}-\omega^2\overrightarrow{IP}$</td><td>De la 5.ª con $\vec\omega\perp\overrightarrow{IP}$: $\vec\omega\times(\vec\omega\times\vec r)=-\omega^2\vec r$.</td></tr>
+<tr><td>Rueda sin deslizar: $v_s=\omega R$, $a_I=\omega^2R$</td><td>De [3.1] con base recta ($1/\rho_b=0$) y $\rho_r=-R$; $a_I=\omega v_s$.</td></tr>
+<tr><td>Hartman [3.3]: $\dfrac{v_A}{v_s\cos\varphi}=\dfrac{\rho}{\rho-r}$</td><td>Triángulos semejantes en la trayectoria de $A$ (con trayectoria recta: $v_A=v_s\cos\varphi$).</td></tr>
+<tr><td>Euler-Savary [3.5]</td><td>De $\Delta\theta=\Delta\alpha_b-\Delta\alpha_r=\Delta\beta_f-\Delta\beta_m$ con arcos iguales.</td></tr>
+<tr><td>Polo: $\rho=\dfrac{\omega v_s}{\sqrt{\omega^4+\dot\omega^2}}$, $\theta=\operatorname{arctg}\dfrac{\omega^2}{\dot\omega}$; $D_{inf}=v_s/\omega$; $D_{inv}=\omega v_s/\dot\omega$</td><td>De la 5.ª con origen en $I$, imponiendo $a=0$ (polo), $a_n=0$ (inflexiones) y $a_t=0$ (inversiones).</td></tr>
+<tr><td>Cinema de aceleraciones: $|\vec a_P|=OP\sqrt{\omega^4+\dot\omega^2}$</td><td>De la 5.ª con origen en el polo: dos componentes proporcionales a $OP$.</td></tr>
+<tr><th colspan="2">Conceptos (definiciones, no hay fórmula que memorizar)</th></tr>
+<tr><td>Base y ruleta</td><td>Lugar de $I$ en el plano fijo y en el plano móvil. La ruleta rueda sin deslizar sobre la base.</td></tr>
+<tr><td>Cómo se halla $I$</td><td>Perpendiculares a las velocidades por dos puntos.</td></tr>
+</table>
+<details class="chul" open><summary>Chuleta completa del tema 4</summary>
+<table>
+<tr><th colspan="2">Fórmulas base (propias: el Esquema-resumen del capítulo de U, pp. 95-96, solo trae epígrafes)</th></tr>
+<tr><td>Velocidad entre dos puntos del sólido</td><td>$\vec v_B=\vec v_A+\vec\omega\times\overrightarrow{AB}$, con $\vec\omega\perp$ plano (U §3.1, p. 98)</td></tr>
+<tr><td>Velocidad desde $I$</td><td>$\vec v_P=\vec\omega\times\overrightarrow{IP}$, $v_P=\omega\,IP$, $\vec v_P\perp\overrightarrow{IP}$ (U §3.2, p. 101)</td></tr>
+<tr><td>Velocidad de sucesión</td><td>$v_s=\dfrac{\omega}{1/\rho_b-1/\rho_r}$ [3.1] (U §3.3, p. 103)</td></tr>
+<tr><td>Aceleración del centro instantáneo</td><td>$\vec a_I=\vec v_s\times\vec\omega$ [3.2] (U §3.3, p. 105)</td></tr>
+<tr><td>Aceleración de un punto</td><td>$\vec a_P=\vec a_I+\dot{\vec\omega}\times\overrightarrow{IP}+\vec\omega\times(\vec\omega\times\overrightarrow{IP})$ (U §3.10, p. 119)</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$\omega$ con dos velocidades</td><td>$|\vec\omega|=|\vec v_B-\vec v_A|/AB$ (de la 1.ª: despejar y tomar módulos)</td></tr>
+<tr><td>Aceleración con $\vec\omega\perp\overrightarrow{IP}$</td><td>$\vec a_P=\vec a_I+\dot{\vec\omega}\times\overrightarrow{IP}-\omega^2\overrightarrow{IP}$ (de la 5.ª: $\vec\omega\times(\vec\omega\times\vec r)=-\omega^2\vec r$)</td></tr>
+<tr><td>Rueda sobre una recta</td><td>$v_s=\omega R$, $a_I=\omega v_s=\omega^2R$ hacia el centro (de [3.1] con $1/\rho_b=0$, $\rho_r=-R$)</td></tr>
+<tr><td>Hartman [3.3]</td><td>$\dfrac{v_A}{v_s\cos\varphi}=\dfrac{\rho}{\rho-r}$ (triángulos semejantes; $r$ con signo: $\rho+r$ si $I$ no está entre $A$ y $C$; un solo punto no fija $\vec v_s$, dos sí); con trayectoria recta, $v_A=v_s\cos\varphi$; con dos rectas perpendiculares, $\vec v_s=\vec v_A+\vec v_B$</td></tr>
+<tr><td>Euler-Savary [3.5]</td><td>$\dfrac1{\rho_b}-\dfrac1{\rho_r}=\operatorname{sen}\varphi\left(\dfrac1{r+\rho_f}-\dfrac1{r+\rho_m}\right)$ (de $\Delta\theta=\Delta\alpha_b-\Delta\alpha_r=\Delta\beta_f-\Delta\beta_m$ con arcos iguales); con $\rho_m=0$, $\rho_f$ es el radio de curvatura de la trayectoria de $P$</td></tr>
+<tr><td>Polo de aceleraciones</td><td>$\rho=\dfrac{\omega v_s}{\sqrt{\omega^4+\dot\omega^2}}$, $\theta=\operatorname{arctg}\dfrac{\omega^2}{\dot\omega}$ (de la 5.ª con $\vec a_O=\vec0$, origen en $I$); como $\operatorname{sen}\theta\gt0$, queda siempre del lado de $\vec a_I$: adelantado si el giro se acelera, retrasado si frena</td></tr>
+<tr><td>Inflexiones e inversiones</td><td>$D_{inf}=v_s/\omega$ ($a_n=0$); $D_{inv}=\omega v_s/\dot\omega$ ($a_t=0$)</td></tr>
+<tr><td>Cinema de aceleraciones</td><td>$|\vec a_P|=OP\sqrt{\omega^4+\dot\omega^2}$, ángulo $\alpha=\operatorname{arctg}(\dot\omega/\omega^2)$ con $PO$ (se mide desde la recta hacia el polo; con $\dot\omega=0$, $\vec a_P$ es opuesta a $\overrightarrow{OP}$) (de la 5.ª con origen en $O$)</td></tr>
+<tr><th colspan="2">Conceptos (definiciones, no hay fórmula que memorizar)</th></tr>
+<tr><td>Base y ruleta</td><td>Lugares de $I$ en el plano fijo y en el móvil; la ruleta rueda sin deslizar sobre la base</td></tr>
+<tr><td>Cómo se halla $I$</td><td>Corte de las perpendiculares a las velocidades (normal a la curva, perpendicular a la varilla por el punto fijo, normal común)</td></tr>
+<tr><td>Perfiles conjugados</td><td>Tangentes en $P$ y normal común $IP$; velocidad de deslizamiento $\vec\omega\times\overrightarrow{IP}$; $P$ no es $I$ salvo en base y ruleta</td></tr>
+<tr><td>Cinema de velocidades</td><td>$abc$ semejante a $ABC$, razón $\omega$, girado $90^\circ$</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec\omega$ rotación; $I$ centro instantáneo; $\vec v_s$ velocidad de sucesión; $\rho_b,\rho_r$ radios con signo; $\dot\omega=d\omega/dt$; $O$ polo de aceleraciones; $r=IP$; $\varphi$ ángulo de $\vec v_s$ con $\overrightarrow{IP}$.</p>
+</details>
+<p class="ir"><a href="tema_04_movimiento_plano.html">→ Abrir el tema 4 completo</a></p>
+</section>
 <p class="form-bloque">Bloque 4. Estática del punto y de los sistemas · Temas 6-7</p>
 <section class="form-tema" id="f7">
 <h2 id="f7-t"><span class="n">7</span> Estática de los sistemas</h2>
@@ -256,6 +306,9 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <div class="rcard"><h3><a href="tema_03_movimiento_relativo.html"><span>3</span>Cinemática del movimiento relativo</a></h3>
 <p>Un punto visto desde un sistema que se mueve y gira: v = v_arr + v_r y a = a_arr + a_r + a_c, con a_c = 2 ω × v_r. Se calculan los tres términos por separado y se suman como vectores.</p>
 <p class="ojo"><b>Ojo:</b> Medir el arrastre desde el centro de giro (no desde el origen de los ejes), no olvidar el factor 2 de Coriolis y sumar vectores, no módulos.</p></div>
+<div class="rcard"><h3><a href="tema_04_movimiento_plano.html"><span>4</span>Movimiento plano</a></h3>
+<p>Todo movimiento plano es, en cada instante, una rotación $\vec\omega\perp$ plano alrededor del centro instantáneo $I$ (corte de las normales a las velocidades): $\vec v_P=\vec\omega\times\overrightarrow{IP}$. La base (lugar de $I$ en el plano fijo) y la ruleta (en el móvil) ruedan sin deslizar con $v_s=\omega/(1/\rho_b-1/\rho_r)$, y $\vec a_I=\vec v_s\times\vec\omega\neq\vec0$, de modo que $\vec a_P=\vec a_I+\dot{\vec\omega}\times\overrightarrow{IP}-\omega^2\overrightarrow{IP}$.</p>
+<p class="ojo"><b>Ojo:</b> $\omega=|\vec v_B-\vec v_A|/AB$ (diferencia, no la velocidad de un punto); $\vec a_I\neq\vec0$ aunque $\vec v_I=\vec0$; la ruleta se da en ejes ligados al sólido; en una varilla que desliza sobre una curva el contacto no es el centro instantáneo.</p></div>
 <div class="rcard"><h3><a href="tema_07_estatica_sistemas.html"><span>7</span>Estática de los sistemas</a></h3>
 <p>Sólido rígido en equilibrio: $\sum\vec F=0$ y $\sum\vec M=0$ (tres ecuaciones en el plano), con cada apoyo sustituido por su reacción; momentos donde se cortan más incógnitas; tres fuerzas no paralelas son concurrentes; rozamiento $F_r\le\mu N$ (cono $\operatorname{tg}\varphi=\mu$) vuelco cuando una normal llega a cero y, sobre una superficie curva que rueda, equilibrio estable si $G$ está bajo el centro de curvatura.</p>
 <p class="ojo"><b>Ojo:</b> $F_r=\mu N$ solo en el límite de deslizar; una normal negativa significa vuelco; la reacción de una articulación solo va según la barra si esta tiene dos fuerzas; $h$ y $k$ (rodadura, pivotamiento) son longitudes.</p></div>

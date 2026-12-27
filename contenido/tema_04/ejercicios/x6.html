@@ -1,0 +1,45 @@
+<p class="enun">En un movimiento plano la varilla $AB$ se mantiene siempre tangente a una circunferencia fija de radio $R$, mientras que su extremo $A$ describe una recta fija tangente a la circunferencia. Determinar: polar fija o base del movimiento; polar móvil o ruleta de dicho movimiento. (3,5 puntos.)</p>
+  {{fig:x6-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$R$; $A$ sobre la recta; la varilla es tangente a la circunferencia en un punto $T$ que va cambiando (la varilla es la <b>otra</b> tangente desde $A$, no la propia recta)</li>
+      <li>Ejes fijos $Oxy$: $O$ es el punto en que la recta toca a la circunferencia, $Ox$ la recta, centro $C=(0,R)$. Ejes móviles $AXY$: $AX$ de $A$ hacia $T$ (por la varilla), $AY$ perpendicular hacia el lado de $I$. Parámetro $\varphi$, ángulo de $CT$ con la horizontal</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_P\perp\overrightarrow{IP}$ (U §3.2, p. 102) $\Rightarrow$ dos normales dan $I$</li>
+      <li>Base: perfiles conjugados: en el contacto la velocidad va según la tangente común (U §3.7, p. 110) $\Rightarrow$ la normal en $T$ es el radio $CT$</li>
+      <li>Geometría: las dos tangentes desde un punto exterior miden lo mismo; parábola = puntos que equidistan de un foco y una directriz</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Normal en $A$.</b> $A$ se mueve por $Ox$: la normal es la vertical por $A$.</li>
+    <li><b>Normal en $T$.</b> La varilla desliza sobre la circunferencia sin separarse ni penetrar: el punto de la varilla que está en $T$ tiene velocidad según la varilla. La normal es el radio $CT$ prolongado.</li>
+    <li><b>Centro instantáneo</b> $I=(x,y)$: corte de la vertical por $A$ con la recta $CT$. Luego $x=OA$, $y=AI$.</li>
+    <li><b>Relación entre los dos sistemas.</b> Tangentes iguales desde $A$: $AT=OA=x$. El triángulo $ATI$ es rectángulo en $T$, con ángulo $\varphi$ en $A$:
+      $$X=AT=x,\qquad Y=TI=x\operatorname{tg}\varphi$$</li>
+    <li><b>Altura de $I$.</b> La recta $CT$ sale de altura $R$ con pendiente $\operatorname{tg}\varphi$:
+      $$y=R+x\operatorname{tg}\varphi\ \Rightarrow\ \mathbf{y=R+Y}$$</li>
+    <li><b>Dato clave: $IC=IA$.</b> $C$, $T$, $I$ están alineados: $IC=CT+TI=R+Y=y=IA$.</li>
+    <li><b>a) Base.</b> Se escribe $IC^2=IA^2$ con coordenadas:
+      $$x^2+(y-R)^2=y^2\ \Rightarrow\ x^2=2Ry-R^2\ \Rightarrow\ \boxed{x^2=2R\left(y-\frac R2\right)}$$
+      <span class="por"><b>Parábola</b> de vértice $(0,R/2)$, foco $C$ y directriz la recta dada: equidista de $C$ y de $Ox$.</span></li>
+    <li><b>b) Ruleta.</b> Se sustituye $x=X$, $y=R+Y$ en la base:
+      $$X^2=2R\left(Y+R-\frac R2\right)\ \Rightarrow\ \boxed{X^2=2R\left(Y+\frac R2\right)}$$
+      <span class="por"><b>Parábola igual</b>, de vértice $(0,-R/2)$ y foco $A$, en ejes ligados a la varilla.</span></li>
+    <li><b>Otro camino, con el parámetro</b> (por si no se ve el paso 6). $T=(R\cos\varphi,\,R+R\operatorname{sen}\varphi)$ y la tangente en $T$ corta a $y=0$ en
+      $$x=\frac R{\cos\varphi}+R\operatorname{tg}\varphi$$
+      De $\operatorname{tg}\varphi=\tfrac{y-R}x$ y $\tfrac1{\cos^2\varphi}=1+\operatorname{tg}^2\varphi$ se elimina $\varphi$ y sale la misma parábola:
+      $$\left(x-\frac{R(y-R)}x\right)^2=R^2\left(1+\frac{(y-R)^2}{x^2}\right)\ \Rightarrow\ x^2-2R(y-R)=R^2$$</li>
+  </ol>
+  {{fig:x6-solucion}}
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X6">P</span>: $R=1$ m, $\varphi=30^\circ$. $x=\tfrac2{\sqrt3}+\tfrac1{\sqrt3}=\sqrt3\approx1{,}732$ m, $y=1+\sqrt3\cdot\tfrac1{\sqrt3}=2$ m; $T=(0{,}866;\,1{,}5)$ m; $X=1{,}732$ m, $Y=1$ m. Base: $3=2(2-0{,}5)$ ✓. Ruleta: $3=2(1+0{,}5)$ ✓.</p>
+  <p><b>Resultado:</b> a) base: $x^2=2R\left(y-\tfrac R2\right)$, parábola de foco $C$ y directriz la recta; b) ruleta: $X^2=2R\left(Y+\tfrac R2\right)$, parábola igual de foco $A$, en ejes de la varilla.</p>
+  <div class="recipe"><b>Receta:</b> varilla tangente a una curva: la normal es la de la curva en el contacto. Busca igualdades de distancias desde $I$ (a un punto y a una recta $\Rightarrow$ parábola); si no aparecen, coordenadas con un ángulo y elimínalo con $1+\operatorname{tg}^2\varphi=1/\cos^2\varphi$.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $T$ como centro instantáneo, como si la varilla rodase sobre la circunferencia: aquí <b>desliza</b>, con velocidad $\omega\cdot IT$. Otro: tratar $T$ como un punto fijo de la varilla (la distancia $AT$ cambia).</div>
+
+  <p class="tambien"><b>Es también el ejercicio 3.3 del libro:</b> mismo enunciado <span class="src" data-l="E" data-ref="U Ejercicio 3.3, p. 134 (sol. pp. 138-140)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Normales:</b> las dos justificadas (vertical por $A$ y radio $CT$), con el dibujo de ejes fijos y móviles.</li><li><b>Centro instantáneo:</b> la relación entre los dos sistemas ($AT=OA$, $IC=IA$ o el parámetro).</li><li><b>Base y ruleta:</b> las dos ecuaciones y la palabra «parábola» con su foco y directriz.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

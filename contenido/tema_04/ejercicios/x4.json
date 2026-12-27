@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc.",
+  "tipo": "Varilla con los extremos sobre dos ejes: base y ruleta",
+  "metodo": "$I$ por las normales a las dos trayectorias; eliminar el parámetro en ejes fijos (base) y en ejes de la varilla (ruleta)"
+ },
+ "id": "x4",
+ "etiqueta": "X4",
+ "titulo": "Varilla con los extremos en los ejes: base y ruleta",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2011 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Parámetro: $\\theta=\\widehat{OAB}$. Extremos $A=(L\\cos\\theta,0)$ y $B=(0,L\\operatorname{sen}\\theta)$. La normal a una trayectoria recta es perpendicular a ella.",
+  "Normal en $A$: la vertical por $A$ ($x=L\\cos\\theta$); normal en $B$: la horizontal por $B$ ($y=L\\operatorname{sen}\\theta$). Su corte es $I$.",
+  "Base: coordenadas de $I$ en $OXY$ sin $\\theta$. Ruleta: coordenadas de $I$ en ejes con origen en $A$ y $AX'$ según $AB$ sin $\\theta$; o bien: $\\widehat{AIB}=90^\\circ$, luego la circunferencia de diámetro $AB$."
+ ]
+}

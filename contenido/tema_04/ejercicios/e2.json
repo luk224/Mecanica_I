@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "U 3.2",
+  "tipo": "Problema inverso: de base y ruleta a la trayectoria de un punto",
+  "metodo": "$\\vec v_O\\perp IO$: ver cómo cambia la dirección de $IO$ (constante $\\Rightarrow$ recta); ángulo con $\\operatorname{tg}\\alpha=r\\,d\\theta/dr$"
+ },
+ "id": "e2",
+ "etiqueta": "E2",
+ "titulo": "Espiral logarítmica que rueda sobre una recta",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 3.2, p. 134 (sol. pp. 137-138)",
+  "txt": "E"
+ },
+ "pistas": [
+  "En $I$ la ruleta es tangente a la base: la tangente a la espiral en $I$ es la propia recta base. $O$ es un punto del plano móvil y $IO=r$.",
+  "Ángulo entre el radio y la tangente en polares: $\\operatorname{tg}\\alpha=\\dfrac{r\\,d\\theta}{dr}$. Para $r=Re^{k\\theta}$, $dr/d\\theta=kr$.",
+  "La velocidad de $O$ es perpendicular a $IO$, que forma siempre el ángulo $\\alpha$ con la base: la dirección de $\\vec v_O$ no cambia."
+ ]
+}

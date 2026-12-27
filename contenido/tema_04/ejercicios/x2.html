@@ -1,0 +1,40 @@
+<p class="enun">Un rodillo, de radio $R/2$ y centro $O$, se mueve entre dos cilindros concéntricos, de radios $R$ y $2R$ y centro $O_1$, que giran con velocidades angulares constantes $3\omega$ y $2\omega$, respectivamente. El primero lo hace en el sentido de las agujas del reloj y el segundo en sentido opuesto. Calcular: a) Rotación instantánea del rodillo. b) Velocidad del centro $O$ del rodillo. (3,5 puntos.)</p>
+  {{fig:x2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>Cilindro interior (radio $R$): $3\omega$, sentido horario. Cilindro exterior (radio $2R$): $2\omega$, sentido antihorario («el primero» es el de radio $R$, «respectivamente»)</li>
+      <li>El hueco entre cilindros mide $2R-R=R$, justo el diámetro del rodillo: toca a los dos, en $M$ (a $R$ de $O_1$) y $N$ (a $2R$), alineados con $O_1$ y $O$; $O_1O=\tfrac32R$</li>
+      <li>Suposición: el rodillo <b>rueda sin deslizar sobre los dos cilindros</b> (el enunciado no lo dice, pero sin ello no hay datos suficientes)</li>
+      <li>Incógnitas: $\vec\Omega$ del rodillo y $\vec v_O$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v_B=\vec v_A+\vec\omega\times\overrightarrow{AB}$ (U §3.1, p. 98) $\Rightarrow$ de dos velocidades salen $\vec\Omega$ y la de cualquier otro punto</li>
+      <li>Base: rodar sin deslizar $\Rightarrow$ en el contacto, rodillo y cilindro tienen la misma velocidad</li>
+      <li>Base: $v_P=\omega\,IP$ (U §3.2, p. 101) $\Rightarrow$ comprobación con el centro instantáneo</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec u_r$ de $O_1$ hacia $O$, $\vec u_\theta=\vec k\times\vec u_r$ (perpendicular, antihorario), $\vec k$ hacia el lector.</p></div>
+  <ol class="steps">
+    <li><b>Velocidad de $M$,</b> la del cilindro interior (horario, signo menos):
+      $$\vec v_M=-3\omega\vec k\times R\,\vec u_r=-3\omega R\,\vec u_\theta$$</li>
+    <li><b>Velocidad de $N$,</b> la del cilindro exterior:
+      $$\vec v_N=2\omega\vec k\times2R\,\vec u_r=+4\omega R\,\vec u_\theta$$</li>
+    <li><b>a) Rotación del rodillo.</b> $M$ y $N$ son dos puntos del mismo sólido, con $\overrightarrow{MN}=R\,\vec u_r$:
+      $$\vec v_N=\vec v_M+\Omega\vec k\times R\,\vec u_r\ \Rightarrow\ 4\omega R=-3\omega R+\Omega R\ \Rightarrow\ \boxed{\vec\Omega=7\omega\,\vec k}$$
+      <span class="por">Sentido antihorario. Las velocidades de $M$ y $N$ son opuestas: restar módulos sin signo daría $\Omega=\omega$, mal.</span></li>
+    <li><b>b) Velocidad del centro,</b> con $\overrightarrow{MO}=\tfrac R2\vec u_r$:
+      $$\vec v_O=\vec v_M+7\omega\vec k\times\frac R2\vec u_r=\left(-3\omega R+\frac72\omega R\right)\vec u_\theta\ \Rightarrow\ \boxed{\vec v_O=\frac{\omega R}2\,\vec u_\theta}$$
+      <span class="por">$O$ avanza en sentido antihorario, el del cilindro exterior.</span></li>
+    <li><b>Comprobaciones.</b> $O$ es el punto medio de $MN$: $\tfrac{-3+4}2\omega R=\tfrac12\omega R$ ✓. El centro instantáneo está donde la velocidad cambia de sentido, entre $M$ y $N$:
+      $$MI=\frac{v_M}{\Omega}=\frac{3\omega R}{7\omega}=\frac37R,\qquad IO=\frac R2-\frac37R=\frac R{14},\qquad v_O=\Omega\,IO=7\omega\cdot\frac R{14}=\frac{\omega R}2\ ✓$$</li>
+  </ol>
+  {{fig:x2-perfil}}
+  <p><b>Ampliación</b> (no se pide): $O$ gira alrededor de $O_1$ con $\dfrac{\omega R/2}{3R/2}=\dfrac\omega3$; la base es la circunferencia de centro $O_1$ y radio $\tfrac{10}7R$ y la ruleta la de centro $O$ y radio $\tfrac R{14}$.</p>
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X2">P</span>: $R=0{,}2$ m, $\omega=2$ rad/s. $v_M=1{,}2$ m/s (horario), $v_N=1{,}6$ m/s (antihorario), $\Omega=14$ rad/s y $v_O=0{,}2$ m/s.</p>
+  <p><b>Resultado:</b> a) $\vec\Omega=7\omega\,\vec k$ (antihorario); b) $\vec v_O=\dfrac{\omega R}2\,\vec u_\theta$.</p>
+  <div class="recipe"><b>Receta:</b> sin deslizar, copia en el rodillo la velocidad de cada cilindro en su contacto. Con dos velocidades de un sólido, la diferencia dividida por la distancia es $\omega$ (con signo); desde uno de los dos puntos se llega a cualquier otro.</div>
+  <div class="recipe"><b>Error típico:</b> restar módulos sin signo ($4\omega R-3\omega R$) y obtener $\Omega=\omega$; o usar el mismo radio en los dos contactos.</div>
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Hipótesis:</b> rueda sin deslizar sobre ambos cilindros y triedro con giro antihorario positivo.</li><li><b>Contactos:</b> $\vec v_M$ y $\vec v_N$ con su sentido (opuestos).</li><li><b>Resultados:</b> $\vec\Omega$ y $\vec v_O$ con módulo <b>y sentido</b>.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

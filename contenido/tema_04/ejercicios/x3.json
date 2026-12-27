@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U 3.1",
+  "tipo": "Disco que rueda frenando: velocidades y aceleraciones",
+  "metodo": "$I$ = contacto; $v=\\omega\\,IP$; $\\vec a_I=\\vec v_s\\times\\vec\\omega$ y $\\vec a_P=\\vec a_I+\\dot{\\vec\\omega}\\times\\overrightarrow{IP}-\\omega^2\\overrightarrow{IP}$ (tres sumandos)"
+ },
+ "id": "x3",
+ "etiqueta": "X3",
+ "titulo": "Disco que rueda frenando: base y ruleta, velocidad máxima y aceleraciones",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2017 (reserva) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Rodar sin deslizar: el punto del disco que toca el suelo tiene la velocidad del suelo, nula: es $I$. Los contactos sucesivos forman la recta del suelo (en el plano fijo) y el borde del disco (en el móvil).",
+  "$v=\\omega\\,IP$ crece con la distancia a $I$: el máximo está en el punto más alejado del borde (el diametralmente opuesto). Además $\\vec v_s=\\vec v_O$, porque el contacto está siempre bajo el centro.",
+  "Aceleración de $P$: $\\vec a_I=\\vec v_s\\times\\vec\\omega$ (no es nula) más $\\dot{\\vec\\omega}\\times\\overrightarrow{IP}$ más $-\\omega^2\\overrightarrow{IP}$. Si $\\vec\\omega=-\\omega\\vec k$ y frena, $\\dot{\\vec\\omega}=+\\alpha\\vec k$."
+ ]
+}

@@ -9,9 +9,9 @@ Interactivos.registrar('coriolis-disco', function (c) {
   var T = c.THREE, H = c.H, P = c.colores(), RD = 2.2, R0 = 0.15, w = 1.2, vr = 0.4, t = 2, modo = 1, listo = false, W = 0.035;
   var Kv0 = 1.5, Ka = 0.5, Kv = Kv0, LMAX = 2.6;   // Kv: m/s → unidades de dibujo (se reduce si la flecha no cabe)
   var borde, ranura, huella, pto, fRad, fArr, fTot, aRad, aArr, aCor, aTot, lP;
-  var lR = c.lectura('Posición del punto: r y ángulo girado θ = ωt'), lVa = c.lectura('Velocidad de arrastre ωr y relativa v_r'),
-      lA1 = c.lectura('Aceleración de arrastre ω²r (hacia el centro)'), lA2 = c.lectura('Aceleración de Coriolis 2ωv_r (tangente)'),
-      lA3 = c.lectura('Aceleración absoluta |a| (a_r = 0)');
+  var lR = c.lectura('Posición del punto: r y ángulo girado θ = ωt'), lVa = c.lectura('Velocidad de arrastre ωr y relativa'),
+      lA1 = c.lectura('Aceleración de arrastre ω²r (hacia el centro)'), lA2 = c.lectura('Aceleración de Coriolis 2ω por la v relativa (tangente)'),
+      lA3 = c.lectura('Aceleración absoluta |a| (sin aceleración relativa)');
   var f2 = function (x) { return (Math.round(x * 100) / 100).toFixed(2).replace('-', '−').replace('.', ','); };
   var f0 = function (x) { return String(Math.round(x)).replace('-', '−'); };
 
@@ -56,16 +56,16 @@ Interactivos.registrar('coriolis-disco', function (c) {
     lR('r = ' + f2(r) + ' m;  θ = ' + f0(th * 180 / Math.PI) + '°');
     lVa(f2(vA) + ' m/s  y  ' + f2(vr) + ' m/s');
     lA1(f2(aA) + ' m/s²');
-    lA2(f2(aC) + ' m/s²' + (w * vr < 1e-9 ? '  (se anula: ω = 0 o v_r = 0)' : ''));
-    lA3(f2(aM) + ' m/s²  (a_arr ⟂ a_c, se suman en módulo con Pitágoras)');
+    lA2(f2(aC) + ' m/s²' + (w * vr < 1e-9 ? '  (se anula: ω = 0 o v relativa = 0)' : ''));
+    lA3(f2(aM) + ' m/s²  (la de arrastre ⟂ la de Coriolis, se suman en módulo con Pitágoras)');
   }
   nuevo(); listo = true;
-  c.selector('Magnitud que se dibuja', ['Velocidades (v_r, v_arr, v)', 'Aceleraciones (a_arr, a_c, a)'], modo, function (i) { modo = i; calc(); });
+  c.selector('Magnitud que se dibuja', ['Velocidades (relativa, de arrastre, absoluta)', 'Aceleraciones (de arrastre, de Coriolis, absoluta)'], modo, function (i) { modo = i; calc(); });
   c.slider('Velocidad angular del disco ω (rad/s)', 0, 2, 0.05, w, function (v) { w = v; calc(); }, f2);
-  c.slider('Velocidad relativa v_r (m/s)', 0, 0.5, 0.01, vr, function (v) { vr = v; calc(); }, f2);
+  c.slider('Velocidad relativa (m/s)', 0, 0.5, 0.01, vr, function (v) { vr = v; calc(); }, f2);
   c.reproductor({ max: 4, valor: t, paso: 0.02, vel: 0.8, ciclico: true, etiqueta: 'Tiempo', fmt: function (v) { return f2(v) + ' s'; }, cb: function (v) { t = v; calc(); } });
-  c.leyenda([['var(--mut)', 'disco y ranura radial', 'linea'], ['var(--fg)', 'trayectoria absoluta (espiral)', 'linea'], ['var(--X)', 'v_r (relativa)', 'linea'], ['var(--A)', 'v_arr y a_arr (arrastre)', 'linea'],
-             ['var(--E)', 'a_c = 2ω × v_r (Coriolis)', 'linea'], ['var(--acc)', 'v y a (absolutas)', 'linea']]);
+  c.leyenda([['var(--mut)', 'disco y ranura radial', 'linea'], ['var(--fg)', 'trayectoria absoluta (espiral)', 'linea'], ['var(--X)', 'velocidad relativa', 'linea'], ['var(--A)', 'velocidad y aceleración de arrastre', 'linea'],
+             ['var(--E)', 'aceleración de Coriolis 2ω × v relativa', 'linea'], ['var(--acc)', 'v y a (absolutas)', 'linea']]);
   c.alCambiarTema(function (q) {
     P = q; c.renderer.setClearColor(q.bg);
     if (!listo) return;

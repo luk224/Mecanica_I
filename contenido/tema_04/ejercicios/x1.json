@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc.",
+  "tipo": "Escalera con extremos en pared y suelo: trayectoria y velocidad del punto medio",
+  "metodo": "Coordenadas con los extremos y $x_B^2+y_A^2=L^2$; trayectoria al sustituir, velocidad al derivar; comprobar con $v_P=\\omega\\,IP$"
+ },
+ "id": "x1",
+ "etiqueta": "X1",
+ "titulo": "Escalera que resbala: trayectoria y velocidad del punto medio",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2023 (ordinaria) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Ejes fijos con origen en la esquina: $B=(x_B,0)$, $A=(0,y_A)$ y $x_B^2+y_A^2=L^2$ (longitud constante). El punto medio tiene como coordenadas la media de las de los extremos.",
+  "Trayectoria: sustituye $x_B=2x$, $y_A=2y$ en la condición de longitud. Velocidad: deriva la condición respecto al tiempo (con $L$ constante) y calcula $\\dot y_A$; después, mitad de cada componente.",
+  "Comprueba con el centro instantáneo: la normal en $A$ es la horizontal y la normal en $B$ es la vertical, luego $I=(d,\\sqrt{L^2-d^2})$ y $v_P=\\omega\\,IP$."
+ ]
+}

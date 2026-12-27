@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U 3.3",
+  "tipo": "Varilla siempre tangente a una circunferencia con un extremo sobre una recta",
+  "metodo": "Normal común en el contacto (el radio); igualdades de distancias desde $I$ (parábola) o eliminar el ángulo con $1+\\operatorname{tg}^2\\varphi=1/\\cos^2\\varphi$"
+ },
+ "id": "x6",
+ "etiqueta": "X6",
+ "titulo": "Varilla tangente a una circunferencia con un extremo sobre una recta: base y ruleta",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2013 (ordinaria) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "La normal a la trayectoria de $A$ (la recta) es la vertical por $A$. La varilla desliza sobre la circunferencia sin separarse ni penetrar: la normal en el contacto $T$ es el radio $CT$ prolongado.",
+  "$I$ es el corte de la vertical por $A$ con la recta $CT$. Las dos tangentes desde $A$ a la circunferencia miden lo mismo: $AT=OA$.",
+  "Observa que $IC=R+TI=IA$ (distancias iguales a un punto y a una recta). Si no lo ves, escribe $T$ y $A$ en función de un ángulo $\\varphi$ y elimínalo."
+ ]
+}

@@ -1,0 +1,30 @@
+<svg class="fig" viewBox="0 0 330 244" width="100%" role="img" aria-label="Base y ruleta de la varilla cuyos extremos recorren los ejes: circunferencia de radio L y circunferencia de diametro AB">
+  <defs><marker id="max4solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx4solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx4solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx4solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx4solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx4solucion" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="36" y1="200" x2="240" y2="200" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfx4solucion)"/>
+  <line x1="50" y1="214" x2="50" y2="30" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfx4solucion)"/>
+  <text x="244" y="204" class="sm bd" text-anchor="start">X</text>
+  <text x="54" y="28" class="sm bd" text-anchor="start">Y</text>
+  <line x1="172.9" y1="200" x2="50" y2="114.0" stroke="var(--fg)" stroke-width="3.4"/>
+  <circle cx="172.9" cy="200" r="4.5" fill="var(--fg)"/>
+  <circle cx="50" cy="114.0" r="4.5" fill="var(--fg)"/>
+  <circle cx="50" cy="200" r="3.5" fill="var(--fg)"/>
+  <text x="42" y="214" class="sm bd" text-anchor="end">O</text>
+  <text x="176.9" y="216" class="sm bd" text-anchor="start">A</text>
+  <text x="42" y="118.0" class="sm bd" text-anchor="end">B</text>
+  <path d="M 151.6 185.1 A 26 26 0 0 0 146.9 200.0" fill="none" stroke="var(--mut)" stroke-width="1.3"/>
+  <text x="132.9" y="194" class="sm bd" text-anchor="end">θ</text>
+  <line x1="172.9" y1="200" x2="141.7" y2="178.2" stroke="var(--X)" stroke-width="1.8" fill="none" marker-end="url(#mgx4solucion)"/>
+  <text x="135.7" y="174.2" class="sm bd" text-anchor="end" style="fill:var(--X)">X′</text>
+  <line x1="172.9" y1="200" x2="194.7" y2="168.9" stroke="var(--X)" stroke-width="1.8" fill="none" marker-end="url(#mgx4solucion)"/>
+  <text x="200.7" y="168.9" class="sm bd" text-anchor="start" style="fill:var(--X)">Y′</text>
+  <path d="M 50 200 L 172.9 200 L 172.9 114.0 L 50 114.0 Z" fill="none" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <path d="M 200.0 200.0 L 199.9 196.1 L 199.8 192.1 L 199.5 188.2 L 199.2 184.3 L 198.7 180.4 L 198.2 176.5 L 197.5 172.7 L 196.7 168.8 L 195.9 165.0 L 194.9 161.2 L 193.8 157.4 L 192.7 153.6 L 191.4 149.9 L 190.0 146.2 L 188.6 142.6 L 187.0 139.0 L 185.4 135.4 L 183.7 131.9 L 181.8 128.4 L 179.9 125.0 L 177.9 121.6 L 175.8 118.3 L 173.6 115.0 L 171.4 111.8 L 169.0 108.7 L 166.6 105.6 L 164.1 102.6 L 161.5 99.6 L 158.8 96.7 L 156.1 93.9 L 153.3 91.2 L 150.4 88.5 L 147.4 85.9 L 144.4 83.4 L 141.3 81.0 L 138.2 78.6 L 135.0 76.4 L 131.7 74.2 L 128.4 72.1 L 125.0 70.1 L 121.6 68.2 L 118.1 66.3 L 114.6 64.6 L 111.0 63.0 L 107.4 61.4 L 103.8 60.0 L 100.1 58.6 L 96.4 57.3 L 92.6 56.2 L 88.8 55.1 L 85.0 54.1 L 81.2 53.3 L 77.3 52.5 L 73.5 51.8 L 69.6 51.3 L 65.7 50.8 L 61.8 50.5 L 57.9 50.2 L 53.9 50.1 L 50.0 50.0" fill="none" stroke="var(--fg)" stroke-width="2.4"/>
+  <circle cx="111.43640332167439" cy="156.98176727367155" r="75.0" fill="var(--acc)" fill-opacity="0.06" stroke="var(--acc)" stroke-width="1.5"/>
+  <circle cx="172.9" cy="114.0" r="6" fill="var(--E)"/>
+  <circle cx="111.4" cy="157.0" r="3" fill="var(--acc)"/>
+  <text x="180.9" y="108.0" class="sm bd" text-anchor="start" style="fill:var(--E)">I</text>
+  <text x="190" y="40" class="sm bd" text-anchor="start">base: x² + y² = L²</text>
+  <text x="190" y="56" class="sm" text-anchor="start">(centro O, radio L)</text>
+  <text x="190" y="76" class="sm bd" text-anchor="start" style="fill:var(--acc)">ruleta: círculo de</text>
+  <text x="190" y="92" class="sm bd" text-anchor="start" style="fill:var(--acc)">diámetro AB</text>
+</svg>

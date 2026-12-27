@@ -1,0 +1,27 @@
+<svg class="fig" viewBox="0 0 330 246" width="100%" role="img" aria-label="Perfiles conjugados fijo y movil en contacto en P: tangentes entre si y perpendiculares a IP">
+  <defs><marker id="maperfilesconj" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbperfilesconj" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmperfilesconj" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgperfilesconj" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpperfilesconj" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfperfilesconj" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 16 190.7 L 22 190.4 L 28 190.2 L 34 190.0 L 40 190.0 L 46 190.0 L 52 190.2 L 58 190.4 L 64 190.7 L 70 191.1 L 76 191.6 L 82 192.1 L 88 192.8 L 94 193.5 L 100 194.3 L 106 195.2 L 112 196.2 L 118 197.3 L 124 198.5 L 130 199.7 L 136 201.1 L 142 202.5 L 148 204.0 L 154 205.6 L 160 207.3 L 166 209.1 L 172 210.9 L 178 212.9 L 184 214.9 L 190 217.0 L 196 219.2 L 202 221.5 L 208 223.9 L 214 226.3 L 220 228.9 L 226 231.5 L 232 234.2 L 238 237.0 L 244 239.9" fill="none" stroke="var(--fg)" stroke-width="2.6"/>
+  <path d="M 16 189.1 L 22 189.5 L 28 189.8 L 34 189.9 L 40 190.0 L 46 189.9 L 52 189.8 L 58 189.5 L 64 189.1 L 70 188.6 L 76 187.9 L 82 187.2 L 88 186.3 L 94 185.3 L 100 184.2 L 106 183.0 L 112 181.7 L 118 180.3 L 124 178.7 L 130 177.0 L 136 175.3 L 142 173.4 L 148 171.3 L 154 169.2 L 160 167.0 L 166 164.6 L 172 162.1 L 178 159.5 L 184 156.8 L 190 154.0 L 196 151.1 L 202 148.0 L 208 144.8 L 214 141.6 L 220 138.2 L 226 134.6 L 232 131.0 L 238 127.3 L 244 123.4 L 250 119.4" fill="none" stroke="var(--mut)" stroke-width="2.2"/>
+  <path d="M 130.0 118.0 L 132.3 120.9 L 134.6 123.8 L 136.9 126.7 L 139.1 129.6 L 141.3 132.4 L 143.6 135.3 L 145.8 138.2 L 148.0 141.1 L 150.2 143.9 L 152.3 146.8 L 154.5 149.7 L 156.7 152.5 L 158.8 155.4 L 161.0 158.2 L 163.1 161.1 L 165.3 163.9 L 167.4 166.7 L 169.5 169.5 L 171.7 172.3 L 173.8 175.1 L 176.0 177.9 L 178.1 180.7 L 180.2 183.4 L 182.4 186.2 L 184.5 188.9 L 186.7 191.6 L 188.9 194.3 L 191.0 197.0 L 193.2 199.7 L 195.4 202.4 L 197.6 205.0 L 199.8 207.7 L 202.0 210.3 L 204.3 212.9 L 206.5 215.5 L 208.8 218.0 L 211.1 220.6 L 213.4 223.1 L 215.7 225.6 L 218.1 228.1" fill="none" stroke="var(--fg)" stroke-width="1.8"/>
+  <path d="M 130.0 118.0 L 131.4 119.7 L 132.7 121.3 L 134.0 122.9 L 135.3 124.3 L 136.6 125.7 L 137.8 127.0 L 139.0 128.2 L 140.1 129.4 L 141.3 130.5 L 142.4 131.6 L 143.6 132.5 L 144.7 133.5 L 145.8 134.4 L 146.9 135.2 L 148.0 136.1 L 149.2 136.9 L 150.3 137.6 L 151.4 138.3 L 152.6 139.0 L 153.8 139.7 L 155.0 140.4 L 156.2 141.1 L 157.4 141.7 L 158.7 142.4 L 160.0 143.0 L 161.4 143.7 L 162.8 144.4 L 164.2 145.1 L 165.7 145.8 L 167.2 146.5 L 168.8 147.3 L 170.5 148.1 L 172.2 148.9 L 173.9 149.7 L 175.7 150.6 L 177.6 151.6 L 179.6 152.6 L 181.7 153.6 L 183.8 154.7 L 186.0 155.9" fill="none" stroke="var(--acc)" stroke-width="2.2"/>
+  <line x1="40" y1="190" x2="130" y2="118" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="130" y1="118" x2="101.3" y2="82.1" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbperfilesconj)"/>
+  <path d="M 123.8 123.0 L 118.8 116.8 L 125.0 111.8" fill="none" stroke="var(--mut)" stroke-width="1.2"/>
+  <circle cx="40" cy="190" r="5" fill="var(--E)"/>
+  <circle cx="130" cy="118" r="4.5" fill="var(--fg)"/>
+  <circle cx="218.1" cy="228.1" r="3.5" fill="var(--fg)"/>
+  <circle cx="186" cy="155.9" r="3.5" fill="var(--acc)"/>
+  <text x="32" y="206" class="sm bd" text-anchor="end">I</text>
+  <text x="138" y="110" class="sm bd" text-anchor="start">P</text>
+  <text x="226.1" y="242.1" class="sm bd" text-anchor="start">C</text>
+  <text x="194" y="167.9" class="sm bd" text-anchor="start" style="fill:var(--acc)">C′</text>
+  <text x="97.3" y="78.1" class="sm bd" text-anchor="end" style="fill:var(--A)">v<tspan dy="3" font-size="9">P</tspan><tspan dy="-3"></tspan></text>
+  <text x="72" y="222" class="sm bd" text-anchor="start">base</text>
+  <text x="236" y="122.5" class="sm bd" text-anchor="start">ruleta</text>
+  <text x="152" y="120" class="sm" text-anchor="start" style="fill:var(--acc)">perfil móvil</text>
+  <text x="230.1" y="204.1" class="sm" text-anchor="start">perfil fijo</text>
+  <text x="150" y="22" class="sm bd" text-anchor="start">Perfiles conjugados:</text>
+  <text x="150" y="38" class="sm" text-anchor="start">tangentes en P y</text>
+  <text x="150" y="52" class="sm" text-anchor="start">normal común = IP</text>
+  <text x="150" y="66" class="sm" text-anchor="start">v<tspan dy="3" font-size="9">P</tspan><tspan dy="-3"> = ω × IP</tspan></text>
+</svg>

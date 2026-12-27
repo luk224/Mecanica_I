@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc.",
+  "tipo": "Varilla que pasa por un punto de una circunferencia con un extremo sobre ella",
+  "metodo": "Normal en el punto fijo = perpendicular a la varilla; ángulo recto sobre una circunferencia = diámetro; base y ruleta circulares"
+ },
+ "id": "x5",
+ "etiqueta": "X5",
+ "titulo": "Varilla que pasa por un punto de una circunferencia con un extremo sobre ella",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2019 (2ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "La normal a la trayectoria de $A$ (la circunferencia) es el radio $AC$. Para el punto de la varilla que está en $O$: solo puede deslizar a lo largo de la varilla, luego su velocidad es según la varilla.",
+  "Entonces la normal en $O$ es la perpendicular a $AO$ por $O$. Su corte con $AC$ cumple $\\widehat{AOI}=90^\\circ$ y $A$, $C$, $I$ alineados: ¿qué es $AI$ para una circunferencia?",
+  "Base: lugar de $I$ en el plano fijo. Ruleta: lugar de $I$ en ejes con origen en $A$ y $AX'$ según la varilla; $AI$ tiene longitud constante."
+ ]
+}

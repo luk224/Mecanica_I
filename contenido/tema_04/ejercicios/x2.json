@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc.",
+  "tipo": "Rodillo entre dos cilindros que giran: rotación y velocidad del centro",
+  "metodo": "Rodar sin deslizar: velocidad de contacto = la del cilindro; con dos velocidades, $\\omega=\\Delta v/\\Delta l$ y desde un punto se llega a otro"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Rodillo entre dos cilindros concéntricos que giran",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2014 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Rodar sin deslizar: en cada contacto, el rodillo tiene la velocidad del cilindro. Escríbelas con un triedro $\\vec u_r,\\vec u_\\theta,\\vec k$ y giro antihorario positivo (horario, negativo).",
+  "$M$ y $N$ son dos puntos del rodillo, con $\\overrightarrow{MN}=R\\,\\vec u_r$: $\\vec v_N=\\vec v_M+\\vec\\Omega\\times\\overrightarrow{MN}$ da la rotación $\\Omega$.",
+  "Para la velocidad del centro, $\\vec v_O=\\vec v_M+\\vec\\Omega\\times\\overrightarrow{MO}$ con $\\overrightarrow{MO}=\\frac R2\\vec u_r$; comprueba que es la media de $\\vec v_M$ y $\\vec v_N$ y con el centro instantáneo."
+ ]
+}

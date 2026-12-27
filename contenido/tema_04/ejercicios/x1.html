@@ -1,0 +1,46 @@
+<p class="enun">Una varilla $AB$ de longitud $L$ se apoya por su extremo $A$ en una pared vertical y por su extremo $B$ en un suelo horizontal. El punto $B$ se mueve con velocidad constante $v$. Calcular: a) La ecuación de la trayectoria descrita por el punto medio $P$ de la varilla $AB$. b) La velocidad del punto $P$ en el instante en el que el punto $B$ se encuentra a una distancia $d$ de la pared vertical, siendo $d$ menor que $L$. Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.). (3,5 puntos.)</p>
+  {{fig:x1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$L$, $v$ constante y $d\lt L$; ejes fijos $OXY$ con origen en la esquina, $OX$ por el suelo y $OY$ por la pared</li>
+      <li>Suposición: el enunciado no dice el sentido de $B$; se toma que <b>se aleja</b> de la pared ($\dot x_B=+v$, escalera que resbala). Si se acerca, cambia el signo de las dos componentes de $\vec v_P$ (trayectoria y módulo, iguales)</li>
+      <li>Incógnitas: la trayectoria de $P$ y $\vec v_P$ cuando $x_B=d$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec v=\dfrac{d\vec r}{dt}$ $\Rightarrow$ derivar las coordenadas de $P$ (y la condición de longitud constante $x_B^2+y_A^2=L^2$, de Pitágoras)</li>
+      <li>Base: $v_P=\omega\,IP$ (U §3.2, p. 101) $\Rightarrow$ comprobación con el centro instantáneo, que está en el corte de las normales a las trayectorias de $A$ y $B$ (U §3.2, p. 102)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $x_B$ distancia de $B$ a la pared; $y_A$ altura de $A$; $I$ centro instantáneo; $\omega$ rotación de la varilla.</p></div>
+  <p><b>Planteamiento.</b> Sistema fijo $OXY$ (suelo y pared). $B=(x_B,0)$ y $A=(0,y_A)$, con $x_B^2+y_A^2=L^2$ porque la varilla es indeformable.</p>
+  <ol class="steps">
+    <li><b>Coordenadas del punto medio</b> (media de las de los extremos):
+      $$x=\frac{x_B}2,\qquad y=\frac{y_A}2$$</li>
+    <li><b>a) Eliminar los extremos.</b> Con $x_B=2x$, $y_A=2y$ en $x_B^2+y_A^2=L^2$:
+      $$4x^2+4y^2=L^2\ \Rightarrow\ \boxed{x^2+y^2=\frac{L^2}4}$$
+      <span class="por">Circunferencia de centro $O$ y radio $L/2$; solo se recorre el arco con $x\ge0$, $y\ge0$.</span></li>
+    <li><b>b) Velocidad de $A$.</b> Se deriva $x_B^2+y_A^2=L^2$ respecto al tiempo ($L$ es constante):
+      $$2x_B\dot x_B+2y_A\dot y_A=0\ \Rightarrow\ \dot y_A=-\frac{x_B}{y_A}\,v$$</li>
+    <li><b>En el instante pedido</b> $x_B=d$, $y_A=\sqrt{L^2-d^2}$:
+      $$\dot y_A=-\frac{v\,d}{\sqrt{L^2-d^2}}$$
+      <span class="por">Se sustituye <b>después</b> de derivar: sustituir $x_B=d$ antes quitaría la dependencia del tiempo.</span></li>
+    <li><b>Velocidad de $P$</b> (mitad de cada componente, por el paso 1):
+      $$\boxed{\vec v_P=\frac v2\,\vec\imath-\frac{v\,d}{2\sqrt{L^2-d^2}}\,\vec\jmath}$$</li>
+    <li><b>Módulo:</b>
+      $$|\vec v_P|=\frac v2\sqrt{1+\frac{d^2}{L^2-d^2}}\ \Rightarrow\ \boxed{|\vec v_P|=\frac{v\,L}{2\sqrt{L^2-d^2}}}$$</li>
+    <li><b>Comprobación con el centro instantáneo.</b> Normal a la pared en $A$ y normal al suelo en $B$: $I=(d,\sqrt{L^2-d^2})$. Entonces
+      $$\omega=\frac{v}{IB}=\frac v{\sqrt{L^2-d^2}},\qquad IP=\frac L2,\qquad v_P=\omega\,IP=\frac{vL}{2\sqrt{L^2-d^2}}\ ✓$$
+      <span class="por">$IP=L/2$ porque $OAIB$ es un rectángulo y sus diagonales ($OI$ y $AB$) se cortan en su punto medio $P$: es la misma razón por la que $P$ recorre la circunferencia de radio $L/2$.</span></li>
+  </ol>
+  {{fig:x1-solucion}}
+  <p><b>Ejemplo numérico</b> <span class="src" data-l="P" data-ref="Ejemplo propio con números sobre el ejercicio X1">P</span>: $L=5$ m, $v=2$ m/s, $d=3$ m. Entonces $y_A=4$ m, $\omega=\dfrac{2}{4}=0{,}5$ rad/s y $\vec v_P=1\,\vec\imath-0{,}75\,\vec\jmath$ m/s, de modo que $|\vec v_P|=1{,}25$ m/s $=\omega\cdot IP=0{,}5\cdot2{,}5$.</p>
+  <p><b>Resultado:</b> a) $x^2+y^2=L^2/4$; b) $\vec v_P=\dfrac v2\,\vec\imath-\dfrac{v\,d}{2\sqrt{L^2-d^2}}\,\vec\jmath$, $|\vec v_P|=\dfrac{vL}{2\sqrt{L^2-d^2}}$. Aunque $B$ va a velocidad constante, $P$ no: si $d\to L$ la velocidad crece sin límite (el modelo deja de valer: la varilla no puede seguir apoyada en la pared).</p>
+  <div class="recipe"><b>Receta:</b> escribe las coordenadas del punto con las de los extremos; la condición de longitud constante da la trayectoria al sustituir y la velocidad al derivar. Comprueba el módulo con $v_P=\omega\,IP$.</div>
+  <div class="recipe"><b>Error típico:</b> decir que $\vec v_P=\vec v_B/2$ «porque $P$ está en el medio»: falta la mitad de la velocidad de $A$. Otro: sustituir $x_B=d$ antes de derivar.</div>
+
+  <p class="tambien"><b>Este mismo problema ha caído también en:</b> Junio 2018 (1ª semana) P-3 (mismo texto, sin la frase del planteamiento) <span class="src" data-l="X" data-ref="Examen Junio 2018 (1ª semana) P-3">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Orientación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos por problema y no indica cómo se reparten entre apartados. Conviene que aparezca, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y sentido supuesto de $B$ (se aleja de la pared).</li><li><b>Apartado a):</b> coordenadas de $P$, ecuación de la circunferencia con su nombre y el arco válido.</li><li><b>Apartado b):</b> derivada de la condición de longitud, $\vec v_P$ con sus dos componentes y el módulo.</li></ul>
+    <p>Escribe siempre el planteamiento (sistemas, ejes y teoremas que usas): permite valorar el método aunque falle una cuenta.</p></div>

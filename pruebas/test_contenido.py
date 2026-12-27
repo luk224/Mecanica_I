@@ -28,6 +28,15 @@ class Contenido(unittest.TestCase):
                 malos.append(str(f.relative_to(CONTENIDO)))
         self.assertFalse(malos, f'«·» dentro de \\text{{}}: {malos}')
 
+    def test_sin_primas_rotas_en_formulas(self):
+        """`\\vec v_B\\,^{\\prime}` (un espacio fino antes del exponente) no compila en KaTeX: escribir `\\vec v_B'`.
+        Con Chrome, test_navegador cuenta además los `katex-error` de las páginas generadas."""
+        malos = []
+        for f in CONTENIDO.rglob('*'):
+            if f.suffix in ('.html', '.json') and re.search(r'\\+,\s*\^', f.read_text(encoding='utf8')):
+                malos.append(str(f.relative_to(CONTENIDO)))
+        self.assertFalse(malos, f'«\\,^» en fórmulas: {malos}')
+
     def test_sin_acentos_latex_dentro_de_text(self):
         """\\acute, \\tilde o \\' dentro de \\text{} dan error en KaTeX: escribir la letra acentuada (á, é, ñ…)."""
         malos = []

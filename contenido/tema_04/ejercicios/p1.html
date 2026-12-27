@@ -1,0 +1,31 @@
+<p class="enun">La rueda del ejercicio X3 tiene radio $R=0{,}4$ m, rueda sin deslizar con $\omega=5$ rad/s (horaria) y frena con $\alpha=10$ rad/s$^2$ (antihoraria). Calcular: a) La circunferencia de las inflexiones y la de las inversiones (diámetro y centro). b) El polo de aceleraciones. c) Comprobar con el polo la aceleración del punto más alto.</p>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$R=0{,}4$ m, $\omega=5$ rad/s, $\alpha=10$ rad/s$^2$; $v_s=\omega R=2$ m/s</li>
+      <li>Ejes: origen en $I$, $x$ en el sentido de la marcha, $y$ hacia arriba, $\vec k$ hacia el lector: $\vec\omega=-\omega\vec k$, $\dot{\vec\omega}=+\alpha\vec k$, $\vec a_I=\omega^2R\,\vec\jmath=10\,\vec\jmath$ m/s$^2$ (resultados del ejercicio X3; ver la figura de la sección 8)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec a_P=\vec a_I+\dot{\vec\omega}\times\overrightarrow{IP}+\vec\omega\times(\vec\omega\times\overrightarrow{IP})$ (U §3.10, p. 119) $\Rightarrow$ con $\vec r=\overrightarrow{IP}$: $\vec a=\vec a_I+\alpha\vec k\times\vec r-\omega^2\vec r$</li>
+      <li>Base: la velocidad es perpendicular a $IP$ $\Rightarrow$ la componente normal a la trayectoria es $a_n=\vec a\cdot\vec r/r$ y la tangencial $a_t=\vec a\cdot(\vec k\times\vec r)/r$ (U §3.10, pp. 119-121)</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Aceleración de un punto genérico</b> $\vec r=(x,y)$, con $\vec k\times\vec r=(-y,x)$:
+      $$a_x=-\alpha y-\omega^2x,\qquad a_y=\omega^2R+\alpha x-\omega^2y$$</li>
+    <li><b>a) Inflexiones</b> ($a_n=0\Leftrightarrow\vec a\cdot\vec r=0$):
+      $$-\omega^2(x^2+y^2)+\omega^2R\,y=0\ \Rightarrow\ x^2+y^2=R\,y$$
+      <span class="por">Circunferencia de diámetro $R=v_s/\omega=0{,}4$ m, centro en $(0;\,0{,}2)$: pasa por $I$ y por el <b>centro de la rueda</b> $(0;\,0{,}4)$, que va en línea recta ✓.</span></li>
+    <li><b>Inversiones</b> ($a_t=0\Leftrightarrow\vec a\cdot(\vec k\times\vec r)=0$):
+      $$\alpha(x^2+y^2)+\omega^2R\,x=0\ \Rightarrow\ x^2+y^2=-\frac{\omega^2R}{\alpha}\,x$$
+      <span class="por">Circunferencia de diámetro $\omega^2R/\alpha=\omega v_s/\alpha=1$ m, centro en $(-0{,}5;\,0)$: queda <b>detrás</b> de $I$ porque la rueda frena.</span></li>
+    <li><b>b) Polo</b> ($a_x=a_y=0$). De $a_x=0$: $x=-\alpha y/\omega^2$; en $a_y=0$:
+      $$y=\frac{\omega^4R}{\omega^4+\alpha^2}=\frac{625\cdot0{,}4}{725}\approx0{,}345\ \text{m},\qquad x=-\frac{\alpha\omega^2R}{\omega^4+\alpha^2}\approx-0{,}138\ \text{m}$$
+      $$\rho=\sqrt{x^2+y^2}=\frac{\omega v_s}{\sqrt{\omega^4+\alpha^2}}\approx0{,}371\ \text{m},\qquad \theta=180^\circ-\operatorname{arctg}\frac{\omega^2}{\alpha}\approx111{,}8^\circ\ \text{de }\vec v_s$$
+      <span class="por">Es la intersección (distinta de $I$) de las dos circunferencias. Con $\alpha=0$ sería el centro de la rueda.</span></li>
+    <li><b>c) Comprobación con el cinema.</b> Con origen en el polo, $|\vec a_P|=OP\sqrt{\omega^4+\alpha^2}$. Para el punto más alto, $P=(0;\,0{,}8)$ m:
+      $$OP=\sqrt{0{,}138^2+(0{,}8-0{,}345)^2}\approx0{,}4756\ \text{m},\qquad |\vec a_P|=0{,}4756\cdot\sqrt{725}\approx12{,}81\ \text{m/s}^2\ ✓$$
+      <span class="por">Coincide con $R\sqrt{4\alpha^2+\omega^4}$ del ejercicio X3.</span></li>
+  </ol>
+  <p><b>Resultado:</b> inflexiones: diámetro $0{,}4$ m, centro $(0;\,0{,}2)$; inversiones: diámetro $1$ m, centro $(-0{,}5;\,0)$; polo $O\approx(-0{,}138;\,0{,}345)$ m, a $\rho\approx0{,}371$ m de $I$ y $111{,}8^\circ$ de $\vec v_s$; $|\vec a_P|\approx12{,}81$ m/s$^2$ por el cinema.</p>
+  <div class="recipe"><b>Receta:</b> escribe $\vec a(x,y)$ desde $I$ con tres sumandos y proyéctala: sobre el radio vector (inflexiones), sobre su normal (inversiones) o iguálala a cero (polo). Con ejes dibujados no hay problema de signos.</div>
+  <div class="recipe"><b>Error típico:</b> aplicar [3.6]-[3.8] con la orientación de la figura 3.19a (con $\vec\omega$ antihoraria) cuando están escritas para la 3.19b (con $\vec\omega$ horaria), y obtener el polo en el lado equivocado.</div>

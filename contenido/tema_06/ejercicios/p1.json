@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Superficie lisa: [4.1] y tipo de punto",
+  "metodo": "Resolver [4.1] empezando por $\\lambda$; $U$ sobre la superficie"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "Superficie lisa y tipos de punto: paraboloide y cuatro superficies en el origen",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §4.4, pp. 152-156)",
+  "txt": "P"
+ },
+ "pistas": [
+  "¿Qué ecuación de [4.1] contiene solo a $\\lambda$?",
+  "En la silla, mira las dos direcciones."
+ ]
+}

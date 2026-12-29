@@ -1,0 +1,46 @@
+<p class="enun">Un punto material de peso $P$ se encuentra ligado a la hipérbola equilátera de ecuación $x\,y=k$. Sobre el punto actúa una fuerza horizontal $F$ dirigida hacia el eje $OY$. Calcular: a) Ecuaciones de equilibrio del punto. b) Módulo de la fuerza $F$ para que el punto se encuentre en equilibrio en la posición de coordenadas $(a,b)$. (3,5 puntos.)</p>
+  {{fig:x2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$P$ peso; $k$ constante de la hipérbola; punto de equilibrio $(a,b)$ con $ab=k$ y $a,b\gt0$ (rama del primer cuadrante)</li>
+      <li>Suposición: eje $OY$ <b>vertical</b> hacia arriba (el enunciado no lo dice, pero «fuerza horizontal hacia el eje $OY$» lo implica). La ligadura es <b>lisa</b> (sin rozamiento)</li>
+      <li>$\vec F$ horizontal, hacia $OY$: como el punto está a la derecha del eje, $\vec F=-F\,\vec i$</li>
+      <li>Incógnitas: las ecuaciones de equilibrio y $F$ (módulo y sentido)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec F+\vec P+\vec N=\vec 0$, con $\vec N$ la reacción de la curva lisa (U §4.4, p. 153, en el plano)</li>
+      <li>Base: $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$ $\Rightarrow$ con $f=xy-k$, es [4.1] en el plano: $\vec F_{\text{act}}+\lambda\,\overrightarrow{\text{grad}}\,f=\vec 0$ y $f=0$</li>
+      <li>Comprobación: $\vec F_{\text{act}}\cdot\vec T=0$ (U §4.5 a), p. 157, [4.2])</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec N$ reacción normal de la curva; $\lambda$ número que fija su módulo; $\vec T$ vector tangente a la curva; $\vec F_{\text{act}}=\vec F+\vec P$.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama del cuerpo libre.</b> Se quita la curva y se pone su reacción (postulado de liberación, U §4.2, p. 151). Actúan $\vec P=-P\,\vec j$, $\vec F=-F\,\vec i$ y $\vec N$, normal a la curva por no haber rozamiento.</li>
+    <li><b>Reacción.</b> Con $f=xy-k$:
+      $$\vec N=\lambda\left(\frac{\partial f}{\partial x}\vec i+\frac{\partial f}{\partial y}\vec j\right)=\lambda\,(y\,\vec i+x\,\vec j)$$</li>
+    <li><b>a) Ecuaciones de equilibrio</b> (componentes de $\vec F+\vec P+\vec N=\vec0$ y ecuación de la curva):
+      $$\mathbf{-F+\lambda y=0,\qquad -P+\lambda x=0}$$
+      $$\mathbf{xy=k}$$
+      <span class="por">Son tres ecuaciones. Si se da $F$, las incógnitas son $x$, $y$, $\lambda$; si se da la posición, son $F$ y $\lambda$.</span></li>
+    <li><b>b) En $(a,b)$.</b> De la segunda, $\lambda=P/a$. En la primera:
+      $$\mathbf{F=\lambda\,b=\frac{P\,b}{a}},\qquad\vec F=-\frac{P\,b}{a}\,\vec i$$</li>
+    <li><b>Reacción</b> (no se pide, pero sale sin esfuerzo):
+      $$\vec N=P\left(\frac ba\,\vec i+\vec j\right),\qquad N=\frac Pa\sqrt{a^2+b^2}$$
+      <span class="por">$\lambda\gt0$: $\vec N$ apunta hacia arriba y a la derecha; basta con apoyar el punto por encima de la curva.</span></li>
+    <li><b>Comprobación con la tangente.</b> La pendiente es $y'=-k/x^2=-b/a$, luego $\vec T=a\,\vec i-b\,\vec j$. Las fuerzas activas han de ser perpendiculares a $\vec T$ ([4.2]):
+      $$(-F\,\vec i-P\,\vec j)\cdot(a\,\vec i-b\,\vec j)=-Fa+Pb=0\ \Rightarrow\ F=\frac{Pb}a\ \checkmark$$</li>
+  </ol>
+  <p><b>Resultado:</b> ecuaciones $-F+\lambda y=0$, $-P+\lambda x=0$, $xy=k$; en $(a,b)$ hace falta $F=Pb/a$ dirigida hacia $OY$. <b>Ejemplo numérico</b> (propio): $P=10$ N, $(a,b)=(2;\,1{,}5)$ m, $k=3$ m$^2$ dan $F=7{,}5$ N y $N=12{,}5$ N <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="box tip"><span class="h">Si la fuerza no tiene por qué ser horizontal</span><span class="src" data-l="E" data-ref="U Ejercicio 4.3, p. 187 (sol. pp. 193-194)">E</span>
+    <p>Si solo se pide «la fuerza que equilibra al punto», sin decir su dirección, se despeja $\vec F=-\vec P-\vec N=-\lambda b\,\vec i+(P-\lambda a)\,\vec j$. Hay <b>infinitas</b> soluciones, una por cada valor de $\lambda$: los extremos de las fuerzas $\vec F$ están en la recta paralela a la normal trazada por el extremo de $-\vec P$. Dos casos: $\lambda=0$ da $\vec F=P\,\vec j$ (sostener el peso sin usar la curva); $\lambda=P/a$ da la fuerza horizontal del paso 4.</p></div>
+
+  <div class="recipe"><b>Receta:</b> escribe la curva como $f=0$, pon $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$ e iguala a cero cada componente. La ecuación vertical da $\lambda$ y la horizontal da $F$; compruébalo con $\vec F_{\text{act}}\cdot\vec T=0$.</div>
+  <div class="recipe"><b>Error típico:</b> suponer $N=P$ o dibujar $\vec N$ vertical (es normal a la curva, no a la horizontal); o invertir el cociente ($Pa/b$). Control: donde la curva es casi horizontal ($b\ll a$) hace falta poca fuerza.</div>
+
+  <p class="tambien"><b>Este problema ha caído en cinco convocatorias</b> y es el ejercicio 4.3 del libro <span class="src" data-l="E" data-ref="U Ejercicio 4.3, p. 187 (sol. pp. 193-194)">E</span>. Lo que varía en cada una: <b>Septiembre 2010 (ordinaria)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2010 (ordinaria) P-2">X</span> es el enunciado de arriba (pide las ecuaciones y el módulo de $F$ en $(a,b)$); <b>Septiembre 2019 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2019 (reserva) P-2">X</span> es el mismo texto; <b>Septiembre 2018 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2018 (reserva) P-2">X</span> pone el peso como $Mg$ y la posición como $(x_0,y_0)$, y el resultado es $F=Mg\,y_0/x_0$; <b>Junio 2011 (2ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2011 (2ª semana) P-3">X</span> y <b>Junio 2017 (2ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2017 (2ª semana) P-3">X</span> describen la curva como «hipérbola equilátera cuyas asíntotas tienen pendientes cero e infinito en unos ejes $OXY$», dicen «sin rozamiento», no dan el sentido de la fuerza horizontal y solo piden la fuerza (tomando las asíntotas como ejes, la curva es $xy=k$ y se resuelve igual).</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y diagrama del cuerpo libre, con la reacción normal a la curva y la razón de que lo sea.</li><li><b>Ecuaciones:</b> $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$ y las tres ecuaciones de equilibrio (apartado a).</li><li><b>Resultado:</b> $\lambda$ y $F=Pb/a$ con su módulo y su sentido (hacia $OY$).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

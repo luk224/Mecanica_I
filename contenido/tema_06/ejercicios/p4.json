@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Rozamiento en una línea: cono alrededor de la tangente",
+  "metodo": "$F_t=\\vec F\\cdot\\vec t$; $F_n=\\sqrt{F^2-F_t^2}$; exigir $F_t\\le\\mu F_n$"
+ },
+ "id": "p4",
+ "etiqueta": "P4",
+ "titulo": "Línea con rozamiento: cuenta en una hélice rugosa",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §4.8, pp. 164-165)",
+  "txt": "P"
+ },
+ "pistas": [
+  "La normal no es única: $F_n$ sale por Pitágoras.",
+  "Una fuerza radial es perpendicular a la tangente."
+ ]
+}

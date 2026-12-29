@@ -1,0 +1,29 @@
+<svg class="fig" viewBox="0 0 330 204" width="100%" role="img" aria-label="Punto sobre una línea rugosa: cono de rozamiento de eje la tangente y semiángulo 90 grados menos phi">
+  <defs><marker id="malinealet" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mblinealet" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmlinealet" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mglinealet" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mplinealet" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mflinealet" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 30 155.4 L 36 151.6 L 42 148.0 L 48 144.6 L 54 141.3 L 60 138.2 L 66 135.3 L 72 132.6 L 78 130.0 L 84 127.6 L 90 125.4 L 96 123.3 L 102 121.5 L 108 119.7 L 114 118.2 L 120 116.8 L 126 115.6 L 132 114.6 L 138 113.7 L 144 113.0 L 150 112.5 L 156 112.2 L 162 112.0 L 168 112.0 L 174 112.2 L 180 112.5 L 186 113.0 L 192 113.7 L 198 114.6 L 204 115.6 L 210 116.8 L 216 118.2 L 222 119.7 L 228 121.5 L 234 123.3 L 240 125.4 L 246 127.6 L 252 130.0 L 258 132.6 L 264 135.3 L 270 138.2 L 276 141.3 L 282 144.6 L 288 148.0 L 294 151.6 L 300 155.4" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <path d="M 165 112 L 217.5 46.4 L 217.5 177.6 Z" fill="var(--E)" fill-opacity="0.1" stroke="none"/>
+  <line x1="165" y1="112" x2="217.5" y2="46.4" stroke="var(--E)" stroke-width="1.4"/>
+  <line x1="165" y1="112" x2="217.5" y2="177.6" stroke="var(--E)" stroke-width="1.4"/>
+  <path d="M 165 112 L 112.5 177.6 L 112.5 46.4 Z" fill="var(--E)" fill-opacity="0.1" stroke="none"/>
+  <line x1="165" y1="112" x2="112.5" y2="177.6" stroke="var(--E)" stroke-width="1.4"/>
+  <line x1="165" y1="112" x2="112.5" y2="46.4" stroke="var(--E)" stroke-width="1.4"/>
+  <line x1="165" y1="174" x2="165" y2="16" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="165" y1="112" x2="202.2" y2="32.2" stroke="var(--fg)" stroke-width="3" fill="none" marker-end="url(#mflinealet)"/>
+  <text x="205.6" y="24.0" class="sm bd" text-anchor="start">F</text>
+  <line x1="165" y1="112" x2="202.2" y2="112" stroke="var(--X)" stroke-width="2.1" fill="none" marker-end="url(#mglinealet)"/>
+  <line x1="165" y1="112" x2="165" y2="32.2" stroke="var(--acc)" stroke-width="2.1" fill="none" marker-end="url(#malinealet)"/>
+  <line x1="202.2" y1="32.2" x2="202.2" y2="112" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="202.2" y1="32.2" x2="165" y2="32.2" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <circle cx="165" cy="112" r="4.5" fill="var(--fg)"/>
+  <text x="183.6" y="127" class="sm bd" text-anchor="middle" style="fill:var(--X)">F<tspan dy="3" font-size="9">t</tspan><tspan dy="-3"></tspan></text>
+  <text x="159" y="72.1" class="sm bd" text-anchor="end" style="fill:var(--acc)">F<tspan dy="3" font-size="9">n</tspan><tspan dy="-3"></tspan></text>
+  <path d="M 209.0 112.0 L 209.0 110.8 L 208.9 109.5 L 208.8 108.3 L 208.7 107.0 L 208.6 105.8 L 208.4 104.5 L 208.1 103.3 L 207.9 102.1 L 207.6 100.9 L 207.2 99.7 L 206.9 98.5 L 206.5 97.3 L 206.0 96.1 L 205.6 95.0 L 205.1 93.8 L 204.5 92.7 L 204.0 91.6 L 203.4 90.5 L 202.8 89.4 L 202.1 88.4 L 201.4 87.3 L 200.7 86.3 L 200.0 85.3 L 199.2 84.3 L 198.4 83.4 L 197.6 82.4 L 196.7 81.5 L 195.8 80.6 L 194.9 79.8 L 194.0 78.9 L 193.1 78.1 L 192.1 77.3 L 191.1 76.6 L 190.1 75.8 L 189.0 75.2 L 188.0 74.5 L 186.9 73.8 L 185.8 73.2 L 184.7 72.7 L 183.6 72.1" fill="none" stroke="var(--fg)" stroke-width="1.4"/>
+  <text x="213" y="98" class="sm bd" text-anchor="start">β</text>
+  <path d="M 191.2 55.8 L 190.6 55.5 L 190.0 55.3 L 189.3 55.0 L 188.7 54.7 L 188.1 54.5 L 187.5 54.2 L 186.8 54.0 L 186.2 53.7 L 185.6 53.5 L 184.9 53.3 L 184.3 53.1 L 183.6 52.9 L 183.0 52.7 L 182.3 52.5 L 181.7 52.3 L 181.0 52.1 L 180.4 51.9 L 179.7 51.8 L 179.1 51.6 L 178.4 51.5 L 177.8 51.3 L 177.1 51.2 L 176.4 51.1 L 175.8 50.9 L 175.1 50.8 L 174.4 50.7 L 173.8 50.6 L 173.1 50.5 L 172.4 50.4 L 171.7 50.4 L 171.1 50.3 L 170.4 50.2 L 169.7 50.2 L 169.1 50.1 L 168.4 50.1 L 167.7 50.1 L 167.0 50.0 L 166.4 50.0 L 165.7 50.0 L 165.0 50.0" fill="none" stroke="var(--fg)" stroke-width="1.4"/>
+  <text x="173" y="44" class="sm bd" text-anchor="start">α</text>
+  <text x="248" y="90" class="sm bd" text-anchor="start" style="fill:var(--E)">cono de eje</text>
+  <text x="248" y="104" class="sm bd" text-anchor="start" style="fill:var(--E)">la tangente</text>
+  <text x="46" y="140" class="sm" text-anchor="start">línea L</text>
+  <text x="265" y="134" class="sm bd" text-anchor="start">t</text>
+  <text x="165" y="196" class="sm" text-anchor="middle">F fuera del cono: β ≥ 90° − φ, es decir α ≤ φ</text>
+</svg>

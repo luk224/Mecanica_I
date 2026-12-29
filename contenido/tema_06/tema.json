@@ -1,0 +1,1122 @@
+{
+ "num": 6,
+ "figuras": {
+  "axiomas": {
+   "w": "330",
+   "h": "150",
+   "label": "Tres axiomas de la Estática: dos fuerzas opuestas, paralelogramo y transmisibilidad",
+   "pie": "Tres de los cinco axiomas. <b>Axioma 2</b>: dos fuerzas iguales, opuestas y con la misma recta de acción dejan el cuerpo en equilibrio. <b>Axioma 3</b>: dos fuerzas concurrentes se sustituyen por su resultante, la diagonal del paralelogramo. <b>Axioma 5</b>: una fuerza se puede deslizar por su recta de acción sin cambiar el equilibrio (por eso las fuerzas son vectores deslizantes en un cuerpo).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.1, pp. 149-150)",
+    "txt": "P"
+   }
+  },
+  "dcl-punto-ligado": {
+   "w": "330",
+   "h": "210",
+   "label": "Punto ligado a una superficie lisa y su diagrama del cuerpo libre con la reacción normal",
+   "pie": "Postulado de liberación. A la izquierda, un punto apoyado en una superficie lisa que sufre una fuerza activa $\\vec F$. A la derecha, el mismo punto «libre»: se suprime la ligadura y se sustituye por su reacción $\\vec R$, perpendicular a la superficie (lisa, sin rozamiento). El punto está en equilibrio cuando $\\vec F+\\vec R=\\vec 0$; para eso $\\vec F$ tiene que ser normal (si tuviera componente tangente, el punto resbalaría).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.2, p. 151, y §4.4, p. 153)",
+    "txt": "P"
+   }
+  },
+  "potencial-equilibrios": {
+   "w": "330",
+   "h": "176",
+   "label": "Tres tipos de equilibrio según el potencial: mínimo, máximo y uniforme",
+   "pie": "La fuerza deriva de un potencial, $\\vec F=-\\overrightarrow{\\text{grad}}\\,U$, y apunta hacia los potenciales decrecientes. <b>Mínimo</b> de $U$: al separar el punto la fuerza lo devuelve (estable). <b>Máximo</b>: la fuerza lo aleja (inestable). <b>$U$ uniforme</b>: no hay fuerza al desplazarlo, queda donde se deja (indiferente). Bola punteada: punto desplazado.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.3, p. 152)",
+    "txt": "P"
+   }
+  },
+  "ligadura-gradiente": {
+   "w": "330",
+   "h": "222",
+   "label": "Superficie f = 0 con su gradiente normal, la reacción R = λ grad f y la fuerza activa F opuesta",
+   "pie": "Corte de la superficie $f(x,y,z)=0$. El gradiente $\\overrightarrow{\\text{grad}}\\,f$ es normal a la superficie y apunta hacia donde $f$ crece. Sin rozamiento la reacción es normal, luego $\\vec R=\\lambda\\,\\overrightarrow{\\text{grad}}\\,f$ con $\\lambda$ un número (su signo dice hacia qué lado empuja). En equilibrio $\\vec F=-\\vec R$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.4, p. 153)",
+    "txt": "P"
+   }
+  },
+  "estable-inestable-superficie": {
+   "w": "330",
+   "h": "200",
+   "label": "Punto elíptico: equilibrio estable si la fuerza va de la parte cóncava a la convexa e inestable en el caso contrario",
+   "pie": "Punto elíptico. Al separar el punto de $P$ a $P'$, la fuerza activa $\\vec F$ se descompone en $\\vec F_n$ (normal, la anula la reacción) y $\\vec F_t$ (tangente). <b>(a)</b> Si $\\vec F$ va de la parte cóncava a la convexa (un cuenco con el peso hacia abajo), $\\vec F_t$ devuelve el punto a $P$: estable. <b>(b)</b> En el caso contrario (una cúpula), $\\vec F_t$ lo aleja: inestable. Vale cuando la fuerza no cambia al desplazar el punto (como el peso).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 4.1 de U (p. 154)",
+    "txt": "P"
+   }
+  },
+  "tipos-de-punto": {
+   "w": "330",
+   "h": "218",
+   "label": "Puntos elípticos, parabólicos e hiperbólicos de una superficie: sección por un plano paralelo al tangente y perfiles",
+   "pie": "Arriba, la sección de la superficie por un plano paralelo al tangente y muy próximo: elipse, parábola o hipérbola. Abajo, cómo se ve la superficie en dos direcciones perpendiculares (llena y a trazos). <b>Elíptico</b>: se curva hacia el mismo lado en todas; hay equilibrio estable o inestable según el sentido de $\\vec F$. <b>Parabólico</b>: hay una dirección recta (la generatriz), en la que el equilibrio es indiferente; en las demás direcciones es estable si $\\vec F$ va de lo cóncavo a lo convexo e inestable en caso contrario. <b>Hiperbólico</b>: se curva hacia lados opuestos, así que siempre hay alguna dirección inestable.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.4, pp. 154-156, figs. 4.2.a y 4.2.b)",
+    "txt": "P"
+   }
+  },
+  "curva-plano-normal": {
+   "w": "330",
+   "h": "224",
+   "label": "Punto sobre una curva lisa con su vector tangente, el plano normal y la reacción en ese plano",
+   "pie": "Punto ligado a una línea lisa. La reacción $\\vec R$ no tiene componente según la tangente $\\vec T$: está en el <b>plano normal</b> a la curva. Para que haya equilibrio, $\\vec F+\\vec R=\\vec 0$ obliga a que la resultante $\\vec F$ de las fuerzas activas esté también en ese plano, es decir, $\\vec F\\cdot\\vec T=0$ [4.2].",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 4.4 de U (p. 157)",
+    "txt": "P"
+   }
+  },
+  "interseccion-superficies": {
+   "w": "330",
+   "h": "252",
+   "label": "Curva como intersección de dos superficies: las dos normales y la reacción en el plano normal",
+   "pie": "Curva dada como intersección de $f=0$ y $g=0$, vista a lo largo de su tangente $\\vec T$ (sale del papel): los planos tangentes a las dos superficies se ven de canto. En la esquina, los ejes $OXYZ$ del sistema de referencia. Cada superficie lisa aporta una reacción normal, $\\lambda\\,\\overrightarrow{\\text{grad}}\\,f$ y $\\mu\\,\\overrightarrow{\\text{grad}}\\,g$, y la reacción total es su suma: $\\vec R=\\lambda\\,\\overrightarrow{\\text{grad}}\\,f+\\mu\\,\\overrightarrow{\\text{grad}}\\,g$ [4.3]. Aquí $\\mu$ es un multiplicador, no el coeficiente de rozamiento.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.5 b), p. 158)",
+    "txt": "P"
+   }
+  },
+  "rozamiento-umbral": {
+   "w": "330",
+   "h": "200",
+   "label": "Fuerza de rozamiento en función de la fuerza horizontal aplicada: crece hasta mu N y luego baja a nu N",
+   "pie": "Un bloque sobre un plano rugoso empujado con una fuerza horizontal $H$. Mientras $H\\lt H_\\text{lím}$ el rozamiento vale exactamente $H$ (lo que hace falta para el equilibrio). El máximo es $\\mu N$ ($F_r\\le\\mu N$); al llegar a $H_\\text{lím}=\\mu N$ el bloque se mueve y el rozamiento pasa a $F_r=\\nu N$, algo menor ($\\nu\\le\\mu$). Dibujado con $\\nu\\lt\\mu$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §4.6, pp. 159-162, fig. 4.5)",
+    "txt": "P"
+   }
+  },
+  "bloque-rozamiento-cono": {
+   "w": "330",
+   "h": "230",
+   "label": "Bloque con una fuerza horizontal H: reacción N más rozamiento y cono de rozamiento",
+   "pie": "Bloque (punto) apoyado en un plano rugoso con una fuerza horizontal $H$. La reacción es $\\vec R=\\vec N+\\vec F_r$ y forma con la normal un ángulo $\\alpha$ tal que $\\operatorname{tg}\\alpha=F_r/N$. Mientras $H$ no llega al límite, $\\alpha\\lt\\varphi$: $\\vec R$ queda <b>dentro del cono de rozamiento</b>, de eje la normal y semiángulo $\\varphi$ con $\\operatorname{tg}\\varphi=\\mu$. En el borde ($\\alpha=\\varphi$) el equilibrio es crítico.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de las figs. 4.5 y 4.6 de U (pp. 160-161)",
+    "txt": "P"
+   }
+  },
+  "superficie-rozamiento": {
+   "w": "330",
+   "h": "226",
+   "label": "Punto sobre una superficie rugosa: fuerza dentro y fuera del cono de rozamiento",
+   "pie": "Punto sobre una superficie con rozamiento. La resultante $\\vec F$ de las fuerzas activas se descompone en $\\vec F_n$ (normal) y $\\vec F_t$ (tangente). Equilibrio si $F_t\\le\\mu F_n$, es decir, $\\operatorname{tg}\\alpha\\le\\mu=\\operatorname{tg}\\varphi$, es decir, $\\alpha\\le\\varphi$: <b>(a)</b> $\\vec F$ dentro del cono de rozamiento, el punto se queda; <b>(b)</b> fuera, resbala. Dibujado con $\\varphi=35^\\circ$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 4.7 de U (p. 162)",
+    "txt": "P"
+   }
+  },
+  "linea-rozamiento": {
+   "w": "330",
+   "h": "204",
+   "label": "Punto sobre una línea rugosa: cono de rozamiento de eje la tangente y semiángulo 90 grados menos phi",
+   "pie": "Punto sobre una línea con rozamiento, en el plano que contiene a $\\vec t$ y a $\\vec F$. El rozamiento es tangente, así que el cono se toma con <b>eje la tangente</b> y semiángulo $\\tfrac\\pi2-\\varphi$. Hay equilibrio si $\\vec F$ queda <b>fuera</b> del cono. Con $\\alpha$ el ángulo de $\\vec F$ con la normal y $\\beta$ el ángulo con la tangente ($\\alpha+\\beta=\\tfrac\\pi2$), es lo mismo que $\\alpha\\le\\varphi$ o $\\beta\\ge\\tfrac\\pi2-\\varphi$. Dibujado con $\\mu=0{,}8$ ($\\varphi\\approx38{,}7^\\circ$) y $\\beta=65^\\circ$.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 4.8 de U (p. 164)",
+    "txt": "P"
+   }
+  },
+  "x1-planteamiento": {
+   "w": "330",
+   "h": "224",
+   "label": "Punto libre con tres fuerzas repulsivas perpendiculares a los planos coordenados y su peso",
+   "pie": "Planteamiento. Eje $OZ$ vertical hacia arriba (se elige). Sobre el punto actúan el peso $p$ y tres fuerzas repulsivas: cada una es perpendicular a un plano coordenado y lo <b>aleja</b> de él, con módulo proporcional al cuadrado de la distancia $x$, $y$ o $z$ (coeficientes $a$, $b$, $c$). No hay ligadura: el punto es libre y no hay reacción. Incógnitas: la posición $(x,y,z)$ de equilibrio y la estabilidad.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x2-planteamiento": {
+   "w": "330",
+   "h": "216",
+   "label": "Punto pesado sobre una hipérbola con una fuerza horizontal hacia el eje OY, con el diagrama de fuerzas",
+   "pie": "Planteamiento. Hipérbola equilátera $xy=k$ (rama del primer cuadrante), eje $OY$ vertical hacia arriba (se supone). Sobre el punto $(a,b)$ actúan el peso $\\vec P$, la fuerza horizontal $\\vec F$ (hacia $OY$) y la reacción $\\vec N$ de la curva lisa, <b>normal</b> a ella (sentido supuesto). A trazos, la tangente y las proyecciones del punto. Sin escala de fuerzas. Incógnita: el módulo de $\\vec F$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x3-planteamiento": {
+   "w": "330",
+   "h": "214",
+   "label": "Superficie de revolución rz = a con un punto, su peso, la fuerza horizontal hacia el eje y la reacción normal",
+   "pie": "Planteamiento. Izquierda: la superficie de revolución de eje $OZ$ (sección meridiana $rz=a$), el paralelo que pasa por el punto, el peso $\\vec P$ y la fuerza $\\vec F$, horizontal y hacia el eje. Derecha: corte por el plano meridiano del punto, con $\\vec u_r$ y $\\vec u_z$ y la reacción $\\vec N$ (normal, sentido supuesto). Todo queda en ese plano; el ángulo $\\theta$ no interviene. A trazos, la normal y las proyecciones. Sin escala de fuerzas.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x4-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Elipsoide de revolución de eje vertical con un punto pesado y una fuerza hacia el eje, en un corte meridiano",
+   "pie": "Planteamiento. Corte meridiano del elipsoide (el eje de revolución es $Oz$, vertical): semieje $a$ sobre $Oz$ y semieje $b$ en el ecuador (lectura que se usa en la solución). El punto está sometido al peso $m\\vec g$, a la fuerza $\\vec F$ hacia el eje (módulo $kmr$) y a la reacción de la superficie lisa, normal a ella (la reacción $\\vec N$ es normal y puede apuntar a cualquiera de sus dos lados: se dibuja con doble sentido). Incógnitas: posiciones de equilibrio y si la ligadura es unilateral o bilateral.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "e2-planteamiento": {
+   "w": "330",
+   "h": "246",
+   "label": "Hélice lisa de eje vertical con un punto, la repulsión desde el origen, el peso, la tangente y la reacción",
+   "pie": "Planteamiento. Hélice $x=r\\cos u$, $y=r\\operatorname{sen}u$, $z=ku$ de eje $OZ$ vertical. En el punto actúan la repulsión $\\vec F$ (según la recta $OP$, a trazos, y módulo proporcional a $OP$), el peso $\\vec p$ y la reacción $\\vec R$ de la hélice lisa, que está en el <b>plano normal</b> ($\\vec R\\cdot\\vec T=0$; dirección supuesta). $\\vec T$ es la tangente. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (U Ejercicio 4.2, p. 187)",
+    "txt": "P"
+   }
+  },
+  "p1-planteamiento": {
+   "w": "330",
+   "h": "298",
+   "label": "Paraboloide con una fuerza dada y cuatro superficies para clasificar el equilibrio en el origen",
+   "pie": "Planteamiento. <b>a)</b> Corte $XZ$ del paraboloide $x^2+y^2=4z$ con la fuerza $\\vec F$ (ya incluye el peso) y la tangente a trazos en un punto cualquiera; se busca el punto donde $\\vec F$ es normal a la superficie. <b>b)</b> Cuatro superficies lisas con el peso $P$ en el origen: el perfil según $OX$ (línea llena) y según $OY$ (a trazos) decide el tipo de punto.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (ejemplo P1)",
+    "txt": "P"
+   }
+  },
+  "p2-planteamiento": {
+   "w": "330",
+   "h": "232",
+   "label": "Cilindro x2 + y2 = 25 cortado por el plano z = x: la curva de ligadura, con una fuerza en un punto",
+   "pie": "Planteamiento. La curva es la intersección del cilindro $x^2+y^2=25$ (los puntos de la base, a trazos, subidos hasta el plano) con el plano $z=x$: una elipse. En un punto genérico actúa la fuerza $\\vec F=2\\vec i-6\\vec j-10\\vec k$ N (peso incluido). Cada superficie lisa da una reacción normal ($\\lambda\\,\\overrightarrow{\\text{grad}}\\,f$ y $\\mu\\,\\overrightarrow{\\text{grad}}\\,g$). Perspectiva oblicua, no a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (ejemplo P2)",
+    "txt": "P"
+   }
+  },
+  "p3-planteamiento": {
+   "w": "330",
+   "h": "220",
+   "label": "Punto sobre la cara exterior de una cúpula semiesférica rugosa con peso, normal, rozamiento y cono",
+   "pie": "Planteamiento (apartado b). Cúpula semiesférica de radio $R=2$ m; el punto está en una posición cuyo radio forma el ángulo $\\theta$ con la vertical. Actúan el peso $\\vec P$, la normal $\\vec N$ (según el radio) y el rozamiento $\\vec F_r$, tangente y hacia arriba de la pendiente (se opone a resbalar; sentido supuesto). A trazos, el cono de rozamiento de eje la normal y semiángulo $\\varphi$ ($\\operatorname{tg}\\varphi=\\mu$). Se pide la zona de la cúpula donde el punto puede quedarse quieto.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (ejemplo P3)",
+    "txt": "P"
+   }
+  },
+  "p4-planteamiento": {
+   "w": "330",
+   "h": "214",
+   "label": "Cuenta en un alambre helicoidal rugoso, desarrollado como un plano inclinado de pendiente 3/4",
+   "pie": "Planteamiento. La hélice $x=4\\cos u$, $y=4\\operatorname{sen}u$, $z=3u$ tiene pendiente constante: desarrollada sobre un plano, es una recta de pendiente $3/4$ (por cada $4u$ de recorrido horizontal sube $3u$). La cuenta (peso $\\vec P$) se mueve sobre ella: $\\vec t$ es la tangente unitaria; $\\vec n$ está en el plano normal. El peso se descompone en una parte $\\vec F_t$ según la tangente y otra $\\vec F_n$ en el plano normal.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (ejemplo P4)",
+    "txt": "P"
+   }
+  }
+ },
+ "kick": "Bloque 4 · Tema 6",
+ "titulo": "Estática del punto",
+ "descripcion": "Cuándo está en equilibrio un punto material libre o ligado a una superficie o a una línea, con y sin rozamiento: reacción de ligadura, gradiente, potencial y estabilidad, y cono de rozamiento.",
+ "chips": [
+  "Libro oficial: Artés, Mecánica, cap. 4, §4.1-4.8 (pp. 149-165)",
+  "Ejercicios de examen real: 4 problemas (8 convocatorias) y 5 preguntas de teoría (6 convocatorias)",
+  "Ejercicios del libro (fin de capítulo): 4 (4.1-4.4; el 4.1, 4.3 y 4.4 son X1, X2 y X3)",
+  "Ejemplos propios: 4",
+  "⏱ ruta rápida ~3 h · completa ~5 h"
+ ],
+ "pie": "Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U. Los ejercicios 4.5 y 4.6 del capítulo 4 (sólidos) están en el tema 7.",
+ "titulo_pagina": "Mecánica I · Tema 6 Estática del punto",
+ "archivo": "tema_06_estatica_punto.html",
+ "examenes_requeridos": [
+  "Examen Junio 2012 (1ª semana) P-1",
+  "Examen Junio 2019 (1ª semana) P-1",
+  "Examen Septiembre 2017 (reserva) P-1",
+  "Examen Junio 2022 (1ª semana) P-1",
+  "Examen Junio 2025 (1ª semana) P-1",
+  "Examen Junio 2026 (1ª semana) P-1",
+  "Examen Septiembre 2010 (ordinaria) P-2",
+  "Examen Junio 2011 (2ª semana) P-3",
+  "Examen Septiembre 2012 (ordinaria) P-3",
+  "Examen Junio 2013 (1ª semana) P-3",
+  "Examen Junio 2015 (2ª semana) P-2",
+  "Examen Junio 2017 (2ª semana) P-3",
+  "Examen Septiembre 2018 (reserva) P-2",
+  "Examen Septiembre 2019 (reserva) P-2"
+ ],
+ "bloques": [
+  {
+   "t": "parte",
+   "archivo": "en5.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "decide.html"
+  },
+  {
+   "t": "h2",
+   "id": "s1",
+   "n": "1",
+   "titulo": "Estática y axiomas fundamentales",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §4.1, pp. 149-150",
+    "txt": "U p.149"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s1.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Antes de empezar: las matemáticas que vas a usar",
+   "html": [
+    "<p><b>Vectores:</b> componentes, suma y producto escalar $\\vec a\\cdot\\vec b$ (nulo si son perpendiculares). <b>Gradiente</b> de una función $f(x,y,z)$: $\\overrightarrow{\\text{grad}}\\,f=\\left(\\dfrac{\\partial f}{\\partial x},\\dfrac{\\partial f}{\\partial y},\\dfrac{\\partial f}{\\partial z}\\right)$, un vector <b>perpendicular a la superficie</b> $f=0$ que apunta hacia donde $f$ crece. <b>Tangente a una curva</b> $\\vec r(u)$: $\\vec T=d\\vec r/du$. <b>Derivadas</b> de primer y segundo orden (mínimos y máximos) e <b>integrales</b> sencillas. En cilíndricas $(r,\\theta,z)$, con unitarios $\\vec u_r,\\vec u_\\theta,\\vec u_z$, el gradiente es $\\dfrac{\\partial f}{\\partial r}\\vec u_r+\\dfrac1r\\dfrac{\\partial f}{\\partial\\theta}\\vec u_\\theta+\\dfrac{\\partial f}{\\partial z}\\vec u_z$.</p>",
+    "<p>Si algo de esto te falla, repasa los temas 1-5; aquí la parte difícil no son las cuentas, sino <b>plantear</b> qué fuerzas hay.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Prerrequisitos propios",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Equilibrio, punto material, fuerza y sistema de fuerzas",
+   "html": [
+    "<p><b>Estática</b> es la parte de la Mecánica que estudia qué condiciones deben cumplirse para que un punto o un sistema de puntos materiales se mantenga en <b>equilibrio</b>: sus coordenadas no cambian con el tiempo respecto a una referencia fija. Un <b>punto material</b> es un sistema tan pequeño que se desprecian sus dimensiones. La <b>fuerza</b> es una magnitud vectorial (módulo, dirección, sentido y punto de aplicación) que mide la interacción mecánica; al conjunto de fuerzas sobre un sistema se le llama <b>sistema de fuerzas</b>, y dos sistemas son <b>equivalentes</b> si se puede sustituir uno por otro sin alterar el equilibrio.</p>",
+    "<p><b>Intuición:</b> «equilibrio» es que nada se mueve. Se estudia sin movimiento para poder decidir sólo con fuerzas; la dinámica añade la aceleración (tema 9).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.1, p. 149",
+    "txt": "U p.149"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Los cinco axiomas de la Estática",
+   "html": [
+    "<ol><li><b>Axioma 1.</b> Un cuerpo (o punto material) sobre el que no actúan fuerzas permanece en equilibrio.</li><li><b>Axioma 2.</b> Dos fuerzas de igual módulo, misma recta de acción y sentidos opuestos lo dejan en equilibrio.</li><li><b>Axioma 3 (paralelogramo).</b> Dos fuerzas concurrentes pueden sustituirse por su resultante, la diagonal del paralelogramo: $\\vec R=\\vec F_1+\\vec F_2$.</li><li><b>Axioma 4 (acción y reacción).</b> A toda acción de un cuerpo sobre otro corresponde una reacción de igual módulo y sentido opuesto.</li><li><b>Axioma 5 (transmisibilidad).</b> El equilibrio no cambia si el punto de aplicación de una fuerza se desplaza a otro de su línea de acción: las fuerzas son <b>vectores deslizantes</b> (en un sólido, tema 7).</li></ol>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.1, p. 150",
+    "txt": "U p.150"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "axiomas"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: confundir los axiomas 2 y 4",
+   "html": "<p>En el axioma 2 las dos fuerzas actúan sobre el <b>mismo</b> cuerpo y por eso pueden anularse. En el 4 (acción y reacción) cada fuerza actúa sobre un cuerpo <b>distinto</b>: nunca se anulan entre sí. En un punto sobre una mesa, el peso y la normal se anulan (mismo punto, axioma 2); el peso y la atracción del punto sobre la Tierra son un par acción-reacción.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Por qué dos fuerzas de la misma recta, igual módulo y sentidos opuestos dejan un punto en equilibrio?",
+     "a": "Es el axioma 2: equivalen a un sistema nulo."
+    },
+    {
+     "q": "Una fuerza aplicada en un sólido se traslada por su recta de acción. ¿Cambia el equilibrio?",
+     "a": "No (axioma 5, transmisibilidad); sí cambiaría si se saca de la recta."
+    },
+    {
+     "q": "¿Cuántos axiomas enuncia U y cuál da la regla del paralelogramo?",
+     "a": "Cinco; el axioma 3."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s2",
+   "n": "2",
+   "titulo": "Ligaduras y postulado de liberación",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.2, pp. 150-151",
+    "txt": "U p.150"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s2.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Ligadura, reacción de ligadura, fuerzas activas",
+   "html": [
+    "<p>Una <b>ligadura</b> (enlace o vínculo) es cualquier restricción de los desplazamientos de un punto o sistema. La fuerza con que la ligadura restringe esos desplazamientos es la <b>reacción de ligadura</b>, y apunta siempre en sentido opuesto al desplazamiento que impide. Las demás fuerzas se llaman <b>fuerzas activas</b> (peso, empujes, repulsiones…).</p>",
+    "<p><b>Analogía:</b> la mesa sólo empuja si apoyas algo en ella: la reacción «responde» a las activas. Por eso hay que conocer su <b>dirección</b> (en una superficie lisa, la normal) y dejar su módulo como incógnita.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.2, pp. 150-151",
+    "txt": "U p.150"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Postulado de liberación y diagrama del cuerpo libre",
+   "html": [
+    "<p>Todo punto (o sistema) ligado puede considerarse <b>libre</b> si se suprimen las ligaduras y se sustituyen por sus reacciones. El esquema que resulta es el <b>diagrama del cuerpo libre</b>.</p>",
+    "<p><b>Ejemplo mínimo:</b> una bola sobre una mesa lisa. Se quita la mesa y se pone una fuerza vertical hacia arriba $\\vec N$; entonces el equilibrio del punto libre es $\\vec P+\\vec N=\\vec0$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.2, p. 151",
+    "txt": "U p.151"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "dcl-punto-ligado"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: poner la reacción que el cuerpo hace sobre la mesa",
+   "html": "<p>En el diagrama del cuerpo libre se dibujan sólo las fuerzas <b>sobre</b> el punto. La reacción que actúa sobre el punto es la que le hace la mesa, no la que él hace a la mesa. Y no hay que dibujar el peso y su reacción a la vez.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto está ligado a una superficie lisa. ¿Qué dirección tiene la reacción?",
+     "a": "La de la normal a la superficie."
+    },
+    {
+     "q": "¿Qué dos tipos de fuerzas se distinguen en un problema de estática?",
+     "a": "Activas y de ligadura (reacciones)."
+    },
+    {
+     "q": "¿Qué se hace con una ligadura al aplicar el postulado de liberación?",
+     "a": "Se suprime y se sustituye por su reacción."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s3",
+   "n": "3",
+   "titulo": "Equilibrio del punto libre y potencial",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §4.3, pp. 151-152",
+    "txt": "U p.151"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s3.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Condición de equilibrio del punto libre",
+   "html": [
+    "<p>Todas las fuerzas concurren en el punto, así que (por los axiomas 2 y 3) el equilibrio exige que su resultante sea nula:</p>",
+    "$$\\sum\\vec F_i=\\vec0\\qquad\\Longleftrightarrow\\qquad\\sum F_{x_i}=0,\\quad\\sum F_{y_i}=0,\\quad\\sum F_{z_i}=0$$",
+    "<p><b>Ejemplo mínimo:</b> una bola de peso $P$ colgada de un hilo: $T-P=0$.</p>",
+    "<p><b>Matiz:</b> si la Estática se dedujera de la Dinámica, $\\vec F=\\vec0$ sólo da $\\vec a=\\vec0$; un punto con velocidad constante no está en equilibrio. Por eso hay que añadir que la velocidad sea nula.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.3, pp. 151-152",
+    "txt": "U p.151"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Fuerzas que derivan de un potencial; tipos de equilibrio",
+   "html": [
+    "<p>Si el campo de fuerzas es <b>conservativo</b>, existe un potencial $U$ tal que</p>",
+    "$$\\vec F=-\\overrightarrow{\\text{grad}}\\,U$$",
+    "<p>La fuerza apunta hacia los potenciales <b>decrecientes</b> (como el peso baja). Los puntos de equilibrio son aquellos en los que $U$ es estacionario ($\\overrightarrow{\\text{grad}}\\,U=\\vec0$: <b>teorema de Lejeune-Dirichlet</b>) y su naturaleza depende de $U$ alrededor del punto:</p>",
+    "<ul><li><b>Mínimo</b> de $U$: equilibrio <b>estable</b> (al separar el punto, la fuerza lo devuelve).</li><li><b>Máximo</b> de $U$: <b>inestable</b> (la fuerza lo aleja).</li><li>$U$ uniforme en un entorno: <b>indiferente</b>.</li></ul>",
+    "<p class='sale'><b>Sale de:</b> en una dimensión, $F=-dU/dx$; mínimo $\\Rightarrow$ $U''\\gt0$ y, a la derecha del mínimo, $F=-U'\\lt0$ empuja hacia atrás.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.3, p. 152",
+    "txt": "U p.152"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "potencial-equilibrios"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Truco: si la segunda derivada se anula, mira la función",
+   "html": "<p>Con $U''=0$ en el punto de equilibrio no se concluye: estudia el signo de $U-U_0$ a los dos lados (por ejemplo, $-|x|^3$ da máximo aunque $U''=0$). Es lo que pide el X1.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: «las fuerzas se anulan, luego es estable»",
+   "html": "<p>$\\sum\\vec F=\\vec0$ sólo dice que hay equilibrio; la estabilidad depende de lo que ocurre al desplazar el punto: necesita $U$. Un bolígrafo sobre su punta está en equilibrio, pero inestable.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto libre de peso $p$ sufre una fuerza vertical hacia arriba $cz^2$. ¿Dónde está el equilibrio?",
+     "a": "$cz^2=p$: $z=\\sqrt{p/c}$ (la positiva si la fuerza es repulsiva)."
+    },
+    {
+     "q": "$U(x)=-x^3$ y $U''(0)=0$. ¿Es estable?",
+     "a": "No: $U\\gt0$ a un lado y $U\\lt0$ al otro, no es mínimo; hay un punto de inflexión."
+    },
+    {
+     "q": "¿Qué relación liga $\\vec F$ y $U$?",
+     "a": "$\\vec F=-\\overrightarrow{\\text{grad}}\\,U$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s4",
+   "n": "4",
+   "titulo": "Punto ligado a una superficie sin rozamiento",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §4.4, pp. 152-156",
+    "txt": "U p.152"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s4.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Ligadura a una superficie: unilateral o bilateral",
+   "html": [
+    "<p>Si el punto está ligado a una superficie $f(x,y,z)=0$, la ligadura es <b>bilateral</b> si no puede abandonarla por ninguna cara, y <b>unilateral</b> si impide abandonarla por una cara pero no por la otra (un punto apoyado sobre una superficie: la puede abandonar hacia arriba pero no hacia abajo).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.4, p. 153",
+    "txt": "U p.153"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Condición de equilibrio y sistema [4.1]",
+   "html": [
+    "<p>La condición es $\\vec F+\\vec R=\\vec0$, con $\\vec F$ la resultante de las fuerzas activas. Sin rozamiento la reacción es normal a la superficie, y el gradiente es normal a ella, así que</p>",
+    "$$\\vec R=\\lambda\\,\\overrightarrow{\\text{grad}}\\,f,\\qquad\\vec F+\\lambda\\,\\overrightarrow{\\text{grad}}\\,f=\\vec0\\ \\Longrightarrow\\ \\begin{cases}F_x+\\lambda\\,\\dfrac{\\partial f}{\\partial x}=0\\\\[1mm]F_y+\\lambda\\,\\dfrac{\\partial f}{\\partial y}=0\\\\[1mm]F_z+\\lambda\\,\\dfrac{\\partial f}{\\partial z}=0\\\\[1mm]f(x,y,z)=0\\end{cases}\\quad[4.1]$$",
+    "<p class='sale'><b>Sale de:</b> $\\vec F+\\vec R=\\vec0$ con $\\vec R=\\lambda\\,\\overrightarrow{\\text{grad}}\\,f$; cuatro incógnitas $(x,y,z,\\lambda)$ y cuatro ecuaciones. Si el sistema es incompatible, no hay equilibrio. $\\lambda$ ajusta el módulo de $\\vec R$; su <b>signo</b> dice hacia qué lado empuja, cosa que importa si la ligadura es unilateral.</p>",
+    "<p><b>Ejemplo mínimo:</b> plano $f=z=0$ con $\\vec F=-P\\,\\vec k$: $\\overrightarrow{\\text{grad}}\\,f=\\vec k$, $-P+\\lambda=0$, $\\lambda=P\\gt0$: el plano empuja hacia arriba.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.4, pp. 153-154, [4.1]",
+    "txt": "U p.153"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "ligadura-gradiente"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Estabilidad: punto elíptico",
+   "html": [
+    "<p>Al separar el punto de $P$ a $P'$, la resultante activa $\\vec F$ se descompone en una parte normal (la anula la reacción) y una tangencial $\\vec F_t$. Si $\\vec F_t$ devuelve al punto, estable; si lo aleja, inestable. En un punto <b>elíptico</b> (la sección de la superficie por un plano paralelo al tangente y muy próximo a él es una elipse): <b>estable si $\\vec F$ va de la parte cóncava a la convexa</b> (un cuenco con peso hacia abajo) e inestable en el caso contrario (una cúpula).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.4, p. 154",
+    "txt": "U p.154"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "estable-inestable-superficie"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Punto parabólico e hiperbólico",
+   "html": [
+    "<p>Según la sección de la superficie por un plano paralelo y muy próximo al tangente en $P$: <b>elipse</b> (punto elíptico), <b>parábola</b> (parabólico) o <b>hipérbola</b> (hiperbólico).</p>",
+    "<ul><li><b>Elíptico:</b> la superficie se curva hacia el mismo lado en todas las direcciones; equilibrio estable o inestable según el sentido de $\\vec F$.</li><li><b>Parabólico</b> (un canal): <b>indiferente</b> a lo largo de la generatriz (la recta de la superficie); en las demás direcciones, estable si $\\vec F$ va de lo cóncavo a lo convexo e inestable en caso contrario.</li><li><b>Hiperbólico</b> (una silla): la superficie se curva hacia lados opuestos en dos direcciones, y el equilibrio es siempre <b>inestable</b> (basta una dirección inestable).</li></ul>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.4, pp. 155-156",
+    "txt": "U p.155"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "tipos-de-punto"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: aplicar la regla del tipo de punto con una fuerza que cambia",
+   "html": "<p>La clasificación elíptico/parabólico/hiperbólico supone que $\\vec F$ <b>no cambia</b> al desplazar el punto (como el peso). Si la fuerza depende de la posición (una repulsión, una fuerza hacia el eje, como en X3 y X4), úsala sólo con cuidado y estudia mejor $U$ sobre la superficie. Y no mires una sola dirección: en una silla, según una de ellas parece estable.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Escribe el sistema [4.1] para $f=x^2+y^2-4z$ con $\\vec F=(6,0,-8)$.",
+     "a": "$6+2\\lambda x=0$, $2\\lambda y=0$, $-8-4\\lambda=0$, $x^2+y^2=4z$."
+    },
+    {
+     "q": "Con $\\lambda\\gt0$, ¿hacia dónde empuja $\\vec R=\\lambda\\,\\overrightarrow{\\text{grad}}\\,f$?",
+     "a": "Hacia donde $f$ crece."
+    },
+    {
+     "q": "¿Por qué un punto de silla pesado está siempre en equilibrio inestable?",
+     "a": "Porque en una de las dos direcciones el peso baja al desplazarse; basta una dirección inestable."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s5",
+   "n": "5",
+   "titulo": "Punto ligado a una línea sin rozamiento",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §4.5, pp. 156-159",
+    "txt": "U p.156"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s5.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Línea lisa: la reacción está en el plano normal [4.2]",
+   "html": [
+    "<p>La línea impide los desplazamientos fuera de ella pero no a lo largo de ella; sin rozamiento, la reacción $\\vec R$ está en el <b>plano normal</b> a la línea, es decir, $\\vec R\\cdot\\vec T=0$. Con $\\vec F+\\vec R=\\vec0$, también la fuerza activa debe estar en ese plano:</p>",
+    "$$\\vec F\\cdot\\vec T=0\\qquad[4.2]$$",
+    "<p class='sale'><b>Sale de:</b> multiplicar $\\vec F+\\vec R=\\vec0$ escalarmente por $\\vec T$; el término de $\\vec R$ desaparece. Con la curva en paramétricas $\\vec r(u)$, $\\vec T=d\\vec r/du$ y $f(u)=\\vec F\\cdot\\vec T=0$ es <b>una</b> ecuación en $u$.</p>",
+    "<p><b>Ejemplo mínimo:</b> cuenta de peso $P$ en un aro vertical: $\\vec F\\cdot\\vec T=0$ sólo se cumple en el punto más alto y en el más bajo.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.5 a), pp. 156-157, [4.2]",
+    "txt": "U p.156"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "curva-plano-normal"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Potencial sobre la línea y estabilidad",
+   "html": [
+    "<p>Sobre una curva paramétrica, la parte útil de la fuerza es $f(u)=\\vec F\\cdot\\vec T$, y</p>",
+    "$$U(u)=-\\int f(u)\\,du,\\qquad\\frac{dU}{du}=-f(u),\\qquad\\frac{d^2U}{du^2}=-f'(u)$$",
+    "<p>El equilibrio es <b>estable</b> si $U''\\gt0$ (o sea $f'\\lt0$) e <b>inestable</b> si $U''\\lt0$. La reacción se obtiene de $\\vec R=-\\vec F(u_0)$ <b>con el signo menos</b>.</p>",
+    "<p class='sale'><b>Sale de:</b> $\\vec F=-\\overrightarrow{\\text{grad}}\\,U$ proyectado sobre $\\vec T$ da $dU/du=-\\vec F\\cdot\\vec T$; se integra.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.5 a), p. 158",
+    "txt": "U p.158"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Línea como intersección de dos superficies [4.3]",
+   "html": [
+    "<p>Si la curva es la intersección de $f=0$ y $g=0$, cada superficie lisa aporta su normal y la reacción es combinación de las dos:</p>",
+    "$$\\vec F+\\lambda\\,\\overrightarrow{\\text{grad}}\\,f+\\mu\\,\\overrightarrow{\\text{grad}}\\,g=\\vec0,\\quad f=0,\\quad g=0\\qquad[4.3]$$",
+    "<p class='sale'><b>Sale de:</b> $\\vec R$ está en el plano normal, generado por las dos normales; cinco ecuaciones con cinco incógnitas $(x,y,z,\\lambda,\\mu)$. <b>Aquí $\\mu$ es un multiplicador, no un coeficiente de rozamiento.</b> Sistema incompatible: $\\vec F$ tiene componente tangente y no hay equilibrio.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.5 b), pp. 158-159, [4.3]",
+    "txt": "U p.158"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "interseccion-superficies"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: un solo multiplicador, o la reacción sin signo menos",
+   "html": "<p>Con dos superficies hay dos normales y por tanto <b>dos</b> multiplicadores. Y la reacción es $\\vec R=-\\vec F$ en el equilibrio: olvidar el menos da una reacción con sentido contrario.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Una cuenta en un alambre liso, ¿puede sostener una fuerza a lo largo del alambre?",
+     "a": "No: la reacción es perpendicular a la tangente; la fuerza tangente movería la cuenta."
+    },
+    {
+     "q": "Con $f(u)=k(c\\,k\\,u-p)$, ¿qué $u_0$ da equilibrio y de qué tipo?",
+     "a": "$u_0=p/(kc)$; $U''=-f'=-ck^2\\lt0$, máximo: inestable."
+    },
+    {
+     "q": "¿Cuántas ecuaciones e incógnitas tiene [4.3]?",
+     "a": "Cinco y cinco: $x,y,z,\\lambda,\\mu$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s6",
+   "n": "6",
+   "titulo": "Rozamiento: leyes de Coulomb",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §4.6, pp. 159-162",
+    "txt": "U p.159"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s6.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Rozamiento: fuerza de rozamiento y coeficientes",
+   "html": [
+    "<p>Al deslizar un cuerpo sobre otro, o intentarlo, aparece una <b>fuerza de rozamiento</b> $\\vec F_r$ tangente a las superficies y de sentido opuesto a la tendencia a deslizar. Experimentalmente, para un bloque de peso $P$ con una fuerza horizontal $H$ creciente:</p>",
+    "<ul><li><b>Reposo:</b> $F_r=H$ (la que hace falta para equilibrar) mientras $H$ no llegue al límite.</li><li>El máximo es $F_r\\le\\mu N$, con $\\mu$ el <b>coeficiente de rozamiento estático</b>.</li><li><b>Deslizamiento:</b> $F_r=\\nu N$ con $\\nu\\le\\mu$, el coeficiente dinámico.</li></ul>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.6, pp. 159-161",
+    "txt": "U p.159"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "rozamiento-umbral"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cono de rozamiento",
+   "html": [
+    "<p>La reacción total $\\vec R=\\vec N+\\vec F_r$ forma con la normal un ángulo $\\alpha$ con $\\operatorname{tg}\\alpha=F_r/N$. Llamando $\\varphi$ al <b>ángulo de rozamiento</b>, $\\mu=\\operatorname{tg}\\varphi$, la condición $F_r\\le\\mu N$ se escribe</p>",
+    "$$\\operatorname{tg}\\alpha\\le\\mu=\\operatorname{tg}\\varphi\\iff\\alpha\\le\\varphi$$",
+    "<p>La reacción debe quedar <b>dentro del cono de rozamiento</b>: eje la normal y semiángulo $\\varphi$. Es independiente del módulo de las fuerzas.</p>",
+    "<p><b>Matiz:</b> el cono es de revolución solo si el rozamiento es <b>isótropo</b> (igual en todas las direcciones del plano de contacto); si la superficie es anisótropa, el cono ya no es de revolución.</p>",
+    "<p class='sale'><b>Sale de:</b> dividir $F_r\\le\\mu N$ por $N$ y usar $\\operatorname{tg}\\alpha=F_r/N$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.6, pp. 160-161",
+    "txt": "U p.160"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "bloque-rozamiento-cono"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Las dos leyes del rozamiento (Coulomb y Morin)",
+   "html": [
+    "<p>Los hechos anteriores se resumen en las <b>leyes del rozamiento</b>, que suelen llamarse leyes de Coulomb y Morin:</p>",
+    "<ol><li><b>1.ª</b> El coeficiente de rozamiento depende de la naturaleza de las superficies en contacto y es independiente del área o de la forma de éstas.</li><li><b>2.ª</b> La fuerza de rozamiento toma como máximo un valor proporcional a la reacción normal entre ambas superficies: $F_r\\le\\mu N$.</li></ol>",
+    "<p>El rozamiento es una fuerza de reacción que aparece solo cuando una fuerza externa intenta romper el equilibrio: si ésta crece de forma continua, el rozamiento la equilibra mientras su valor esté entre $0$ y $\\mu N$. Al superar ese límite el cuerpo se mueve y el rozamiento <b>baja ligeramente</b> hasta un valor que se mantiene <b>prácticamente constante</b> mientras haya movimiento ($F_r=\\nu N$).</p>",
+    "<p><b>Ejemplo mínimo:</b> un bloque de $100$ N con $\\mu=0{,}4$ puede recibir como máximo $\\mu N=40$ N de rozamiento: con $30$ N horizontales, $F_r=30$ N y no desliza; con $50$ N, desliza.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.6, pp. 161-162",
+    "txt": "U p.161"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: poner siempre $F_r=\\mu N$",
+   "html": "<p>$\\mu N$ es el <b>máximo</b>. Sin deslizamiento inminente, el rozamiento vale lo que pide el equilibrio ($F_r=F_t$) y suele ser menor. Con $F_r=\\mu N$ en un problema que no desliza se obtiene una fuerza falsa (ver «Encuentra el error», 2).</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un bloque de $100$ N con $\\mu=0{,}4$ sobre una mesa se empuja con $30$ N horizontales. ¿Cuánto vale el rozamiento?",
+     "a": "$30$ N: no desliza porque $30\\le0{,}4\\cdot100=40$ N."
+    },
+    {
+     "q": "¿Qué ángulo de rozamiento tiene $\\mu=0{,}75$?",
+     "a": "$\\varphi=\\operatorname{arctg}0{,}75\\approx36{,}87^\\circ$."
+    },
+    {
+     "q": "¿Qué es $\\nu$ y cómo se compara con $\\mu$?",
+     "a": "Coeficiente de rozamiento dinámico ($F_r=\\nu N$ con deslizamiento); $\\nu\\le\\mu$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s7",
+   "n": "7",
+   "titulo": "Punto sobre una superficie con rozamiento",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §4.7, pp. 162-164",
+    "txt": "U p.162"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s7.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Condición de equilibrio: $\\alpha\\le\\varphi$",
+   "html": [
+    "<p>Descompón la resultante activa $\\vec F$ en normal $\\vec F_n$ y tangencial $\\vec F_t$. En equilibrio, $\\vec F+\\vec N+\\vec F_r=\\vec0$: $N=F_n$ y $F_r=F_t$ (en módulos). Con $F_r\\le\\mu N$:</p>",
+    "$$F_t\\le\\mu F_n\\iff\\operatorname{tg}\\alpha\\le\\mu\\iff\\alpha\\le\\varphi,\\quad\\alpha=\\text{ángulo de }\\vec F\\text{ con la normal}$$",
+    "<p>Es decir: hay equilibrio si $\\vec F$ cae <b>dentro</b> del cono de rozamiento (eje la normal, semiángulo $\\varphi$). La solución es una <b>zona</b> de la superficie, no un punto.</p>",
+    "<p class='sale'><b>Sale de:</b> $F_r\\le\\mu N$ con $N=F_n$ y $F_r=F_t$; y $F_t/F_n=\\operatorname{tg}\\alpha$.</p>",
+    "<p><b>Ejemplo mínimo:</b> plano horizontal con $\\vec F=(3,4,-10)$ N: $F_t=5$ N, $F_n=10$ N, hace falta $\\mu\\ge0{,}5$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.7, pp. 162-164",
+    "txt": "U p.162"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "superficie-rozamiento"
+  },
+  {
+   "t": "parte",
+   "archivo": "interactivo-cono.html"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Truco: ¿en qué zona se queda quieto?",
+   "html": "<p>Calcula $\\varphi=\\operatorname{arctg}\\mu$ y escribe $\\alpha\\le\\varphi$ con la geometría de la superficie. En una cúpula de radio $R$, el peso forma con la normal el ángulo $\\theta$ del radio con la vertical: $\\theta\\le\\varphi$ (un casquete de altura $z\\ge R\\cos\\varphi$), sin depender del peso. Es el ejemplo P3.</p><p>Con rozamiento hay también problemas de dinámica que usan esta misma desigualdad $F_r\\le\\mu N$ (una partícula en un cono que gira con rozamiento): son del tema 12 <span class=\"src\" data-l=\"X\" data-ref=\"Examen Junio 2024 (1ª semana) P-3\">X</span>.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia (U §4.7, pp. 163-164)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: comparar $F_t$ con $\\mu F$ en vez de con $\\mu F_n$",
+   "html": "<p>$\\mu$ multiplica la componente <b>normal</b> $F_n$ de la fuerza, no el módulo total. Y la desigualdad es entre módulos: $F_t\\le\\mu F_n$.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "$\\vec F=(3,4,-10)$ N sobre un plano horizontal rugoso. ¿$\\mu$ mínimo?",
+     "a": "$F_t=5$, $F_n=10$: $\\mu\\ge0{,}5$."
+    },
+    {
+     "q": "Con $\\mu=0{,}75$ en una cúpula, ¿hasta qué ángulo del radio con la vertical puede quedarse?",
+     "a": "$\\theta\\le\\varphi=36{,}87^\\circ$."
+    },
+    {
+     "q": "¿Depende la zona de equilibrio del peso?",
+     "a": "No: sólo de $\\mu$ y de la geometría."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s8",
+   "n": "8",
+   "titulo": "Punto sobre una línea con rozamiento",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §4.8, pp. 164-165",
+    "txt": "U p.164"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s8.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Línea rugosa: la normal no es única",
+   "html": [
+    "<p>En una línea, el rozamiento es tangente (según $\\vec t$), así que la fuerza tangente se compara con la reacción total en el <b>plano normal</b>. Con $\\vec F$ la resultante activa:</p>",
+    "$$F_t=|\\vec F\\cdot\\vec t|,\\qquad F_n=\\sqrt{F^2-F_t^2},\\qquad\\text{equilibrio si }F_t\\le\\mu F_n\\iff\\alpha\\le\\varphi$$",
+    "<p>con $\\alpha$ el ángulo de $\\vec F$ con el plano normal. Con un cono se dibuja: el eje es la <b>tangente</b> y el semiángulo $\\frac\\pi2-\\varphi$; hay equilibrio si $\\vec F$ queda <b>fuera</b> del cono, es decir, si $\\beta\\ge\\frac\\pi2-\\varphi$ con $\\beta$ el ángulo de $\\vec F$ con la tangente ($\\beta=\\frac\\pi2-\\alpha$).</p>",
+    "<p class='sale'><b>Sale de:</b> lo mismo que en la superficie, $F_r\\le\\mu N$ con $N=F_n$ y $F_r=F_t$; sólo cambia cómo se mide $F_n$ (Pitágoras en el plano normal).</p>",
+    "<p><b>Ejemplo mínimo:</b> hélice de pendiente constante $3/4$ con peso $10$ N: $F_t=6$ N, $F_n=8$ N, hace falta $\\mu\\ge0{,}75$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §4.8, pp. 164-165",
+    "txt": "U p.164"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "linea-rozamiento"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: usar el cono de la superficie en una línea",
+   "html": "<p>En una superficie el eje del cono es la normal y $\\vec F$ va <b>dentro</b>. En una línea el eje es la tangente y $\\vec F$ va <b>fuera</b>. Son la misma condición escrita de dos modos; no los mezcles.</p>",
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Una cuenta pesa $10$ N en una hélice con $F_t=6$ N. ¿Cuánto vale $F_n$?",
+     "a": "$\\sqrt{10^2-6^2}=8$ N."
+    },
+    {
+     "q": "¿Qué $\\mu$ hace falta?",
+     "a": "$\\mu\\ge6/8=0{,}75$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "ejercicios",
+   "n": "9",
+   "titulo": "Ejercicios resueltos",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "ejercicios-intro.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-nucleo.html"
+  },
+  {
+   "t": "metodos"
+  },
+  {
+   "t": "ej",
+   "ref": "x1"
+  },
+  {
+   "t": "ej",
+   "ref": "x2"
+  },
+  {
+   "t": "ej",
+   "ref": "x3"
+  },
+  {
+   "t": "ej",
+   "ref": "e2"
+  },
+  {
+   "t": "ej",
+   "ref": "x4"
+  },
+  {
+   "t": "ej",
+   "ref": "p3"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-practica.html"
+  },
+  {
+   "t": "ej",
+   "ref": "p1"
+  },
+  {
+   "t": "ej",
+   "ref": "p2"
+  },
+  {
+   "t": "ej",
+   "ref": "p4"
+  },
+  {
+   "t": "parte",
+   "archivo": "encuentra-error.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-teoria.html"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Si te toca una pregunta de teoría",
+   "html": [
+    "<p>Estas son las preguntas que han caído (todas valen 3 puntos). Estructura que funciona: definiciones, dibujo, condición de equilibrio, sistema de ecuaciones o desigualdad, interpretación y un ejemplo. Los guiones, con su figura, están en la <b>respuesta modelo</b> de abajo.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Guion propio sobre las preguntas de teoría del tema 6 (ver examenes_por_tema)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "respuesta-modelo.html"
+  },
+  {
+   "t": "h2",
+   "id": "chuleta",
+   "n": "10",
+   "titulo": "Chuleta, errores frecuentes y lista de comprobación",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "chuleta-tabla.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Otros errores frecuentes de este tema",
+   "html": [
+    "<ul>",
+    "<li>Dividir por una variable que puede ser cero (pierdes soluciones) o no comprobar que la posición está en la superficie.</li>",
+    "<li>Interpretar mal el signo de $\\lambda$: depende de hacia dónde crece $f$.</li>",
+    "<li>Clasificar la estabilidad en una sola dirección, o usar la regla del tipo de punto con fuerzas que cambian.</li>",
+    "<li>Escribir $F_r=\\mu N$ cuando no hay deslizamiento inminente.</li>",
+    "<li>Confundir el $\\mu$ de [4.3] (multiplicador) con el coeficiente de rozamiento.</li>",
+    "</ul>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "lista-comprobacion.html"
+  },
+  {
+   "t": "h2",
+   "id": "fuentes",
+   "n": "★",
+   "titulo": "Fuentes de este tema",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "panel-fuentes.html"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<svg class="fig" viewBox="0 0 330 220" width="100%" role="img" aria-label="Punto sobre la cara exterior de una cúpula semiesférica rugosa con peso, normal, rozamiento y cono">
+  <defs><marker id="map3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbp3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmp3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgp3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpp3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfp3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="30" y1="175" x2="300" y2="175" stroke="var(--fg)" stroke-width="1.8"/>
+  <line x1="30.0" y1="175.0" x2="25.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="43.5" y1="175.0" x2="38.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="57.0" y1="175.0" x2="52.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="70.5" y1="175.0" x2="65.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="84.0" y1="175.0" x2="79.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="97.5" y1="175.0" x2="92.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="111.0" y1="175.0" x2="106.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="124.5" y1="175.0" x2="119.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="138.0" y1="175.0" x2="133.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="151.5" y1="175.0" x2="146.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="165.0" y1="175.0" x2="160.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="178.5" y1="175.0" x2="173.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="192.0" y1="175.0" x2="187.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="205.5" y1="175.0" x2="200.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="219.0" y1="175.0" x2="214.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="232.5" y1="175.0" x2="227.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="246.0" y1="175.0" x2="241.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="259.5" y1="175.0" x2="254.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="273.0" y1="175.0" x2="268.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="286.5" y1="175.0" x2="281.5" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="300.0" y1="175.0" x2="295.0" y2="182.0" stroke="var(--mut)" stroke-width="1"/>
+  <path d="M 265.0 175.0 L 264.7 167.2 L 263.8 159.4 L 262.2 151.7 L 260.1 144.1 L 257.4 136.7 L 254.1 129.6 L 250.3 122.8 L 245.9 116.2 L 241.0 110.1 L 235.7 104.3 L 229.9 99.0 L 223.8 94.1 L 217.2 89.7 L 210.4 85.9 L 203.3 82.6 L 195.9 79.9 L 188.3 77.8 L 180.6 76.2 L 172.8 75.3 L 165.0 75.0 L 157.2 75.3 L 149.4 76.2 L 141.7 77.8 L 134.1 79.9 L 126.7 82.6 L 119.6 85.9 L 112.8 89.7 L 106.2 94.1 L 100.1 99.0 L 94.3 104.3 L 89.0 110.1 L 84.1 116.2 L 79.7 122.8 L 75.9 129.6 L 72.6 136.7 L 69.9 144.1 L 67.8 151.7 L 66.2 159.4 L 65.3 167.2 L 65.0 175.0" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <line x1="165" y1="175" x2="165" y2="55" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="165" y1="175" x2="207.3" y2="84.4" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="207.3" y1="84.4" x2="193.7" y2="19.8" stroke="var(--E)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="207.3" y1="84.4" x2="265.5" y2="53.3" stroke="var(--E)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="207.3" y1="84.4" x2="230.1" y2="35.4" stroke="var(--acc)" stroke-width="2.6" fill="none" marker-end="url(#map3plant)"/>
+  <text x="233.5" y="27.2" class="sm bd" text-anchor="start">N</text>
+  <line x1="207.3" y1="84.4" x2="207.3" y2="138.4" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbp3plant)"/>
+  <text x="207.3" y="157.4" class="sm bd" text-anchor="middle">P</text>
+  <line x1="207.3" y1="84.4" x2="171.0" y2="67.5" stroke="var(--E)" stroke-width="2.6" fill="none" marker-end="url(#mpp3plant)"/>
+  <text x="163.8" y="68.1" class="sm bd" text-anchor="end">F<tspan dy="3" font-size="9">r</tspan><tspan dy="-3"></tspan></text>
+  <path d="M 184.4 133.3 L 184.0 133.1 L 183.5 132.9 L 183.1 132.7 L 182.6 132.5 L 182.1 132.3 L 181.7 132.1 L 181.2 131.9 L 180.7 131.8 L 180.3 131.6 L 179.8 131.4 L 179.3 131.3 L 178.8 131.1 L 178.4 131.0 L 177.9 130.8 L 177.4 130.7 L 176.9 130.6 L 176.4 130.4 L 175.9 130.3 L 175.4 130.2 L 175.0 130.1 L 174.5 130.0 L 174.0 129.9 L 173.5 129.8 L 173.0 129.7 L 172.5 129.6 L 172.0 129.5 L 171.5 129.5 L 171.0 129.4 L 170.5 129.3 L 170.0 129.3 L 169.5 129.2 L 169.0 129.2 L 168.5 129.1 L 168.0 129.1 L 167.5 129.1 L 167.0 129.0 L 166.5 129.0 L 166.0 129.0 L 165.5 129.0 L 165.0 129.0" fill="none" stroke="var(--fg)" stroke-width="1.4"/>
+  <text x="173" y="123" class="sm bd" text-anchor="start">θ</text>
+  <circle cx="207.3" cy="84.4" r="4.5" fill="var(--fg)"/>
+  <text x="272.5" y="49.5" class="sm" text-anchor="start" style="fill:var(--E)">cono</text>
+  <text x="165" y="212" class="sm" text-anchor="middle">cúpula de radio R = 2 m;  μ = 0,75</text>
+</svg>

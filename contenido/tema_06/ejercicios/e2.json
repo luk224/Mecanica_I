@@ -1,0 +1,19 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Línea lisa en paramétricas",
+  "metodo": "$\\vec F\\cdot\\vec T=0$ da $u_0$; $\\vec R=-\\vec F$; $d^2U/du^2=-f'$"
+ },
+ "id": "e2",
+ "etiqueta": "E2",
+ "titulo": "Punto pesado sobre una hélice lisa con repulsión desde el origen",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 4.2, p. 187 (sol. pp. 190-192)",
+  "txt": "E"
+ },
+ "pistas": [
+  "Al multiplicar por $\\vec T$ la reacción desaparece. ¿Qué pasa con la parte horizontal de la repulsión?"
+ ]
+}

@@ -1,0 +1,26 @@
+<p class="enun">a) Un punto está ligado sin rozamiento al paraboloide $x^2+y^2=4z$ (en metros) y sobre él actúa $\vec F=6\,\vec i-8\,\vec k$ N, que ya incluye el peso. Hallar la posición de equilibrio, la reacción y la estabilidad. b) Un punto de peso $P=10$ N está en el origen, sobre cada una de estas superficies lisas: cuenco $z=x^2+y^2$, cúpula $z=-x^2-y^2$, canal $z=x^2$ y silla $z=x^2-y^2$. Clasificar el equilibrio.</p>
+  {{fig:p1-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec F+\vec R=\vec 0$, $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$ (U §4.4, p. 153) $\Rightarrow$ [4.1]</li>
+      <li>Base: mínimo de $U$ $\Rightarrow$ equilibrio estable (U §4.3, p. 152)</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>a) Sistema [4.1]</b> con $f=x^2+y^2-4z$ y $\overrightarrow{\text{grad}}\,f=(2x,2y,-4)$:
+      $$6+2\lambda x=0,\quad2\lambda y=0,\quad-8-4\lambda=0,\quad x^2+y^2=4z$$</li>
+    <li><b>Resolver.</b> La tercera da $\lambda=-2$; luego $x=1{,}5$, $y=0$ y $z=\dfrac{1{,}5^2}4$:
+      $$\mathbf{(1{,}5;\ 0;\ 0{,}5625)\text{ m}}$$</li>
+    <li><b>Reacción:</b> $\vec R=-2\,(3,0,-4)=-6\,\vec i+8\,\vec k$ N, $R=10$ N. Es $-\vec F$ $\checkmark$</li>
+    <li><b>Estabilidad.</b> Sobre la superficie, $U=-6x+8z=-6x+2(x^2+y^2)$, con $U_{xx}=U_{yy}=4\gt0$ y $U_{xy}=0$: mínimo, <b>estable</b>. Coincide con la regla geométrica: punto elíptico y $\vec F$ dirigida de la parte cóncava a la convexa.</li>
+    <li><b>b) Reacción.</b> En el origen el plano tangente es horizontal en los cuatro casos: hay equilibrio con $\vec R=10\,\vec k$ N. Se desplaza el punto $0{,}1$ m y se mira $\Delta U=P\,\Delta z$:
+      <table class="tabla">
+        <tr><th>Superficie</th><th>Tipo de punto</th><th>$\Delta U$ según $OX$</th><th>$\Delta U$ según $OY$</th><th>Equilibrio</th></tr>
+        <tr><td>Cuenco</td><td>elíptico</td><td>$+0{,}1$ J</td><td>$+0{,}1$ J</td><td>estable</td></tr>
+        <tr><td>Cúpula</td><td>elíptico</td><td>$-0{,}1$ J</td><td>$-0{,}1$ J</td><td>inestable</td></tr>
+        <tr><td>Canal</td><td>parabólico</td><td>$+0{,}1$ J</td><td>$0$</td><td>estable (indiferente en la generatriz)</td></tr>
+        <tr><td>Silla</td><td>hiperbólico</td><td>$+0{,}1$ J</td><td>$-0{,}1$ J</td><td>inestable</td></tr>
+      </table>
+      Basta <b>una</b> dirección inestable para que el equilibrio sea inestable (U §4.4, pp. 154-156).</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> resuelve [4.1] empezando por la ecuación que da $\lambda$. Para la estabilidad, expresa $U$ con dos variables sobre la superficie.</div>
+  <div class="recipe"><b>Error típico:</b> mirar la estabilidad en una sola dirección: en la silla, según $OX$ parece estable.</div>

@@ -28,8 +28,8 @@
   },
   "6": {
    "lema": "Estática del punto",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "El punto está en equilibrio si las fuerzas activas más la reacción suman cero. Superficie lisa: $\\vec R=\\lambda\\,\\overrightarrow{\\text{grad}}\\,f$; línea lisa: $\\vec F\\cdot\\vec T=0$; la estabilidad sale de $U$. Con rozamiento hay equilibrio si $\\alpha\\le\\varphi$, con $\\mu=\\operatorname{tg}\\varphi$.",
+   "ojo": "No dividas por una variable que puede ser cero (pierdes soluciones); el signo de $\\lambda$ decide el lado de apoyo; $F_r=\\mu N$ sólo en el límite."
   },
   "7": {
    "lema": "Estática de los sistemas",

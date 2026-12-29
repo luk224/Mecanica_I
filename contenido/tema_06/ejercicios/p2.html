@@ -1,0 +1,23 @@
+<p class="enun">Un punto está ligado sin rozamiento a la curva intersección del cilindro $x^2+y^2=25$ y el plano $z=x$ (en metros). La resultante de las fuerzas activas, peso incluido, es $\vec F=2\,\vec i-6\,\vec j-10\,\vec k$ N. Hallar las posiciones de equilibrio, la reacción y la estabilidad.</p>
+  {{fig:p2-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec F+\vec R=\vec 0$; cada superficie aporta su normal $\Rightarrow$ $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f+\mu\,\overrightarrow{\text{grad}}\,g$ ([4.3], U §4.5 b), pp. 158-159). Aquí $\mu$ es un multiplicador, no un coeficiente de rozamiento</li>
+      <li>Comprobación: $\vec F\cdot\vec T=0$ ([4.2]) y $U=-\int f\,du$</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Gradientes.</b> $f=x^2+y^2-25\Rightarrow(2x,2y,0)$; $g=z-x\Rightarrow(-1,0,1)$.</li>
+    <li><b>Sistema [4.3]:</b>
+      $$2+2\lambda x-\mu=0,\quad-6+2\lambda y=0,\quad-10+\mu=0$$
+      $$x^2+y^2=25,\quad z=x$$</li>
+    <li><b>Resolver.</b> $\mu=10$; entonces $\lambda x=4$ y $\lambda y=3$. Elevando al cuadrado y sumando, $25\lambda^2=25$, luego $\lambda=\pm1$:
+      $$\mathbf{A(4,3,4)\text{ m }(\lambda=1)}$$
+      $$\mathbf{B(-4,-3,-4)\text{ m }(\lambda=-1)}$$</li>
+    <li><b>Reacción.</b> En $A$: $\vec R=(8,6,0)+10\,(-1,0,1)=(-2,6,10)$ N. En $B$ sale la misma. Es $-\vec F$ $\checkmark$, con $R\approx11{,}83$ N.</li>
+    <li><b>Comprobar con [4.2].</b> Paramétricas: $x=5\cos u$, $y=5\operatorname{sen}u$, $z=5\cos u$.
+      $$f(u)=\vec F\cdot\vec T=40\operatorname{sen}u-30\cos u=0\ \Rightarrow\ \operatorname{tg}u=\frac34$$
+      $u_A\approx36{,}87^\circ$ y $u_B\approx216{,}87^\circ$: los mismos puntos $\checkmark$</li>
+    <li><b>Estabilidad.</b> $U=-\int f\,du=40\cos u+30\operatorname{sen}u$ y $U''=-U$. En $A$, $U=50$ J y $U''\lt0$: máximo, <b>inestable</b>. En $B$, $U=-50$ J y $U''\gt0$: mínimo, <b>estable</b>.</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> dos superficies, dos multiplicadores, cinco ecuaciones. Si la curva se deja parametrizar, usa [4.2] para comprobar y para la estabilidad.</div>
+  <div class="recipe"><b>Error típico:</b> usar un solo multiplicador; o quedarse con $\lambda=+1$ y perder $B$.</div>

@@ -141,6 +141,7 @@ Se asigna cada pregunta al tema cuyo contenido (secciones de U, ver índice del 
 - **Junio 2022 (1ª semana) P-1** — archivo `E680310870-22J1.txt` — Equilibrio de un punto ligado sin rozamiento a la línea intersección de dos superficies (teoría, 3 p).
 - **Junio 2025 (1ª semana) P-1** — archivo `E680310870-25J1.txt` — Estática. Axiomas (teoría, 3 p).
 - **Junio 2026 (1ª semana) P-1** — archivo `E680310870-26J1.txt` — Estática del punto y los sistemas. Rozamiento: leyes (teoría, 3 p).
+- (también interviene aquí) **Junio 2024 (1ª semana) P-3** — partícula en un cono que gira con rozamiento (usa F_r ≤ μN de §4.6-4.7)
 
 ### Tema 7. Estática de los sistemas
 - **Junio 2019 (2ª semana) P-3** — archivo `E680310870-19J2.txt` — Escalera no homogénea apoyada en pared lisa y suelo rugoso (μ): ecuaciones de equilibrio y menor ángulo con el suelo.

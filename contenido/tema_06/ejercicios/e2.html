@@ -1,0 +1,40 @@
+<p class="enun">Un punto material pesado de peso $p$ está vinculado a una hélice lisa de eje vertical de ecuaciones paramétricas $x=r\cos u$, $y=r\operatorname{sen}u$, $z=k\,u$. Sobre el punto actúa una fuerza repulsiva, desde el origen de coordenadas, cuyo módulo es proporcional a la distancia del punto al origen. Llámese $c$ a la constante de proporcionalidad. Determinar: a) Posiciones de equilibrio del punto. b) Reacción del vínculo. c) Naturaleza del equilibrio.</p>
+  {{fig:e2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$p$, $r$, $k$, $c\gt0$; eje $OZ$ vertical hacia arriba; hélice lisa</li>
+      <li>Repulsión desde el origen: $\vec F_c=c\,\overrightarrow{OP}$ (módulo $c\,|\overrightarrow{OP}|$, alejando del origen)</li>
+      <li>Incógnitas: el parámetro $u_0$, la reacción $\vec R$ y la naturaleza del equilibrio</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec F+\vec R=\vec 0$ y $\vec R\cdot\vec T=0$ (línea lisa, U §4.5, p. 157) $\Rightarrow$ $\vec F\cdot\vec T=0$ ([4.2])</li>
+      <li>Base: $\vec F=-\overrightarrow{\text{grad}}\,U$ (U §4.3, p. 152) $\Rightarrow$ sobre la curva, $\dfrac{dU}{du}=-\vec F\cdot\vec T$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec T=d\overrightarrow{OP}/du$ tangente a la curva; $\vec F$ resultante de las fuerzas activas (repulsión y peso); $\vec R$ reacción.</p></div>
+  <ol class="steps">
+    <li><b>Fuerzas activas.</b> La repulsión tiene la dirección de $\overrightarrow{OP}$ y módulo $c\,|\overrightarrow{OP}|$; se suma el peso:
+      $$\vec F=c\,(x\,\vec i+y\,\vec j+z\,\vec k)-p\,\vec k$$
+      <span class="por">La reacción $\vec R$ no tiene componente tangente porque la hélice es lisa.</span></li>
+    <li><b>Vector tangente</b> (derivada respecto a $u$):
+      $$\vec T=-r\operatorname{sen}u\,\vec i+r\cos u\,\vec j+k\,\vec k$$</li>
+    <li><b>Condición de equilibrio.</b> Se multiplica por $\vec T$ para que desaparezca la reacción:
+      $$f(u)=\vec F\cdot\vec T=-cr^2\operatorname{sen}u\cos u+cr^2\operatorname{sen}u\cos u+k(c\,k\,u-p)=k(c\,k\,u-p)=0$$
+      <span class="por">La parte horizontal de la repulsión es radial y no empuja a lo largo de la hélice: se cancela.</span></li>
+    <li><b>a) Posición</b> (única):
+      $$\mathbf{u_0=\frac p{kc},\qquad z_0=\frac pc}$$
+      $$\mathbf{x_0=r\cos\frac p{kc},\qquad y_0=r\operatorname{sen}\frac p{kc}}$$
+      <span class="por">A esa altura la componente vertical de la repulsión, $c\,z_0$, iguala al peso.</span></li>
+    <li><b>b) Reacción.</b> $\vec R=-\vec F(u_0)$. La componente vertical es $-(c\,z_0-p)=0$:
+      $$\mathbf{\vec R=-c\,r\left(\cos\frac p{kc}\,\vec i+\operatorname{sen}\frac p{kc}\,\vec j\right)}$$
+      $$\mathbf{R=c\,r}$$
+      Es horizontal y va hacia el eje.</li>
+    <li><b>c) Naturaleza.</b> Con $dU/du=-f(u)$:
+      $$\frac{dU}{du}=-k(c\,k\,u-p),\qquad\frac{d^2U}{du^2}=-c\,k^2\lt0$$
+      $U$ tiene un máximo:
+      $$\mathbf{\text{equilibrio inestable}}$$
+      <span class="por">Si el punto sube, la repulsión vertical supera al peso y lo sigue subiendo; si baja, gana el peso.</span></li>
+  </ol>
+  <p><b>Resultado:</b> $u_0=p/(kc)$; $\vec R=-c\,r(\cos u_0\,\vec i+\operatorname{sen}u_0\,\vec j)$; equilibrio inestable. <b>Ejemplo numérico</b> (propio): $p=12$ N, $c=3$ N/m, $r=2$ m, $k=2$ m dan $u_0=2$ rad, $z_0=4$ m, $x_0\approx-0{,}832$ m, $y_0\approx1{,}819$ m y $R=6$ N <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+  <div class="recipe"><b>Receta:</b> curva en paramétricas: $\vec T$ derivando, $\vec F\cdot\vec T=0$ da $u_0$, $\vec R=-\vec F(u_0)$, y el signo de $d^2U/du^2=-f'(u_0)$ da la estabilidad.</div>
+  <div class="recipe"><b>Error típico:</b> olvidar el signo en $\vec R=-\vec F$; o llamar «mínimo» a $f'(u_0)\gt0$: el potencial es $U=-\int f\,du$ y el signo cambia.</div>

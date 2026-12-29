@@ -48,7 +48,7 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
   <div class="kick">Formulario y resumen</div>
   <h1>Fórmulas y resumen de los 12 temas</h1>
   <p>Todas las fórmulas del curso organizadas por tema: primero lo imprescindible con <b>cuándo se usa</b> cada una, y debajo la chuleta completa. Al final, un resumen de una página con la idea de cada tema.</p>
-  <div class="chips"><span><a href="#f1">Bloque 1. Cinemática del punto y de los sistemas</a></span><span><a href="#f3">Bloque 2. Cinemática del movimiento relativo</a></span><span><a href="#f4">Bloque 3. Movimiento plano y esférico</a></span><span><a href="#f6">Bloque 4. Estática del punto y de los sistemas</a></span><span><a href="#f8">Bloque 5. Estática de hilos</a></span><span><a href="#f9">Bloque 6. Dinámica del punto</a></span><span><a href="#cte">Constantes</a></span><span><a href="#resumen">Resumen final</a></span></div>
+  <div class="chips"><span><a href="#f1">Bloque 1. Cinemática del punto y de los sistemas</a></span><span><a href="#f3">Bloque 2. Cinemática del movimiento relativo</a></span><span><a href="#f4">Bloque 3. Movimiento plano y esférico</a></span><span><a href="#f6">Bloque 4. Estática del punto y de los sistemas</a></span><span><a href="#cte">Constantes</a></span><span><a href="#resumen">Resumen final</a></span></div>
 </header>
 
 
@@ -286,6 +286,46 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <p class="ir"><a href="tema_05_movimiento_esferico.html">→ Abrir el tema 5 completo</a></p>
 </section>
 <p class="form-bloque">Bloque 4. Estática del punto y de los sistemas · Temas 6-7</p>
+<section class="form-tema" id="f6">
+<h2 id="f6-t"><span class="n">6</span> Estática del punto</h2>
+<p class="lema">Estática del punto</p>
+<h3>Lo imprescindible y cuándo se usa</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, pp. 147-148, sólo enumera epígrafes)</th></tr>
+<tr><td>$\sum\vec F_i=\vec0$; con ligadura, $\vec F+\vec R=\vec0$</td><td>Punto libre en equilibrio (tres ecuaciones). Punto ligado: $\vec F$ es la resultante de las fuerzas <b>activas</b> y $\vec R$ la reacción de ligadura (postulado de liberación: se quita la ligadura y se sustituye por su reacción).</td></tr>
+<tr><td>$\vec F=-\overrightarrow{\text{grad}}\,U$</td><td>Fuerzas que derivan de un potencial: los equilibrios son los puntos donde $U$ es estacionario (teorema de Lejeune-Dirichlet); mínimo de $U$, equilibrio estable; máximo, inestable; $U$ uniforme, indiferente.</td></tr>
+<tr><td>$\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$</td><td>Superficie lisa $f(x,y,z)=0$: la reacción es normal.</td></tr>
+<tr><td>$\vec R\cdot\vec T=0$</td><td>Línea lisa: la reacción está en el plano normal a la tangente $\vec T$.</td></tr>
+<tr><td>$F_r\le\mu N$, con $\mu=\operatorname{tg}\varphi$</td><td>Leyes del rozamiento (Coulomb y Morin) en reposo. (Con deslizamiento, $F_r=\nu N$ con $\nu\le\mu$.)</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>[4.1]: $\vec F+\lambda\,\overrightarrow{\text{grad}}\,f=\vec0$ y $f=0$</td><td>Sustituir $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$ en $\vec F+\vec R=\vec0$: cuatro ecuaciones, incógnitas $x,y,z,\lambda$.</td></tr>
+<tr><td>[4.2]: $\vec F\cdot\vec T=0$</td><td>Multiplicar $\vec F+\vec R=\vec0$ por $\vec T$: $\vec R\cdot\vec T=0$ elimina la reacción.</td></tr>
+<tr><td>$U(u)=-\int f(u)\,du$, con $f(u)=\vec F\cdot\vec T$</td><td>Sobre una curva paramétrica, $dU/du=-\vec F\cdot\vec T$ (de $\vec F=-\overrightarrow{\text{grad}}\,U$); se integra.</td></tr>
+<tr><td>[4.3]: $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f+\mu\,\overrightarrow{\text{grad}}\,g$</td><td>La línea está en dos superficies y cada una aporta su normal; cinco ecuaciones con cinco incógnitas. Aquí $\mu$ es un multiplicador, no el coeficiente de rozamiento.</td></tr>
+<tr><td>$\operatorname{tg}\alpha\le\mu$, es decir, $\alpha\le\varphi$</td><td>En el equilibrio $N=F_n$ y $F_r=F_t$; sustituidos en $F_r\le\mu N$ dan $F_t/F_n\le\mu$, y $F_t/F_n=\operatorname{tg}\alpha$.</td></tr>
+</table>
+<details class="chul" open><summary>Chuleta completa del tema 6</summary>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, pp. 147-148, sólo enumera epígrafes)</th></tr>
+<tr><td>Punto libre y ligado</td><td>$\sum\vec F_i=\vec0$ (tres ecuaciones); con ligadura, $\vec F+\vec R=\vec0$ con $\vec F$ las fuerzas activas y $\vec R$ la reacción (postulado de liberación: se quita la ligadura y se sustituye por su reacción)</td></tr>
+<tr><td>Potencial</td><td>$\vec F=-\overrightarrow{\text{grad}}\,U$: los equilibrios son los puntos donde $U$ es estacionario (teorema de Lejeune-Dirichlet); mínimo de $U$, estable; máximo, inestable; $U$ uniforme, indiferente</td></tr>
+<tr><td>Superficie lisa $f=0$</td><td>$\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$ (normal)</td></tr>
+<tr><td>Línea lisa</td><td>$\vec R\cdot\vec T=0$: $\vec R$ en el plano normal a $\vec T$</td></tr>
+<tr><td>Rozamiento (Coulomb y Morin)</td><td>$F_r\le\mu N$ con $\mu=\operatorname{tg}\varphi$; en deslizamiento, $F_r=\nu N$ con $\nu\le\mu$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Superficie lisa [4.1]</td><td>$\vec F+\lambda\,\overrightarrow{\text{grad}}\,f=\vec0$ y $f=0$: sustituir $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$ en $\vec F+\vec R=\vec0$ (cuatro ecuaciones, incógnitas $x,y,z,\lambda$)</td></tr>
+<tr><td>Línea lisa [4.2]</td><td>$\vec F\cdot\vec T=0$: multiplicar $\vec F+\vec R=\vec0$ por $\vec T$ ($\vec R\cdot\vec T=0$)</td></tr>
+<tr><td>Potencial sobre una curva</td><td>$U(u)=-\int f(u)\,du$ con $f(u)=\vec F\cdot\vec T$: de $\vec F=-\overrightarrow{\text{grad}}\,U$ proyectado sobre $\vec T$</td></tr>
+<tr><td>Intersección de dos superficies [4.3]</td><td>$\vec R=\lambda\,\overrightarrow{\text{grad}}\,f+\mu\,\overrightarrow{\text{grad}}\,g$: cada superficie lisa aporta su normal (aquí $\mu$ es un multiplicador, no el coeficiente de rozamiento); 5 ecuaciones, 5 incógnitas</td></tr>
+<tr><td>Rozamiento en una superficie</td><td>$F_t\le\mu F_n\iff\operatorname{tg}\alpha\le\mu\iff\alpha\le\varphi$: con $N=F_n$ y $F_r=F_t$ en $F_r\le\mu N$; la fuerza dentro del cono de eje la normal</td></tr>
+<tr><td>Rozamiento en una línea</td><td>$F_t\le\mu F_n$ con $F_n=\sqrt{F^2-F_t^2}$; $\vec F$ <b>fuera</b> del cono de eje la tangente y semiángulo $\frac\pi2-\varphi$, es decir, $\beta\ge\frac\pi2-\varphi$ con $\beta$ ángulo con la tangente</td></tr>
+<tr><td>Tipo de punto de una superficie</td><td>sección por un plano paralelo al tangente y muy próximo: elipse, parábola o hipérbola. Sale de proyectar $\vec F=-\overrightarrow{\text{grad}}\,U$ sobre el plano tangente: la parte tangencial $\vec F_t$ devuelve o aleja el punto. Elíptico: estable si $\vec F$ va de lo cóncavo a lo convexo; parabólico: indiferente a lo largo de la generatriz y, en las demás direcciones, como el elíptico; hiperbólico: siempre inestable. Solo vale con fuerza que no cambia al mover el punto (el peso); en otro caso, usa $U$</td></tr>
+<tr><td>Ligadura unilateral</td><td>el signo de $\lambda$ frente al lado permitido; sale de $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$: $\overrightarrow{\text{grad}}\,f$ apunta hacia donde $f$ crece, y $\lambda\gt0$ empuja hacia ese lado</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec F$ fuerzas activas; $\vec R$, $\vec N$ reacciones; $f=0$ (y $g=0$) superficie; $\lambda$, $\mu$ en [4.3] multiplicadores; $\vec T$ tangente; $U$ potencial; $\mu=\operatorname{tg}\varphi$ coeficiente de rozamiento; $\alpha$ ángulo de $\vec F$ con la normal; $\beta$ ángulo con la tangente; $F_n$, $F_t$ componentes de $\vec F$.</p>
+</details>
+<p class="ir"><a href="tema_06_estatica_punto.html">→ Abrir el tema 6 completo</a></p>
+</section>
 <section class="form-tema" id="f7">
 <h2 id="f7-t"><span class="n">7</span> Estática de los sistemas</h2>
 <p class="lema">Estática de los sistemas</p>
@@ -354,6 +394,9 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <div class="rcard"><h3><a href="tema_05_movimiento_esferico.html"><span>5</span>Movimiento esférico</a></h3>
 <p>Un sólido con un punto fijo $O$ gira en cada instante alrededor de una recta por $O$ (eje instantáneo): $\vec v_P=\vec\Omega\times\overrightarrow{OP}$ y $\vec a_P=\dot{\vec\Omega}\times\overrightarrow{OP}+\vec\Omega\times(\vec\Omega\times\overrightarrow{OP})$. Si rueda sin deslizar, $O$ y el contacto $M$ dan el eje ($\vec\Omega\parallel\overrightarrow{OM}$). Con Euler, $\vec\Omega=\dot{\vec\psi}+\dot{\vec\theta}+\dot{\vec\varphi}$ ($\dot{\vec\psi}$ en $OZ$, $\dot{\vec\theta}$ en la línea de nodos, $\dot{\vec\varphi}$ en $Oz$); en la precesión ($\dot\theta=0$), $\vec\Omega=\dot{\vec\psi}+\dot{\vec\varphi}$ y los conos de Poinsot son de revolución.</p>
 <p class="ojo"><b>Ojo:</b> Las rotaciones se suman como vectores (los ejes forman $\theta$); el vértice de los conos es el punto fijo, no el centro del disco; $\dot{\vec\Omega}\neq\vec0$ si el eje gira y el contacto, quieto, sí acelera; $\dot\psi$ y $\dot\varphi$ no son las proyecciones de $\vec\Omega$ sobre $OZ$ y $Oz$.</p></div>
+<div class="rcard"><h3><a href="tema_06_estatica_punto.html"><span>6</span>Estática del punto</a></h3>
+<p>El punto está en equilibrio si las fuerzas activas más la reacción suman cero. Superficie lisa: $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$; línea lisa: $\vec F\cdot\vec T=0$; la estabilidad sale de $U$. Con rozamiento hay equilibrio si $\alpha\le\varphi$, con $\mu=\operatorname{tg}\varphi$.</p>
+<p class="ojo"><b>Ojo:</b> No dividas por una variable que puede ser cero (pierdes soluciones); el signo de $\lambda$ decide el lado de apoyo; $F_r=\mu N$ sólo en el límite.</p></div>
 <div class="rcard"><h3><a href="tema_07_estatica_sistemas.html"><span>7</span>Estática de los sistemas</a></h3>
 <p>Sólido rígido en equilibrio: $\sum\vec F=0$ y $\sum\vec M=0$ (tres ecuaciones en el plano), con cada apoyo sustituido por su reacción; momentos donde se cortan más incógnitas; tres fuerzas no paralelas son concurrentes; rozamiento $F_r\le\mu N$ (cono $\operatorname{tg}\varphi=\mu$) vuelco cuando una normal llega a cero y, sobre una superficie curva que rueda, equilibrio estable si $G$ está bajo el centro de curvatura.</p>
 <p class="ojo"><b>Ojo:</b> $F_r=\mu N$ solo en el límite de deslizar; una normal negativa significa vuelco; la reacción de una articulación solo va según la barra si esta tiene dos fuerzas; $h$ y $k$ (rodadura, pivotamiento) son longitudes.</p></div>

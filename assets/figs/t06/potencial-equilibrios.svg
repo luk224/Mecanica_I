@@ -1,0 +1,23 @@
+<svg class="fig" viewBox="0 0 330 176" width="100%" role="img" aria-label="Tres tipos de equilibrio según el potencial: mínimo, máximo y uniforme">
+  <defs><marker id="mapotencial" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbpotencial" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmpotencial" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgpotencial" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mppotencial" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfpotencial" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <text x="55" y="16" class="sm bd" text-anchor="middle">mínimo de U</text>
+  <text x="55" y="148" class="sm bd" text-anchor="middle" style="fill:var(--acc)">estable</text>
+  <path d="M 12 70.0 L 15 77.4 L 18 84.3 L 21 90.6 L 24 96.4 L 27 101.7 L 30 106.4 L 33 110.6 L 36 114.3 L 39 117.4 L 42 120.0 L 45 122.0 L 48 123.5 L 51 124.5 L 54 125.0 L 57 124.9 L 60 124.3 L 63 123.1 L 66 121.4 L 69 119.2 L 72 116.4 L 75 113.1 L 78 109.3 L 81 104.9 L 84 100.0 L 87 94.5 L 90 88.6 L 93 82.0 L 96 75.0" fill="none" stroke="var(--fg)" stroke-width="2.6"/>
+  <circle cx="55" cy="117.0" r="8" fill="var(--acc)" fill-opacity="0.25" stroke="var(--acc)" stroke-width="1.5"/>
+  <circle cx="81" cy="96.9" r="8" fill="none" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="3 3"/>
+  <line x1="81" y1="82.9" x2="65.8" y2="106.4" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgpotencial)"/>
+  <text x="61.8" y="103.4" class="sm bd" text-anchor="end" style="fill:var(--X)">F</text>
+  <text x="165" y="16" class="sm bd" text-anchor="middle">máximo de U</text>
+  <text x="165" y="148" class="sm bd" text-anchor="middle" style="fill:var(--acc)">inestable</text>
+  <path d="M 122 125.0 L 125 117.6 L 128 110.7 L 131 104.4 L 134 98.6 L 137 93.3 L 140 88.6 L 143 84.4 L 146 80.7 L 149 77.6 L 152 75.0 L 155 73.0 L 158 71.5 L 161 70.5 L 164 70.0 L 167 70.1 L 170 70.7 L 173 71.9 L 176 73.6 L 179 75.8 L 182 78.6 L 185 81.9 L 188 85.7 L 191 90.1 L 194 95.0 L 197 100.5 L 200 106.4 L 203 113.0 L 206 120.0" fill="none" stroke="var(--fg)" stroke-width="2.6"/>
+  <circle cx="165" cy="62.0" r="8" fill="var(--acc)" fill-opacity="0.25" stroke="var(--acc)" stroke-width="1.5"/>
+  <circle cx="181" cy="69.6" r="8" fill="none" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="3 3"/>
+  <line x1="181" y1="55.6" x2="201.3" y2="74.9" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgpotencial)"/>
+  <text x="205.3" y="71.9" class="sm bd" text-anchor="start" style="fill:var(--X)">F</text>
+  <text x="275" y="16" class="sm bd" text-anchor="middle">U uniforme</text>
+  <text x="275" y="148" class="sm bd" text-anchor="middle" style="fill:var(--acc)">indiferente</text>
+  <path d="M 232 100 L 235 100 L 238 100 L 241 100 L 244 100 L 247 100 L 250 100 L 253 100 L 256 100 L 259 100 L 262 100 L 265 100 L 268 100 L 271 100 L 274 100 L 277 100 L 280 100 L 283 100 L 286 100 L 289 100 L 292 100 L 295 100 L 298 100 L 301 100 L 304 100 L 307 100 L 310 100 L 313 100 L 316 100" fill="none" stroke="var(--fg)" stroke-width="2.6"/>
+  <circle cx="275" cy="92" r="8" fill="var(--acc)" fill-opacity="0.25" stroke="var(--acc)" stroke-width="1.5"/>
+  <text x="275" y="122" class="sm" text-anchor="middle">sigue en reposo</text>
+  <text x="165" y="168" class="sm" text-anchor="middle">F = −grad U: hacia potenciales decrecientes</text>
+</svg>

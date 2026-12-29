@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "5 convoc. · U 4.3",
+  "tipo": "Punto sobre una línea lisa",
+  "metodo": "$\\vec N=\\lambda\\,\\overrightarrow{\\text{grad}}\\,f$ y componentes; comprobar con $\\vec F\\cdot\\vec T=0$"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Punto pesado sobre una hipérbola equilátera con fuerza horizontal",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2010 (ordinaria) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "La reacción de una curva lisa es normal a ella: escribe la curva como $f=0$ y usa $\\lambda\\,\\overrightarrow{\\text{grad}}\\,f$.",
+  "La ecuación vertical te da $\\lambda$; la horizontal, $F$."
+ ]
+}

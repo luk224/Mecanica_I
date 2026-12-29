@@ -1,0 +1,55 @@
+<p class="enun">Un punto material pesado de masa $m$ está ligado a la superficie de un elipsoide de revolución de eje vertical y semiejes $a$ y $b$ ($a$ de revolución). El punto está sometido a la acción de una fuerza dirigida hacia el eje $Oz$, perpendicularmente a éste y proporcional a la masa del punto y a la distancia al eje (llámese $k$ a la constante de proporcionalidad). Calcular: a) Las posiciones de equilibrio del punto. b) Discutir dichas posiciones de equilibrio en función de que la ligadura del punto a la superficie sea unilateral o bilateral. (3,5 puntos.)</p>
+  {{fig:x4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$m$, $g$, $k$; fuerza $F=k\,m\,r$ dirigida hacia el eje, con $r$ la distancia al eje $Oz$</li>
+      <li>Suposición: «$a$ de revolución» significa que $a$ es el semieje que está sobre el eje de revolución, el vertical $Oz$; $b$ es el radio del ecuador. Origen en el centro del elipsoide. Si se tomase $a$ como radio ecuatorial y $b$ como semieje vertical, bastaría intercambiar $a$ y $b$ en todos los resultados (polos en $z=\pm b$; circunferencia en $z=gb^2/(ka^2)$ si $k\gt gb/a^2$); la discusión no cambia</li>
+      <li>Superficie <b>lisa</b>: el enunciado no habla de rozamiento (con rozamiento habría zonas de equilibrio, no puntos aislados)</li>
+      <li>Incógnitas: posiciones de equilibrio y, para cada una, el lado de la superficie por el que puede estar apoyado el punto</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec F+m\vec g+\vec N=\vec 0$ y $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$ (U §4.4, p. 153) $\Rightarrow$ [4.1] en cilíndricas, como en el <a href="#x3">X3</a></li>
+      <li>Base: $\vec F=-\overrightarrow{\text{grad}}\,U$ (U §4.3, p. 152): mínimo de $U$ $\Rightarrow$ estable. Para la estabilidad no se usa la regla «elíptico, hiperbólico» porque la fuerza cambia al mover el punto</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $r$ distancia al eje; $f=0$ la superficie; $\lambda$ multiplicador (su signo dice hacia qué lado empuja $\vec N$).</p></div>
+  <ol class="steps">
+    <li><b>Superficie y reacción.</b> $f=\dfrac{r^2}{b^2}+\dfrac{z^2}{a^2}-1=0$, y
+      $$\vec N=\lambda\left(\frac{2r}{b^2}\,\vec u_r+\frac{2z}{a^2}\,\vec u_z\right)$$
+      <span class="por">El gradiente apunta hacia <b>fuera</b>: $\lambda\gt0$ es una reacción hacia fuera y $\lambda\lt0$, hacia dentro.</span></li>
+    <li><b>Diagrama del cuerpo libre.</b> $\vec F=-k\,m\,r\,\vec u_r$, $m\vec g=-mg\,\vec u_z$ y $\vec N$.</li>
+    <li><b>Ecuaciones de equilibrio:</b>
+      $$r\left(-km+\frac{2\lambda}{b^2}\right)=0,\qquad-mg+\frac{2\lambda z}{a^2}=0,\qquad\frac{r^2}{b^2}+\frac{z^2}{a^2}=1$$
+      <span class="por">La primera es un producto igual a cero: hay <b>dos casos</b>. Si se divide por $r$ se pierde uno.</span></li>
+    <li><b>Caso 1: $r=0$</b> (sobre el eje). La tercera da $z=\pm a$ y la segunda $\lambda=\dfrac{mga^2}{2z}$:
+      $$\mathbf{A:\ z=a,\ \lambda=\tfrac{mga}2\gt0}$$
+      $$\mathbf{B:\ z=-a,\ \lambda=-\tfrac{mga}2\lt0}$$
+      En los dos polos la fuerza hacia el eje es nula y $\vec N=mg\,\vec u_z$.</li>
+    <li><b>Caso 2: $r\ne0$.</b> La primera da $\lambda=\dfrac{kmb^2}2$ y, con la segunda y la tercera:
+      $$\mathbf{z=\frac{g\,a^2}{k\,b^2},\qquad r=b\sqrt{1-\frac{g^2a^2}{k^2b^4}}}$$
+      Es una circunferencia horizontal en la mitad superior.</li>
+    <li><b>Cuándo existe.</b> Tiene que cumplirse $z\lt a$ (si no, $r$ no es real):
+      $$\mathbf{k\gt\frac{g\,a}{b^2}}$$
+      <span class="por">Si $k=ga/b^2$, la circunferencia se reduce al polo $A$; si $k$ es menor, solo quedan los polos.</span></li>
+    <li><b>b) Discusión según la ligadura.</b> Se compara el signo de $\lambda$ con lo que la superficie puede hacer:
+      <table class="tabla">
+        <tr><th>Posición</th><th>$\lambda$</th><th>$\vec N$</th><th>Bilateral</th><th>Unilateral, punto por fuera</th><th>Unilateral, punto por dentro</th></tr>
+        <tr><td>Polo superior $A$</td><td>$\gt0$</td><td>hacia fuera</td><td>sí</td><td>sí</td><td>no</td></tr>
+        <tr><td>Circunferencia (si $k\gt ga/b^2$)</td><td>$\gt0$</td><td>hacia fuera</td><td>sí</td><td>sí</td><td>no</td></tr>
+        <tr><td>Polo inferior $B$</td><td>$\lt0$</td><td>hacia dentro</td><td>sí</td><td>no</td><td>sí</td></tr>
+      </table>
+      <ul><li><b>Bilateral:</b> la superficie empuja en los dos sentidos y valen todas las posiciones.</li><li><b>Unilateral, apoyado por fuera:</b> solo empuja hacia fuera; en $B$ el punto se caería.</li><li><b>Unilateral, apoyado por dentro:</b> solo empuja hacia dentro; en $A$ y en la circunferencia el punto se despegaría.</li></ul></li>
+  </ol>
+  <div class="box tip"><span class="h">Complemento: estabilidad (no se pide expresamente)</span><span class="src" data-l="P" data-ref="Ampliación propia; aplica U §4.3, p. 152">P</span>
+    <p>$U=\tfrac12kmr^2+mgz$ y, sobre la superficie, $r^2=b^2(1-z^2/a^2)$, así que $U(z)=\dfrac{kmb^2}2\left(1-\dfrac{z^2}{a^2}\right)+mgz$.</p>
+    <ul><li><b>Circunferencia:</b> $U''=-\dfrac{kmb^2}{a^2}\lt0$: máximo, <b>inestable</b> al moverse por el meridiano.</li><li><b>Polo $B$:</b> al separarse, $z$ aumenta y $U'(-a)\gt0$: $U$ crece, <b>estable</b>.</li><li><b>Polo $A$:</b> al separarse, $z$ disminuye y $U'(a)=m\left(g-\dfrac{kb^2}a\right)$: si $k\gt ga/b^2$, $U$ crece (<b>estable</b>); si $k\le ga/b^2$, decrece (<b>inestable</b>). La circunferencia existe justo cuando $A$ es estable.</li></ul></div>
+  <p><b>Resultado:</b> polos $A$ y $B$ siempre; circunferencia $z=ga^2/(kb^2)$ solo si $k\gt ga/b^2$. <b>Ejemplo numérico</b> (propio): $m=2$ kg, $a=1$ m, $b=1{,}4$ m, $k=10$ s$^{-2}$, $g=9{,}8$ m/s$^2$: límite $ga/b^2=5$, así que la circunferencia existe, con $z=0{,}5$ m, $r\approx1{,}212$ m, $F\approx24{,}25$ N y $N\approx31{,}18$ N. Potenciales: $A$, $19{,}6$ J; circunferencia, $24{,}5$ J (máximo); $B$, $-19{,}6$ J <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+  <div class="recipe"><b>Receta:</b> factoriza la ecuación radial y estudia $r=0$ y $r\ne0$; exige que la posición esté en la superficie; el signo de $\lambda$ dice por qué cara puede estar apoyado el punto.</div>
+  <div class="recipe"><b>Error típico:</b> dividir por $r$ y perder los polos; o dar la circunferencia sin la condición sobre $k$.</div>
+
+  <p class="tambien"><b>Este problema solo ha caído en esta convocatoria:</b> Junio 2013 (1ª semana) P-3 <span class="src" data-l="X" data-ref="Examen Junio 2013 (1ª semana) P-3">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan:</p>
+    <ul><li><b>Planteamiento:</b> diagrama del cuerpo libre, $f$ y su gradiente, las tres ecuaciones.</li><li><b>Los dos casos</b> ($r=0$ y $r\ne0$) con la condición de existencia sobre $k$.</li><li><b>Discusión:</b> signo de $\lambda$ y qué cara de la superficie puede sostener el punto en cada posición.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

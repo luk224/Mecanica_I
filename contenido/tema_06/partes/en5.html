@@ -1,0 +1,45 @@
+<section class="en5" id="en5" aria-labelledby="en5-t">
+<h2 id="en5-t" style="display:block">El tema en 5 minutos <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §4.1-4.8 y en los ejercicios de este tema">P</span></h2>
+<p><b>Un punto material está en equilibrio cuando la suma de las fuerzas que actúan sobre él es cero.</b> Si el punto es libre, eso son tres ecuaciones: $\sum F_x=\sum F_y=\sum F_z=0$. Si está <b>ligado</b> a una superficie o a una línea, a las fuerzas activas ($\vec F$: peso, repulsiones, empujes) se suma una <b>reacción de ligadura</b> $\vec R$ desconocida, y el truco del tema es saber de qué tipo es: <b>normal</b> a la superficie o a la línea si no hay rozamiento, y <b>normal más rozamiento</b> (con $F_r\le\mu N$) si lo hay. Aparecen además los tres tipos de equilibrio (estable, inestable, indiferente), que salen de un potencial $U$.</p>
+
+<p><b>Es el primer tema de estática</b>: viene de dinámica elemental (fuerzas y vectores) y lo usarás en el tema 7 (sólidos), en el 8 (hilos: cada elemento del hilo es un punto en equilibrio) y en el 11 (punto ligado con movimiento).</p>
+
+<p><b>Necesitas:</b> componentes de un vector, gradiente de una función de varias variables ($\overrightarrow{\text{grad}}\,f$), derivar una curva paramétrica para obtener su tangente, producto escalar, y derivar e integrar funciones sencillas (para el potencial y su segunda derivada).</p>
+
+<h3>El método en 4 pasos (úsalo siempre, en este orden)</h3>
+<div class="dcev">
+  <div><b>1 · Dibuja el cuerpo libre</b>Quita la ligadura y ponla como una reacción: normal a la superficie o a la línea lisa; normal más rozamiento si es rugosa. Añade las fuerzas activas ($\vec F$, peso incluido).</div>
+  <div><b>2 · Escribe la condición</b>Libre: $\sum\vec F=\vec0$. Superficie lisa: $\vec F+\lambda\,\overrightarrow{\text{grad}}\,f=\vec0$ junto con $f=0$. Línea lisa: $\vec F\cdot\vec T=0$ (una ecuación) o, con dos superficies, dos multiplicadores. Rozamiento: $F_t\le\mu F_n$.</div>
+  <div><b>3 · Resuelve</b>Si una ecuación es un producto igual a cero, estudia cada factor (no dividas). Comprueba que la posición está en la ligadura y qué signo tiene $\lambda$ (ligadura unilateral).</div>
+  <div><b>4 · Estabilidad o desigualdad</b>Sin rozamiento: halla $U$ y mira si es mínimo (estable) o máximo (inestable). Con rozamiento: la respuesta es una <strong>zona</strong> ($\alpha\le\varphi$), no un punto.</div>
+</div>
+
+<h3>Las 5 fórmulas que hay que saber (el resto se deduce de ellas)</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, pp. 147-148, sólo enumera epígrafes)</th></tr>
+<tr><td>$\sum\vec F_i=\vec0$; con ligadura, $\vec F+\vec R=\vec0$</td><td>Punto libre en equilibrio (tres ecuaciones). Punto ligado: $\vec F$ es la resultante de las fuerzas <b>activas</b> y $\vec R$ la reacción de ligadura (postulado de liberación: se quita la ligadura y se sustituye por su reacción).</td></tr>
+<tr><td>$\vec F=-\overrightarrow{\text{grad}}\,U$</td><td>Fuerzas que derivan de un potencial: los equilibrios son los puntos donde $U$ es estacionario (teorema de Lejeune-Dirichlet); mínimo de $U$, equilibrio estable; máximo, inestable; $U$ uniforme, indiferente.</td></tr>
+<tr><td>$\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$</td><td>Superficie lisa $f(x,y,z)=0$: la reacción es normal.</td></tr>
+<tr><td>$\vec R\cdot\vec T=0$</td><td>Línea lisa: la reacción está en el plano normal a la tangente $\vec T$.</td></tr>
+<tr><td>$F_r\le\mu N$, con $\mu=\operatorname{tg}\varphi$</td><td>Leyes del rozamiento (Coulomb y Morin) en reposo. (Con deslizamiento, $F_r=\nu N$ con $\nu\le\mu$.)</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>[4.1]: $\vec F+\lambda\,\overrightarrow{\text{grad}}\,f=\vec0$ y $f=0$</td><td>Sustituir $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f$ en $\vec F+\vec R=\vec0$: cuatro ecuaciones, incógnitas $x,y,z,\lambda$.</td></tr>
+<tr><td>[4.2]: $\vec F\cdot\vec T=0$</td><td>Multiplicar $\vec F+\vec R=\vec0$ por $\vec T$: $\vec R\cdot\vec T=0$ elimina la reacción.</td></tr>
+<tr><td>$U(u)=-\int f(u)\,du$, con $f(u)=\vec F\cdot\vec T$</td><td>Sobre una curva paramétrica, $dU/du=-\vec F\cdot\vec T$ (de $\vec F=-\overrightarrow{\text{grad}}\,U$); se integra.</td></tr>
+<tr><td>[4.3]: $\vec R=\lambda\,\overrightarrow{\text{grad}}\,f+\mu\,\overrightarrow{\text{grad}}\,g$</td><td>La línea está en dos superficies y cada una aporta su normal; cinco ecuaciones con cinco incógnitas. Aquí $\mu$ es un multiplicador, no el coeficiente de rozamiento.</td></tr>
+<tr><td>$\operatorname{tg}\alpha\le\mu$, es decir, $\alpha\le\varphi$</td><td>En el equilibrio $N=F_n$ y $F_r=F_t$; sustituidos en $F_r\le\mu N$ dan $F_t/F_n\le\mu$, y $F_t/F_n=\operatorname{tg}\alpha$.</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec F$ resultante de las fuerzas activas; $\vec R$ reacción de ligadura; $f(x,y,z)=0$ ecuación de la superficie ($g$ de la segunda); $\lambda$ y $\mu$ multiplicadores en [4.1] y [4.3]; $\vec T$ vector tangente; $U$ potencial; $N$ normal; $F_r$ rozamiento; $\mu=\operatorname{tg}\varphi$ coeficiente de rozamiento; $\alpha$ ángulo de $\vec F$ con la normal; $F_n$, $F_t$ sus componentes normal y tangencial.</p>
+
+<h3>Qué cae en examen</h3>
+<p><b>Sí hay exámenes catalogados.</b> Problemas (3,5 puntos): <b>(1)</b> el <b>punto sobre una hipérbola con una fuerza horizontal</b> ha caído en cinco convocatorias (es el X2 y el ejercicio 4.3 del libro) <span class="src" data-l="X" data-ref="Examen Septiembre 2010 (ordinaria) P-2">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2011 (2ª semana) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2017 (2ª semana) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2018 (reserva) P-2">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2019 (reserva) P-2">X</span>; <b>(2)</b> el <b>punto libre con tres repulsiones</b>, con potencial y estabilidad (X1) <span class="src" data-l="X" data-ref="Examen Septiembre 2012 (ordinaria) P-3">X</span>; <b>(3)</b> el <b>punto ligado a la superficie $rz=a$</b> (X3) <span class="src" data-l="X" data-ref="Examen Junio 2015 (2ª semana) P-2">X</span>; <b>(4)</b> el <b>elipsoide con fuerza hacia el eje</b> y discusión unilateral o bilateral (X4) <span class="src" data-l="X" data-ref="Examen Junio 2013 (1ª semana) P-3">X</span>. Teoría (3 puntos): equilibrio de un punto ligado a una superficie <b>sin rozamiento</b> <span class="src" data-l="X" data-ref="Examen Junio 2012 (1ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2019 (1ª semana) P-1">X</span> y <b>con rozamiento</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2017 (reserva) P-1">X</span>, equilibrio ligado a la <b>intersección de dos superficies</b> <span class="src" data-l="X" data-ref="Examen Junio 2022 (1ª semana) P-1">X</span>, los <b>axiomas</b> <span class="src" data-l="X" data-ref="Examen Junio 2025 (1ª semana) P-1">X</span> y el <b>rozamiento: leyes</b> <span class="src" data-l="X" data-ref="Examen Junio 2026 (1ª semana) P-1">X</span>. Los exámenes de escaleras y bloques con rozamiento (sólidos) están en el <a href="tema_07_estatica_sistemas.html">tema 7</a>.</p>
+
+<h3>Elige tu ruta</h3>
+<div class="rutas">
+  <div><b>Ruta rápida</b><br>Esta página + lo marcado <span class="prio p1">🔴 imprescindible</span> (secciones 1, 3, 4, 5, 6 y 7) + los ejercicios del bloque «Núcleo» (X1-X4, E2 y P3) + el ejemplo P1 de «Práctica» (tipos de punto).</div>
+  <div><b>Ruta completa</b><br>Todo lo anterior + <span class="prio p2">🟡 conveniente</span> (secciones 2 y 8) + «Práctica» + «Encuentra el error».</div>
+  <div><b>Repaso final</b><br>Chuleta, errores frecuentes, lista de comprobación y los ejercicios del Núcleo sin mirar la solución.</div>
+</div>
+<div class="leyprio"><span><span class="prio p1">🔴 imprescindible</span> cae o hace falta para resolver lo que cae</span><span><span class="prio p2">🟡 conveniente</span> refuerza, aparece en el libro</span><span><span class="prio p3">⚪ extra</span> cultura, no suele pedirse</span></div>
+<p>La guía no destaca este bloque, pero el tema ha caído en 14 de los 55 exámenes catalogados: 8 veces como problema y 6 como teoría. Por eso casi todo es 🔴. <b>El tema no tiene nada ⚪.</b></p>
+</section>

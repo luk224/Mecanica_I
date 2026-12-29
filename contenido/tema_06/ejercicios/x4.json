@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "1 convoc.",
+  "tipo": "Superficie con dos casos y discusión unilateral/bilateral",
+  "metodo": "Factorizar la ecuación radial ($r=0$ y $r\\ne0$); signo de $\\lambda$ frente al tipo de ligadura"
+ },
+ "id": "x4",
+ "etiqueta": "X4",
+ "titulo": "Punto en un elipsoide de revolución con fuerza hacia el eje",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2013 (1ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "La primera ecuación es $r\\,(\\ldots)=0$: no dividas por $r$.",
+  "El gradiente de $f$ apunta hacia fuera del elipsoide."
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Curva como intersección de dos superficies",
+  "metodo": "[4.3] con dos multiplicadores; comprobar con [4.2]"
+ },
+ "id": "p2",
+ "etiqueta": "P2",
+ "titulo": "Curva como intersección de un cilindro y un plano",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §4.5 b), pp. 158-159)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Dos superficies: dos normales y dos multiplicadores.",
+  "Elevando al cuadrado $\\lambda x=4$, $\\lambda y=3$ salen dos soluciones."
+ ]
+}

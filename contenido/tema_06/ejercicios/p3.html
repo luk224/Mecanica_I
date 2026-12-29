@@ -1,0 +1,20 @@
+<p class="enun">a) Sobre un punto apoyado en un plano horizontal rugoso actúa $\vec F=3\,\vec i+4\,\vec j-10\,\vec k$ N, peso incluido. ¿Qué coeficiente $\mu$ hace falta para que no se mueva? b) Un punto de peso $P=10$ N se coloca sobre la cara exterior de una cúpula semiesférica de radio 2 m, con $\mu=0{,}75$. ¿En qué zona puede quedarse quieto?</p>
+  {{fig:p3-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec F+\vec N+\vec F_r=\vec 0$ y $F_r\le\mu N$ (U §4.6, p. 160) $\Rightarrow$ $F_t\le\mu F_n$ $\Rightarrow$ $\operatorname{tg}\alpha\le\mu$ $\Rightarrow$ $\alpha\le\varphi$, con $\mu=\operatorname{tg}\varphi$ (U §4.7, pp. 163-164)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $F_n$, $F_t$ componentes de $\vec F$ normal y tangencial a la superficie; $\alpha$ ángulo de $\vec F$ con la normal; $\varphi$ ángulo de rozamiento.</p></div>
+  <ol class="steps">
+    <li><b>a) Componentes.</b> $F_n=10$ N y $F_t=\sqrt{3^2+4^2}=5$ N:
+      $$\mathbf{\mu\ge\frac{F_t}{F_n}=0{,}5},\qquad\alpha=\operatorname{arctg}0{,}5\approx26{,}57^\circ$$
+      <span class="por">El rozamiento vale 5 N (el necesario para equilibrar), no $\mu N$.</span></li>
+    <li><b>b) Diagrama del cuerpo libre</b> en un punto cuyo radio forma $\theta$ con la vertical: el peso forma también $\theta$ con la normal. $N=P\cos\theta$ y $F_r=P\operatorname{sen}\theta$.</li>
+    <li><b>Condición:</b> $\operatorname{tg}\theta\le\mu=\operatorname{tg}\varphi$:
+      $$\mathbf{\theta\le\varphi=\operatorname{arctg}0{,}75\approx36{,}87^\circ}$$
+      No depende del peso.</li>
+    <li><b>Zona.</b> Un casquete: puntos a altura $z\ge2\cos\varphi=1{,}6$ m, dentro de un círculo de radio $2\operatorname{sen}\varphi=1{,}2$ m.</li>
+    <li><b>Comprobación.</b> A $30^\circ$: $N\approx8{,}66$ N, $F_r=5$ N y $\mu N\approx6{,}50$ N: aguanta. A $45^\circ$: $\operatorname{tg}45^\circ=1\gt0{,}75$: desliza.</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> separa $\vec F$ en normal y tangencial y compara $F_t/F_n$ con $\mu$. Con rozamiento la respuesta es una <b>zona</b>, no un punto.</div>
+  <div class="recipe"><b>Error típico:</b> poner $F_r=\mu N$ siempre: solo vale en el equilibrio crítico.</div>

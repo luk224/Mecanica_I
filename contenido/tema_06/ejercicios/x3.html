@@ -1,0 +1,45 @@
+<p class="enun">Un punto material de peso $P$ se encuentra ligado unilateralmente, sin rozamiento, a la superficie de revolución de eje $OZ$ cuya sección meridiana viene dada en coordenadas cilíndricas por la ecuación $r\,z=a$. Sobre el punto actúa una fuerza horizontal, dirigida hacia el eje $OZ$, cuyo módulo es inversamente proporcional a la distancia desde el punto al eje $OZ$. Llámese $b$ a la constante de proporcionalidad. Determinar las posiciones de equilibrio del punto sobre la superficie. (3,5 puntos.)</p>
+  {{fig:x3-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$P$ peso; $a\gt0$ (m$^2$) y $b\gt0$ (N$\cdot$m) constantes; fuerza horizontal hacia el eje de módulo $F=b/r$</li>
+      <li>Suposición: eje $OZ$ vertical hacia arriba (el peso actúa «hacia abajo»). Superficie lisa</li>
+      <li>Ligadura <b>unilateral</b>: la superficie solo impide que el punto la abandone por una de sus caras. El enunciado no dice por cuál: por eso, tras resolver, se mira hacia dónde apunta la reacción (paso 7)</li>
+      <li>Incógnitas: las posiciones de equilibrio $(r,\theta,z)$. No se piden ni la estabilidad ni la reacción</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\vec F+\vec P+\vec N=\vec 0$ y $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$ (U §4.4, p. 153) $\Rightarrow$ [4.1] con $f=rz-a$</li>
+      <li>Gradiente en cilíndricas: $\overrightarrow{\text{grad}}\,f=\dfrac{\partial f}{\partial r}\vec u_r+\dfrac1r\dfrac{\partial f}{\partial\theta}\vec u_\theta+\dfrac{\partial f}{\partial z}\vec u_z$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $r,\theta,z$ coordenadas cilíndricas; $\vec u_r$, $\vec u_\theta$, $\vec u_z$ sus unitarios; $\vec N$ reacción normal; $\lambda$ multiplicador.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama del cuerpo libre.</b> $\vec F=-\dfrac br\,\vec u_r$, $\vec P=-P\,\vec u_z$ y la reacción $\vec N$, normal a la superficie. Todo queda en el plano meridiano del punto.</li>
+    <li><b>Reacción.</b> Con $f=rz-a$:
+      $$\overrightarrow{\text{grad}}\,f=z\,\vec u_r+r\,\vec u_z\ \Rightarrow\ \vec N=\lambda\,(z\,\vec u_r+r\,\vec u_z)$$
+      <span class="por">No hay componente $\vec u_\theta$ porque $f$ no depende de $\theta$.</span></li>
+    <li><b>Ecuaciones de equilibrio</b> (componentes $\vec u_r$, $\vec u_z$ y la superficie):
+      $$-\frac br+\lambda z=0,\qquad-P+\lambda r=0,\qquad rz=a$$</li>
+    <li><b>Hallar $\lambda$.</b> La primera da $\lambda=\dfrac b{rz}$ y, como $rz=a$:
+      $$\mathbf{\lambda=\frac ba}$$</li>
+    <li><b>Posición.</b> De la segunda, $r=P/\lambda$; de la tercera, $z=a/r$:
+      $$\mathbf{r=\frac{Pa}b,\qquad z=\frac bP}$$</li>
+    <li><b>Interpretar.</b> El ángulo $\theta$ queda libre: las posiciones de equilibrio son <b>todos los puntos de una circunferencia</b> (un paralelo) de radio $Pa/b$ situada en el plano $z=b/P$.</li>
+    <li><b>Ligadura unilateral.</b> La superficie solo empuja hacia un lado, y hay que ver si es el necesario:
+      $$\vec N=\frac{b^2}{Pa}\,\vec u_r+P\,\vec u_z$$
+      <span class="por">$\lambda\gt0$: $\vec N$ apunta hacia arriba y se aleja del eje. El equilibrio es posible si el punto está <b>apoyado por fuera</b> ($rz\ge a$, por encima de la superficie). Por dentro, la superficie tendría que tirar de él y no puede: no habría equilibrio.</span></li>
+  </ol>
+  <p><b>Resultado:</b> equilibrio en la circunferencia $r=Pa/b$, $z=b/P$ (cualquier $\theta$), con el punto apoyado por la cara exterior ($\lambda=b/a\gt0$). <b>Ejemplo numérico</b> (propio): $P=10$ N, $a=3$ m$^2$, $b=15$ N$\cdot$m dan $r=2$ m, $z=1{,}5$ m, $F=7{,}5$ N y $N=12{,}5$ N; es el mismo triángulo de fuerzas que en el <a href="#x2">X2</a>, porque el meridiano es una hipérbola <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="box tip"><span class="h">Ampliación (no se pide): estabilidad</span><span class="src" data-l="P" data-ref="Ampliación propia; aplica U §4.3, p. 152, y §4.5, p. 158">P</span>
+    <p>La fuerza horizontal deriva de $U=b\ln r+Pz$ y sobre la superficie $U(r)=b\ln r+Pa/r$. Entonces $U'(r)=\dfrac br-\dfrac{Pa}{r^2}=0$ da $r=\dfrac{Pa}b$ (comprobación) y $U''\!\left(\dfrac{Pa}b\right)=\dfrac{b^3}{P^2a^2}\gt0$: estable al moverse por el meridiano e indiferente al moverse por la circunferencia de equilibrio. Todos los puntos de la superficie son hiperbólicos, pero aquí <b>no</b> se aplica la regla de «hiperbólico $\Rightarrow$ inestable»: esa regla supone una fuerza que no cambia al desplazar el punto, y esta gira y cambia de módulo con él. Por eso se estudia con $U$.</p></div>
+
+  <div class="recipe"><b>Receta:</b> con simetría de revolución, trabaja en cilíndricas: dos ecuaciones ($\vec u_r$, $\vec u_z$) más la superficie. Si la ligadura es unilateral, mira hacia dónde apunta $\vec N$ con el $\lambda$ obtenido y di en qué cara está apoyado el punto.</div>
+  <div class="recipe"><b>Error típico:</b> dar un solo punto en vez de la circunferencia (el ángulo $\theta$ es libre); o olvidar la condición unilateral y no decir por qué cara se apoya.</div>
+
+  <p class="tambien"><b>Es también el ejercicio 4.4 del libro:</b> mismo enunciado, no pide estabilidad ni reacción <span class="src" data-l="E" data-ref="U Ejercicio 4.4, pp. 187-188 (sol. pp. 194-196)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica el reparto). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> diagrama del cuerpo libre en cilíndricas y el gradiente de $f=rz-a$.</li><li><b>Ecuaciones:</b> las tres ecuaciones de equilibrio y el valor de $\lambda$.</li><li><b>Resultado:</b> $r$ y $z$, la circunferencia (ángulo libre) y la discusión del lado de la ligadura.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

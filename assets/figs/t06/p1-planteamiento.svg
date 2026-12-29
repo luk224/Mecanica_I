@@ -1,0 +1,39 @@
+<svg class="fig" viewBox="0 0 330 298" width="100%" role="img" aria-label="Paraboloide con una fuerza dada y cuatro superficies para clasificar el equilibrio en el origen">
+  <defs><marker id="map1plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbp1plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmp1plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgp1plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpp1plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfp1plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="90" y1="140" x2="290" y2="140" stroke="var(--fg)" stroke-width="1.2"/>
+  <text x="294" y="144" class="sm bd" text-anchor="start">X</text>
+  <line x1="190" y1="146" x2="190" y2="18" stroke="var(--fg)" stroke-width="1.2"/>
+  <text x="196" y="16" class="sm bd" text-anchor="start">Z</text>
+  <path d="M 103.0 76.9 L 106.0 81.2 L 109.0 85.3 L 112.0 89.3 L 115.0 93.1 L 118.0 96.8 L 121.0 100.3 L 124.0 103.7 L 127.0 106.9 L 130.0 110.0 L 133.0 112.9 L 136.0 115.7 L 139.0 118.3 L 142.0 120.8 L 145.0 123.1 L 148.0 125.3 L 151.0 127.3 L 154.0 129.2 L 157.0 130.9 L 160.0 132.5 L 163.0 133.9 L 166.0 135.2 L 169.0 136.3 L 172.0 137.3 L 175.0 138.1 L 178.0 138.8 L 181.0 139.3 L 184.0 139.7 L 187.0 139.9 L 190.0 140.0 L 193.0 139.9 L 196.0 139.7 L 199.0 139.3 L 202.0 138.8 L 205.0 138.1 L 208.0 137.3 L 211.0 136.3 L 214.0 135.2 L 217.0 133.9 L 220.0 132.5 L 223.0 130.9 L 226.0 129.2 L 229.0 127.3 L 232.0 125.3 L 235.0 123.1 L 238.0 120.8 L 241.0 118.3 L 244.0 115.7 L 247.0 112.9 L 250.0 110.0 L 253.0 106.9 L 256.0 103.7 L 259.0 100.3 L 262.0 96.8 L 265.0 93.1 L 268.0 89.3 L 271.0 85.3 L 274.0 81.2 L 277.0 76.9" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <line x1="162.0" y1="156.0" x2="266.0" y2="114.4" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="214.0" y1="135.2" x2="227.2" y2="152.8" stroke="var(--fg)" stroke-width="2.6" fill="none" marker-end="url(#mfp1plant)"/>
+  <text x="232.0" y="170.2" class="sm bd" text-anchor="start">F</text>
+  <circle cx="214.0" cy="135.2" r="4.5" fill="var(--fg)"/>
+  <text x="10" y="22" class="sm bd" text-anchor="start">a) x² + y² = 4z</text>
+  <text x="10" y="38" class="sm" text-anchor="start">F = 6 i − 8 k  N</text>
+  <text x="10" y="54" class="sm" text-anchor="start">R normal a la</text>
+  <text x="10" y="68" class="sm" text-anchor="start">superficie</text>
+  <line x1="10" y1="172" x2="320" y2="172" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="10" y="190" class="sm bd" text-anchor="start">b) en el origen, con P = 10 N</text>
+  <path d="M 17.0 194.0 L 19.8 199.7 L 22.6 204.8 L 25.4 209.3 L 28.2 213.2 L 31.0 216.5 L 33.8 219.2 L 36.6 221.3 L 39.4 222.8 L 42.2 223.7 L 45.0 224.0 L 47.8 223.7 L 50.6 222.8 L 53.4 221.3 L 56.2 219.2 L 59.0 216.5 L 61.8 213.2 L 64.6 209.3 L 67.4 204.8 L 70.2 199.7 L 73.0 194.0" fill="none" stroke="var(--fg)" stroke-width="2.4"/>
+  <path d="M 17.0 194.0 L 19.8 199.7 L 22.6 204.8 L 25.4 209.3 L 28.2 213.2 L 31.0 216.5 L 33.8 219.2 L 36.6 221.3 L 39.4 222.8 L 42.2 223.7 L 45.0 224.0 L 47.8 223.7 L 50.6 222.8 L 53.4 221.3 L 56.2 219.2 L 59.0 216.5 L 61.8 213.2 L 64.6 209.3 L 67.4 204.8 L 70.2 199.7 L 73.0 194.0" fill="none" stroke="var(--acc)" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <circle cx="45" cy="224" r="3.5" fill="var(--fg)"/>
+  <line x1="45" y1="224" x2="45.0" y2="246.0" stroke="var(--A)" stroke-width="2.2" fill="none" marker-end="url(#mbp1plant)"/>
+  <text x="45" y="270" class="sm bd" text-anchor="middle">cuenco</text>
+  <path d="M 97.0 254.0 L 99.8 248.3 L 102.6 243.2 L 105.4 238.7 L 108.2 234.8 L 111.0 231.5 L 113.8 228.8 L 116.6 226.7 L 119.4 225.2 L 122.2 224.3 L 125.0 224.0 L 127.8 224.3 L 130.6 225.2 L 133.4 226.7 L 136.2 228.8 L 139.0 231.5 L 141.8 234.8 L 144.6 238.7 L 147.4 243.2 L 150.2 248.3 L 153.0 254.0" fill="none" stroke="var(--fg)" stroke-width="2.4"/>
+  <path d="M 97.0 254.0 L 99.8 248.3 L 102.6 243.2 L 105.4 238.7 L 108.2 234.8 L 111.0 231.5 L 113.8 228.8 L 116.6 226.7 L 119.4 225.2 L 122.2 224.3 L 125.0 224.0 L 127.8 224.3 L 130.6 225.2 L 133.4 226.7 L 136.2 228.8 L 139.0 231.5 L 141.8 234.8 L 144.6 238.7 L 147.4 243.2 L 150.2 248.3 L 153.0 254.0" fill="none" stroke="var(--acc)" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <circle cx="125" cy="224" r="3.5" fill="var(--fg)"/>
+  <line x1="125" y1="224" x2="125.0" y2="246.0" stroke="var(--A)" stroke-width="2.2" fill="none" marker-end="url(#mbp1plant)"/>
+  <text x="125" y="270" class="sm bd" text-anchor="middle">cúpula</text>
+  <path d="M 177.0 194.0 L 179.8 199.7 L 182.6 204.8 L 185.4 209.3 L 188.2 213.2 L 191.0 216.5 L 193.8 219.2 L 196.6 221.3 L 199.4 222.8 L 202.2 223.7 L 205.0 224.0 L 207.8 223.7 L 210.6 222.8 L 213.4 221.3 L 216.2 219.2 L 219.0 216.5 L 221.8 213.2 L 224.6 209.3 L 227.4 204.8 L 230.2 199.7 L 233.0 194.0" fill="none" stroke="var(--fg)" stroke-width="2.4"/>
+  <path d="M 177.0 224.0 L 179.8 224.0 L 182.6 224.0 L 185.4 224.0 L 188.2 224.0 L 191.0 224.0 L 193.8 224.0 L 196.6 224.0 L 199.4 224.0 L 202.2 224.0 L 205.0 224.0 L 207.8 224.0 L 210.6 224.0 L 213.4 224.0 L 216.2 224.0 L 219.0 224.0 L 221.8 224.0 L 224.6 224.0 L 227.4 224.0 L 230.2 224.0 L 233.0 224.0" fill="none" stroke="var(--acc)" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <circle cx="205" cy="224" r="3.5" fill="var(--fg)"/>
+  <line x1="205" y1="224" x2="205.0" y2="246.0" stroke="var(--A)" stroke-width="2.2" fill="none" marker-end="url(#mbp1plant)"/>
+  <text x="205" y="270" class="sm bd" text-anchor="middle">canal</text>
+  <path d="M 257.0 194.0 L 259.8 199.7 L 262.6 204.8 L 265.4 209.3 L 268.2 213.2 L 271.0 216.5 L 273.8 219.2 L 276.6 221.3 L 279.4 222.8 L 282.2 223.7 L 285.0 224.0 L 287.8 223.7 L 290.6 222.8 L 293.4 221.3 L 296.2 219.2 L 299.0 216.5 L 301.8 213.2 L 304.6 209.3 L 307.4 204.8 L 310.2 199.7 L 313.0 194.0" fill="none" stroke="var(--fg)" stroke-width="2.4"/>
+  <path d="M 257.0 254.0 L 259.8 248.3 L 262.6 243.2 L 265.4 238.7 L 268.2 234.8 L 271.0 231.5 L 273.8 228.8 L 276.6 226.7 L 279.4 225.2 L 282.2 224.3 L 285.0 224.0 L 287.8 224.3 L 290.6 225.2 L 293.4 226.7 L 296.2 228.8 L 299.0 231.5 L 301.8 234.8 L 304.6 238.7 L 307.4 243.2 L 310.2 248.3 L 313.0 254.0" fill="none" stroke="var(--acc)" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <circle cx="285" cy="224" r="3.5" fill="var(--fg)"/>
+  <line x1="285" y1="224" x2="285.0" y2="246.0" stroke="var(--A)" stroke-width="2.2" fill="none" marker-end="url(#mbp1plant)"/>
+  <text x="285" y="270" class="sm bd" text-anchor="middle">silla</text>
+  <text x="165" y="288" class="sm" text-anchor="middle">línea llena: perfil según OX; a trazos: según OY</text>
+</svg>

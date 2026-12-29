@@ -1,0 +1,31 @@
+<svg class="fig" viewBox="0 0 330 210" width="100%" role="img" aria-label="Punto ligado a una superficie lisa y su diagrama del cuerpo libre con la reacción normal">
+  <defs><marker id="madclpunto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbdclpunto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmdclpunto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgdclpunto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpdclpunto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfdclpunto" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <text x="80" y="16" class="sm bd" text-anchor="middle">Punto ligado</text>
+  <text x="247" y="16" class="sm bd" text-anchor="middle">Cuerpo libre (DCL)</text>
+  <path d="M 12.5 85.0 L 14.6 88.5 L 16.9 91.8 L 19.4 95.1 L 22.0 98.2 L 24.8 101.2 L 27.8 104.0 L 30.9 106.6 L 34.2 109.1 L 37.5 111.4 L 41.0 113.5 L 44.6 115.5 L 48.3 117.3 L 52.0 118.8 L 55.9 120.2 L 59.8 121.3 L 63.8 122.3 L 67.8 123.0 L 71.8 123.6 L 75.9 123.9 L 80.0 124.0 L 84.1 123.9 L 88.2 123.6 L 92.2 123.0 L 96.2 122.3 L 100.2 121.3 L 104.1 120.2 L 108.0 118.8 L 111.7 117.3 L 115.4 115.5 L 119.0 113.5 L 122.5 111.4 L 125.8 109.1 L 129.1 106.6 L 132.2 104.0 L 135.2 101.2 L 138.0 98.2 L 140.6 95.1 L 143.1 91.8 L 145.4 88.5 L 147.5 85.0" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <line x1="16.1" y1="90.7" x2="12.4" y2="100.8" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="24.8" y1="101.2" x2="22.9" y2="111.7" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="35.3" y1="109.9" x2="35.2" y2="120.6" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="47.0" y1="116.7" x2="48.8" y2="127.2" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="59.8" y1="121.3" x2="63.4" y2="131.4" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="73.2" y1="123.7" x2="78.5" y2="133.0" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="86.8" y1="123.7" x2="93.6" y2="131.9" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="100.2" y1="121.3" x2="108.3" y2="128.3" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="113.0" y1="116.7" x2="122.2" y2="122.1" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="124.7" y1="109.9" x2="134.8" y2="113.6" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="135.2" y1="101.2" x2="145.7" y2="103.1" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="143.9" y1="90.7" x2="154.6" y2="90.8" stroke="var(--mut)" stroke-width="1"/>
+  <line x1="119.0" y1="113.5" x2="142.0" y2="153.4" stroke="var(--fg)" stroke-width="2.6" fill="none" marker-end="url(#mfdclpunto)"/>
+  <text x="146.0" y="171.3" class="sm bd" text-anchor="start">F</text>
+  <circle cx="119.0" cy="113.5" r="4.5" fill="var(--fg)"/>
+  <text x="105.0" y="135.5" class="sm" text-anchor="end">superficie lisa</text>
+  <path d="M 253.8 119.7 L 255.5 119.5 L 257.2 119.3 L 258.9 119.1 L 260.5 118.8 L 262.2 118.5 L 263.9 118.2 L 265.5 117.8 L 267.2 117.3 L 268.8 116.9 L 270.5 116.4 L 272.1 115.9 L 273.7 115.3 L 275.3 114.7 L 276.8 114.1 L 278.4 113.4 L 280.0 112.7 L 281.5 112.0 L 283.0 111.2 L 284.5 110.4 L 286.0 109.5 L 287.5 108.7 L 288.9 107.8 L 290.3 106.9 L 291.7 105.9 L 293.1 104.9 L 294.5 103.9 L 295.8 102.8 L 297.1 101.8 L 298.4 100.6 L 299.7 99.5 L 300.9 98.3 L 302.2 97.2 L 303.3 95.9 L 304.5 94.7 L 305.6 93.4 L 306.8 92.1 L 307.8 90.8 L 308.9 89.5 L 309.9 88.1 L 310.9 86.7" fill="none" stroke="var(--mut)" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="325" y="44" class="sm" text-anchor="end">ligadura quitada</text>
+  <line x1="247" y1="96" x2="270.0" y2="135.8" stroke="var(--fg)" stroke-width="2.6" fill="none" marker-end="url(#mfdclpunto)"/>
+  <text x="274.0" y="153.8" class="sm bd" text-anchor="start">F</text>
+  <line x1="247" y1="96" x2="224.0" y2="56.2" stroke="var(--acc)" stroke-width="2.6" fill="none" marker-end="url(#madclpunto)"/>
+  <text x="220.0" y="48.2" class="sm bd" text-anchor="end">R</text>
+  <circle cx="247" cy="96" r="4.5" fill="var(--fg)"/>
+  <text x="165" y="186" class="sm" text-anchor="middle">R es normal a la superficie (lisa) y se opone a F</text>
+  <text x="165" y="203" class="sm bd" text-anchor="middle">En equilibrio: F + R = 0</text>
+</svg>

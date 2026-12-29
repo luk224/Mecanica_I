@@ -1,0 +1,49 @@
+<p class="enun">Un punto material libre, de peso $p$, está sometido a la acción de tres fuerzas repulsivas de módulo proporcional al cuadrado de la distancia del punto a cada uno de los planos coordenados, respectivamente, y cuyas direcciones son perpendiculares al plano correspondiente. Llámense $a$, $b$ y $c$ a los coeficientes de proporcionalidad. a) Determinar la posición de equilibrio del punto. b) Calcular la función potencial y discutir la estabilidad del equilibrio. (3,5 puntos.)</p>
+  {{fig:x1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$p$ peso; $a,b,c\gt0$ coeficientes de proporcionalidad de las tres repulsiones</li>
+      <li>Suposición: eje $OZ$ vertical hacia arriba (el enunciado solo dice que hay peso). «Repulsiva» significa que la fuerza <b>aleja</b> el punto del plano</li>
+      <li>El punto es libre: no hay ligadura, luego no hay reacción</li>
+      <li>Incógnitas: la posición $(x_0,y_0,z_0)$, la función potencial $U$ y la naturaleza del equilibrio</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $\sum\vec F_i=\vec 0$ (punto libre, U §4.3, p. 151)</li>
+      <li>Base: $\vec F=-\overrightarrow{\text{grad}}\,U$ (U §4.3, p. 152) $\Rightarrow$ como cada componente solo depende de su coordenada, $U=-\int F_x\,dx-\int F_y\,dy-\int F_z\,dz$</li>
+      <li>Mínimo de $U$: equilibrio estable; máximo: inestable (U §4.3, p. 152)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $F_x,F_y,F_z$ componentes de la resultante; $x,y,z$ coordenadas del punto, que son las distancias a los planos $YZ$, $XZ$ y $XY$.</p></div>
+  <ol class="steps">
+    <li><b>Fuerzas.</b> La distancia al plano $YZ$ es $|x|$ y la fuerza repulsiva lo aleja de él, así que su sentido depende del lado en que esté el punto:
+      $$\vec F_1=a\,x|x|\,\vec i,\qquad\vec F_2=b\,y|y|\,\vec j,\qquad\vec F_3=c\,z|z|\,\vec k,\qquad\vec P=-p\,\vec k$$
+      <span class="por">Para $x,y,z\ge0$ valen $ax^2$, $by^2$ y $cz^2$; el valor absoluto solo cuida el sentido al otro lado del plano.</span></li>
+    <li><b>a) Resultante nula</b> componente a componente:
+      $$a\,x|x|=0,\qquad b\,y|y|=0,\qquad c\,z|z|-p=0$$</li>
+    <li><b>Resolver.</b> Las dos primeras dan $x=y=0$. En la tercera, $z|z|=p/c\gt0$ obliga a $z\gt0$:
+      $$\mathbf{x_0=0,\quad y_0=0,\quad z_0=+\sqrt{\frac pc}}$$
+      <span class="por">Con sentido físico: el plano $XY$ tiene que empujar hacia arriba para sostener el peso, y eso solo ocurre por encima de él.</span></li>
+    <li><b>b) Potencial.</b> Se integra con signo menos cada componente y se toma $U=0$ en el origen:
+      $$\mathbf{U=-\frac a3|x|^3-\frac b3|y|^3-\frac c3|z|^3+p\,z}$$
+      En la región $x,y,z\ge0$: $U=-\tfrac{ax^3}3-\tfrac{by^3}3-\tfrac{cz^3}3+pz$.</li>
+    <li><b>Estabilidad según $OZ$:</b>
+      $$\frac{\partial^2U}{\partial z^2}=-2cz\ \Rightarrow\ \left(\frac{\partial^2U}{\partial z^2}\right)_0=-2\sqrt{pc}\lt0$$
+      <span class="por">Máximo: si el punto sube, la repulsión crece y lo sube más; si baja, gana el peso.</span></li>
+    <li><b>Según $OX$ y $OY$.</b> Las segundas derivadas valen $0$ en el equilibrio y no deciden. Se mira la función: $-\tfrac a3|x|^3$ y $-\tfrac b3|y|^3$ son negativas a los dos lados de $0$, así que también hay máximo en esas direcciones.</li>
+    <li><b>Conclusión.</b> $U$ tiene un máximo en el punto de equilibrio:
+      $$\mathbf{\text{equilibrio inestable}}$$</li>
+  </ol>
+  <p><b>Resultado:</b> posición de equilibrio $(0,0,\sqrt{p/c})$; potencial $U=-\tfrac a3|x|^3-\tfrac b3|y|^3-\tfrac c3|z|^3+pz$; el equilibrio es inestable. <b>Ejemplo numérico</b> (propio): con $p=12$ N y $c=3$ N/m$^2$ sale $z_0=2$ m y $\partial^2U/\partial z^2=-12$ N/m <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+  <div class="recipe"><b>Receta:</b> punto libre con fuerzas dadas: iguala a cero cada componente de la resultante. Para la estabilidad integra con signo menos para hallar $U$ y clasifica con las segundas derivadas; si alguna se anula, no concluyas: mira cómo varía $U$ alrededor del punto.</div>
+  <div class="recipe"><b>Error típico:</b> quedarse con las dos raíces $\pm$ de $cz^2=p$ sin comprobar el sentido de la fuerza (la raíz negativa no es compatible con «repulsiva»); o leer «segunda derivada nula» como «indiferente».</div>
+
+  <div class="box tip"><span class="h">Si las fuerzas se escriben $ax^2\vec i$, $by^2\vec j$, $cz^2\vec k$ para cualquier signo de $x,y,z$</span><span class="src" data-l="P" data-ref="Variante de lectura del enunciado, explicación propia">P</span>
+    <p>Entonces $cz^2=p$ tiene dos raíces, $z_0=\pm\sqrt{p/c}$, y $U=-\tfrac{ax^3}3-\tfrac{by^3}3-\tfrac{cz^3}3+pz$.</p>
+    <ul><li>$z_0=+\sqrt{p/c}$: $\partial^2U/\partial z^2\lt0$, máximo según $OZ$: inestable.</li><li>$z_0=-\sqrt{p/c}$: $\partial^2U/\partial z^2=+2\sqrt{pc}\gt0$, estable <b>según $OZ$</b>. Pero para $z\lt0$ la fuerza $+cz^2\vec k$ empuja <b>hacia</b> el plano: es atractiva, no repulsiva, y esta raíz no cumple el enunciado. Además, $U$ no tiene mínimo en ese punto: según $OX$ varía como $-\tfrac{ax^3}3$, que baja hacia $x\gt0$ (inflexión).</li></ul></div>
+
+  <p class="tambien"><b>Es también el ejercicio 4.1 del libro:</b> mismo enunciado <span class="src" data-l="E" data-ref="U Ejercicio 4.1, p. 187 (sol. pp. 189-190)">E</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> las fuerzas con su sentido (repulsivas) y el peso, y la condición de resultante nula.</li><li><b>Ecuaciones y posición:</b> las tres ecuaciones, resueltas, con la elección razonada de la raíz.</li><li><b>Potencial y estabilidad:</b> $U$ con su constante, las segundas derivadas y la conclusión (con el caso de derivada nula tratado).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

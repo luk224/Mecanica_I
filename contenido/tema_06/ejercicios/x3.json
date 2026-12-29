@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U 4.4",
+  "tipo": "Superficie de revolución, ligadura unilateral",
+  "metodo": "Cilíndricas: $\\vec u_r$, $\\vec u_z$ y $f$; el signo de $\\lambda$ dice por qué cara se apoya"
+ },
+ "id": "x3",
+ "etiqueta": "X3",
+ "titulo": "Punto ligado unilateralmente a la superficie $rz=a$",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2015 (2ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "El ángulo $\\theta$ no aparece en ninguna ecuación: ¿qué conjunto de puntos queda?",
+  "¿Hacia dónde empuja $\\vec N$ si $\\lambda\\gt0$?"
+ ]
+}

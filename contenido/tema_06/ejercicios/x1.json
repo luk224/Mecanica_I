@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U 4.1",
+  "tipo": "Punto libre: equilibrio y potencial",
+  "metodo": "$\\sum\\vec F=\\vec0$ por componentes; $U=-\\int\\vec F\\cdot d\\vec r$ y segundas derivadas"
+ },
+ "id": "x1",
+ "etiqueta": "X1",
+ "titulo": "Punto libre con tres fuerzas repulsivas y peso",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2012 (ordinaria) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "Cada fuerza depende de una sola coordenada: las tres ecuaciones están desacopladas.",
+  "Si una segunda derivada de $U$ se anula, no concluyas con ella: mira cómo varía $U$ alrededor del punto."
+ ]
+}

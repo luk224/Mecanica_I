@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Rozamiento en superficie: $F_t\\le\\mu F_n$",
+  "metodo": "Separar $\\vec F$ en normal y tangencial; $\\alpha\\le\\varphi$"
+ },
+ "id": "p3",
+ "etiqueta": "P3",
+ "titulo": "Superficie con rozamiento: plano y cúpula",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §4.6, p. 160, y §4.7, pp. 163-164)",
+  "txt": "P"
+ },
+ "pistas": [
+  "En equilibrio, el rozamiento vale lo necesario, no $\\mu N$.",
+  "El resultado de la cúpula no depende del peso."
+ ]
+}

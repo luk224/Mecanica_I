@@ -1,0 +1,19 @@
+<p class="enun">Una cuenta de peso $P=10$ N está ensartada en un alambre rugoso en forma de hélice, $x=4\cos u$, $y=4\operatorname{sen}u$, $z=3u$ (en metros, eje vertical). a) ¿Qué $\mu$ hace falta para que no deslice? b) Comprobar el caso $\mu=0{,}8$ con el cono de rozamiento. c) Si $\mu=0{,}5$, ¿qué fuerza horizontal radial $H$ hay que añadir para que no deslice?</p>
+  {{fig:p4-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $F_r\le\mu N$ $\Rightarrow$ $F_t\le\mu F_n$ (como en el P3). En una línea la normal no es única: $F_n$ es el módulo de la componente de $\vec F$ en el <b>plano normal</b>, $F_n=\sqrt{F^2-F_t^2}$ (U §4.8, pp. 164-165)</li>
+    </ul></div>
+  <ol class="steps">
+    <li><b>Tangente unitaria.</b> $\vec T=(-4\operatorname{sen}u,\,4\cos u,\,3)$, de módulo 5, luego $\vec t=\vec T/5$.</li>
+    <li><b>Componentes del peso:</b>
+      $$F_t=|\vec P\cdot\vec t|=10\cdot\frac35=6\text{ N},\qquad F_n=\sqrt{10^2-6^2}=8\text{ N}$$
+      <span class="por">No dependen de $u$: la hélice tiene pendiente constante.</span></li>
+    <li><b>a) Condición:</b>
+      $$\mathbf{\mu\ge\frac{F_t}{F_n}=0{,}75},\qquad\alpha\approx36{,}87^\circ\ (\text{ángulo de }\vec P\text{ con el plano normal})$$</li>
+    <li><b>b) Cono.</b> En una línea el cono se dibuja alrededor de la <b>tangente</b>, con semiángulo $90^\circ-\varphi$, y hay equilibrio si $\vec F$ queda <b>fuera</b>. Con $\mu=0{,}8$: $\varphi\approx38{,}66^\circ$ y $90^\circ-\varphi\approx51{,}34^\circ$. El peso forma con la tangente $\beta=90^\circ-\alpha\approx53{,}13^\circ\gt51{,}34^\circ$: está fuera, hay equilibrio $\checkmark$. Es la misma condición que $\alpha\le\varphi$.</li>
+    <li><b>c) Fuerza radial.</b> $H$ es perpendicular a la tangente y también a la componente normal del peso. No cambia $F_t$, pero aumenta $F_n$:
+      $$6\le0{,}5\sqrt{8^2+H^2}\ \Rightarrow\ \mathbf{H\ge\sqrt{12^2-8^2}\approx8{,}94\text{ N}}$$</li>
+  </ol>
+  <div class="recipe"><b>Receta:</b> proyecta $\vec F$ sobre $\vec t$ para hallar $F_t$; $F_n$ sale por Pitágoras; exige $F_t\le\mu F_n$.</div>
+  <div class="recipe"><b>Error típico:</b> usar el cono de la superficie: en una superficie el eje es la normal y $\vec F$ va <b>dentro</b>; en una línea el eje es la tangente y $\vec F$ va <b>fuera</b>. Otro: sumar $H$ y 8 N como números; son perpendiculares.</div>

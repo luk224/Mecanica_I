@@ -80,7 +80,9 @@ def generar():
         cuerpo.append(f'<div class="rcard"><h3><a href="{t["archivo"]}"><span>{n}</span>{t["titulo"]}</a></h3>\n'
                       f'<p>{m["idea"]}</p>\n<p class="ojo"><b>Ojo:</b> {m["ojo"]}</p></div>\n')
     cuerpo.append('</div>\n')
-    chips = ''.join(f'<span><a href="#f{r[0]}">{nombre}</a></span>' for nombre, r, _ in BLOQUES for r in [list(r)])
+    # solo bloques con algún tema escrito, enlazando al primero de ellos (no se generan enlaces a temas aún inexistentes)
+    chips = ''.join(f'<span><a href="#f{n0}">{nombre}</a></span>' for nombre, r, _ in BLOQUES
+                    for n0 in [next((n for n in r if n in temas), None)] if n0)
     hero = ('<header class="hero">\n  <div class="kick">Formulario y resumen</div>\n  <h1>Fórmulas y resumen de los 12 temas</h1>\n'
             '  <p>Todas las fórmulas del curso organizadas por tema: primero lo imprescindible con <b>cuándo se usa</b> cada una, y debajo la chuleta completa. '
             'Al final, un resumen de una página con la idea de cada tema.</p>\n'

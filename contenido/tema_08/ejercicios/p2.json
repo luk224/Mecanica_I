@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Ecuaciones intrínsecas con números",
+  "metodo": "[5.4]: dos de $T$, $\\rho$, $F_n$ determinan la tercera"
+ },
+ "id": "p2",
+ "etiqueta": "P2",
+ "titulo": "Ecuaciones intrínsecas en una polea lisa y en la catenaria",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §5.4, pp. 210-211)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Polea lisa: $F_t=0$, luego $T$ es constante.",
+  "En la catenaria, $F_n=-p\\cos\\varphi$ con $\\cos\\varphi=T_0/T$."
+ ]
+}

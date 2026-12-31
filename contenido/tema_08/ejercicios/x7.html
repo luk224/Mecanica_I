@@ -1,0 +1,38 @@
+<p class="enun">Un hilo homogéneo, flexible e inextensible, de longitud $L$ y peso $p$ por unidad de longitud, está sujeto por su extremo $A$ de forma que la tangente al hilo en ese punto forma un ángulo $\alpha$ con la horizontal. El extremo $B$ y una parte del hilo están apoyados sobre un plano inclinado liso que forma un ángulo $\beta$ con la horizontal. En la posición de equilibrio, calcular: a) La tensión del hilo en el punto $A$. b) La longitud $l$ de hilo que se apoya sobre el plano inclinado. (3,5 puntos.)</p>
+  {{fig:x7-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$L$, $p$, $\alpha$, $\beta$; plano liso, así que su reacción $\vec N$ es normal a él</li>
+      <li>Lectura (el enunciado no lleva figura): $B$ es un extremo libre; el hilo sube por el plano desde $B$ hasta $C$, donde se despega, y cuelga entre $C$ y $A$, que está más arriba</li>
+      <li>Incógnitas: $T_A$ y $l=BC$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: principio de solidificación, $\sum\vec F=\vec 0$ para el hilo entero y para cada trozo (U §5.1, p. 205)</li>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] horizontal $\Rightarrow$ $T\cos\varphi=\text{cte}$ en el tramo que cuelga (solo actúa su peso, vertical; U §5.3, p. 209)</li>
+      <li>Plano liso: la reacción es normal, no entra en la proyección según el plano (U §5.8, pp. 219-220)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_C$ tensión en el punto $C$ donde el hilo se despega; $\varphi$ ángulo de la tangente con la horizontal.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama del hilo entero.</b> Peso $pL$ vertical; $\vec T_A$, a $\alpha$ con la horizontal; reacción $N$ del plano, normal a él. En $B$ no hay fuerza.</li>
+    <li><b>a) Proyectar sobre la dirección del plano</b> para que desaparezca $N$. $\vec T_A$ forma con el plano el ángulo $\alpha-\beta$ y el peso tiene componente $pL\operatorname{sen}\beta$:
+      $$T_A\cos(\alpha-\beta)=pL\operatorname{sen}\beta\ \Rightarrow\ \mathbf{T_A=\frac{p\,L\operatorname{sen}\beta}{\cos(\alpha-\beta)}}$$</li>
+    <li><b>Trozo apoyado $BC$,</b> de longitud $l$. Es recto. Según el plano, con $T_B=0$ por ser extremo libre:
+      $$T_C=p\,l\operatorname{sen}\beta$$
+      <span class="por">En $C$ el hilo es tangente al plano: $\vec T_C$ forma $\beta$ con la horizontal. (Un hilo no puede tener un ángulo sin una fuerza concentrada.)</span></li>
+    <li><b>Trozo que cuelga $CA$.</b> Solo actúa su peso, vertical: la componente horizontal de la tensión se conserva:
+      $$T_C\cos\beta=T_A\cos\alpha$$</li>
+    <li><b>b) Sustituir 2 y 3 en 4:</b>
+      $$p\,l\operatorname{sen}\beta\cos\beta=\frac{pL\operatorname{sen}\beta\cos\alpha}{\cos(\alpha-\beta)}\ \Rightarrow\ \mathbf{l=\frac{L\cos\alpha}{\cos\beta\,\cos(\alpha-\beta)}}$$</li>
+    <li><b>Comprobación con la vertical de $CA$:</b> $T_A\operatorname{sen}\alpha-T_C\operatorname{sen}\beta=p(L-l)$; se cumple al sustituir.</li>
+    <li><b>Validez.</b> $l\le L$ exige $\alpha\ge\beta$: el hilo que cuelga se curva hacia arriba y su pendiente crece de $C$ a $A$. Si $\alpha=\beta$, todo el hilo está apoyado, $l=L$ y $T_A=pL\operatorname{sen}\beta$.</li>
+  </ol>
+  <p><b>Resultado:</b> $T_A=\dfrac{pL\operatorname{sen}\beta}{\cos(\alpha-\beta)}$ y $l=\dfrac{L\cos\alpha}{\cos\beta\cos(\alpha-\beta)}$. <b>Ejemplo numérico</b> (propio): $L=10$ m, $p=20$ N/m, $\beta=30^\circ$ y $\alpha=60^\circ$ dan $T_A=115{,}5$ N, $l=6{,}67$ m y $T_C=66{,}7$ N <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> hilo con parte apoyada: equilibrio del conjunto en la dirección que elimina la reacción, equilibrio del trozo apoyado y componente horizontal constante en el que cuelga. No hace falta la ecuación de la catenaria.</div>
+  <div class="recipe"><b>Error típico:</b> tomar horizontal la tangente en $C$: solo lo es si el plano es horizontal. Otro: poner tensión en $B$.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> diagrama del conjunto y de los trozos $BC$ y $CA$.</li><li><b>Equilibrio:</b> $T_B=0$ y $T_A$ (apartado a).</li><li><b>Resultado:</b> tangencia en $C$, componente horizontal constante y la longitud $l$ (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

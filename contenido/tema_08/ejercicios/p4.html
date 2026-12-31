@@ -1,0 +1,19 @@
+<p class="enun">Una cuerda da 3/4 de vuelta a un cilindro fijo con $\mu=0{,}3$. De un extremo cuelga una carga de 500 N. ¿Entre qué valores puede estar la fuerza del otro extremo sin que la cuerda deslice? ¿Y qué fuerza mínima basta con dos vueltas?</p>
+  {{fig:p4-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $R_T\le\mu R_N$ (U §5.9, p. 222) y [5.17] $T_1=T_0\,e^{\mu(\alpha_1-\alpha_0)}$ (U §5.9, pp. 222-224); los pasos 1 y 2 la rehacen desde [5.16] con $\theta=\pi$, $\varphi=0$, por si no la recuerdas</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\alpha$ ángulo que fija cada punto del arco de contacto; $\mu$ coeficiente de rozamiento; el signo $+$ del exponente corresponde al lado hacia el que se movería el hilo.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$.</b> Tensiones, normal $N\,ds$ hacia fuera y rozamiento $R_T\,ds$ tangente. Normal: $N=T/\rho$. Tangente: $\left|dT/ds\right|=|R_T|\le\mu N$.</li>
+    <li><b>Eliminar $N$,</b> con $ds=\rho\,d\alpha$: $\left|\dfrac{dT}{T}\right|\le\mu\,d\alpha$. El radio desaparece.</li>
+    <li><b>Límite:</b> $\dfrac{T_{\text{mayor}}}{T_{\text{menor}}}=e^{\mu\Delta\alpha}$, con $\Delta\alpha=\dfrac34\cdot2\pi=\dfrac{3\pi}{2}$ <b>rad</b>: $e^{0{,}3\cdot4{,}712}=4{,}111$.</li>
+    <li><b>La carga está a punto de bajar</b> (500 N es la mayor): $F_{\min}=\dfrac{500}{4{,}111}=121{,}6$ N.</li>
+    <li><b>A punto de subir</b> (500 N es la menor): $F_{\max}=500\cdot4{,}111=2055{,}6$ N.</li>
+    <li><b>Equilibrio</b> para $121{,}6\le F\le2055{,}6$ N.</li>
+    <li><b>Dos vueltas:</b> $\Delta\alpha=4\pi$, factor $e^{0{,}3\cdot4\pi}=43{,}4$, y basta $F_{\min}=500/43{,}4=11{,}5$ N.</li>
+  </ol>
+  <p><b>Resultado:</b> $121{,}6\le F\le2055{,}6$ N con $3/4$ de vuelta; con dos vueltas basta $11{,}5$ N.</p>
+  <div class="recipe"><b>Receta:</b> decide hacia dónde deslizaría: la tensión mayor está en el lado hacia el que se movería la cuerda. Luego $T_{\text{mayor}}=T_{\text{menor}}\,e^{\mu\Delta\alpha}$.</div>
+  <div class="recipe"><b>Error típico:</b> poner el ángulo en grados o en vueltas. Otro: usar [5.17] cuando no hay deslizamiento inminente; entonces solo hay una desigualdad.</div>

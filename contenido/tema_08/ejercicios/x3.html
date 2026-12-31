@@ -1,0 +1,38 @@
+<p class="enun">La figura de equilibrio de un hilo es una semicircunferencia de radio $r$. Determinar la ley de variación del peso por unidad de longitud del hilo. (3,5 puntos.)</p>
+  {{fig:x3-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$r$ radio; el hilo cuelga de los extremos de un diámetro horizontal y solo actúa su peso (suposición, es la única lectura razonable: con la semicircunferencia por encima el hilo estaría comprimido)</li>
+      <li>Ejes con origen en el centro $O$, $OY$ hacia arriba, hilo en $y\lt0$; posición por el ángulo $\varphi$ entre el radio y la vertical (es también el ángulo de la tangente con la horizontal)</li>
+      <li>Incógnita: $p$ en cada punto. El enunciado no da ninguna tensión: la ley queda en función de una constante ($T_0$ o $p_0$)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] proyectada sobre los ejes; con $F_x=0$, $T\,dx/ds=T_0$, es decir $T\cos\varphi=T_0$ porque $dx/ds=\cos\varphi$ (U §5.3, p. 209)</li>
+      <li>Base: [5.1] $\Rightarrow$ [5.4] proyectada en el triedro de Frénet: $\dfrac{T}{\rho}+F_n=0$ y $dT+F_t\,ds=0$ (U §5.4, pp. 210-211)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión en el punto más bajo ($\varphi=0$); $F_n$, $F_t$ componentes del peso por unidad de longitud en la normal y la tangente.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$.</b> $-\vec T$, $\vec T+d\vec T$ y el peso $p\,ds$ vertical, con $p=p(\varphi)$. La normal $\vec n$ apunta a $O$ (hacia arriba), así que $F_n=-p\cos\varphi$.</li>
+    <li><b>Horizontal.</b> No hay carga horizontal:
+      $$T\cos\varphi=T_0\ \Rightarrow\ T=\frac{T_0}{\cos\varphi}$$</li>
+    <li><b>Normal,</b> con $\rho=r$ porque la figura es una circunferencia:
+      $$\frac{T}{r}=p\cos\varphi$$</li>
+    <li><b>Despejar $p$:</b>
+      $$\mathbf{p=\frac{T_0}{r\cos^2\varphi}=\frac{p_0}{\cos^2\varphi}},\qquad p_0=\frac{T_0}{r}$$
+      <span class="por">$p_0$ es el peso por unidad de longitud en el punto más bajo.</span></li>
+    <li><b>En coordenadas.</b> $\cos\varphi=|y|/r$ y $r^2=x^2+y^2$:
+      $$\mathbf{p=\frac{T_0\,r}{y^2}=\frac{T_0\,r}{r^2-x^2}}$$
+      <span class="por">El peso por unidad de longitud es inversamente proporcional al cuadrado de la distancia al diámetro horizontal.</span></li>
+    <li><b>Comprobación con la tangente.</b> $F_t=-p\operatorname{sen}\varphi$ y $ds=r\,d\varphi$: $\dfrac{dT}{d\varphi}=\dfrac{T_0\operatorname{sen}\varphi}{\cos^2\varphi}=p\,r\operatorname{sen}\varphi$ ✓.</li>
+    <li><b>En los extremos</b> $\varphi\to90^\circ$ y $p\to\infty$: allí el hilo es vertical y no puede tener componente horizontal $T_0$ con tensión finita. La semicircunferencia completa es un caso límite.</li>
+  </ol>
+  <p><b>Resultado:</b> $p=\dfrac{p_0}{\cos^2\varphi}=\dfrac{T_0\,r}{r^2-x^2}$. <b>Ejemplo numérico</b> (propio): $r=2$ m y $T_0=60$ N dan $p_0=30$ N/m; en $\varphi=60^\circ$, $p=120$ N/m y $T=120$ N <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta (problema inverso):</b> conocida la figura no se integra: $T=T_0\,ds/dx$ y la carga sale de una segunda ecuación (la normal, o $T_0\,y''=p\,ds/dx$).</div>
+  <div class="recipe"><b>Error típico:</b> suponer $p$ constante y escribir la catenaria. Otro: poner $T/r=p$, olvidando que solo la componente normal del peso, $p\cos\varphi$, equilibra la curvatura.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y diagrama de $ds$ con los signos de $F_n$ y $F_t$.</li><li><b>Ecuaciones:</b> $T\cos\varphi=T_0$ y la ecuación normal con $\rho=r$.</li><li><b>Resultado:</b> la ley de $p$ con su constante y qué pasa en los extremos.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

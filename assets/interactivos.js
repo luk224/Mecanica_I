@@ -101,19 +101,27 @@
       var mat = new THREE.MeshBasicMaterial({ color: col, side: THREE.DoubleSide });
       var m = new THREE.Mesh(new THREE.BufferGeometry(), mat);
       var w0 = w, dash0 = dash, fc = 1, last = pols;
-      function trozos(a, b, out) {
+      function trozos(a, b, out, st) {
         var dx = b[0] - a[0], dy = b[1] - a[1], L = Math.sqrt(dx * dx + dy * dy);
         if (!(L > 0) || !isFinite(L)) return;
         var ux = dx / L, uy = dy / L, ext = dash ? 0 : w * 0.5;
         if (!dash) { out.push([a[0] - ux * ext, a[1] - uy * ext, b[0] + ux * ext, b[1] + uy * ext, ux, uy]); return; }
-        for (var t = 0; t < L; t += dash[0] + dash[1]) {
-          var t2 = Math.min(L, t + dash[0]);
-          out.push([a[0] + ux * t, a[1] + uy * t, a[0] + ux * t2, a[1] + uy * t2, ux, uy]);
+        /* la fase del trazo continúa de un tramo al siguiente de la misma polilínea: una curva hecha de tramos cortos sigue viéndose a trazos */
+        var per = dash[0] + dash[1], t = 0, pos, run, t2;
+        if (!(per > 0)) return;
+        while (t < L) {
+          pos = st.s % per;
+          run = Math.max(Math.min((pos < dash[0] ? dash[0] : per) - pos, L - t), per * 1e-6);   /* avanza siempre, aunque falten ~0 para el cambio de fase */
+          if (pos < dash[0]) {
+            t2 = Math.min(L, t + run);
+            out.push([a[0] + ux * t, a[1] + uy * t, a[0] + ux * t2, a[1] + uy * t2, ux, uy]);
+          }
+          t += run; st.s += run;
         }
       }
       m.set = function (ps) {
         var seg = [], pos = [], i, j, k; last = ps;
-        for (i = 0; i < ps.length; i++) for (j = 0; j + 1 < ps[i].length; j++) trozos(ps[i][j], ps[i][j + 1], seg);
+        for (i = 0; i < ps.length; i++) { var st = { s: 0 }; for (j = 0; j + 1 < ps[i].length; j++) trozos(ps[i][j], ps[i][j + 1], seg, st); }
         for (k = 0; k < seg.length; k++) {
           var q = seg[k], nx = -q[5] * w / 2, ny = q[4] * w / 2;
           pos.push(q[0] + nx, q[1] + ny, 0, q[0] - nx, q[1] - ny, 0, q[2] + nx, q[3] + ny, 0,

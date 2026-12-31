@@ -1,0 +1,44 @@
+<p class="enun">La sección de un cable, suspendido entre dos puntos a igual altura, es proporcional en cada punto a la tensión que soporta, siendo $k$ la constante de proporcionalidad. Determinar: a) Ecuación de la figura de equilibrio. b) Valor de la tensión en función de la abscisa. <i>Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.).</i> (3,5 puntos.)</p>
+  {{fig:x5-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>Sección $A=kT$ en cada punto; densidad del material $\rho$ (constante) y $g$; $T_0$ tensión en el punto más bajo (el enunciado no los da: se definen)</li>
+      <li>Ejes en el plano del cable, origen en el punto más bajo, $OY$ vertical hacia arriba (eje de simetría)</li>
+      <li>Incógnitas: $y(x)$ y $T(x)$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] $\Rightarrow$ $T\dfrac{dx}{ds}=T_0$ y $d\!\left(T\dfrac{dy}{ds}\right)+F_y\,ds=0$ (U §5.3, p. 209)</li>
+      <li>Base: $ds=\sqrt{1+y'^2}\,dx$; peso de un elemento: $\rho g A\,ds$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $A$ sección del cable; $\rho g A\,ds$ peso del elemento $ds$.</p></div>
+  <ol class="steps">
+    <li><b>Carga.</b> El peso de $ds$ es $\rho gA\,ds=\rho g k\,T\,ds$. Se agrupan las constantes:
+      $$F_x=0,\qquad F_y=-K\,T,\qquad K=\rho g k$$
+      <span class="por">$K$ tiene unidades de m$^{-1}$. El cable pesa más por metro donde está más tenso.</span></li>
+    <li><b>Horizontal:</b> $d\!\left(T\dfrac{dx}{ds}\right)=0\Rightarrow T\dfrac{dx}{ds}=T_0\Rightarrow T=T_0\dfrac{ds}{dx}$.</li>
+    <li><b>Vertical,</b> con $T\,dy/ds=T_0y'$ y sustituyendo también la $T$ del peso:
+      $$T_0\,dy'-K\,T_0\frac{ds}{dx}\,ds=0$$
+      <span class="por">$T_0$ se simplifica: la <b>figura</b> no depende de la tensión.</span></li>
+    <li><b>Dejar solo $y'$ y $x$.</b> Como $(ds)^2/dx=(1+y'^2)\,dx$:
+      $$\frac{dy'}{1+y'^2}=K\,dx$$
+      <span class="por">Aquí no hay raíz: es la diferencia con la catenaria.</span></li>
+    <li><b>Primera integral.</b> $\operatorname{arctg}y'=Kx+C_1$; en $x=0$, $y'=0$, luego $y'=\operatorname{tg}(Kx)$.</li>
+    <li><b>a) Segunda integral,</b> con $y(0)=0$:
+      $$\mathbf{y=-\frac{1}{K}\ln\left[\cos(Kx)\right],\qquad K=\rho g k}$$</li>
+    <li><b>b) Tensión.</b> $T=T_0\sqrt{1+y'^2}=T_0\sqrt{1+\operatorname{tg}^2(Kx)}$:
+      $$\mathbf{T=\frac{T_0}{\cos(Kx)}}$$</li>
+    <li><b>Límite.</b> Hace falta $|Kx|\lt\pi/2$: el vano no puede llegar a $\pi/K$, por grueso que sea el cable.</li>
+  </ol>
+  <p><b>Por qué interesa.</b> La tensión por unidad de sección, $T/A=1/k$, es la misma en todo el cable: es el <b>cable de igual resistencia</b>.</p>
+  <p><b>Resultado:</b> $y=-\dfrac{1}{K}\ln\cos(Kx)$ y $T=\dfrac{T_0}{\cos(Kx)}$, con $K=\rho gk$. <b>Ejemplo numérico</b> (propio): $K=0{,}01$ m$^{-1}$ y $T_0=1000$ N; en $x=50$ m, $y=13{,}06$ m y $T=1139{,}5$ N; vano límite $314{,}2$ m <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> peso variable: exprésalo con $T$ (o con $x$), sustituye $T=T_0\,ds/dx$ en todas partes y separa variables.</div>
+  <div class="recipe"><b>Error típico:</b> tratar $K\,T$ como constante y acabar en la catenaria. Otro: confundir la $k$ del enunciado con $K=\rho gk$.</div>
+
+  <p class="tambien"><b>Este problema ha caído en cuatro convocatorias</b> y es el ejercicio 5.2 del libro <span class="src" data-l="E" data-ref="U Ejercicio 5.2, p. 226 (sol. pp. 230-233)">E</span>. Lo que varía: <b>Junio 2026 (2ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2026 (2ª semana) P-2">X</span> es el enunciado de arriba (con $k$ y con planteamiento); <b>Septiembre 2014 (ordinaria)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (ordinaria) P-3">X</span> y <b>Septiembre 2016 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2016 (reserva) P-3">X</span> no nombran la constante ni piden planteamiento y en b) piden «la variación de la tensión en función de la abscisa»; <b>Septiembre 2022 (ordinaria)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2022 (ordinaria) P-3">X</span> no nombra la constante, pide el planteamiento y en b) pide también «la variación de la tensión en función de la abscisa». Se resuelven igual.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes, diagrama de $ds$ y peso con $A=kT$.</li><li><b>Ecuaciones:</b> [5.2], $T_0$ constante y la ecuación separada.</li><li><b>Integración:</b> dos condiciones de contorno y la figura (apartado a).</li><li><b>Resultado:</b> la tensión en función de la abscisa (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

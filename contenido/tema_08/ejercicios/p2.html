@@ -1,0 +1,18 @@
+<p class="enun">a) Una cuerda sin peso abraza media polea <b>lisa</b> de radio $0{,}2$ m con tensión 60 N. Halla la fuerza por metro entre cuerda y polea. b) En la catenaria del ejemplo de X1 ($p=10$ N/m, $T_0=150$ N), halla el radio de curvatura en el vértice y en el apoyo $B$ ($T_B=250$ N).</p>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ $dT+F_t\,ds=0$ y $\dfrac{T}{\rho}+F_n=0$ [5.4] (U §5.4, pp. 210-211)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\rho$ radio de curvatura; $F_n$ componente normal de la carga por unidad de longitud ($\vec n$ apunta al centro de curvatura).</p></div>
+  <ol class="steps">
+    <li><b>a) Tangente.</b> Polea lisa: $F_t=0\Rightarrow T=60$ N en todo el contacto.</li>
+    <li><b>Normal.</b> La polea empuja hacia fuera, $F_n=-N$: $N=\dfrac{T}{\rho}=\dfrac{60}{0{,}2}=300$ N/m.</li>
+    <li><b>Comprobación.</b> Sumando las componentes en el eje de simetría: $\displaystyle\int_0^\pi N R\operatorname{sen}\theta\,d\theta=2NR=120$ N, igual a $2T$ ✓.</li>
+    <li><b>b) Normal en la catenaria.</b> El peso da $F_n=-p\cos\varphi$, luego $\rho=\dfrac{T}{p\cos\varphi}$, con $\cos\varphi=T_0/T$.</li>
+    <li><b>Vértice:</b> $\rho=\dfrac{T_0}{p}=15$ m. <b>El radio de curvatura en el vértice es el parámetro.</b></li>
+    <li><b>Apoyo $B$:</b> $\cos\varphi=\dfrac{150}{250}=0{,}6$, luego $\rho=\dfrac{250}{10\cdot0{,}6}=41{,}67$ m.</li>
+    <li><b>Tangente en $B$:</b> $\dfrac{dT}{ds}=p\operatorname{sen}\varphi=10\cdot0{,}8=8$ N/m.</li>
+  </ol>
+  <p><b>Resultado:</b> a) $N=300$ N/m con $T=60$ N constante; b) $\rho=15$ m en el vértice y $41{,}67$ m en $B$, con $dT/ds=8$ N/m.</p>
+  <div class="recipe"><b>Receta:</b> la ecuación normal relaciona tensión, curvatura y carga normal: con dos se halla la tercera.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $F_n$ positiva hacia fuera: $\vec n$ apunta al centro de curvatura.</div>

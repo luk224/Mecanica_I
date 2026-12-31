@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Catenaria numérica frente a parábola",
+  "metodo": "Calcular $a=T_0/p$ y $u=p\\,x/T_0$; todo es $\\operatorname{sh}u$ y $\\operatorname{ch}u$"
+ },
+ "id": "p3",
+ "etiqueta": "P3",
+ "titulo": "Catenaria con números y su parábola",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §5.6, pp. 215-216, y §5.7, pp. 218-219)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Calcula primero el parámetro $T_0/p$.",
+  "La flecha es $y_B-T_0/p$, no $y_B$."
+ ]
+}

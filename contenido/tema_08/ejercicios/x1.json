@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "4 convoc. · U 5.6",
+  "tipo": "Cargas verticales: peso por unidad de longitud",
+  "metodo": "$T\\,dx/ds=T_0$ en [5.2] y separar variables: $y=\\dfrac{T_0}{p}\\operatorname{ch}\\dfrac{px}{T_0}$"
+ },
+ "id": "x1",
+ "etiqueta": "X1",
+ "titulo": "Cable pesado entre dos puntos a igual altura: la catenaria",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2023 (2ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "¿Qué fuerza horizontal actúa sobre el cable? Entonces, ¿qué componente de la tensión se conserva?",
+  "Escribe $T$ con $T_0$ y $ds/dx$ y llévalo a la ecuación vertical: queda solo $y'$ y $x$.",
+  "La integral que sale es un argumento de seno hiperbólico."
+ ]
+}

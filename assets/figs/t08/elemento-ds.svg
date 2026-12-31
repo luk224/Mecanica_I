@@ -1,0 +1,22 @@
+<svg class="fig" viewBox="0 0 330 152" width="100%" role="img" aria-label="Elemento ds de hilo con las tensiones en sus extremos y la fuerza exterior, y su triángulo de fuerzas">
+  <defs><marker id="maelementods" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbelementods" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmelementods" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgelementods" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpelementods" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfelementods" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 64.0 108.0 L 65.3 107.8 L 66.6 107.5 L 67.9 107.3 L 69.1 107.0 L 70.4 106.7 L 71.7 106.4 L 73.0 106.1 L 74.2 105.8 L 75.5 105.5 L 76.8 105.2 L 78.0 104.8 L 79.3 104.5 L 80.6 104.1 L 81.8 103.7 L 83.1 103.3 L 84.3 102.9 L 85.5 102.5 L 86.8 102.1 L 88.0 101.7 L 89.3 101.2 L 90.5 100.8 L 91.7 100.3 L 92.9 99.8 L 94.1 99.4 L 95.4 98.9 L 96.6 98.4 L 97.8 97.8 L 99.0 97.3 L 100.2 96.8 L 101.3 96.2 L 102.5 95.7 L 103.7 95.1 L 104.9 94.5 L 106.1 93.9 L 107.2 93.3 L 108.4 92.7 L 109.5 92.1 L 110.7 91.5 L 111.8 90.8 L 113.0 90.2" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <circle cx="64.0" cy="108.0" r="3.5" fill="var(--fg)"/>
+  <circle cx="113.0" cy="90.2" r="3.5" fill="var(--fg)"/>
+  <line x1="64.0" y1="108.0" x2="20.7" y2="115.6" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgelementods)"/>
+  <text x="24.7" y="131.6" class="sm bd" text-anchor="middle">−T</text>
+  <line x1="113.0" y1="90.2" x2="158.0" y2="64.2" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgelementods)"/>
+  <text x="162.0" y="56.2" class="sm bd" text-anchor="middle">T + dT</text>
+  <line x1="89.3" y1="101.2" x2="92.7" y2="141.1" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbelementods)"/>
+  <text x="97.7" y="151.1" class="sm bd" text-anchor="start">F ds</text>
+  <text x="85.3" y="89.2" class="sm bd" text-anchor="end">ds</text>
+  <text x="10" y="20" class="sm" text-anchor="start">sentido de s →</text>
+  <line x1="282.0" y1="92.0" x2="220.0" y2="102.9" stroke="var(--X)" stroke-width="2.4" fill="none" marker-end="url(#mgelementods)"/>
+  <line x1="220.0" y1="102.9" x2="280.0" y2="68.3" stroke="var(--X)" stroke-width="2.4" fill="none" marker-end="url(#mgelementods)"/>
+  <line x1="280.0" y1="68.3" x2="282.0" y2="92.0" stroke="var(--A)" stroke-width="2.4" fill="none" marker-end="url(#mbelementods)"/>
+  <text x="249.0" y="113.5" class="sm bd" text-anchor="middle">−T</text>
+  <text x="230.0" y="71.6" class="sm bd" text-anchor="middle">T + dT</text>
+  <text x="286.0" y="84.1" class="sm bd" text-anchor="start">F ds</text>
+  <text x="262" y="20" class="sm" text-anchor="middle">triángulo de fuerzas</text>
+  <text x="262" y="140" class="sm" text-anchor="middle">dT + F ds = 0</text>
+</svg>

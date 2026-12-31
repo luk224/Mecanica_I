@@ -1,0 +1,29 @@
+<svg class="fig" viewBox="0 0 330 142" width="100%" role="img" aria-label="Descomposición de la reacción de la superficie con rozamiento en el triedro intrínseco del hilo">
+  <defs><marker id="maplanonormal1" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbplanonormal1" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmplanonormal1" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgplanonormal1" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpplanonormal1" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfplanonormal1" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="26.0" y1="104.0" x2="144.0" y2="104.0" stroke="var(--fg)" stroke-width="1.4"/>
+  <line x1="136.0" y1="104.0" x2="144.0" y2="104.0" stroke="var(--fg)" stroke-width="1.4" fill="none" marker-end="url(#mfplanonormal1)"/>
+  <text x="148.0" y="108.0" class="bd" text-anchor="start">n</text>
+  <line x1="82.0" y1="126.0" x2="82.0" y2="26.0" stroke="var(--fg)" stroke-width="1.4"/>
+  <line x1="82.0" y1="34.0" x2="82.0" y2="26.0" stroke="var(--fg)" stroke-width="1.4" fill="none" marker-end="url(#mfplanonormal1)"/>
+  <text x="88.0" y="26.0" class="bd" text-anchor="start">b</text>
+  <line x1="82.0" y1="104.0" x2="127.9" y2="71.9" stroke="var(--acc)" stroke-width="3" fill="none" marker-end="url(#maplanonormal1)"/>
+  <text x="132.9" y="68.9" class="bd" text-anchor="start">N</text>
+  <line x1="82.0" y1="104.0" x2="56.8" y2="68.0" stroke="var(--E)" stroke-width="2.4" fill="none" marker-end="url(#mpplanonormal1)"/>
+  <text x="52.8" y="64.0" class="bd" text-anchor="end">e</text>
+  <path d="M 108.0 104.0 A 26 26 0 0 0 103.3 89.1" fill="none" stroke="var(--fg)" stroke-width="1.3"/>
+  <text x="114.0" y="96.0" class="sm bd" text-anchor="start">θ</text>
+  <text x="82.0" y="14" class="sm" text-anchor="middle">plano normal (n, b)</text>
+  <line x1="210.0" y1="112.0" x2="312.0" y2="112.0" stroke="var(--fg)" stroke-width="1.4"/>
+  <line x1="304.0" y1="112.0" x2="312.0" y2="112.0" stroke="var(--fg)" stroke-width="1.4" fill="none" marker-end="url(#mfplanonormal1)"/>
+  <text x="316.0" y="116.0" class="bd" text-anchor="start">t</text>
+  <line x1="250.0" y1="134.0" x2="250.0" y2="30.0" stroke="var(--fg)" stroke-width="1.4"/>
+  <line x1="250.0" y1="38.0" x2="250.0" y2="30.0" stroke="var(--fg)" stroke-width="1.4" fill="none" marker-end="url(#mfplanonormal1)"/>
+  <text x="256.0" y="30.0" class="bd" text-anchor="start">e</text>
+  <line x1="250.0" y1="112.0" x2="299.0" y2="70.9" stroke="var(--E)" stroke-width="3" fill="none" marker-end="url(#mpplanonormal1)"/>
+  <text x="304.0" y="67.9" class="bd" text-anchor="start">R<tspan dy="3" font-size="9">T</tspan><tspan dy="-3"></tspan></text>
+  <line x1="299.0" y1="70.9" x2="299.0" y2="112.0" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="299.0" y1="70.9" x2="250.0" y2="70.9" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 278.0 112.0 A 28 28 0 0 0 271.4 94.0" fill="none" stroke="var(--fg)" stroke-width="1.3"/>
+  <text x="283.0" y="105.0" class="sm bd" text-anchor="start">φ</text>
+  <text x="250.0" y="14" class="sm" text-anchor="middle">plano tangente (t, e)</text>
+</svg>

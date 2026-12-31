@@ -1,0 +1,18 @@
+<p class="enun">Un hilo sin peso cuelga de $A(0,0)$ y $E(8,0)$ (m). En $x=2$, $4$ y $6$ m cuelgan cargas de 10, 20 y 30 N. La componente horizontal de la tensión es 40 N. Halla la figura y la tensión en cada tramo.</p>
+  {{fig:p1-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: en cada nudo, $\vec F_i+\vec T_{i-1}+\vec T_i=\vec 0$ (U §5.2, pp. 206-208). Cargas paralelas $\Rightarrow$ la componente horizontal de $\vec T$ es la misma en todos los tramos</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec T_{i-1}$, $\vec T_i$ tensiones de los tramos a ambos lados del nudo $i$; $\vec F_i$ la carga colgada de él.</p></div>
+  <ol class="steps">
+    <li><b>Reacciones verticales.</b> Momentos respecto a $A$: $8\,V_E=10\cdot2+20\cdot4+30\cdot6=280$, luego $V_E=35$ N y $V_A=60-35=25$ N.</li>
+    <li><b>Componente vertical por tramos.</b> Se resta cada carga al pasar su nudo: $25,\ 15,\ -5,\ -35$ N.</li>
+    <li><b>Pendientes</b> (vertical entre 40 N): hacia abajo $0{,}625$ y $0{,}375$; hacia arriba $0{,}125$ y $0{,}875$.</li>
+    <li><b>Figura.</b> Cada tramo avanza 2 m. Profundidades de los nudos: $1{,}25$ m, $2{,}00$ m y $1{,}75$ m, y vuelve a $0$ en $E$ ✓.</li>
+    <li><b>Tensiones,</b> $T=\sqrt{40^2+V^2}$: $47{,}2$ N, $42{,}7$ N, $40{,}3$ N y $53{,}2$ N.</li>
+  </ol>
+  <p><b>Resultado:</b> nudos a $1{,}25$, $2{,}00$ y $1{,}75$ m de profundidad; tensiones $47{,}2$, $42{,}7$, $40{,}3$ y $53{,}2$ N.</p>
+  <p><b>Enlace con la teoría.</b> Con muchas cargas pequeñas, el salto $F_i$ pasa a ser $\vec F\,ds$ y la ecuación del nudo se convierte en [5.1].</p>
+  <div class="recipe"><b>Receta:</b> componente horizontal constante; la vertical salta en cada nudo lo que vale la carga. La pendiente es el cociente.</div>
+  <div class="recipe"><b>Error típico:</b> suponer la misma tensión en todos los tramos: solo es igual su componente horizontal.</div>

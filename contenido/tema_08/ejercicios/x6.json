@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "3 convoc. · U 5.1 y 5.6",
+  "tipo": "Equilibrio global + catenaria",
+  "metodo": "Equilibrio de todo el hilo (ángulo), de medio hilo ($T_0$) y catenaria en el amarre (geometría)"
+ },
+ "id": "x6",
+ "etiqueta": "X6",
+ "titulo": "Tensión en los amarres igual al peso del hilo",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2022 (1ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "Para a) no hace falta la catenaria: haz el equilibrio del hilo entero.",
+  "¿Cuánto vale la componente horizontal de la tensión?",
+  "La pendiente de la catenaria en $x=d$ es $\\operatorname{tg}\\alpha$."
+ ]
+}

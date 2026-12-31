@@ -1,0 +1,37 @@
+<p class="enun">Un hilo flexible e inextensible, de peso $p$ por unidad de longitud, se encuentra sujeto por uno de sus extremos a un punto $P$ y está colocado sin holgura entre dos placas verticales sin rozamiento que giran con velocidad angular constante $\omega$ alrededor de un eje vertical que se encuentra a una distancia $d$ de $P$. Calcular la ecuación de la figura de equilibrio del hilo.</p>
+  {{fig:e4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$p$, $\omega$, $d$, $g$; longitud $L$ del hilo (hace falta)</li>
+      <li>Ejes que giran con las placas: $x$ distancia al eje de giro, $Y$ profundidad por debajo de $P$. En esos ejes el hilo está en reposo si se añade la fuerza centrífuga. Las placas lo mantienen en su plano con reacciones perpendiculares a él, que no entran en las ecuaciones del plano</li>
+      <li>Incógnita: la figura $x(Y)$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] con las fuerzas por unidad de longitud $F_x$, $F_Y$ (U §5.3, p. 209)</li>
+      <li>Fuerza centrífuga sobre $ds$: masa $\dfrac{p\,ds}{g}$ por $\omega^2x$</li>
+      <li>Base: [5.1] $\Rightarrow$ $T-U=\text{cte}$ si $\vec F=-\overrightarrow{\text{grad}}\,U$ (U §5.5, pp. 211-212)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $x_G$ abscisa del centro de gravedad del trozo de hilo bajo un punto; $\sigma$ su longitud.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$.</b> $-\vec T$, $\vec T+d\vec T$, el peso $p\,ds$ hacia abajo y la fuerza centrífuga $\dfrac{p}{g}\omega^2x\,ds$ hacia fuera:
+      $$F_x=\frac{p}{g}\omega^2x,\qquad F_Y=p$$</li>
+    <li><b>Ecuaciones de equilibrio,</b> con $s$ medido desde $P$:
+      $$d\!\left(T\frac{dx}{ds}\right)+\frac{p}{g}\omega^2x\,ds=0,\qquad d\!\left(T\frac{dY}{ds}\right)+p\,ds=0$$
+      <span class="por">Ahora las dos componentes de la tensión varían: no hay un $T_0$ constante.</span></li>
+    <li><b>Integrar desde un punto $M$ hasta el extremo libre $B$,</b> donde $T=0$. Es el equilibrio del trozo que cuelga por debajo de $M$, de longitud $\sigma$:
+      $$T\frac{dY}{ds}=p\,\sigma,\qquad T\frac{dx}{ds}=\frac{p\,\omega^2}{g}\int_M^Bx\,ds=\frac{p\,\omega^2}{g}\,\sigma\,x_G$$</li>
+    <li><b>Dividir:</b> desaparecen $T$ y $p$:
+      $$\mathbf{\frac{dx}{dY}=\frac{\omega^2}{g}\,x_G,\qquad x_G=\frac{1}{\sigma}\int_M^Bx\,ds,\qquad x(Y=0)=d}$$
+      <span class="por">Es la ecuación de la figura y no depende de $p$. En el extremo libre $x_G=x$ y la pendiente es $\omega^2x/g$.</span></li>
+    <li><b>Giro lento o hilo corto</b> ($\omega^2L/g\ll1$). El hilo está casi vertical y $x$ apenas cambia a lo largo de él, así que $x_G\simeq x$:
+      $$\frac{dx}{dY}\simeq\frac{\omega^2}{g}\,x\ \Rightarrow\ \ln\frac{x}{d}=\frac{\omega^2}{g}Y\ \Rightarrow\ \mathbf{x\simeq d\,e^{\,\omega^2Y/g}}$$
+      <span class="por">Vale en primer orden de $\omega^2L/g$; a ese orden la exponencial equivale a $x\simeq d\,(1+\omega^2Y/g)$. Si $OY$ se toma hacia arriba, $Y=-y$.</span></li>
+    <li><b>Caso general.</b> La ecuación del paso 4 no tiene solución elemental; se integra numéricamente desde $B$, ajustando $x_B$ hasta que $x=d$ en $P$.</li>
+    <li><b>Tensión.</b> Con $U=-pY-\dfrac{p\,\omega^2}{2g}x^2$ y $T=0$ en $B$:
+      $$T=p\,(Y_B-Y)+\frac{p\,\omega^2}{2g}\,(x_B^2-x^2)$$</li>
+  </ol>
+  <p><b>Resultado:</b> ecuación de la figura $\dfrac{dx}{dY}=\dfrac{\omega^2}{g}x_G$, y en giro lento $x\simeq d\,e^{\omega^2Y/g}$. <b>Ejemplo numérico</b> (propio): $d=0{,}5$ m, $\omega=3$ rad/s, $L=1$ m, $p=10$ N/m y $g=9{,}8$ m/s$^2$ ($\omega^2/g=0{,}918$ m$^{-1}$). Integrando el paso 4: extremo libre en $x_B=1{,}172$ m e $Y_B=0{,}739$ m; centro de gravedad en $x_G=0{,}825$ m; pendiente en $P$, $dx/dY=0{,}758$; tensión en $P$, $12{,}55$ N. La fórmula aproximada daría $x=0{,}985$ m a esa profundidad y pendiente $0{,}459$ en $P$: aquí $\omega^2L/g$ no es pequeño y se queda corta <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> hilo en reposo en ejes que giran: añade la fuerza centrífuga y plantea el equilibrio del trozo hasta el extremo libre, donde $T=0$.</div>
+  <div class="recipe"><b>Error típico:</b> igualar solo las componentes normales de peso y fuerza centrífuga, sin el término $T/\rho$ de [5.4]. Si $F_n$ fuera cero, el hilo sería recto.</div>

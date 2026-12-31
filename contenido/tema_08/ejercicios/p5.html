@@ -1,0 +1,21 @@
+<p class="enun">Un hilo sin peso, con tensión 50 N, está apoyado en un cilindro liso de radio $0{,}3$ m. Da media vuelta mientras sube a razón de $0{,}4$ m por radián. Comprueba que es una figura de equilibrio y calcula la reacción por metro y la longitud.</p>
+  {{fig:p5-planteamiento}}
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] con la reacción normal $\vec N\,ds$ $\Rightarrow$ [5.15], y con $\vec F=\vec 0$: $d\vec T+\vec N\,ds=\vec 0$ (U §5.8, pp. 220-221)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec N$ reacción de la superficie lisa por unidad de longitud, normal a ella.</p></div>
+  <ol class="steps">
+    <li><b>Tangente.</b> $\vec N$ es perpendicular al hilo $\Rightarrow dT=0$: $T=50$ N constante.</li>
+    <li><b>Normal.</b> $\dfrac{T}{\rho}\vec n+\vec N=\vec 0$: la normal principal del hilo coincide con la normal a la superficie, es decir, la curva es una <b>geodésica</b>.</li>
+    <li><b>Hélice.</b> $\vec r=(R\cos\theta,\ R\operatorname{sen}\theta,\ b\,\theta)$, con $\dfrac{ds}{d\theta}=\sqrt{R^2+b^2}=0{,}5$ m. Derivando dos veces respecto a $s$:
+      $$\frac{d^2\vec r}{ds^2}=-\frac{R}{R^2+b^2}(\cos\theta,\ \operatorname{sen}\theta,\ 0)$$
+      Va según el radio del cilindro, que es la normal a la superficie ✓.</li>
+    <li><b>Radio de curvatura:</b> $\rho=\dfrac{R^2+b^2}{R}=\dfrac{0{,}25}{0{,}3}=0{,}833$ m. No es el radio del cilindro.</li>
+    <li><b>Reacción:</b> $N=\dfrac{T}{\rho}=60$ N/m, hacia fuera.</li>
+    <li><b>Longitud:</b> $0{,}5\,\pi=1{,}571$ m; sube $0{,}4\,\pi=1{,}257$ m.</li>
+  </ol>
+  <p><b>Con el cilindro desenrollado</b> la hélice es una recta: por eso es una geodésica (entre puntos próximos, el camino más corto) y la forma del hilo tenso.</p>
+  <p><b>Resultado:</b> $T=50$ N constante, $\rho=0{,}833$ m, $N=60$ N/m y longitud $1{,}571$ m.</p>
+  <div class="recipe"><b>Receta:</b> sin fuerzas exteriores ni rozamiento: $T$ constante y geodésica; $N=T/\rho$.</div>
+  <div class="recipe"><b>Error típico:</b> usar $\rho=R$: solo vale si el hilo va por una sección recta.</div>

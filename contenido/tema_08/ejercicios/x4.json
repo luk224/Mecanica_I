@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U 5.3",
+  "tipo": "Problema inverso con números y eje hacia abajo",
+  "metodo": "Fijar $a$ y $b$ con los puntos y usar $q=-T_0\\,y''/\\sqrt{1+y'^2}$"
+ },
+ "id": "x4",
+ "etiqueta": "X4",
+ "titulo": "Cable con forma de coseno: ley de variación de la carga",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2015 (ordinaria) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "¿Qué dicen $A$, $B$ y el punto más bajo sobre $a$ y $b$?",
+  "La figura es conocida: deriva, no integres.",
+  "¿Qué signo tiene la carga si $OY$ va hacia abajo?"
+ ]
+}

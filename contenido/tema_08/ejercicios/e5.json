@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Carga por unidad de abscisa: parábola con desnivel",
+  "metodo": "$T_0\\,y''=q$ da la parábola; los apoyos en la curva y $a+b=l$ fijan $T_0$"
+ },
+ "id": "e5",
+ "etiqueta": "E5",
+ "titulo": "Puente colgante con los apoyos a distinta altura",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 5.5, p. 226 (sol. pp. 235-237)",
+  "txt": "E"
+ },
+ "pistas": [
+  "La carga va con $dx$, no con $ds$.",
+  "Pon el origen en el punto más bajo.",
+  "Impón que $A$ y $B$ están en la curva y que $a+b=l$."
+ ]
+}

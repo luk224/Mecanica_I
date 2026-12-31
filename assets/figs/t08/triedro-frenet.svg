@@ -1,0 +1,23 @@
+<svg class="fig" viewBox="0 0 330 206" width="100%" role="img" aria-label="Triedro intrínseco del hilo: tangente t, normal n hacia el centro de curvatura, binormal b y la fuerza exterior F">
+  <defs><marker id="matriedrofrene" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbtriedrofrene" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmtriedrofrene" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgtriedrofrene" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mptriedrofrene" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mftriedrofrene" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 68.0 126.0 L 70.0 123.5 L 72.1 121.1 L 74.2 118.8 L 76.4 116.5 L 78.6 114.4 L 81.0 112.2 L 83.3 110.2 L 85.8 108.2 L 88.3 106.3 L 90.8 104.5 L 93.5 102.7 L 96.1 101.0 L 98.8 99.5 L 101.6 97.9 L 104.4 96.5 L 107.3 95.2 L 110.1 93.9 L 113.1 92.8 L 116.0 91.7 L 119.0 90.7 L 122.0 89.8 L 125.1 89.0 L 128.1 88.3 L 131.2 87.7 L 134.3 87.2 L 137.4 86.8 L 140.6 86.4 L 143.7 86.2 L 146.9 86.0 L 150.0 86.0 L 153.1 86.0 L 156.3 86.2 L 159.4 86.4 L 162.6 86.8 L 165.7 87.2 L 168.8 87.7 L 171.9 88.3 L 174.9 89.0 L 178.0 89.8 L 181.0 90.7 L 184.0 91.7 L 186.9 92.8 L 189.9 93.9 L 192.7 95.2 L 195.6 96.5 L 198.4 97.9 L 201.2 99.5 L 203.9 101.0 L 206.5 102.7 L 209.2 104.5 L 211.7 106.3 L 214.2 108.2 L 216.7 110.2 L 219.0 112.2 L 221.4 114.4 L 223.6 116.5 L 225.8 118.8 L 227.9 121.1 L 230.0 123.5 L 232.0 126.0" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <line x1="150.0" y1="190.0" x2="150.0" y2="86.0" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="150.0" cy="190.0" r="3" fill="var(--fg)"/>
+  <text x="156.0" y="194.0" class="sm bd" text-anchor="start">C</text>
+  <text x="144.0" y="162.0" class="bd" text-anchor="end">ρ</text>
+  <circle cx="150.0" cy="86.0" r="4" fill="var(--fg)"/>
+  <text x="140.0" y="106.0" class="sm bd" text-anchor="end">P</text>
+  <line x1="150.0" y1="86.0" x2="200.0" y2="86.0" stroke="var(--acc)" stroke-width="2.6" fill="none" marker-end="url(#matriedrofrene)"/>
+  <text x="205.0" y="90.0" class="bd" text-anchor="start">t</text>
+  <line x1="150.0" y1="86.0" x2="150.0" y2="130.0" stroke="var(--acc)" stroke-width="2.6" fill="none" marker-end="url(#matriedrofrene)"/>
+  <text x="158.0" y="134.0" class="bd" text-anchor="start">n</text>
+  <circle cx="84.0" cy="66.0" r="8" fill="var(--bg)" stroke="var(--acc)" stroke-width="2"/><circle cx="84.0" cy="66.0" r="2.4" fill="var(--acc)"/>
+  <text x="72.0" y="70.0" class="bd" text-anchor="end">b</text>
+  <line x1="150.0" y1="86.0" x2="226.0" y2="30.0" stroke="var(--A)" stroke-width="3" fill="none" marker-end="url(#mbtriedrofrene)"/>
+  <text x="231.0" y="28.0" class="bd" text-anchor="start">F</text>
+  <line x1="226.0" y1="30.0" x2="226.0" y2="86.0" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="226.0" y1="30.0" x2="150.0" y2="30.0" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="150.0" y1="30.0" x2="150.0" y2="86.0" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="144.0" y="62.0" class="sm bd" text-anchor="end">F<tspan dy="3" font-size="9">n</tspan><tspan dy="-3"> &lt; 0</tspan></text>
+  <text x="226.0" y="103.0" class="sm bd" text-anchor="middle">F<tspan dy="3" font-size="9">t</tspan><tspan dy="-3"></tspan></text>
+</svg>

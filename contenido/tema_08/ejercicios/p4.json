@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Hilo sobre cilindro rugoso",
+  "metodo": "Deslizamiento inminente: $T_{\\text{mayor}}=T_{\\text{menor}}\\,e^{\\mu\\Delta\\alpha}$ [5.17]"
+ },
+ "id": "p4",
+ "etiqueta": "P4",
+ "titulo": "Cuerda enrollada en un cilindro con rozamiento",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §5.9, pp. 222-225)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Decide hacia dónde se movería la cuerda: la tensión mayor está de ese lado.",
+  "El ángulo va en radianes: $3/4$ de vuelta son $3\\pi/2$."
+ ]
+}

@@ -38,8 +38,8 @@
   },
   "8": {
    "lema": "Estática de hilos",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "Cada elemento $ds$ del hilo está en equilibrio: $d\\vec T+\\vec F\\,ds=\\vec 0$, con $\\vec T=T\\vec t$ tangente y $\\vec F$ por unidad de longitud. Con peso, $T\\,dx/ds=T_0$ y la catenaria $y=\\frac{T_0}{p}\\operatorname{ch}\\frac{px}{T_0}$, $T=p\\,y$; con carga por unidad de abscisa, parábola $T_0\\,y''=q$. Intrínsecas: $\\frac T\\rho+F_n=0$. Sobre cilindro rugoso, $T_1=T_0\\,e^{\\mu\\Delta\\alpha}$.",
+   "ojo": "El peso va con $ds$ (catenaria), no con $dx$ (parábola); solo la componente horizontal de $T$ es constante; $F_n$ es negativa; en [5.17] el ángulo va en radianes y la tensión mayor está en el lado hacia el que se movería el hilo."
   },
   "9": {
    "lema": "Dinámica del punto material libre",

@@ -54,6 +54,38 @@ class Contenido(unittest.TestCase):
                 malos.append(str(f.relative_to(CONTENIDO)))
         self.assertFalse(malos, f'acentos LaTeX dentro de \\text{{}}: {malos}')
 
+    def test_sin_etiquetas_html_dentro_de_formulas(self):
+        """Dentro de `$…$` / `$$…$$` no puede haber etiquetas HTML (`<sub>`, `<sup>`, `<b>`…): KaTeX las imprime como texto
+        o rompe la fórmula. Escribir `\\vec T_{i-1}`, no `\\vec T<sub>i-1</sub>`. Se revisa todo `contenido/` (partes, ejercicios y
+        el `tema.json`, que incluye los pies de figura)."""
+        mat = re.compile(r'\$\$(.+?)\$\$|(?<![\\$])\$(.+?)(?<![\\$])\$', re.S)
+        tag = re.compile(r'</?\s*(sub|sup|b|i|em|strong|span|br|a|code|u)\b[^>]*>', re.I)
+        def cadenas(o):
+            if isinstance(o, str):
+                yield o
+            elif isinstance(o, dict):
+                for v in o.values():
+                    yield from cadenas(v)
+            elif isinstance(o, list):
+                for v in o:
+                    yield from cadenas(v)
+        malos = []
+        for f in sorted(CONTENIDO.rglob('*')):
+            if f.suffix not in ('.html', '.json') or any(x.startswith('plantilla') for x in f.relative_to(CONTENIDO).parts):
+                continue
+            if f.suffix == '.json':
+                try:
+                    txt = '\n'.join(cadenas(json.loads(f.read_text(encoding='utf8'))))
+                except ValueError:
+                    continue
+            else:
+                txt = f.read_text(encoding='utf8')
+            for m in mat.finditer(txt):
+                cuerpo = m.group(1) or m.group(2) or ''
+                if tag.search(cuerpo):
+                    malos.append(f"{f.relative_to(CONTENIDO)}: ${cuerpo[:50]}$")
+        self.assertFalse(malos, f'etiquetas HTML dentro de fórmulas: {malos[:8]}')
+
     def test_hay_temas(self):
         if not TEMAS_DATOS:
             self.skipTest('aún no hay ningún tema en contenido/ (proyecto recién planteado)')

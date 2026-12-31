@@ -1,0 +1,45 @@
+<svg class="fig" viewBox="0 0 330 172" width="100%" role="img" aria-label="Hilo con tres cargas puntuales verticales y su polígono de fuerzas con polo">
+  <defs><marker id="mapoligonofuni" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbpoligonofuni" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmpoligonofuni" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgpoligonofuni" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mppoligonofuni" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfpoligonofuni" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="12.0" y1="34" x2="148.0" y2="34" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  <path d="M 12.0 34.0 L 46.0 62.7 L 80.0 74.4 L 114.0 60.6 L 148.0 34.0" fill="none" stroke="var(--X)" stroke-width="2.6"/>
+  <circle cx="12.0" cy="34.0" r="4.5" fill="var(--fg)"/>
+  <circle cx="46.0" cy="62.7" r="3.5" fill="var(--fg)"/>
+  <circle cx="80.0" cy="74.4" r="3.5" fill="var(--fg)"/>
+  <circle cx="114.0" cy="60.6" r="3.5" fill="var(--fg)"/>
+  <circle cx="148.0" cy="34.0" r="4.5" fill="var(--fg)"/>
+  <text x="14.0" y="25.0" class="sm bd" text-anchor="middle">A</text>
+  <text x="146.0" y="25.0" class="sm bd" text-anchor="middle">E</text>
+  <line x1="46.0" y1="62.7" x2="46.0" y2="82.7" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbpoligonofuni)"/>
+  <text x="52.0" y="84.7" class="sm bd" text-anchor="start">F<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <line x1="80.0" y1="74.4" x2="80.0" y2="104.4" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbpoligonofuni)"/>
+  <text x="86.0" y="106.4" class="sm bd" text-anchor="start">F<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <line x1="114.0" y1="60.6" x2="114.0" y2="75.6" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbpoligonofuni)"/>
+  <text x="120.0" y="77.6" class="sm bd" text-anchor="start">F<tspan dy="3" font-size="9">3</tspan><tspan dy="-3"></tspan></text>
+  <text x="21.0" y="60.3" class="sm bd" text-anchor="end">T<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="63.0" y="59.5" class="sm bd" text-anchor="middle">T<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="97.0" y="58.5" class="sm bd" text-anchor="middle">T<tspan dy="3" font-size="9">3</tspan><tspan dy="-3"></tspan></text>
+  <text x="139.0" y="59.3" class="sm bd" text-anchor="start">T<tspan dy="3" font-size="9">4</tspan><tspan dy="-3"></tspan></text>
+  <text x="16.0" y="12" class="sm" text-anchor="start">figura de equilibrio (plana)</text>
+  <line x1="226.0" y1="36.0" x2="226.0" y2="130.2" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  <line x1="226.0" y1="36.0" x2="226.0" y2="65.0" stroke="var(--A)" stroke-width="2.8" fill="none" marker-end="url(#mbpoligonofuni)"/>
+  <text x="220.0" y="54.5" class="sm bd" text-anchor="end">F<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <line x1="226.0" y1="65.0" x2="226.0" y2="108.5" stroke="var(--A)" stroke-width="2.8" fill="none" marker-end="url(#mbpoligonofuni)"/>
+  <text x="220.0" y="90.8" class="sm bd" text-anchor="end">F<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <line x1="226.0" y1="108.5" x2="226.0" y2="130.2" stroke="var(--A)" stroke-width="2.8" fill="none" marker-end="url(#mbpoligonofuni)"/>
+  <text x="220.0" y="123.4" class="sm bd" text-anchor="end">F<tspan dy="3" font-size="9">3</tspan><tspan dy="-3"></tspan></text>
+  <line x1="284.0" y1="84.9" x2="226.0" y2="36.0" stroke="var(--X)" stroke-width="1.8"/>
+  <line x1="284.0" y1="84.9" x2="226.0" y2="65.0" stroke="var(--X)" stroke-width="1.8"/>
+  <line x1="284.0" y1="84.9" x2="226.0" y2="108.5" stroke="var(--X)" stroke-width="1.8"/>
+  <line x1="284.0" y1="84.9" x2="226.0" y2="130.2" stroke="var(--X)" stroke-width="1.8"/>
+  <circle cx="284.0" cy="84.9" r="3.5" fill="var(--fg)"/>
+  <text x="289.0" y="88.9" class="sm bd" text-anchor="start">O</text>
+  <text x="257.0" y="49.6" class="sm bd" text-anchor="start">T<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="257.0" y="64.6" class="sm bd" text-anchor="start">T<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="257.0" y="94.6" class="sm bd" text-anchor="start">T<tspan dy="3" font-size="9">3</tspan><tspan dy="-3"></tspan></text>
+  <text x="257.0" y="126.1" class="sm bd" text-anchor="start">T<tspan dy="3" font-size="9">4</tspan><tspan dy="-3"></tspan></text>
+  <line x1="226.0" y1="148.2" x2="284.0" y2="148.2" stroke="var(--mut)" stroke-width="1.0"/>
+  <line x1="226.0" y1="144.2" x2="226.0" y2="152.2" stroke="var(--mut)" stroke-width="1.0"/>
+  <line x1="284.0" y1="144.2" x2="284.0" y2="152.2" stroke="var(--mut)" stroke-width="1.0"/>
+  <text x="255.0" y="162.2" class="sm bd" text-anchor="middle">H</text>
+  <text x="262" y="12" class="sm" text-anchor="middle">polígono de fuerzas</text>
+</svg>

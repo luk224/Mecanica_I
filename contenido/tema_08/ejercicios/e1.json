@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Carga que depende de la ordenada: integral $T-U$",
+  "metodo": "$T-U=\\text{cte}$ da $T(z)$; igualarla a $T_0\\sqrt{1+z'^2}$ y separar variables"
+ },
+ "id": "e1",
+ "etiqueta": "E1",
+ "titulo": "Hilo sin peso atraído por un plano con fuerza $k/z^2$",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 5.1, p. 226 (sol. pp. 227-230)",
+  "txt": "E"
+ },
+ "pistas": [
+  "La fuerza solo depende de $z$: ¿qué componentes de $T\\,d\\vec r/ds$ se conservan?",
+  "La tensión sale de $T-U=\\text{cte}$, sin integrar la figura."
+ ]
+}

@@ -1,0 +1,25 @@
+<svg class="fig" viewBox="0 0 330 214" width="100%" role="img" aria-label="Hilo sin peso atraído por un plano con fuerza inversamente proporcional al cuadrado de la distancia">
+  <defs><marker id="mae1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbe1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mme1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mge1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpe1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfe1planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <rect x="14" y="190.0" width="302" height="14" fill="var(--mut)" fill-opacity=".18" stroke="none"/>
+  <line x1="14" y1="190.0" x2="316" y2="190.0" stroke="var(--fg)" stroke-width="2.2"/>
+  <text x="16" y="202.0" class="sm" text-anchor="start">plano atrayente z = 0</text>
+  <path d="M 27.0 78.4 L 30.3 80.5 L 33.6 82.5 L 36.8 84.4 L 39.9 86.2 L 43.0 88.0 L 46.1 89.7 L 49.1 91.3 L 52.0 92.9 L 54.9 94.5 L 57.8 96.0 L 60.6 97.4 L 63.4 98.8 L 66.1 100.1 L 68.8 101.3 L 71.5 102.6 L 74.1 103.7 L 76.6 104.9 L 79.2 106.0 L 81.7 107.0 L 84.2 108.0 L 86.7 108.9 L 89.1 109.9 L 91.5 110.7 L 93.9 111.6 L 96.2 112.4 L 98.5 113.1 L 100.8 113.8 L 103.1 114.5 L 105.4 115.2 L 107.6 115.8 L 109.9 116.4 L 112.1 116.9 L 114.3 117.5 L 116.4 117.9 L 118.6 118.4 L 120.8 118.8 L 122.9 119.2 L 125.0 119.6 L 127.1 119.9 L 129.3 120.2 L 131.4 120.5 L 133.4 120.7 L 135.5 120.9 L 137.6 121.1 L 139.7 121.2 L 141.7 121.4 L 143.8 121.5 L 145.9 121.5 L 147.9 121.6 L 150.0 121.6 L 152.1 121.6 L 154.1 121.5 L 156.2 121.5 L 158.3 121.4 L 160.3 121.2 L 162.4 121.1 L 164.5 120.9 L 166.6 120.7 L 168.6 120.5 L 170.7 120.2 L 172.9 119.9 L 175.0 119.6 L 177.1 119.2 L 179.2 118.8 L 181.4 118.4 L 183.6 117.9 L 185.7 117.5 L 187.9 116.9 L 190.1 116.4 L 192.4 115.8 L 194.6 115.2 L 196.9 114.5 L 199.2 113.8 L 201.5 113.1 L 203.8 112.4 L 206.1 111.6 L 208.5 110.7 L 210.9 109.9 L 213.3 108.9 L 215.8 108.0 L 218.3 107.0 L 220.8 106.0 L 223.4 104.9 L 225.9 103.7 L 228.5 102.6 L 231.2 101.3 L 233.9 100.1 L 236.6 98.8 L 239.4 97.4 L 242.2 96.0 L 245.1 94.5 L 248.0 92.9 L 250.9 91.3 L 253.9 89.7 L 257.0 88.0 L 260.1 86.2 L 263.2 84.4 L 266.4 82.5 L 269.7 80.5 L 273.0 78.4" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <line x1="150.0" y1="190.0" x2="150.0" y2="24" stroke="var(--fg)" stroke-width="1.3"/>
+  <line x1="150.0" y1="32" x2="150.0" y2="24" stroke="var(--fg)" stroke-width="1.3" fill="none" marker-end="url(#mfe1planteamie)"/>
+  <text x="157.0" y="28" class="sm bd" text-anchor="start">Z</text>
+  
+  <circle cx="150.0" cy="121.6" r="4" fill="var(--fg)"/>
+  <line x1="150.0" y1="121.6" x2="184.0" y2="121.6" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mge1planteamie)"/>
+  <text x="190.0" y="115.6" class="sm bd" text-anchor="start">T<tspan dy="3" font-size="9">0</tspan><tspan dy="-3"></tspan></text>
+  <line x1="136.0" y1="121.6" x2="136.0" y2="190.0" stroke="var(--mut)" stroke-width="1.1"/>
+  <line x1="132.0" y1="121.6" x2="140.0" y2="121.6" stroke="var(--mut)" stroke-width="1.1"/>
+  <line x1="132.0" y1="190.0" x2="140.0" y2="190.0" stroke="var(--mut)" stroke-width="1.1"/>
+  <text x="130.0" y="159.8" class="sm bd" text-anchor="end">z<tspan dy="3" font-size="9">0</tspan><tspan dy="-3"></tspan></text>
+  <line x1="68.8" y1="104.3" x2="68.8" y2="115.1" stroke="var(--A)" stroke-width="2.0" fill="none" marker-end="url(#mbe1planteamie)"/>
+  <line x1="107.6" y1="118.8" x2="107.6" y2="134.1" stroke="var(--A)" stroke-width="2.0" fill="none" marker-end="url(#mbe1planteamie)"/>
+  <line x1="150.0" y1="124.6" x2="150.0" y2="142.6" stroke="var(--A)" stroke-width="2.0" fill="none" marker-end="url(#mbe1planteamie)"/>
+  <line x1="192.4" y1="118.8" x2="192.4" y2="134.1" stroke="var(--A)" stroke-width="2.0" fill="none" marker-end="url(#mbe1planteamie)"/>
+  <line x1="231.2" y1="104.3" x2="231.2" y2="115.1" stroke="var(--A)" stroke-width="2.0" fill="none" marker-end="url(#mbe1planteamie)"/>
+  <text x="316" y="160" class="sm bd" text-anchor="end">F = k/z² hacia el plano</text>
+  <text x="316" y="176" class="sm" text-anchor="end">(más fuerte cerca del plano)</text>
+</svg>

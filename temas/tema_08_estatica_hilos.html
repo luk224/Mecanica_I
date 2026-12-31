@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%232f5bd8%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20font-family%3D%22Georgia%2Cserif%22%20font-size%3D%2240%22%20font-weight%3D%22700%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3EF%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mecánica I · Tema 8 Estática de hilos</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/resumen.css">
+<script defer src="../assets/katex/katex.min.js"></script>
+<script defer src="../assets/katex/auto-render.min.js"></script>
+<script defer src="../assets/resumen.js"></script>
+<script defer src="../assets/figuras.js"></script>
+<script defer src="../assets/busqueda.js"></script>
+<link rel="stylesheet" href="../assets/interactivos.css">
+<link rel="stylesheet" href="../assets/estudio.css">
+<script defer src="../assets/estudio.js"></script>
+<script defer src="../assets/interactivos.js"></script>
+</head>
+<body>
+<div class="topbar"><div class="in">
+  <a href="../index.html">← Índice de temas</a>
+  <span><button id="btn-sol" type="button">Mostrar soluciones</button> <button id="btn-tema" type="button">Claro / oscuro</button></span>
+</div></div>
+
+<div class="layout">
+<nav class="side-toc" aria-label="Índice del tema"><b>En esta página</b></nav>
+<main>
+
+<header class="hero">
+  <div class="kick">Bloque 5 · Tema 8</div>
+  <h1>Estática de hilos</h1>
+  <p>Cómo se coloca un hilo flexible en equilibrio bajo su peso o bajo otras cargas: ecuación fundamental, ecuaciones intrínsecas, catenaria y puente colgante, y el hilo apoyado en superficies lisas o rugosas.</p>
+  <div class="chips"><span>Libro oficial: Artés, Mecánica, cap. 5, §5.1-5.9 (pp. 205-225)</span><span>Ejercicios de examen real: 7 problemas (16 convocatorias) y 6 preguntas de teoría (14 convocatorias)</span><span>Ejercicios del libro (fin de capítulo): 5 (5.1-5.5; el 5.2 y el 5.3 son X5 y X2)</span><span>Ejemplos propios: 5</span><span>⏱ ruta rápida ~4 h · completa ~7 h</span></div>
+<div class="legend">
+    <span class="src" data-l="U" data-ref="Artés Gómez, Mecánica (2.ª ed., UNED) — libro oficial, teoría">U</span> libro oficial
+    <span class="src" data-l="E" data-ref="Artés Gómez, Mecánica — Ejercicios y Soluciones de los ejercicios al final de cada capítulo">E</span> ejercicio del libro
+    <span class="src" data-l="X" data-ref="Ejercicio de examen real, ver fuentes_txt/examenes_por_tema.md">X</span> examen real
+    <span class="src" data-l="P" data-ref="Explicación o ejemplo propio, sin página en los libros">P</span> propio
+    — pasa el ratón (o toca) por cada etiqueta para ver la fuente exacta; en pantallas anchas aparecen en el margen derecho.
+  </div>
+</header>
+
+
+<section class="en5" id="en5" aria-labelledby="en5-t">
+<h2 id="en5-t" style="display:block">El tema en 5 minutos <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §5.1-5.9 y en los ejercicios de este tema">P</span></h2>
+<p><b>Un hilo flexible en equilibrio es una cadena de puntos materiales en equilibrio.</b> Cada elemento $ds$ recibe tres fuerzas: la tensión del lado anterior ($-\vec T$), la del lado posterior ($\vec T+d\vec T$) y la carga exterior ($\vec F\,ds$, con $\vec F$ <b>por unidad de longitud</b>). Su suma es cero: $d\vec T+\vec F\,ds=\vec 0$. De esa única ecuación salen la catenaria (hilo pesado), la parábola (puente colgante), el arco de circunferencia (carga perpendicular), el hilo sobre una polea o un cilindro y la relación $T_1=T_0\,e^{\mu\Delta\alpha}$ entre las tensiones de una cuerda enrollada en un cilindro rugoso (correas, poleas). La tensión $\vec T=T\vec t$ es siempre tangente al hilo y $T\gt0$.</p>
+
+<p><b>Es el último tema de estática</b> y la guía lo marca como prioritario. Viene de la estática del punto (tema 6: cada elemento es un punto) y de la cinemática de curvas (tema 1: triedro de Frénet), y lo usarás en dinámica, sobre todo en el punto ligado (tema 11).</p>
+
+<p><b>Necesitas:</b> derivar un vector respecto al arco (vector tangente $\vec t=d\vec r/ds$, fórmula de Frénet $d\vec t/ds=\vec n/\rho$), funciones hiperbólicas ($\operatorname{ch}$, $\operatorname{sh}$, $\operatorname{argsh}$) y sus derivadas, e integrar ecuaciones de variables separables fijando las constantes con condiciones en un punto.</p>
+
+<h3>El método en 4 pasos (úsalo siempre, en este orden)</h3>
+<div class="dcev">
+  <div><b>1 · Dibuja el elemento $ds$</b>Pon $-\vec T$, $\vec T+d\vec T$ y la carga <strong>por unidad de longitud</strong> ($p\,ds$ si es el peso del hilo; $q\,dx$ si la carga va por unidad de abscisa). Con superficie, añade $\vec N\,ds$ y el rozamiento. Elige ejes con origen en el punto más bajo.</div>
+  <div><b>2 · Escribe la ecuación</b>Cargas verticales: $T\,dx/ds=T_0$ y $d(T_0\,y')=\text{carga}$. Carga normal o tangente, o figura conocida con carga incógnita: intrínsecas $\frac T\rho+F_n=0$. Potencial: $T-U=\text{cte}$. Cargas puntuales: polígono funicular. Sobre superficie: [5.15] y [5.17].</div>
+  <div><b>3 · Integra y fija las constantes</b>En el punto más bajo $y'=0$ y $T=T_0$. Separa variables ($ds=\sqrt{1+y'^2}\,dx$) y fija la posición del eje $OX$. Para el vano, la longitud o los apoyos, usa el principio de solidificación (equilibrio de todo el hilo o de un trozo).</div>
+  <div><b>4 · Comprueba</b>$T\gt0$, unidades, casos límite (tensión infinita ⇒ hilo recto), y que el hilo se abomba hacia donde lo empuja la carga.</div>
+</div>
+
+<h3>Las 6 fórmulas que hay que saber (el resto se deduce de ellas)</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, p. 203, sólo enumera epígrafes)</th></tr>
+<tr><td>$d\vec T+\vec F\,ds=\vec 0$ [5.1]</td><td>Ecuación fundamental: equilibrio del elemento $ds$ con la carga por unidad de longitud $\vec F$.</td></tr>
+<tr><td>Principio de solidificación (§5.1)</td><td>Un hilo en equilibrio, entero o por trozos, cumple $\sum\vec F=\vec 0$ y $\sum\vec M=\vec 0$ con las tensiones de los cortes.</td></tr>
+<tr><td>$ds=\sqrt{1+y'^2}\,dx$</td><td>Geometría de la curva plana: pasa de arco a abscisa.</td></tr>
+<tr><td>$y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{p\,x}{T_0}$ [5.10]</td><td>La catenaria (hilo pesado, eje $OX$ a $T_0/p$ del punto más bajo).</td></tr>
+<tr><td>$R_T\le\mu\,R_N$ (§5.9)</td><td>Ley de Coulomb para la reacción de la superficie en reposo: la necesitan [5.16] y [5.17].</td></tr>
+<tr><td>$T_1=T_0\,e^{\mu(\alpha_1-\alpha_0)}$ [5.17]</td><td>Hilo sobre un cilindro rugoso en deslizamiento inminente.</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$d\!\left(T\dfrac{dx}{ds}\right)+F_x\,ds=0$ y análogas [5.2]</td><td>[5.1] proyectada sobre los ejes, con $\vec T=T\,d\vec r/ds$. Con $F_x=0$ la componente $T\,dx/ds$ es constante.</td></tr>
+<tr><td>$dT+F_t\,ds=0,\ \dfrac T\rho+F_n=0,\ F_b=0$ [5.4]</td><td>[5.1] proyectada en el triedro de Frénet, con $d\vec t=\frac{ds}{\rho}\vec n$.</td></tr>
+<tr><td>$T\dfrac{dx}{ds}=T_0$ [5.8]</td><td>La primera de [5.2] con $F_x=0$.</td></tr>
+<tr><td>$T=T_0\sqrt{1+y'^2}$ [5.11]</td><td>Despejar $T$ en [5.8] y usar $ds=\sqrt{1+y'^2}\,dx$.</td></tr>
+<tr><td>$T_0\,y''=q_x$ (ecuación maestra, $q_x$ hacia abajo por unidad de abscisa)</td><td>[5.8] en la segunda de [5.2]. Con peso por unidad de longitud $p$, $q_x=p\sqrt{1+y'^2}$.</td></tr>
+<tr><td>$T=T_0\operatorname{ch}\dfrac{px}{T_0}=p\,y$ [5.11]</td><td>Sustituir [5.10] en $T=T_0\sqrt{1+y'^2}$ y usar $1+\operatorname{sh}^2=\operatorname{ch}^2$.</td></tr>
+<tr><td>$s=\dfrac{T_0}{p}\operatorname{sh}\dfrac{px}{T_0}$ y $T^2=T_0^2+(p\,s)^2$</td><td>Integrar $ds=\operatorname{ch}\frac{px}{T_0}dx$ desde el vértice; la componente vertical es el peso del arco.</td></tr>
+<tr><td>Puente colgante $y=\dfrac{q}{2T_0}x^2$ [5.12]-[5.14]</td><td>Ecuación maestra con $q_x=q$; integrar dos veces con $y'(0)=y(0)=0$.</td></tr>
+<tr><td>$T-U=\text{cte}$ (§5.5)</td><td>La ecuación tangencial de [5.4] con $F_t\,ds=-dU$ si $\vec F=-\overrightarrow{\text{grad}}\,U$.</td></tr>
+<tr><td>Hilo sobre superficie lisa sin carga: $T$ constante, $\vec n\parallel\vec N$, $N=T/\rho$ (§5.8)</td><td>[5.15] con $\vec F=\vec 0$: $\vec N\perp\vec t$ da $dT=0$, y $\frac T\rho\vec n+\vec N=\vec 0$.</td></tr>
+</table>
+<p class="donde"><b>Símbolos:</b> $\vec T=T\vec t$ tensión (tangente); $\vec F$ carga por unidad de longitud; $s$ arco; $\rho$ radio de curvatura; $T_0$ tensión en el punto más bajo; $p$ peso por unidad de longitud; $q$ carga por unidad de abscisa; $y'=dy/dx$; $U$ potencial por unidad de longitud; $\mu$ coeficiente de rozamiento; $\alpha$ ángulo abrazado, en radianes.</p>
+
+<h3>Qué cae en examen</h3>
+<p><b>Sí hay exámenes catalogados.</b> El tema aparece con 30 de las 165 preguntas catalogadas, en 29 de los 55 exámenes (en Junio 2023, 2ª semana, cayó dos veces: teoría en P-1 y problema en P-3): 16 problemas (3,5 puntos) y 14 preguntas de teoría (3 puntos, y 3,5 en una). Problemas: <b>(1)</b> el <b>cable homogéneo entre dos puntos a igual altura</b> (catenaria desde [5.2], X1) en cuatro convocatorias <span class="src" data-l="X" data-ref="Examen Junio 2010 (2ª semana) P-2">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2015 (1ª semana) P-2">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2019 (ordinaria) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2023 (2ª semana) P-3">X</span>; <b>(2)</b> el <b>hilo sin peso con carga constante perpendicular</b> (X2, ejercicio 5.3 del libro) en dos <span class="src" data-l="X" data-ref="Examen Septiembre 2013 (reserva) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2014 (1ª semana) P-3">X</span>; <b>(3)</b> la <b>figura semicircular y la ley del peso</b> (X3) <span class="src" data-l="X" data-ref="Examen Junio 2012 (2ª semana) P-2">X</span>; <b>(4)</b> el <b>cable con forma de coseno y la ley de carga</b> (X4) <span class="src" data-l="X" data-ref="Examen Septiembre 2015 (ordinaria) P-3">X</span>; <b>(5)</b> el <b>cable de sección proporcional a la tensión</b> (X5, ejercicio 5.2 del libro) en cuatro <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (ordinaria) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2016 (reserva) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2022 (ordinaria) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2026 (2ª semana) P-2">X</span>; <b>(6)</b> el <b>hilo con tensión igual a su peso en los amarres</b> (X6) en tres <span class="src" data-l="X" data-ref="Examen Septiembre 2010 (reserva) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2018 (reserva) P-3">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2022 (1ª semana) P-3">X</span>; <b>(7)</b> el <b>hilo apoyado en un plano inclinado liso</b> (X7) <span class="src" data-l="X" data-ref="Examen Junio 2016 (1ª semana) P-3">X</span>. Teoría: la <b>ecuación fundamental</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2011 (ordinaria) P-1">X</span>; las <b>ecuaciones intrínsecas</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2013 (ordinaria) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2017 (1ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2018 (2ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2024 (1ª semana) P-1">X</span>; las <b>integrales generales</b> <span class="src" data-l="X" data-ref="Examen Junio 2014 (2ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2017 (ordinaria) P-1">X</span>; la <b>catenaria</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2012 (ordinaria) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2015 (reserva) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2016 (2ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2024 (2ª semana) P-1">X</span>; el <b>hilo sobre superficie con rozamiento</b> <span class="src" data-l="X" data-ref="Examen Junio 2023 (2ª semana) P-1">X</span> y <b>sin rozamiento</b> <span class="src" data-l="X" data-ref="Examen Junio 2025 (2ª semana) P-1">X</span>. En varias preguntas el enunciado pide dibujo y diagrama del cuerpo libre.</p>
+
+<h3>Elige tu ruta</h3>
+<div class="rutas">
+  <div><b>Ruta rápida</b><br>Esta página + lo marcado <span class="prio p1">🔴 imprescindible</span> (secciones 1, 3, 4, 6, 8 y 9) + los siete problemas de examen real X1 a X7 del «Núcleo» + el P4 y el P5 de «Práctica» (los dos ejemplos propios de superficie con y sin rozamiento, que han caído como teoría).</div>
+  <div><b>Ruta completa</b><br>Todo lo anterior + <span class="prio p2">🟡 conveniente</span> (secciones 2, 5 y 7) + E5 + el resto de «Práctica» + «Encuentra el error».</div>
+  <div><b>Repaso final</b><br>Chuleta, errores frecuentes, lista de comprobación y los ejercicios del Núcleo sin mirar la solución.</div>
+</div>
+<div class="leyprio"><span><span class="prio p1">🔴 imprescindible</span> cae o hace falta para resolver lo que cae</span><span><span class="prio p2">🟡 conveniente</span> refuerza, aparece en el libro</span><span><span class="prio p3">⚪ extra</span> cultura, no suele pedirse</span></div>
+<p>La guía destaca la estática de hilos y el tema ha caído en 29 de los 55 exámenes catalogados, con 30 preguntas: 16 problemas y 14 de teoría (Junio 2023, 2ª semana, trae una de cada). <b>El tema no tiene nada ⚪ en la teoría</b>: casi todo es 🔴 o 🟡.</p>
+</section>
+<section id="decide" aria-labelledby="decide-t">
+<h2 id="decide-t" style="margin-top:1.4em"><span class="n">¿?</span>¿Qué tipo de problema es? <span class="prio p1">🔴</span> <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U §5.1-5.9 y en los ejercicios de este tema">P</span></h2>
+<p>Lee el enunciado, busca la pista en la primera columna y ve directo al método y al ejercicio modelo.</p>
+<table class="decide">
+<tr><th>Si el enunciado dice…</th><th>Haz esto</th><th>Ejercicio modelo</th></tr>
+<tr><td>«Cable homogéneo» de peso $p$, «suspendido de dos puntos a igual altura», tensión en el punto más bajo $T_0$</td><td>$T\,dx/ds=T_0$ y $d(T_0y')=p\,ds$; separa variables; catenaria y $T=T_0\operatorname{ch}$.</td><td><a href="#x1">X1</a></td></tr>
+<tr><td>Carga «perpendicular al hilo en todos sus puntos», «peso despreciable»</td><td>Intrínsecas: $T$ constante y $\rho=T_0/q$; arco de circunferencia.</td><td><a href="#x2">X2</a></td></tr>
+<tr><td>«La figura de equilibrio es una circunferencia (o una curva dada)»: piden la ley de la carga</td><td>Problema inverso: $T=T_0\,ds/dx$ y la carga de una segunda ecuación.</td><td><a href="#x3">X3</a>, <a href="#x4">X4</a></td></tr>
+<tr><td>«Sección proporcional a la tensión» (peso que depende de $T$)</td><td>Sustituye $T=T_0\,ds/dx$ también en el peso y separa variables: $\operatorname{arctg}y'=Kx$.</td><td><a href="#x5">X5</a></td></tr>
+<tr><td>«Tensiones en los amarres iguales al peso del hilo», ángulos y relación entre longitud y vano</td><td>Equilibrio del hilo entero (ángulo y $T_0$); después la catenaria en el amarre.</td><td><a href="#x6">X6</a></td></tr>
+<tr><td>Hilo «apoyado en parte» sobre un plano inclinado liso</td><td>Solidificación: proyecta según el plano; trozo apoyado recto; componente horizontal constante en el que cuelga.</td><td><a href="#x7">X7</a></td></tr>
+<tr><td>«Puente colgante», carga «repartida horizontalmente», apoyos a distinta altura</td><td>Parábola $y=qx^2/(2T_0)$; los apoyos en la curva y $a+b=l$.</td><td><a href="#e5">E5</a></td></tr>
+<tr><td>Carga que depende de una coordenada («atraído por un plano», «fuerza centrífuga»)</td><td>$T-U=\text{cte}$ para la tensión; ecuación de primer orden para la figura. Ejes que giran: añade la centrífuga.</td><td><a href="#e1">E1</a>, <a href="#e4">E4</a></td></tr>
+<tr><td>Cargas puntuales colgadas, «polígono funicular»</td><td>Componente horizontal constante; la vertical salta en cada nudo.</td><td><a href="#p1">P1</a></td></tr>
+<tr><td>Hilo sobre polea o superficie lisa, «radio de curvatura», «reacción por metro»</td><td>[5.4] y [5.15]: $T$ constante, $N=T/\rho$; geodésica.</td><td><a href="#p2">P2</a>, <a href="#p5">P5</a></td></tr>
+<tr><td>Cable con números: flecha, longitud, tensión máxima, «compara con la parábola»</td><td>$a=T_0/p$ y $u=px/T_0$; todo es $\operatorname{sh}u$ y $\operatorname{ch}u$.</td><td><a href="#p3">P3</a></td></tr>
+<tr><td>Cuerda enrollada en un cilindro con rozamiento, «fuerza mínima»</td><td>$T_{\text{mayor}}=T_{\text{menor}}\,e^{\mu\Delta\alpha}$, con $\Delta\alpha$ en radianes y el lado correcto.</td><td><a href="#p4">P4</a></td></tr>
+</table>
+</section>
+<h2 id="s1"><span class="n">1</span>Qué es un hilo y principio de solidificación <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §5.1, p. 205">U p.205</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> Un cable de teleférico cuelga entre dos torres. Si lo cortas en un punto y quieres que cada trozo siga igual de quieto, ¿qué fuerza tienes que poner en el corte, y en qué dirección? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box intu"><span class="h">Antes de empezar: las matemáticas que vas a usar</span>
+<p><b>Derivada de un vector respecto al arco.</b> Si $\vec r(s)$ es la posición de un punto del hilo y $s$ el arco, $\vec t=d\vec r/ds$ es el vector unitario tangente, con $ds=\sqrt{dx^2+dy^2+dz^2}$ y, en el plano, $ds=\sqrt{1+y'^2}\,dx$. La fórmula de Frénet $d\vec t/ds=\vec n/\rho$ da el radio de curvatura $\rho$ (tema 1).</p>
+<p><b>Funciones hiperbólicas.</b> $\operatorname{ch}u=\tfrac12(e^u+e^{-u})$, $\operatorname{sh}u=\tfrac12(e^u-e^{-u})$, con $\operatorname{ch}^2u-\operatorname{sh}^2u=1$, $(\operatorname{sh}u)'=\operatorname{ch}u$, $(\operatorname{ch}u)'=\operatorname{sh}u$ y $\operatorname{argsh}u=\ln\left(u+\sqrt{u^2+1}\right)$, que es la integral de $1/\sqrt{1+u^2}$.</p>
+<p><b>Ecuaciones diferenciales de variables separables</b> y constantes de integración fijadas con condiciones en un punto. <b>Equilibrio de fuerzas</b> de un sólido: $\sum\vec F=\vec 0$ (el equilibrio con momentos es el tema 7).</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<div class="box def"><span class="h">Hilo, tensión y la regla del corte</span>
+<p>Un <b>hilo</b> es un cuerpo con una dimensión mucho mayor que las otras dos, <b>perfectamente flexible</b> (no resiste flexión) e <b>inextensible</b>. Como no resiste esfuerzos transversales, la fuerza que una parte del hilo hace sobre la otra a través de una sección es siempre <b>tangente</b> al hilo: es la <b>tensión</b> $\vec T=T\,\vec t$, con $T\gt0$ (un hilo no trabaja a compresión) y $\vec t$ el vector unitario tangente.</p>
+<p><b>Regla del corte.</b> Si cortas el hilo con una sección imaginaria, la porción 1 tira de la 2 con $\vec T$ y la 2 de la 1 con $-\vec T$ (acción y reacción). Con un sentido de $s$ elegido, $\vec T$ es la fuerza que la parte de $s$ creciente hace sobre la de $s$ decreciente.</p>
+  <span class="src" data-l="U" data-ref="U §5.1, p. 205">U p.205</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/tension-seccion.svg">
+<div class="figph" role="img" aria-label="Hilo cortado por una sección ideal: cada porción tira de la otra con una tensión tangente al hilo, igual y de sentido contrario" style="aspect-ratio:330/168"></div>
+<figcaption>Se corta el hilo con una <b>sección ideal</b> en $P$ (se han separado las dos porciones para ver las flechas). Cada porción tira de la otra con una fuerza <b>tangente</b> al hilo (si tuviera componente normal, el hilo se doblaría). En la sección cortada las dos fuerzas tienen la <b>misma dirección</b>, la tangente en $P$, y sentidos opuestos: sobre la porción 1 actúa $\vec T$ y sobre la 2 actúa $-\vec T$ (acción y reacción). La tensión, como escalar, solo tiene signo una vez fijado un sentido sobre el hilo. <span class="src" data-l="P" data-ref="Diagrama propio (U §5.1, pp. 205-206)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Principio de solidificación</span>
+<p>Un hilo en equilibrio puede considerarse como un <b>sólido rígido</b> con la forma que tiene en el equilibrio: sobre él, o sobre <b>cualquier trozo</b> de él, valen las condiciones de equilibrio de los sólidos ($\sum\vec F=\vec 0$ y $\sum\vec M=\vec 0$), siempre que en los extremos del trozo se pongan las tensiones de los cortes.</p>
+<p><b>Ejemplo mínimo:</b> un hilo de peso total $20$ N cuelga verticalmente con una carga de $30$ N en su extremo inferior. Cortado por la mitad, el trozo inferior pesa $10$ N más la carga: la tensión en el punto medio es $T=10+30=40$ N.</p>
+  <span class="src" data-l="U" data-ref="U §5.1, p. 205">U p.205</span></div>
+<div class="box warn"><span class="h">Error típico: usar el principio para hallar la forma</span>
+<p>La solidificación da <b>condiciones necesarias</b> (ángulos, tensiones en los apoyos, reacciones), pero no determina la forma: un hilo solidificado con otra forma cumpliría las mismas ecuaciones globales. Para la figura de equilibrio hace falta la ecuación del elemento $ds$ (§5.3). Y si cortas el hilo, no olvides poner la tensión en el corte.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Por qué la tensión de un hilo es siempre tangente a él?<details><summary>Ver respuesta</summary>Porque el hilo es perfectamente flexible y no resiste esfuerzos transversales: cualquier componente perpendicular produciría un cambio de forma, no equilibrio.</details></li>
+<li>Un hilo vertical de peso total $20$ N cuelga con una carga de $30$ N en el extremo inferior. ¿Cuánto vale la tensión en el extremo superior?<details><summary>Ver respuesta</summary>$T=20+30=50$ N (principio de solidificación sobre todo el hilo).</details></li>
+<li>¿Puede ser $T\lt0$ en un hilo?<details><summary>Ver respuesta</summary>No: el hilo no trabaja a compresión.</details></li>
+</ol>
+</details>
+
+<h2 id="s2"><span class="n">2</span>Hilo con cargas puntuales: polígono funicular <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §5.2, pp. 206-208">U p.206</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> Cuelgas una cuerda de dos clavos y le atas tres pesas. ¿Qué forma toma? ¿Es lo mismo la tensión en el tramo junto al clavo que en el tramo entre las pesas? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Polígono funicular</span>
+<p>Si sobre el hilo actúan cargas <b>concentradas</b> $\vec F_i$ (colgadas de nudos), el hilo está formado por <b>tramos rectos</b>: el <b>polígono funicular</b>. En cada nudo concurren la carga y las dos tensiones, y el equilibrio del nudo es</p>
+$$\vec F_i+\vec T_{i-1}+\vec T_i=\vec 0$$
+<p>Tres fuerzas que se equilibran en un nudo están en un plano. Por eso, si <b>las cargas están contenidas en un plano</b>, la figura de equilibrio también lo está (U p. 206): cada nudo añade un tramo en el mismo plano. U destaca dos casos (p. 207). <b>a) Cargas concurrentes</b> (todas pasan por un punto): la figura es plana, en el plano que fija el primer nudo. <b>b) Cargas paralelas a una dirección:</b> la figura es plana y la proyección de la tensión sobre una dirección perpendicular a las cargas es la <b>misma en todos los tramos</b> (la componente horizontal $H$, si las cargas son verticales).</p>
+<p><b>Ejemplo mínimo:</b> hilo entre $A(0,0)$ y $E(8,0)$ con cargas de $10$, $20$ y $30$ N en $x=2,4,6$ m y $H=40$ N: la componente vertical vale $25,\,15,\,-5,\,-35$ N en los cuatro tramos (salta $10$, $20$ y $30$ N al pasar cada nudo) y las pendientes valen esas cifras entre $40$ (ejercicio P1).</p>
+  <span class="src" data-l="U" data-ref="U §5.2, pp. 206-208">U p.206</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/poligono-funicular.svg">
+<div class="figph" role="img" aria-label="Hilo con tres cargas puntuales verticales y su polígono de fuerzas con polo" style="aspect-ratio:330/172"></div>
+<figcaption>Izquierda: hilo sometido a tres fuerzas verticales concentradas $\vec F_1,\vec F_2,\vec F_3$ (polígono funicular, no está a escala). En cada nudo $\vec F_i+\vec T_{i-1}+\vec T_i=\vec 0$. Derecha: polígono de fuerzas; las fuerzas se apilan y desde un polo $O$ los rayos $T_1,\dots,T_4$ son paralelos a los lados del hilo. Todos los rayos tienen la <b>misma componente horizontal</b> $H$ (distancia del polo a la recta de las cargas): lo que cambia de un lado a otro es la componente vertical. <span class="src" data-l="P" data-ref="Diagrama propio (U §5.2, pp. 206-208, figs. 5.2 y 5.4)">P</span></figcaption>
+</figure>
+<div class="box warn"><span class="h">Error típico: creer que la tensión es la misma en todos los tramos</span>
+<p>Solo es igual la componente perpendicular a las cargas ($H$). La tensión $T=\sqrt{H^2+V^2}$ cambia de tramo en tramo, porque la componente vertical $V$ salta en cada nudo lo que vale la carga. En el ejemplo, $47{,}2$, $42{,}7$, $40{,}3$ y $53{,}2$ N.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Qué es el polígono funicular?<details><summary>Ver respuesta</summary>La figura de equilibrio (tramos rectos) de un hilo con cargas puntuales colgadas de nudos.</details></li>
+<li>Con $H=80$ N en vez de $40$ N en el ejemplo anterior, ¿qué cambia?<details><summary>Ver respuesta</summary>Las componentes verticales no cambian (valen $25,15,-5,-35$ N); las pendientes se reducen a la mitad y los nudos bajan $0{,}625$, $1{,}0$ y $0{,}875$ m.</details></li>
+<li>Cuando las cargas son todas verticales, ¿qué componente de la tensión es constante?<details><summary>Ver respuesta</summary>La horizontal.</details></li>
+</ol>
+</details>
+
+<h2 id="s3"><span class="n">3</span>Ecuación fundamental del equilibrio de hilos <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §5.3, pp. 208-210">U p.208</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> Si miras solo un trocito minúsculo de una cadena colgada, ¿cuántas fuerzas actúan sobre él? ¿Qué relación guardan entre sí? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Ecuación fundamental [5.1]</span>
+<p>Se aísla un elemento $ds$ del hilo. Actúan $-\vec T$ en un extremo, $\vec T+d\vec T$ en el otro y la fuerza exterior $\vec F\,ds$, con $\vec F$ <b>por unidad de longitud</b>. En equilibrio la suma es nula:</p>
+$$d\vec T+\vec F\,ds=\vec 0\qquad[5.1]$$
+<p class="sale"><b>Sale de:</b> $-\vec T+(\vec T+d\vec T)+\vec F\,ds=\vec 0$, el equilibrio de un punto material (el elemento).</p>
+<p><b>Ejemplo mínimo:</b> hilo pesado, $\vec F=-p\,\vec j$ (el peso de $ds$ es $p\,ds$): $d\vec T=p\,ds\,\vec j$, la tensión crece hacia arriba.</p>
+  <span class="src" data-l="U" data-ref="U §5.3, pp. 208-209">U p.208</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/elemento-ds.svg">
+<div class="figph" role="img" aria-label="Elemento ds de hilo con las tensiones en sus extremos y la fuerza exterior, y su triángulo de fuerzas" style="aspect-ratio:330/152"></div>
+<figcaption>Elemento $ds$ de hilo, con un sentido ya elegido sobre él. En el extremo inicial el resto del hilo tira con $-\vec T$ y en el final con $\vec T+d\vec T$, las dos <b>según la tangente</b>; además actúa la fuerza exterior $\vec F\,ds$ ($\vec F$ es la fuerza <i>por unidad de longitud</i>). Equilibrio: $-\vec T+(\vec T+d\vec T)+\vec F\,ds=\vec 0$, es decir, el triángulo de la derecha se cierra. Los ángulos y el cambio $dT$ están exagerados. <span class="src" data-l="P" data-ref="Diagrama propio de la fig. 5.5 de U (p. 208)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">En cartesianas [5.2]</span>
+<p>Con $\vec T=T\,\vec t=T\,\dfrac{d\vec r}{ds}$ (los cosenos directores de la tangente son $dx/ds$, $dy/ds$, $dz/ds$), la proyección de [5.1] sobre los ejes da</p>
+$$d\!\left(T\frac{dx}{ds}\right)+F_x\,ds=0,\qquad d\!\left(T\frac{dy}{ds}\right)+F_y\,ds=0,\qquad d\!\left(T\frac{dz}{ds}\right)+F_z\,ds=0\qquad[5.2]$$
+<p class="sale"><b>Sale de:</b> [5.1] proyectada sobre los ejes, con $\vec T=T\,(dx/ds\ \vec i+dy/ds\ \vec j+dz/ds\ \vec k)$ y $\vec F=F_x\vec i+F_y\vec j+F_z\vec k$.</p>
+<p><b>Dos consecuencias que se usan siempre.</b> (a) Si una componente de la carga es nula, por ejemplo $F_x=0$, entonces $T\,dx/ds$ es <b>constante</b>: se conserva la componente de la tensión en esa dirección. (b) Si dos componentes son nulas, los cocientes de las constantes dan que la figura está en un <b>plano</b> (con cargas verticales, un plano vertical).</p>
+<p><b>Ejemplo mínimo:</b> con el peso, $F_x=0$: $T\,dx/ds=T_0$, la componente horizontal de la tensión no cambia a lo largo del hilo.</p>
+  <span class="src" data-l="U" data-ref="U §5.3, p. 209">U p.209</span></div>
+<div class="box thm"><span class="h">Integrales generales (hilo sometido a un sistema continuo de fuerzas)</span>
+<p>Es el título de U §5.3. Se estudia un hilo con un sentido fijado y su elemento $ds$. El razonamiento va así:</p>
+<ol><li><b>Elemento $ds$:</b> $-\vec T$ y $\vec T+d\vec T$ (tangentes, porque el hilo es perfectamente flexible) y $\vec F\,ds$. Equilibrio: [5.1].</li><li><b>Cosenos directores</b> de la tangente, $\cos\alpha=dx/ds$, $\cos\beta=dy/ds$, $\cos\gamma=dz/ds$: $\vec T=T\left(\frac{dx}{ds}\vec i+\frac{dy}{ds}\vec j+\frac{dz}{ds}\vec k\right)$. Sustituido en [5.1] da las tres ecuaciones [5.2].</li><li><b>Solución general.</b> [5.2] es un sistema de tres ecuaciones diferenciales de segundo orden: su solución general tiene <b>seis constantes</b>, $x=x(s,C_1,\dots,C_6)$, y lo mismo para $y$, $z$ y $T$.</li><li><b>Condiciones de contorno.</b> Las seis constantes se fijan con las condiciones del problema, por ejemplo los puntos donde están sujetos los extremos del hilo.</li></ol>
+<p><b>Después</b> se buscan casos que simplifican: una componente nula de la carga da una <b>integral primera</b> ($T\,dx/ds=\text{cte}$, y con dos componentes nulas la figura es plana); una carga con potencial da $T-U=\text{cte}$ (§5.5); y el peso da la catenaria (§5.6).</p>
+<p><b>Ejemplo mínimo:</b> hilo pesado con $OY$ vertical: $F_x=F_z=0$ ⇒ $T\,dx/ds=a$ y $T\,dz/ds=b$ son dos de las integrales primeras, y las otras constantes se fijan con el punto más bajo.</p>
+  <span class="src" data-l="U" data-ref="U §5.3, pp. 208-210">U p.208</span></div>
+<div class="box warn"><span class="h">Error típico: mezclar «por unidad de longitud» y «por unidad de abscisa»</span>
+<p>En [5.1] $\vec F$ va por unidad de <b>longitud de hilo</b> ($\vec F\,ds$). Si la carga está repartida por unidad de abscisa (un puente colgante), el elemento recibe $q\,dx$, no $q\,ds$. Cambia la figura: parábola en vez de catenaria.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Escribe [5.1] y di qué es $\vec F$.<details><summary>Ver respuesta</summary>$d\vec T+\vec F\,ds=\vec0$; $\vec F$ es la fuerza exterior por unidad de longitud de hilo.</details></li>
+<li>Si la carga no tiene componente según $OX$, ¿qué se conserva?<details><summary>Ver respuesta</summary>$T\,dx/ds$, la componente de la tensión según $OX$.</details></li>
+<li>¿Qué fuerzas actúan sobre el elemento $ds$?<details><summary>Ver respuesta</summary>$-\vec T$, $\vec T+d\vec T$ y $\vec F\,ds$.</details></li>
+<li>La solución general de [5.2], ¿cuántas constantes tiene y cómo se fijan?<details><summary>Ver respuesta</summary>Seis (tres ecuaciones de segundo orden); se fijan con condiciones de contorno, por ejemplo la posición de los extremos del hilo.</details></li>
+</ol>
+</details>
+
+<h2 id="s4"><span class="n">4</span>Ecuaciones intrínsecas <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §5.4, pp. 210-211">U p.210</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> Un cable sin peso pasa por una polea sin rozamiento. ¿Cambia la tensión del cable al pasar por la polea? ¿Y qué empuja el cable sobre la polea? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Ecuaciones intrínsecas [5.4]</span>
+<p>Se proyecta [5.1] sobre el triedro de Frénet del hilo ($\vec t$ tangente, $\vec n$ hacia el centro de curvatura, $\vec b$ binormal):</p>
+$$dT+F_t\,ds=0,\qquad\frac{T}{\rho}+F_n=0,\qquad F_b=0\qquad[5.4]$$
+<p class="sale"><b>Sale de:</b> $\vec T=T\vec t$ ⇒ $d\vec T=dT\,\vec t+T\,d\vec t$, y $d\vec t=\dfrac{ds}{\rho}\vec n$ (Frénet). Sustituyendo en [5.1] y separando las tres direcciones.</p>
+<p><b>Lectura.</b> La tensión solo cambia si hay carga tangente. La normal liga la curvatura con la carga: $F_n=-T/\rho$ es siempre negativa (la carga empuja hacia el lado convexo). Y $F_b=0$: la carga está en el plano osculador en cada punto. Esto no obliga a que el hilo sea plano (una hélice tensa sobre un cilindro liso también lo cumple); es plano, por ejemplo, si todas las cargas son paralelas a una dirección fija.</p>
+<p><b>Ejemplo mínimo:</b> cuerda sin peso sobre media polea lisa de radio $0{,}2$ m con $T=60$ N: $F_t=0$ ⇒ $T$ constante, y $N=T/\rho=300$ N/m de la polea sobre la cuerda (ejercicio P2).</p>
+  <span class="src" data-l="U" data-ref="U §5.4, pp. 210-211">U p.210</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/triedro-frenet.svg">
+<div class="figph" role="img" aria-label="Triedro intrínseco del hilo: tangente t, normal n hacia el centro de curvatura, binormal b y la fuerza exterior F" style="aspect-ratio:330/206"></div>
+<figcaption>Triedro de Frénet en un punto $P$ del hilo: $\vec t$ tangente (en el sentido de $s$ creciente), $\vec n$ <b>hacia el centro de curvatura</b> $C$ a distancia $\rho$, $\vec b=\vec t\wedge\vec n$ perpendicular al plano del dibujo (sale hacia ti). La fuerza exterior por unidad de longitud $\vec F$ se descompone en $F_t$, $F_n$ y $F_b$. Para el equilibrio, $T/\rho+F_n=0$: con $T\gt0$ resulta $F_n\lt0$, es decir, la carga debe empujar hacia el lado <b>convexo</b> (como en el dibujo) y no puede tener componente binormal ($F_b=0$: la carga está en el plano osculador en cada punto; eso no obliga a que el hilo sea plano). <span class="src" data-l="P" data-ref="Diagrama propio (U §5.4, pp. 210-211)">P</span></figcaption>
+</figure>
+<div class="box tip"><span class="h">Cuándo usar las intrínsecas</span>
+<p>Cuando el enunciado habla de la carga <b>normal</b> o <b>tangente</b> al hilo, o de un radio de curvatura (carga perpendicular constante, hilo sobre una polea, figura conocida y carga desconocida). Con cargas verticales y figura incógnita, [5.2] cartesianas es más cómoda.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<div class="box warn"><span class="h">Error típico: el signo de $F_n$</span>
+<p>$\vec n$ apunta al centro de curvatura, y la carga que equilibra la curvatura va <b>al lado contrario</b>: $F_n$ es negativa. Poner $F_n=+q$ da $\rho=-T/q$, sin sentido. Otro fallo: olvidar que solo la componente normal de la carga equilibra la curvatura (por eso en una semicircunferencia pesada $T/r=p\cos\varphi$, no $T/r=p$).</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Una carga constante $q$ perpendicular al hilo actúa en todos sus puntos. ¿Cómo es $T$ y cuánto vale $\rho$?<details><summary>Ver respuesta</summary>$dT=0$ ⇒ $T$ constante; $T/\rho-q=0$ ⇒ $\rho=T/q$ constante: arco de circunferencia.</details></li>
+<li>Una cuerda sin peso abraza una polea lisa de radio $0{,}5$ m con $T=60$ N. ¿Fuerza por metro sobre la polea?<details><summary>Ver respuesta</summary>$N=T/\rho=60/0{,}5=120$ N/m.</details></li>
+<li>¿Qué significa $F_b=0$?<details><summary>Ver respuesta</summary>Que la carga está en el plano osculador (el de $\vec t$ y $\vec n$).</details></li>
+</ol>
+</details>
+
+<h2 id="s5"><span class="n">5</span>Fuerzas que derivan de un potencial <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §5.5, pp. 211-212">U p.211</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> Un hilo cuelga bajo su peso. ¿Dónde está más tenso, arriba o abajo? ¿Cuánto más? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Integral $T-U=\text{cte}$</span>
+<p>Si la carga deriva de un potencial por unidad de longitud, $\vec F=-\overrightarrow{\text{grad}}\,U$, entonces</p>
+$$dT-dU=0\ \Longrightarrow\ T-U=\text{cte}$$
+<p class="sale"><b>Sale de:</b> la ecuación tangencial de [5.4], $dT+F_t\,ds=0$, con $F_t\,ds=\vec F\cdot d\vec r=-\overrightarrow{\text{grad}}\,U\cdot d\vec r=-dU$.</p>
+<p><b>Qué dice.</b> Los puntos del hilo que tienen el mismo potencial tienen la misma tensión, y la diferencia de potencial entre dos puntos da la diferencia de tensión (U p. 212). Por ejemplo, en un hilo pesado dos puntos a la misma altura tienen la misma tensión.</p>
+<p><b>Ejemplo mínimo:</b> el peso, $U=p\,y$ ($y$ hacia arriba): $T-p\,y=\text{cte}$. Si $T_0$ es la tensión en el punto más bajo ($y=y_0$), $T=T_0+p\,(y-y_0)$: la tensión crece con la altura, como $p$ por el desnivel. Con el origen a $T_0/p$ por debajo del punto más bajo, $T=p\,y$.</p>
+  <span class="src" data-l="U" data-ref="U §5.5, pp. 211-212">U p.211</span></div>
+<div class="box tip"><span class="h">Para qué sirve</span>
+<p>Da <b>la tensión sin integrar la figura</b>. En el ejercicio E1 (carga $k/z^2$ hacia un plano) $U=-k/z$ y $T=T_0+k/z_0-k/z$; después se iguala a $T_0\sqrt{1+z'^2}$ para hallar la forma.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<div class="box warn"><span class="h">Error típico: el signo de $U$</span>
+<p>$\vec F=-\overrightarrow{\text{grad}}\,U$ y el resultado es $dT-dU=0$ (no $dT+dU$). Si el potencial lleva el signo contrario, $T$ saldría decreciendo con la altura. Comprueba con el peso: debe dar $T$ creciente hacia arriba.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Un hilo pesado tiene $T_0=100$ N en su punto más bajo y $p=10$ N/m. ¿Cuánto vale $T$ cinco metros más arriba?<details><summary>Ver respuesta</summary>$T=T_0+p\,\Delta y=100+10\cdot5=150$ N.</details></li>
+<li>¿De qué ecuación de [5.4] sale $T-U=\text{cte}$?<details><summary>Ver respuesta</summary>De la tangencial, $dT+F_t\,ds=0$, con $F_t\,ds=-dU$.</details></li>
+</ol>
+</details>
+
+<h2 id="s6"><span class="n">6</span>Hilo pesado: la catenaria <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §5.6, pp. 212-216">U p.212</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> Una cadena colgada de dos puntos no forma una parábola ni un arco de circunferencia. ¿Qué curva crees que forma? Piensa en qué fuerza actúa sobre cada eslabón y hacia dónde. <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Planteamiento con cargas verticales [5.5]-[5.9]</span>
+<p>Hilo homogéneo, peso $p$ por unidad de longitud, ejes con $OY$ vertical hacia arriba: $F_x=F_z=0$, $F_y=-p$. <b>Primero, la figura es plana</b> (U pp. 212-213): de [5.2], $T\,dx/ds=a$ y $T\,dz/ds=b$, y dividiendo, $dz/dx=b/a$, es decir $b\,x-a\,z=c$: un plano vertical. Se trabaja en el plano $OXY$. La ecuación horizontal de [5.2] se integra:</p>
+$$T\frac{dx}{ds}=T_0\qquad[5.8]$$
+<p>[5.8] dice que la componente horizontal de la tensión se conserva; $T_0$ es la tensión en el punto más bajo (allí la tangente es horizontal, $dx=ds$). Entonces $T\,dy/ds=T_0\,y'$ y la ecuación vertical $d(T_0\,y')-p\,ds=0$, con $ds=\sqrt{1+y'^2}\,dx$, queda separable:</p>
+$$\frac{dy'}{\sqrt{1+y'^2}}=\frac{p}{T_0}\,dx\qquad[5.9]$$
+<p class="sale"><b>Sale de:</b> [5.2] con las cargas del peso, y $T=T_0\,ds/dx$ en la segunda.</p>
+  <span class="src" data-l="U" data-ref="U §5.6, pp. 212-215">U p.212</span></div>
+<div class="box thm"><span class="h">La catenaria [5.10] y la tensión [5.11]</span>
+<p>Integrando [5.9] con $y'=0$ en el punto más bajo $V$ ($\operatorname{argsh}y'=\frac{p}{T_0}x$) y una vez más, con el eje $OX$ a la distancia $T_0/p$ por debajo de $V$:</p>
+$$y=\frac{T_0}{p}\operatorname{ch}\frac{p\,x}{T_0}\qquad[5.10]$$
+$$T=T_0\sqrt{1+y'^2}=T_0\operatorname{ch}\frac{p\,x}{T_0}=p\,y\qquad[5.11]$$
+<p>La curva es la <b>catenaria</b>, de <b>parámetro</b> $T_0/p$ (que es también el radio de curvatura en el vértice). La tensión es mínima en $V$ y vale $p\,y$: el peso de una longitud de hilo igual a su ordenada $y$ (U p. 216).</p>
+  <span class="src" data-l="U" data-ref="U §5.6, pp. 215-216">U p.215</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/catenaria.svg">
+<div class="figph" role="img" aria-label="Catenaria: hilo pesado homogéneo con el eje X a la distancia T0/p del punto más bajo, y la tensión en un punto P" style="aspect-ratio:330/214"></div>
+<figcaption>Catenaria $y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{p\,x}{T_0}$ con el eje $OX$ a la distancia $T_0/p$ (el <b>parámetro</b>) bajo el punto más bajo $V$. En $V$ la tangente es horizontal y la tensión es la mínima, $T_0$. En un punto $P$ la componente horizontal sigue siendo $T_0$ y la vertical es el peso del arco $VP$, $p\,s$: la tensión es la hipotenusa, $T^2=T_0^2+(p\,s)^2$, y vale $T=p\,y$. Dibujada con $p\,x/T_0=0{,}8$ en $P$. <span class="src" data-l="P" data-ref="Diagrama propio de la fig. 5.6 de U (p. 215)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Longitud, flecha y tensión en los apoyos (se deducen)</span>
+<p class="sale"><b>Sale de:</b> integrar $ds=\operatorname{ch}\frac{px}{T_0}dx$ desde $V$, y [5.11].</p>
+<ul><li>Arco desde el vértice: $s=\dfrac{T_0}{p}\operatorname{sh}\dfrac{p\,x}{T_0}$; por tanto $T^2=T_0^2+(p\,s)^2$ (componente horizontal $T_0$, vertical el peso $p\,s$ del arco).</li>
+<li>Para apoyos a igual altura con vano $2d$ y longitud $L$: $L=2\,\dfrac{T_0}{p}\operatorname{sh}\dfrac{p\,d}{T_0}$, flecha $f=\dfrac{T_0}{p}\left(\operatorname{ch}\dfrac{p\,d}{T_0}-1\right)$ y $T_A=\sqrt{T_0^2+(pL/2)^2}$.</li></ul>
+<p><b>Ejemplo mínimo</b> (propio): $p=15$ N/m, $T_0=900$ N, vano $60$ m: parámetro $60$ m, $u=px/T_0=0{,}5$ en el apoyo; flecha $7{,}66$ m, longitud $62{,}53$ m y $T_{\max}=1014{,}9$ N (ejercicio P3).</p>
+  <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §5.6, pp. 215-216)">P</span></div>
+<figure class="interactivo" data-escena="catenaria-apoyos" data-params='{"dim":2,"marcas":false}' aria-label="Interactivo: catenaria entre dos apoyos, con la tensión en el vértice y en los apoyos, y comparación con la parábola">
+  <img class="int-static" src="../assets/img/int_catenaria-apoyos.png" alt="Interactivo: catenaria entre dos apoyos, con la tensión en el vértice y en los apoyos, y comparación con la parábola">
+  <figcaption><b>Pruébalo tú:</b> mueve la longitud $L$, la separación $2d$ y el peso $p$. Fíjate en tres cosas. (1) Cuanto <b>más tenso</b> está el hilo (más se acerca $L$ a $2d$), mayor es $T_0$ y menor la flecha. La tensión en el apoyo, $T=T_0\operatorname{ch}u=\sqrt{T_0^2+(pL/2)^2}$, es siempre mayor que $T_0$, pero <b>no crece siempre al tensar</b>: con $p$ y $2d$ fijos, $T$ tiene un <b>mínimo</b> cuando $u\tanh u=1$ ($u\simeq1{,}20$, $L/2d\simeq1{,}26$). Búscalo con el deslizador de $L$: con $p=15$ N/m y $2d=60$ m sale hacia $L\simeq75{,}5$ m, con $T\simeq679$ N. Por debajo de ese $L$ el hilo está tan tenso que manda $T_0$; por encima, cuelga tanto que manda su peso. (2) Con la misma $T_0$, la <b>parábola</b> (a trazos) casi se superpone a la catenaria mientras la flecha sea pequeña frente al vano; se separan cuando el hilo cuelga mucho. (3) Cambiar $p$ solo cambia $T_0=p\,a$ y las tensiones, no la forma del hilo (que solo depende de $L$ y $2d$). Con $p=15$ N/m, $2d=60$ m y $L=62{,}53$ m: parámetro $60$ m, $T_0=900$ N, flecha $7{,}66$ m, $T$ en los apoyos $1014{,}9$ N, y la parábola da $7{,}50$ m y $1006{,}2$ N. Notas: si pones $L\lt2d$ la escena toma $L=2d$ (el hilo no puede ser más corto que el vano), y si las tensiones son muy grandes las dos flechas se reducen juntas, sin perder la proporción. <span class="src" data-l="P" data-ref="Interactivo propio (U §5.6, pp. 212-216, y §5.7, pp. 216-219)">P</span></figcaption>
+</figure>
+<div class="box tip"><span class="h">Si te dan la longitud y el vano</span>
+<p>Con $L$ y $2d$ conocidos, $u=d\,p/T_0$ sale de $\dfrac{\operatorname{sh}u}{u}=\dfrac{L}{2d}$, una ecuación trascendental: se resuelve por tanteo. Si $L$ es casi $2d$ (cable muy tenso), $\operatorname{sh}u/u\simeq1+u^2/6$ da $u\simeq\sqrt{6(L/2d-1)}$. En un examen suele darse $T_0$ o la tensión en el apoyo, que evitan esa ecuación (por ejemplo, X6).</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<div class="box warn"><span class="h">Error típico: poner el peso con $dx$</span>
+<p>El peso de un elemento de hilo es $p\,ds$. Escribir $p\,dx$ da $T_0\,y''=p$, es decir, una parábola: es el puente colgante (§5.7), no el hilo pesado. Otro fallo: olvidar dónde está $OX$; con el origen en $V$ la ecuación es $y=\frac{T_0}{p}\left(\operatorname{ch}\frac{px}{T_0}-1\right)$ y ya no vale $T=p\,y$.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>$p=10$ N/m y $T_0=150$ N. ¿Parámetro de la catenaria y tensión en un punto a $25$ m del eje $OX$ (el $y=25$ m de [5.10])?<details><summary>Ver respuesta</summary>Parámetro $15$ m; $T=p\,y=250$ N.</details></li>
+<li>¿Dónde es mínima la tensión y cuánto vale?<details><summary>Ver respuesta</summary>En el punto más bajo, $T_0$ (componente horizontal constante).</details></li>
+<li>Si aumentas $T_0$ con $p$ y el vano fijos, ¿cómo cambia la flecha?<details><summary>Ver respuesta</summary>Disminuye: el cable está más tenso (el parámetro $T_0/p$ crece).</details></li>
+</ol>
+</details>
+
+<h2 id="s7"><span class="n">7</span>Puente colgante: la parábola <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U §5.7, pp. 216-219">U p.216</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> El tablero de un puente colgante pesa mucho más que los cables. ¿Cuelga el cable como una cadena sola? ¿Dónde está repartido el peso, por metro de cable o por metro de horizontal? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Carga por unidad de abscisa: parábola</span>
+<p>Si la carga vertical está repartida uniformemente por unidad de <b>abscisa</b> (peso del tablero, $q$ por metro de horizontal), el elemento recibe $q\,dx$. Con $T\,dx/ds=T_0$ la ecuación vertical se reduce a</p>
+$$T_0\,y''=q\ \Longrightarrow\ y=\frac{q}{2T_0}\,x^2$$
+<p>con el origen en el punto más bajo. La tensión es $T=T_0\sqrt{1+q^2x^2/T_0^2}$.</p>
+<p class="sale"><b>Sale de:</b> $d(T_0\,y')-q\,dx=0$ (la ecuación vertical de [5.2] con $q\,dx$), integrada dos veces con $y'(0)=0$, $y(0)=0$.</p>
+<p><b>Ejemplo mínimo:</b> apoyos a igual altura con vano $l$ y flecha $f$: $f=\dfrac{q}{2T_0}\left(\dfrac{l}{2}\right)^2$, luego $T_0=\dfrac{q\,l^2}{8f}$. Con $q=20$ kN/m, $l=120$ m y $f=18$ m, $T_0=2000$ kN.</p>
+  <span class="src" data-l="U" data-ref="U §5.7, pp. 216-218">U p.216</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/parabola-puente.svg">
+<div class="figph" role="img" aria-label="Puente colgante: cable en parábola bajo una carga q repartida por unidad de abscisa, comparada con la catenaria" style="aspect-ratio:330/212"></div>
+<figcaption>Puente colgante: el tablero (horizontal) cuelga del cable mediante péndolas y la carga $q$ está repartida por unidad de <b>abscisa</b> (por metro de horizontal, no de cable). Con el origen en el punto más bajo, el cable es la parábola $y=\dfrac{q}{2T_0}x^2$ (trazo continuo). A trazos, la catenaria con el mismo $T_0$ y $p=q$; ambas casi coinciden cerca del vértice y se separan a medida que $q\,x/T_0$ crece. Dibujado con $q\,x/T_0\approx1{,}43$ en los apoyos para que la diferencia se vea. <span class="src" data-l="P" data-ref="Diagrama propio de la fig. 5.7 de U (p. 216) y de §5.7 (pp. 217-219)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Relación con la catenaria</span>
+<p>Con el eje $OX$ a la distancia $T_0/q$ del vértice, la parábola es $y=\dfrac{T_0}{q}\left(1+\dfrac{q^2x^2}{2T_0^2}\right)$. Y la catenaria $\dfrac{T_0}{q}\operatorname{ch}\dfrac{q\,x}{T_0}$ (con $p=q$) se desarrolla, con $u=q\,x/T_0$, como $\operatorname{ch}u=1+\dfrac{u^2}{2}+\dfrac{u^4}{24}+\cdots$: la parábola es su primera aproximación. Vale cuando $u$ es pequeño, es decir, con el cable muy tenso (flecha pequeña frente al vano).</p>
+  <span class="src" data-l="U" data-ref="U §5.7, pp. 218-219">U p.218</span></div>
+<div class="box warn"><span class="h">Error típico: elegir mal entre parábola y catenaria</span>
+<p>El peso <b>propio</b> del cable va por unidad de longitud ($p\,ds$): catenaria. El peso del <b>tablero</b> va por unidad de abscisa ($q\,dx$): parábola. Si el enunciado dice «repartida horizontalmente», es la parábola. Y con apoyos a distinta altura no supongas el punto más bajo a mitad del vano (ejercicio E5).</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Qué figura toma un cable cargado uniformemente por unidad de abscisa?<details><summary>Ver respuesta</summary>Una parábola $y=q\,x^2/(2T_0)$.</details></li>
+<li>$q=20$ kN/m, $l=120$ m, $f=18$ m, apoyos a igual altura. ¿$T_0$?<details><summary>Ver respuesta</summary>$T_0=q\,l^2/(8f)=2000$ kN.</details></li>
+<li>¿Cuándo vale aproximar la catenaria por la parábola?<details><summary>Ver respuesta</summary>Cuando $u=p\,x/T_0$ es pequeño: cable muy tenso, flecha pequeña.</details></li>
+</ol>
+</details>
+
+<h2 id="s8"><span class="n">8</span>Hilo apoyado en una superficie sin rozamiento <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §5.8, pp. 219-221">U p.219</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> Una goma elástica tensa sobre una pelota se acomoda por el camino más corto. ¿Qué dirección tiene la fuerza que la pelota hace sobre la goma? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box thm"><span class="h">Ecuación del hilo sobre una superficie lisa [5.15]</span>
+<p>Sobre el elemento actúa, además de $\vec F\,ds$, la reacción normal de la superficie $\vec N\,ds$ (por unidad de longitud), perpendicular a ella: $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$ si la superficie es $f(x,y,z)=0$. Entonces</p>
+$$d\vec T+(\vec F+\vec N)\,ds=\vec 0\qquad[5.15]$$
+<p class="sale"><b>Sale de:</b> [5.1] con la fuerza total $\vec F+\vec N$. En el triedro intrínseco, con $\theta$ el ángulo de $\vec N$ con $\vec n$ (como en §5.9, sin rozamiento): $dT+F_t\,ds=0$ (la normal a la superficie no tiene componente tangente), $\dfrac{T}{\rho}+F_n+N\cos\theta=0$ y $F_b+N\operatorname{sen}\theta=0$.</p>
+<p><b>En cartesianas</b> (U p. 220), con la superficie $f(x,y,z)=0$ y $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$, [5.15] da tres ecuaciones escalares, la primera</p>
+$$d\!\left(T\frac{dx}{ds}\right)+F_x\,ds+\lambda\,\frac{\partial f}{\partial x}\,ds=0$$
+<p>y las análogas en $y$ y $z$. Con las otras dos,</p>
+$$\left(\frac{dx}{ds}\right)^2+\left(\frac{dy}{ds}\right)^2+\left(\frac{dz}{ds}\right)^2=1,\qquad f(x,y,z)=0$$
+<p>son <b>cinco ecuaciones</b> para las cinco incógnitas $x,\,y,\,z,\,\lambda$ y $T$ en función de $s$.</p>
+  <span class="src" data-l="U" data-ref="U §5.8, pp. 219-220">U p.219</span></div>
+<div class="box thm"><span class="h">Sin fuerzas exteriores: geodésica</span>
+<p>Se supone (U p. 221) que <b>(1)</b> las fuerzas exteriores son despreciables frente a las reacciones normales, <b>(2)</b> no hay rozamiento y <b>(3)</b> el hilo está totalmente apoyado en la superficie. Entonces $\vec F=\vec0$ y, con el hilo tenso: $\vec N\perp\vec t$ ⇒ $dT=0$, <b>$T$ constante</b>; y $\dfrac{T}{\rho}\vec n+\vec N=\vec0$ ⇒ la <b>normal principal del hilo coincide con la normal a la superficie</b>. Las curvas con esa propiedad son las <b>geodésicas</b> (entre puntos próximos, el camino más corto sobre la superficie); la reacción por unidad de longitud vale $N=T/\rho$.</p>
+<p><b>Ejemplo mínimo:</b> sobre un cilindro de radio $R$, una hélice de paso $b$ por radián tiene $\rho=(R^2+b^2)/R$: con $R=0{,}3$ m, $b=0{,}4$ m y $T=50$ N, $\rho=0{,}833$ m y $N=60$ N/m (ejercicio P5).</p>
+  <span class="src" data-l="U" data-ref="U §5.8, pp. 220-221">U p.220</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/hilo-superficie.svg">
+<div class="figph" role="img" aria-label="Hilo tenso sin peso sobre un cilindro liso: la normal principal del hilo coincide con la normal a la superficie" style="aspect-ratio:330/226"></div>
+<figcaption>Hilo apoyado sobre una superficie <b>lisa</b>: en cada elemento actúan $\vec T$, $\vec T+d\vec T$ y la reacción normal $\vec N\,ds$ (perpendicular a la superficie). Si además no hay fuerzas exteriores y el hilo está totalmente apoyado, $dT=0$ y $\dfrac{T}{\rho}\vec n+\vec N=\vec 0$: la normal principal $\vec n$ del hilo (hacia el eje) <b>coincide con la normal a la superficie</b> y el hilo es una <b>geodésica</b>. Aquí, una hélice sobre un cilindro (el hilo es la línea llena por delante y a trazos por detrás); en $P$ la tangente $\vec t$ sube, $\vec n$ apunta al eje y $\vec N$ hacia fuera. <span class="src" data-l="P" data-ref="Diagrama propio de la fig. 5.8 de U (p. 219) y de §5.8 (pp. 220-221)">P</span></figcaption>
+</figure>
+<div class="box warn"><span class="h">Error típico: usar el radio del cilindro como $\rho$</span>
+<p>El radio de curvatura del hilo es el de <i>su</i> curva, no el de la superficie: para una hélice $\rho=(R^2+b^2)/R\gt R$. Solo $\rho=R$ si el hilo describe una sección recta (una circunferencia perpendicular al eje).</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>Hilo sin peso sobre superficie lisa. ¿Qué dicen $T$ y $\vec n$?<details><summary>Ver respuesta</summary>$T$ es constante y $\vec n$ coincide con la normal a la superficie (geodésica).</details></li>
+<li>Hilo sin peso, $T=50$ N, en una circunferencia de radio $0{,}25$ m sobre una superficie lisa. ¿$N$?<details><summary>Ver respuesta</summary>$N=T/\rho=200$ N/m.</details></li>
+</ol>
+</details>
+
+<h2 id="s9"><span class="n">9</span>Hilo apoyado en una superficie con rozamiento <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U §5.9, pp. 222-225">U p.222</span></h2>
+<p class="previa">🎯 <b>Antes de leer:</b> ¿Por qué con dos o tres vueltas de cuerda alrededor de un poste puedes frenar un barco con una mano? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
+<div class="box def"><span class="h">Reacción con rozamiento</span>
+<p>Con rozamiento, la reacción por unidad de longitud es $\vec R=\vec R_N+\vec R_T$: $\vec R_N$ normal a la superficie y $\vec R_T$ en el plano tangente. Se mide con el ángulo $\theta$ que forma la normal $\vec N$ con $\vec n$ (de $\vec n$ hacia $\vec b$) y el ángulo $\varphi$ de $\vec R_T$ con $\vec t$. La ley de Coulomb exige, en reposo, $R_T\le\mu\,R_N$.</p>
+  <span class="src" data-l="U" data-ref="U §5.9, p. 222">U p.222</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/plano-normal-16.svg">
+<div class="figph" role="img" aria-label="Descomposición de la reacción de la superficie con rozamiento en el triedro intrínseco del hilo" style="aspect-ratio:330/142"></div>
+<figcaption>Reacción de la superficie sobre un elemento de hilo, $\vec R\,ds=(\vec R_N+\vec R_T)\,ds$. <b>Izquierda</b>: en el plano normal al hilo $(\vec n,\vec b)$ la normal a la superficie $\vec N$ forma el ángulo $\theta$ con $\vec n$, y la dirección tangente a la superficie $\vec e$ (perpendicular a $\vec N$) forma $\theta$ con $\vec b$. <b>Derecha</b>: en el plano tangente a la superficie $(\vec t,\vec e)$, la componente de rozamiento $\vec R_T$ forma el ángulo $\varphi$ con $\vec t$. Sus componentes según $\vec t$, $\vec n$ y $\vec b$ son las que aparecen en las ecuaciones [5.16]. <span class="src" data-l="P" data-ref="Diagrama propio de la fig. 5.9 de U (p. 222)">P</span></figcaption>
+</figure>
+<div class="box thm"><span class="h">Ecuaciones de equilibrio [5.16]</span>
+<p>Proyectando $d\vec T+(\vec F+\vec R)\,ds=\vec 0$ sobre $\vec t$, $\vec n$ y $\vec b$:</p>
+$$\frac{dT}{ds}+F_t+R_T\cos\varphi=0$$
+$$\frac{T}{\rho}+F_n+R_N\cos\theta-R_T\operatorname{sen}\varphi\operatorname{sen}\theta=0$$
+$$F_b+R_N\operatorname{sen}\theta+R_T\operatorname{sen}\varphi\cos\theta=0\qquad[5.16]$$
+<p class="sale"><b>Sale de:</b> [5.1] con $\vec R$ descompuesta con los ángulos $\theta$ y $\varphi$ de la figura (la dirección tangente a la superficie en el plano normal es perpendicular a $\vec N$).</p>
+  <span class="src" data-l="U" data-ref="U §5.9, p. 222">U p.222</span></div>
+<div class="box thm"><span class="h">Hilo sin peso sobre un cilindro rugoso [5.17]</span>
+<p>Hilo sin fuerzas exteriores sobre un cilindro de sección circular (radio $\rho$), en un plano perpendicular al eje: la normal a la superficie es $-\vec n$ ($\theta=\pi$) y $\vec R_T$ es tangente al hilo ($\varphi=0$). Entonces [5.16] da $R_N=T/\rho$, $\left|dT/ds\right|=R_T\le\mu R_N=\mu\,T/\rho$, y con $ds=\rho\,d\alpha$:</p>
+$$\left|\frac{dT}{T}\right|\le\mu\,d\alpha$$
+<p>En el <b>deslizamiento inminente</b> se tiene la igualdad y, integrando,</p>
+$$T_1=T_0\,e^{\mu(\alpha_1-\alpha_0)}\qquad[5.17]$$
+<p class="sale"><b>Sale de:</b> separar variables en $dT/T=\pm\mu\,d\alpha$. El radio $\rho$ desaparece: solo importa el ángulo abrazado.</p>
+<p>El signo $+$ vale cuando el deslizamiento es en el sentido de $\alpha$ creciente: la tensión <b>mayor está en el lado hacia el que se movería el hilo</b>. Entre las dos tensiones, sin deslizar, solo hay una desigualdad: $T_0\,e^{-\mu\Delta\alpha}\le T_1\le T_0\,e^{\mu\Delta\alpha}$.</p>
+<p><b>Ejemplo mínimo:</b> $\mu=0{,}5$, media vuelta ($\Delta\alpha=\pi$ rad) y $T_0=100$ N: $e^{0{,}5\pi}=4{,}81$, luego se puede equilibrar hasta $T_1=481$ N (ejercicio P4 con otros datos).</p>
+<p><b>Aplicaciones</b> (U p. 225): la tensión crece de forma exponencial muy rápida con el ángulo abrazado, y eso es el fundamento de las transmisiones por correas, las poleas y otros dispositivos de ingeniería.</p>
+  <span class="src" data-l="U" data-ref="U §5.9, pp. 222-225">U p.222</span></div>
+<figure class="fig" data-svg="../assets/figs/t08/cilindro-rozamiento.svg">
+<div class="figph" role="img" aria-label="Hilo que abraza un cilindro rugoso entre A y B con las tensiones T0 y T1 y los ángulos α0 y α1" style="aspect-ratio:330/190"></div>
+<figcaption>Hilo de peso despreciable apoyado con rozamiento sobre una sección circular de radio $\rho$ entre $A$ y $B$. Cada punto del arco se fija por el ángulo $\alpha$ medido desde un radio de referencia (sentido de $\alpha$ creciente = sentido del arco $AB$). En el elemento $ds$ actúan la normal $N\,ds$ (hacia fuera) y el rozamiento $R_T\,ds$ (tangente, <b>contrario al deslizamiento</b>). En el límite de deslizamiento hacia $B$, $T_1=T_0\,e^{\mu(\alpha_1-\alpha_0)}$: la tensión mayor está en el lado hacia el que se movería el hilo. <span class="src" data-l="P" data-ref="Diagrama propio de la fig. 5.10 de U (p. 223)">P</span></figcaption>
+</figure>
+<div class="box warn"><span class="h">Error típico: grados en vez de radianes, o el lado equivocado</span>
+<p>El ángulo abrazado va en <b>radianes</b> ($3/4$ de vuelta $=3\pi/2$). Y no uses [5.17] sin deslizamiento inminente: entonces solo hay una desigualdad. Para decidir qué extremo lleva la tensión mayor, piensa hacia dónde se movería la cuerda. Con varias vueltas el factor crece exponencialmente: con dos vueltas y $\mu=0{,}3$ es $43{,}4$, por eso basta una fuerza pequeña.</p>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
+<ol>
+<li>¿Qué dice [5.17]?<details><summary>Ver respuesta</summary>$T_1=T_0\,e^{\mu(\alpha_1-\alpha_0)}$: en deslizamiento inminente sobre un cilindro, la razón de tensiones depende solo de $\mu$ y del ángulo abrazado.</details></li>
+<li>$\mu=0{,}5$ y media vuelta, $T_0=100$ N. ¿Tensión máxima?<details><summary>Ver respuesta</summary>$100\,e^{0{,}5\pi}\simeq481$ N.</details></li>
+<li>¿Depende de $[5.17]$ el radio del cilindro?<details><summary>Ver respuesta</summary>No: $ds=\rho\,d\alpha$ lo elimina.</details></li>
+</ol>
+</details>
+
+<h2 id="ejercicios"><span class="n">10</span>Ejercicios resueltos</h2>
+<p><b>Los ejercicios X son de examen real.</b> Aquí están los siete problemas que han caído (X1-X7: dieciséis convocatorias, porque la catenaria se repite cuatro veces, el cable de sección proporcional a la tensión otras cuatro, el hilo con tensión igual a su peso tres y la carga perpendicular dos), el ejercicio 5.5 del libro (E5: no ha caído, pero es el único puente colgante con desnivel) cinco ejemplos propios (P1 a P5) para lo que el libro no trabaja con números: polígono funicular, ecuaciones intrínsecas, catenaria numérica, el cilindro con rozamiento y el hilo sobre una superficie lisa; y dos ejercicios del libro de menor prioridad (E1 y E4). Los ejercicios 5.2 y 5.3 del libro son X5 y X2 (mismo enunciado). Como el tema no tiene un solo método, cada ejercicio de examen se resuelve con una herramienta distinta: [5.2] con peso, intrínsecas, problema inverso, peso variable, equilibrio global y equilibrio por trozos. <b>Intenta resolver tú antes de abrir la solución.</b></p>
+<div class="nivel"><b>🔴 Núcleo: 8 ejercicios (7 de examen real), un método distinto cada uno</b><span>Si solo haces esto, ya cubres los tipos de problema que han caído en el tema.</span></div>
+<table class="metodos">
+<tr><th>Ejercicio</th><th>Qué tipo es</th><th>Método que te llevas</th></tr>
+<tr><td><a href="#x1">X1</a> · 4 convoc. · U 5.6</td><td>Cargas verticales: peso por unidad de longitud</td><td>$T\,dx/ds=T_0$ en [5.2] y separar variables: $y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{px}{T_0}$</td></tr>
+<tr><td><a href="#x2">X2</a> · 2 convoc. · U 5.4</td><td>Carga normal al hilo</td><td>Ecuaciones intrínsecas [5.4]: $T=\text{cte}$ y $\rho=T_0/q$</td></tr>
+<tr><td><a href="#x3">X3</a> · 1 convoc. · U 5.4</td><td>Problema inverso: de la figura a la carga</td><td>$T\cos\varphi=T_0$ (horizontal) y $T/\rho=p\cos\varphi$ (normal) con $\rho=r$</td></tr>
+<tr><td><a href="#x4">X4</a> · 1 convoc. · U 5.3</td><td>Problema inverso con números y eje hacia abajo</td><td>Fijar $a$ y $b$ con los puntos y usar $q=-T_0\,y''/\sqrt{1+y'^2}$</td></tr>
+<tr><td><a href="#x5">X5</a> · 4 convoc. · U 5.6</td><td>Peso variable proporcional a $T$</td><td>Peso con $A=kT$, sustituir $T=T_0\,ds/dx$ y separar variables: $\dfrac{dy'}{1+y'^2}=K\,dx$</td></tr>
+<tr><td><a href="#x6">X6</a> · 3 convoc. · U 5.1 y 5.6</td><td>Equilibrio global + catenaria</td><td>Equilibrio de todo el hilo (ángulo), de medio hilo ($T_0$) y catenaria en el amarre (geometría)</td></tr>
+<tr><td><a href="#x7">X7</a> · 1 convoc. · U 5.1 y 5.8</td><td>Hilo en parte apoyado: equilibrio por trozos</td><td>Proyectar según el plano para eliminar $N$; componente horizontal constante en el tramo que cuelga</td></tr>
+<tr><td><a href="#e5">E5</a></td><td>Carga por unidad de abscisa: parábola con desnivel</td><td>$T_0\,y''=q$ da la parábola; los apoyos en la curva y $a+b=l$ fijan $T_0$</td></tr>
+<tr><td><a href="#p1">P1</a></td><td>Cargas discretas: polígono funicular</td><td>Componente horizontal constante; la vertical salta en cada nudo lo que vale la carga</td></tr>
+<tr><td><a href="#p2">P2</a></td><td>Ecuaciones intrínsecas con números</td><td>[5.4]: dos de $T$, $\rho$, $F_n$ determinan la tercera</td></tr>
+<tr><td><a href="#p3">P3</a></td><td>Catenaria numérica frente a parábola</td><td>Calcular $a=T_0/p$ y $u=p\,x/T_0$; todo es $\operatorname{sh}u$ y $\operatorname{ch}u$</td></tr>
+<tr><td><a href="#p4">P4</a></td><td>Hilo sobre cilindro rugoso</td><td>Deslizamiento inminente: $T_{\text{mayor}}=T_{\text{menor}}\,e^{\mu\Delta\alpha}$ [5.17]</td></tr>
+<tr><td><a href="#p5">P5</a></td><td>Hilo sobre superficie lisa: geodésica</td><td>Sin fuerzas exteriores: $T$ constante, $\vec n$ normal a la superficie y $N=T/\rho$</td></tr>
+<tr><td><a href="#e1">E1</a></td><td>Carga que depende de la ordenada: integral $T-U$</td><td>$T-U=\text{cte}$ da $T(z)$; igualarla a $T_0\sqrt{1+z'^2}$ y separar variables</td></tr>
+<tr><td><a href="#e4">E4</a></td><td>Hilo en reposo en ejes que giran</td><td>Añadir la fuerza centrífuga y plantear el equilibrio del trozo hasta el extremo libre ($T=0$)</td></tr>
+</table>
+<details class="sol" id="x1"><summary>X1 — Cable pesado entre dos puntos a igual altura: la catenaria <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2023 (2ª semana) P-3">X</span></summary>
+<p class="enun">Un cable homogéneo, flexible, inextensible y de peso $p$ por unidad de longitud, se encuentra suspendido de dos puntos situados a igual altura. Sabiendo que la tensión en el punto más bajo del hilo es $T_0$, calcular: a) Ecuación de la figura de equilibrio del hilo en coordenadas cartesianas. b) Tensión en un punto cualquiera del hilo. <i>Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.).</i> (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>¿Qué fuerza horizontal actúa sobre el cable? Entonces, ¿qué componente de la tensión se conserva?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Escribe $T$ con $T_0$ y $ds/dx$ y llévalo a la ecuación vertical: queda solo $y'$ y $x$.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>La integral que sale es un argumento de seno hiperbólico.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/x1-planteamiento.svg">
+<div class="figph" role="img" aria-label="Cable suspendido de dos puntos a igual altura con ejes OXY y el elemento ds con su diagrama de fuerzas" style="aspect-ratio:330/226"></div>
+<figcaption>Planteamiento. Cable homogéneo de peso $p$ por unidad de longitud suspendido de $A$ y $B$ (misma altura). Ejes en el plano del cable: $OY$ vertical por el punto más bajo $V$ (eje de simetría), donde la tensión es el dato $T_0$; $OX$ horizontal, a una distancia $T_0/p$ por debajo de $V$ (elección que simplifica la ecuación). A la derecha, el elemento $ds$ con $-\vec T$, $\vec T+d\vec T$ y su peso $p\,ds$. Incógnitas: $y(x)$ y $T(x)$. No está a escala. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$p$ peso por unidad de <b>longitud</b>; $T_0$ tensión en el punto más bajo $V$</li>
+      <li>Suposición: ejes en el plano del hilo, $OY$ vertical hacia arriba por $V$ (eje de simetría, porque los apoyos están a igual altura) y $OX$ horizontal a la distancia $T_0/p$ por debajo de $V$ (se justifica en el paso 7)</li>
+      <li>Incógnitas: $y(x)$ y $T(x)$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $d\vec T+\vec F\,ds=\vec 0$ [5.1] $\Rightarrow$ en cartesianas $d\!\left(T\dfrac{dx}{ds}\right)+F_x\,ds=0$ y $d\!\left(T\dfrac{dy}{ds}\right)+F_y\,ds=0$ [5.2] (U §5.3, p. 209)</li>
+      <li>Base: $ds=\sqrt{1+y'^2}\,dx$ (geometría)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $s$ arco medido sobre el hilo, $y'=dy/dx$; $\vec F$ fuerza exterior por unidad de longitud, aquí el peso, $F_x=0$, $F_y=-p$.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama del cuerpo libre del elemento $ds$.</b> Tres fuerzas: $-\vec T$ en un extremo, $\vec T+d\vec T$ en el otro y el peso $p\,ds$ hacia abajo.</li>
+    <li><b>La figura es plana.</b> Sin fuerzas horizontales, $T\,dx/ds$ y $T\,dz/ds$ son constantes; su cociente $dz/dx$ también, y eso es un plano vertical. Se trabaja en $OXY$.</li>
+    <li><b>Ecuación horizontal</b> de [5.2]:
+      $$d\!\left(T\frac{dx}{ds}\right)=0\ \Rightarrow\ T\frac{dx}{ds}=T_0$$
+      <span class="por">La constante es $T_0$ porque en $V$ la tangente es horizontal, $dx=ds$, y allí la tensión vale $T_0$.</span></li>
+    <li><b>Ecuación vertical.</b> De 3, $T=T_0\,ds/dx$, luego $T\,dy/ds=T_0\,y'$:
+      $$d(T_0\,y')-p\,ds=0$$</li>
+    <li><b>Dejar solo $x$ e $y'$,</b> con $ds=\sqrt{1+y'^2}\,dx$:
+      $$\frac{dy'}{\sqrt{1+y'^2}}=\frac{p}{T_0}\,dx$$</li>
+    <li><b>Primera integral.</b> $\operatorname{argsh}y'=\dfrac{p}{T_0}x+C$, y en $V$ ($x=0$, $y'=0$) $C=0$:
+      $$y'=\operatorname{sh}\frac{p\,x}{T_0}$$</li>
+    <li><b>a) Segunda integral:</b> $y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{px}{T_0}+D$. Se coloca $OX$ a la distancia $T_0/p$ por debajo de $V$, es decir $y(0)=T_0/p$ y $D=0$:
+      $$\mathbf{y=\frac{T_0}{p}\operatorname{ch}\frac{p\,x}{T_0}}$$
+      <span class="por">Es la catenaria, de parámetro $T_0/p$.</span></li>
+    <li><b>b) Tensión.</b> $T=T_0\dfrac{ds}{dx}=T_0\sqrt{1+\operatorname{sh}^2\dfrac{px}{T_0}}$, y como $1+\operatorname{sh}^2=\operatorname{ch}^2$:
+      $$\mathbf{T=T_0\operatorname{ch}\frac{p\,x}{T_0}=p\,y}$$
+      <span class="por">Es mínima en $V$ y máxima en los apoyos; con este origen la tensión es el peso de una longitud de hilo igual a su ordenada $y$ (U p. 216).</span></li>
+    <li><b>Si se conoce la longitud $L$</b> (hay convocatorias que la dan). El arco desde $V$ es $s=\displaystyle\int_0^x\operatorname{ch}\frac{px}{T_0}dx=\frac{T_0}{p}\operatorname{sh}\frac{px}{T_0}$; por simetría, en los extremos $s=L/2$:
+      $$x_{A,B}=\mp\frac{T_0}{p}\operatorname{argsh}\frac{pL}{2T_0},\qquad T_A=T_B=\sqrt{T_0^2+\left(\frac{pL}{2}\right)^2}$$
+      <span class="por">$L$ no entra en la ecuación de la curva: solo fija dónde están los apoyos.</span></li>
+    <li><b>Comprobación.</b> $T_0\,y''=p\operatorname{ch}\dfrac{px}{T_0}=p\sqrt{1+y'^2}$: se cumple la ecuación del paso 5.</li>
+  </ol>
+  <p><b>Resultado:</b> $y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{px}{T_0}$ y $T=T_0\operatorname{ch}\dfrac{px}{T_0}=p\,y$. <b>Ejemplo numérico</b> (propio): $p=10$ N/m, $T_0=150$ N y $L=40$ m dan parámetro $T_0/p=15$ m; $T_B=\sqrt{150^2+200^2}=250$ N; $y_B=T_B/p=25$ m, es decir flecha $25-15=10$ m; $x_B=15\ln3=16{,}48$ m, o sea un vano de $32{,}96$ m <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> cargas verticales ⇒ la componente horizontal $T\,dx/ds=T_0$ se conserva; sustitúyela en la ecuación vertical y separa variables en $y'$ y $x$. Dos integrales, dos condiciones en el punto más bajo.</div>
+  <div class="recipe"><b>Error típico:</b> escribir el peso como $p\,dx$: eso da una parábola (puente colgante), no la catenaria; el peso va con $ds$. Otro: no decir dónde está $OX$: con el origen en $V$ la ecuación es $y=\frac{T_0}{p}\left(\operatorname{ch}\frac{px}{T_0}-1\right)$ y ya no vale $T=p\,y$.</div>
+
+  <p class="tambien"><b>Este problema ha caído en cuatro convocatorias.</b> Lo que varía: <b>Junio 2023 (2ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2023 (2ª semana) P-3">X</span> es el enunciado de arriba, con planteamiento obligatorio; <b>Junio 2010 (2ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2010 (2ª semana) P-2">X</span> y <b>Junio 2015 (1ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2015 (1ª semana) P-2">X</span> son el mismo texto sin la frase del planteamiento; <b>Septiembre 2019 (ordinaria)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2019 (ordinaria) P-3">X</span> da la longitud $L$ del hilo y pide la ecuación «en unos ejes $OXY$ en los que el eje $OY$ es el eje de simetría» (misma resolución; el paso 9 recoge el uso de $L$).</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y diagrama de $ds$ con $-\vec T$, $\vec T+d\vec T$ y $p\,ds$.</li><li><b>Ecuaciones:</b> [5.2], $T\,dx/ds=T_0$ con su porqué y la separación de variables.</li><li><b>Integración:</b> las dos condiciones en el punto más bajo y la ecuación de la figura (apartado a).</li><li><b>Resultado:</b> la tensión $T=T_0\operatorname{ch}(px/T_0)$ (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>
+</details>
+</details>
+<details class="sol" id="x2"><summary>X2 — Hilo sin peso con carga constante perpendicular al hilo <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2014 (1ª semana) P-3">X</span></summary>
+<p class="enun">Un hilo perfectamente flexible, inextensible, de peso despreciable y longitud $L$, está sometido a la acción de una carga $q$ por unidad de longitud, constante, que es perpendicular al hilo en todos sus puntos. Determinar: a) Ecuación de la figura de equilibrio del hilo. b) Tensión del hilo. (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>¿Tiene la carga componente tangente? ¿Qué dice entonces la ecuación tangencial?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Una curva plana de curvatura constante es un arco de circunferencia.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>La longitud del arco es $L=\rho\,\Delta\theta$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/x2-planteamiento.svg">
+<div class="figph" role="img" aria-label="Hilo sin peso con una carga q perpendicular al hilo y el elemento ds con t, n y su diagrama de fuerzas" style="aspect-ratio:330/216"></div>
+<figcaption>Planteamiento. Hilo sin peso, flexible e inextensible, de longitud $L$, entre los amarres $1$ y $2$; una carga $q$ por unidad de longitud, de módulo constante, actúa <b>perpendicular al hilo</b> en todos sus puntos (en el plano del dibujo). La forma del hilo es la incógnita (aquí solo se esboza). A la derecha, el elemento $ds$ con el triedro intrínseco ($\vec t$ tangente, $\vec n$ hacia el centro de curvatura), $-\vec T$, $\vec T+d\vec T$ y $q\,ds$ hacia el lado convexo. Incógnitas: la figura y $T$. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$q$ módulo de la carga por unidad de longitud (constante); $L$ longitud del hilo; peso despreciable</li>
+      <li>Suposición: la carga actúa siempre en un mismo plano (por ejemplo, una presión sobre una tira), así que la figura es plana</li>
+      <li>Incógnitas: la figura y $T$ (se expresará con $q$, $L$ y el ángulo $\theta_2-\theta_1$ que abarca el hilo desde el centro, porque el enunciado no da la posición de los amarres)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $d\vec T+\vec F\,ds=\vec 0$ [5.1] (U §5.3, p. 209) $\Rightarrow$ con $\vec T=T\vec t$ y Frénet, $d\vec t/ds=\vec n/\rho$: $dT+F_t\,ds=0$, $\dfrac{T}{\rho}+F_n=0$, $F_b=0$ [5.4] (U §5.4, pp. 210-211)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec t$, $\vec n$, $\vec b$ triedro intrínseco ($\vec n$ hacia el centro de curvatura); $\rho$ radio de curvatura; $F_t,F_n,F_b$ componentes de la carga por unidad de longitud.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$ y signo de la carga.</b> Las dos tensiones, al no ser paralelas, tiran hacia el lado cóncavo; la carga debe empujar hacia el <b>convexo</b>, en sentido contrario a $\vec n$:
+      $$F_t=0,\qquad F_n=-q,\qquad F_b=0$$</li>
+    <li><b>Ecuación tangencial:</b> $dT=0$, luego $T=T_0$ es <b>constante</b> en todo el hilo.</li>
+    <li><b>Ecuación normal:</b>
+      $$\frac{T_0}{\rho}-q=0\ \Rightarrow\ \rho=\frac{T_0}{q}=\text{cte}$$</li>
+    <li><b>De la curvatura a la curva.</b> Si $\varphi$ es el ángulo de la tangente con $OX$, $d\varphi/ds=1/\rho=q/T_0$; midiendo $s$ desde donde $\varphi=0$, $\varphi=qs/T_0$. Integrando $dx=\cos\varphi\,ds$ y $dy=\operatorname{sen}\varphi\,ds$:
+      $$x=\frac{T_0}{q}\operatorname{sen}\frac{qs}{T_0},\qquad y=\frac{T_0}{q}\left(1-\cos\frac{qs}{T_0}\right)$$</li>
+    <li><b>a) Figura.</b> Eliminando $s$ y llevando el origen al centro:
+      $$\mathbf{x^2+y^2=\left(\frac{T_0}{q}\right)^2}$$
+      <span class="por">Es un arco de circunferencia de radio $T_0/q$.</span></li>
+    <li><b>b) Tensión.</b> Si los amarres se ven desde el centro bajo los ángulos $\theta_1$ y $\theta_2$, $L=\displaystyle\int_{\theta_1}^{\theta_2}\rho\,d\theta=\frac{T_0}{q}(\theta_2-\theta_1)$:
+      $$\mathbf{T=T_0=\frac{q\,L}{\theta_2-\theta_1}}$$
+      <span class="por">Es la misma en todos los puntos.</span></li>
+    <li><b>Si el dato es la distancia $c$ entre amarres</b> en vez de los ángulos, la cuerda del arco da la ecuación para $T_0$:
+      $$c=\frac{2T_0}{q}\operatorname{sen}\frac{qL}{2T_0}$$</li>
+  </ol>
+  <p><b>Resultado:</b> arco de circunferencia $x^2+y^2=(T_0/q)^2$ y tensión constante $T=qL/(\theta_2-\theta_1)$. <b>Ejemplo numérico</b> (propio): $q=40$ N/m, $L=3$ m y $\theta_2-\theta_1=2$ rad dan $T_0=60$ N, radio $1{,}5$ m y distancia entre amarres $2{,}52$ m <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> carga normal al hilo ⇒ ecuaciones intrínsecas: la tangente dice que $T$ es constante y la normal da el radio de curvatura. Curvatura constante ⇒ circunferencia.</div>
+  <div class="recipe"><b>Error típico:</b> poner $F_n=+q$: saldría $\rho=-T_0/q$, sin sentido ($F_n$ es negativa en un hilo tenso y curvado). Otro: dar $T_0$ como respuesta final sin relacionarla con $q$, $L$ y los amarres.</div>
+
+  <p class="tambien"><b>Este problema ha caído en dos convocatorias</b> con el mismo texto, y es el ejercicio 5.3 del libro <span class="src" data-l="E" data-ref="U Ejercicio 5.3, p. 226 (sol. pp. 233-234)">E</span>: <b>Junio 2014 (1ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2014 (1ª semana) P-3">X</span> y <b>Septiembre 2013 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2013 (reserva) P-3">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> triedro intrínseco y diagrama de $ds$, con el sentido de la carga.</li><li><b>Ecuaciones:</b> [5.4] con $F_t=0$, $F_n=-q$, $F_b=0$.</li><li><b>Figura:</b> $T$ constante, $\rho$ constante y de ahí la circunferencia (apartado a).</li><li><b>Tensión:</b> relación con $L$ y los amarres (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>
+</details>
+</details>
+<details class="sol" id="x3"><summary>X3 — La figura es una semicircunferencia: ¿cómo varía el peso? <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2012 (2ª semana) P-2">X</span></summary>
+<p class="enun">La figura de equilibrio de un hilo es una semicircunferencia de radio $r$. Determinar la ley de variación del peso por unidad de longitud del hilo. (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>La figura ya la tienes: la incógnita es la carga.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>El radio de curvatura de una circunferencia es el radio.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>Combina la ecuación normal con $T\cos\varphi=T_0$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/x3-planteamiento.svg">
+<div class="figph" role="img" aria-label="Hilo cuya figura de equilibrio es una semicircunferencia, con el ángulo phi y el elemento ds en un punto P" style="aspect-ratio:330/214"></div>
+<figcaption>Planteamiento. La figura de equilibrio es la semicircunferencia inferior de radio $r$ (dato). Ejes con origen en el centro $O$, $OY$ vertical hacia arriba. El punto $P$ se fija con el ángulo $\varphi$ entre su radio y la vertical, que es también el ángulo de la tangente con la horizontal (tangente y radio son perpendiculares). A la derecha, el elemento $ds$ en $P$ con $-\vec T$, $\vec T+d\vec T$, el peso $p\,ds$ y la normal principal $\vec n$ hacia $O$. Incógnita: cómo varía $p$ con $\varphi$. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$r$ radio; el hilo cuelga de los extremos de un diámetro horizontal y solo actúa su peso (suposición, es la única lectura razonable: con la semicircunferencia por encima el hilo estaría comprimido)</li>
+      <li>Ejes con origen en el centro $O$, $OY$ hacia arriba, hilo en $y\lt0$; posición por el ángulo $\varphi$ entre el radio y la vertical (es también el ángulo de la tangente con la horizontal)</li>
+      <li>Incógnita: $p$ en cada punto. El enunciado no da ninguna tensión: la ley queda en función de una constante ($T_0$ o $p_0$)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] proyectada sobre los ejes; con $F_x=0$, $T\,dx/ds=T_0$, es decir $T\cos\varphi=T_0$ porque $dx/ds=\cos\varphi$ (U §5.3, p. 209)</li>
+      <li>Base: [5.1] $\Rightarrow$ [5.4] proyectada en el triedro de Frénet: $\dfrac{T}{\rho}+F_n=0$ y $dT+F_t\,ds=0$ (U §5.4, pp. 210-211)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión en el punto más bajo ($\varphi=0$); $F_n$, $F_t$ componentes del peso por unidad de longitud en la normal y la tangente.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$.</b> $-\vec T$, $\vec T+d\vec T$ y el peso $p\,ds$ vertical, con $p=p(\varphi)$. La normal $\vec n$ apunta a $O$ (hacia arriba), así que $F_n=-p\cos\varphi$.</li>
+    <li><b>Horizontal.</b> No hay carga horizontal:
+      $$T\cos\varphi=T_0\ \Rightarrow\ T=\frac{T_0}{\cos\varphi}$$</li>
+    <li><b>Normal,</b> con $\rho=r$ porque la figura es una circunferencia:
+      $$\frac{T}{r}=p\cos\varphi$$</li>
+    <li><b>Despejar $p$:</b>
+      $$\mathbf{p=\frac{T_0}{r\cos^2\varphi}=\frac{p_0}{\cos^2\varphi}},\qquad p_0=\frac{T_0}{r}$$
+      <span class="por">$p_0$ es el peso por unidad de longitud en el punto más bajo.</span></li>
+    <li><b>En coordenadas.</b> $\cos\varphi=|y|/r$ y $r^2=x^2+y^2$:
+      $$\mathbf{p=\frac{T_0\,r}{y^2}=\frac{T_0\,r}{r^2-x^2}}$$
+      <span class="por">El peso por unidad de longitud es inversamente proporcional al cuadrado de la distancia al diámetro horizontal.</span></li>
+    <li><b>Comprobación con la tangente.</b> $F_t=-p\operatorname{sen}\varphi$ y $ds=r\,d\varphi$: $\dfrac{dT}{d\varphi}=\dfrac{T_0\operatorname{sen}\varphi}{\cos^2\varphi}=p\,r\operatorname{sen}\varphi$ ✓.</li>
+    <li><b>En los extremos</b> $\varphi\to90^\circ$ y $p\to\infty$: allí el hilo es vertical y no puede tener componente horizontal $T_0$ con tensión finita. La semicircunferencia completa es un caso límite.</li>
+  </ol>
+  <p><b>Resultado:</b> $p=\dfrac{p_0}{\cos^2\varphi}=\dfrac{T_0\,r}{r^2-x^2}$. <b>Ejemplo numérico</b> (propio): $r=2$ m y $T_0=60$ N dan $p_0=30$ N/m; en $\varphi=60^\circ$, $p=120$ N/m y $T=120$ N <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta (problema inverso):</b> conocida la figura no se integra: $T=T_0\,ds/dx$ y la carga sale de una segunda ecuación (la normal, o $T_0\,y''=p\,ds/dx$).</div>
+  <div class="recipe"><b>Error típico:</b> suponer $p$ constante y escribir la catenaria. Otro: poner $T/r=p$, olvidando que solo la componente normal del peso, $p\cos\varphi$, equilibra la curvatura.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y diagrama de $ds$ con los signos de $F_n$ y $F_t$.</li><li><b>Ecuaciones:</b> $T\cos\varphi=T_0$ y la ecuación normal con $\rho=r$.</li><li><b>Resultado:</b> la ley de $p$ con su constante y qué pasa en los extremos.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>
+</details>
+</details>
+<details class="sol" id="x4"><summary>X4 — Cable con forma de coseno: ley de variación de la carga <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2015 (ordinaria) P-3">X</span></summary>
+<p class="enun">La ecuación de equilibrio de un cable suspendido de dos puntos $A$ y $B$, situados a la misma altura y separados una distancia de 20 m, es $y=a\cos\dfrac{\pi x}{b}$ respecto a unos ejes tales que el origen de coordenadas se encuentra situado en el punto medio de $AB$, el sentido positivo de $OX$ está dirigido hacia el punto $B$ y el sentido positivo de $OY$ coincide con la vertical descendente. Las coordenadas del punto más bajo, en estos ejes, son $(0,2)$. Calcular: a) La ley de variación de la densidad lineal de carga en función de $x$. b) Densidad de carga $q_0$ en el punto más bajo. (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>¿Qué dicen $A$, $B$ y el punto más bajo sobre $a$ y $b$?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La figura es conocida: deriva, no integres.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>¿Qué signo tiene la carga si $OY$ va hacia abajo?</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/x4-planteamiento.svg">
+<div class="figph" role="img" aria-label="Cable colgado de A y B con la ecuación y = a cos(pi x/b), ejes con OY hacia abajo y el elemento ds" style="aspect-ratio:330/240"></div>
+<figcaption>Planteamiento. Cable suspendido de $A(-10,0)$ y $B(10,0)$ m con la ecuación $y=a\cos\dfrac{\pi x}{b}$ en los ejes del enunciado: origen en el punto medio de $AB$, $OX$ hacia $B$ y <b>$OY$ vertical hacia abajo</b>; el punto más bajo es $(0,2)$ m. Las escalas de $X$ e $Y$ son distintas (el cable tiene poca flecha). Debajo, el elemento $ds$ con $-\vec T$, $\vec T+d\vec T$ y la carga $q\,ds$ vertical hacia abajo (sentido positivo de $OY$). Incógnitas: $a$, $b$, $q(x)$ y $q_0$. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$A(-10,0)$ y $B(10,0)$ m; punto más bajo $(0,2)$ m; ejes del enunciado con $OY$ <b>hacia abajo</b>, así que la carga vertical es positiva, $F_y=+q$</li>
+      <li>Suposición: $q$ es la carga vertical por unidad de <b>longitud de cable</b> (la de [5.1]); el resultado se da en función de la tensión $T_0$ del punto más bajo, que el enunciado no da</li>
+      <li>Incógnitas: $a$, $b$, $q(x)$ y $q_0$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] con carga vertical $\Rightarrow$ $T\dfrac{dx}{ds}=T_0$ y $d\!\left(T\dfrac{dy}{ds}\right)+q\,ds=0$ (U §5.3, p. 209; $OY$ hacia abajo)</li>
+      <li>Base: $ds=\sqrt{1+y'^2}\,dx$ (geometría)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión en el punto más bajo; $q$ carga por unidad de longitud de cable.</p></div>
+  <ol class="steps">
+    <li><b>Constante $a$.</b> El punto $(0,2)$ está en la curva: $2=a\cos0$, luego $\mathbf{a=2}$ <b>m</b>.</li>
+    <li><b>Constante $b$.</b> $B(10,0)$ está en la curva: $\cos\dfrac{10\pi}{b}=0$. La primera solución es $\dfrac{10\pi}{b}=\dfrac{\pi}{2}$, luego $\mathbf{b=20}$ <b>m</b>. Las demás ($b=20/3,\dots$) harían que el cable cruzara la recta $AB$ y pasara por encima.
+      $$y=2\cos\frac{\pi x}{20},\quad y'=-\frac{\pi}{10}\operatorname{sen}\frac{\pi x}{20},\quad y''=-\frac{\pi^2}{200}\cos\frac{\pi x}{20}$$</li>
+    <li><b>Horizontal.</b> La carga es vertical: $T\,\dfrac{dx}{ds}=T_0$.</li>
+    <li><b>Vertical.</b> Como $T\,dy/ds=T_0y'$:
+      $$T_0\,dy'+q\,ds=0\ \Rightarrow\ q=-T_0\,y''\frac{dx}{ds}=\frac{-T_0\,y''}{\sqrt{1+y'^2}}$$
+      <span class="por">El signo menos es del eje descendente: $y''\lt0$ y sale $q\gt0$.</span></li>
+    <li><b>a) Sustituir:</b>
+      $$\mathbf{q(x)=\frac{\pi^2T_0}{200}\;\frac{\cos\dfrac{\pi x}{20}}{\sqrt{1+\dfrac{\pi^2}{100}\operatorname{sen}^2\dfrac{\pi x}{20}}}}$$
+      <span class="por">Con números, $\pi^2/200=0{,}0493$ m$^{-1}$ y $\pi^2/100=0{,}0987$.</span></li>
+    <li><b>b) En el punto más bajo,</b> $x=0$:
+      $$\mathbf{q_0=\frac{\pi^2}{200}\,T_0\simeq0{,}0493\,T_0}$$
+      <span class="por">$T_0$ en N y $q_0$ en N/m. La ley queda $q=q_0\cos\frac{\pi x}{20}\Big/\sqrt{1+\frac{\pi^2}{100}\operatorname{sen}^2\frac{\pi x}{20}}$.</span></li>
+    <li><b>En los apoyos</b> ($x=\pm10$ m) $q=0$: la carga se concentra en el centro.</li>
+  </ol>
+  <p><b>Si la densidad se mide por metro de horizontal</b> (como en un puente colgante), $q\,dx$ sustituye a $q\,ds$ y desaparece la raíz: $q_h=-T_0\,y''=q_0\cos\dfrac{\pi x}{20}$. El valor $q_0$ del punto más bajo es el mismo, porque allí $dx=ds$.</p>
+  <p><b>Resultado:</b> $a=2$ m, $b=20$ m, $q(x)$ como arriba y $q_0=\dfrac{\pi^2}{200}T_0$. <b>Ejemplo numérico</b> (propio): con $T_0=1000$ N, $q_0=49{,}3$ N/m; en $x=5$ m, $q=34{,}1$ N/m por metro de cable y $34{,}9$ N/m por metro de horizontal <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> fija las constantes con los puntos conocidos, deriva dos veces y usa $q=T_0|y''|/\sqrt{1+y'^2}$ (por unidad de longitud de cable) o $q=T_0|y''|$ (por unidad de abscisa).</div>
+  <div class="recipe"><b>Error típico:</b> no ver que $b$ sale de los apoyos ($b=20$ m, no $10$). Otro: copiar $T_0\,y''=q$ del caso con $OY$ hacia arriba y obtener una carga negativa.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Constantes:</b> $a$ y $b$ con los puntos del enunciado.</li><li><b>Planteamiento:</b> ejes, signo de la carga y $T\,dx/ds=T_0$.</li><li><b>Resultado:</b> $q(x)$ y $q_0$, con la mención de que dependen de $T_0$.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>
+</details>
+</details>
+<details class="sol" id="x5"><summary>X5 — Cable con sección proporcional a la tensión (cable de igual resistencia) <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2026 (2ª semana) P-2">X</span></summary>
+<p class="enun">La sección de un cable, suspendido entre dos puntos a igual altura, es proporcional en cada punto a la tensión que soporta, siendo $k$ la constante de proporcionalidad. Determinar: a) Ecuación de la figura de equilibrio. b) Valor de la tensión en función de la abscisa. <i>Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.).</i> (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Escribe el peso de $ds$ con la sección $A=kT$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La $T$ del peso también se sustituye por $T_0\,ds/dx$.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>$\displaystyle\int\frac{dy'}{1+y'^2}$ es un arco tangente.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/x5-planteamiento.svg">
+<div class="figph" role="img" aria-label="Cable suspendido a igual altura con sección proporcional a la tensión, ejes en el punto más bajo y elemento ds" style="aspect-ratio:330/218"></div>
+<figcaption>Planteamiento. Cable suspendido de $A$ y $B$ a la misma altura; su sección es proporcional en cada punto a la tensión, $A=kT$ (más grueso cerca de los apoyos, donde la tensión es mayor). Ejes con origen en el punto más bajo $O$, $OY$ vertical hacia arriba (eje de simetría); $T_0$ es la tensión en $O$. A la derecha, el elemento $ds$ con $-\vec T$, $\vec T+d\vec T$ y su peso $\rho g A\,ds$ (con $\rho$ la densidad del material). Incógnitas: la figura $y(x)$ y $T(x)$. No está a escala. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>Sección $A=kT$ en cada punto; densidad del material $\rho$ (constante) y $g$; $T_0$ tensión en el punto más bajo (el enunciado no los da: se definen)</li>
+      <li>Ejes en el plano del cable, origen en el punto más bajo, $OY$ vertical hacia arriba (eje de simetría)</li>
+      <li>Incógnitas: $y(x)$ y $T(x)$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] $\Rightarrow$ $T\dfrac{dx}{ds}=T_0$ y $d\!\left(T\dfrac{dy}{ds}\right)+F_y\,ds=0$ (U §5.3, p. 209)</li>
+      <li>Base: $ds=\sqrt{1+y'^2}\,dx$; peso de un elemento: $\rho g A\,ds$</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $A$ sección del cable; $\rho g A\,ds$ peso del elemento $ds$.</p></div>
+  <ol class="steps">
+    <li><b>Carga.</b> El peso de $ds$ es $\rho gA\,ds=\rho g k\,T\,ds$. Se agrupan las constantes:
+      $$F_x=0,\qquad F_y=-K\,T,\qquad K=\rho g k$$
+      <span class="por">$K$ tiene unidades de m$^{-1}$. El cable pesa más por metro donde está más tenso.</span></li>
+    <li><b>Horizontal:</b> $d\!\left(T\dfrac{dx}{ds}\right)=0\Rightarrow T\dfrac{dx}{ds}=T_0\Rightarrow T=T_0\dfrac{ds}{dx}$.</li>
+    <li><b>Vertical,</b> con $T\,dy/ds=T_0y'$ y sustituyendo también la $T$ del peso:
+      $$T_0\,dy'-K\,T_0\frac{ds}{dx}\,ds=0$$
+      <span class="por">$T_0$ se simplifica: la <b>figura</b> no depende de la tensión.</span></li>
+    <li><b>Dejar solo $y'$ y $x$.</b> Como $(ds)^2/dx=(1+y'^2)\,dx$:
+      $$\frac{dy'}{1+y'^2}=K\,dx$$
+      <span class="por">Aquí no hay raíz: es la diferencia con la catenaria.</span></li>
+    <li><b>Primera integral.</b> $\operatorname{arctg}y'=Kx+C_1$; en $x=0$, $y'=0$, luego $y'=\operatorname{tg}(Kx)$.</li>
+    <li><b>a) Segunda integral,</b> con $y(0)=0$:
+      $$\mathbf{y=-\frac{1}{K}\ln\left[\cos(Kx)\right],\qquad K=\rho g k}$$</li>
+    <li><b>b) Tensión.</b> $T=T_0\sqrt{1+y'^2}=T_0\sqrt{1+\operatorname{tg}^2(Kx)}$:
+      $$\mathbf{T=\frac{T_0}{\cos(Kx)}}$$</li>
+    <li><b>Límite.</b> Hace falta $|Kx|\lt\pi/2$: el vano no puede llegar a $\pi/K$, por grueso que sea el cable.</li>
+  </ol>
+  <p><b>Por qué interesa.</b> La tensión por unidad de sección, $T/A=1/k$, es la misma en todo el cable: es el <b>cable de igual resistencia</b>.</p>
+  <p><b>Resultado:</b> $y=-\dfrac{1}{K}\ln\cos(Kx)$ y $T=\dfrac{T_0}{\cos(Kx)}$, con $K=\rho gk$. <b>Ejemplo numérico</b> (propio): $K=0{,}01$ m$^{-1}$ y $T_0=1000$ N; en $x=50$ m, $y=13{,}06$ m y $T=1139{,}5$ N; vano límite $314{,}2$ m <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> peso variable: exprésalo con $T$ (o con $x$), sustituye $T=T_0\,ds/dx$ en todas partes y separa variables.</div>
+  <div class="recipe"><b>Error típico:</b> tratar $K\,T$ como constante y acabar en la catenaria. Otro: confundir la $k$ del enunciado con $K=\rho gk$.</div>
+
+  <p class="tambien"><b>Este problema ha caído en cuatro convocatorias</b> y es el ejercicio 5.2 del libro <span class="src" data-l="E" data-ref="U Ejercicio 5.2, p. 226 (sol. pp. 230-233)">E</span>. Lo que varía: <b>Junio 2026 (2ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2026 (2ª semana) P-2">X</span> es el enunciado de arriba (con $k$ y con planteamiento); <b>Septiembre 2014 (ordinaria)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (ordinaria) P-3">X</span> y <b>Septiembre 2016 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2016 (reserva) P-3">X</span> no nombran la constante ni piden planteamiento y en b) piden «la variación de la tensión en función de la abscisa»; <b>Septiembre 2022 (ordinaria)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2022 (ordinaria) P-3">X</span> no nombra la constante, pide el planteamiento y en b) pide también «la variación de la tensión en función de la abscisa». Se resuelven igual.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes, diagrama de $ds$ y peso con $A=kT$.</li><li><b>Ecuaciones:</b> [5.2], $T_0$ constante y la ecuación separada.</li><li><b>Integración:</b> dos condiciones de contorno y la figura (apartado a).</li><li><b>Resultado:</b> la tensión en función de la abscisa (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>
+</details>
+</details>
+<details class="sol" id="x6"><summary>X6 — Tensión en los amarres igual al peso del hilo <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2022 (1ª semana) P-3">X</span></summary>
+<p class="enun">Un hilo uniforme de longitud $2L$ y peso $p$ por unidad de longitud está sujeto por sus extremos a dos puntos situados a la misma altura y separados una distancia $2d$. Las tensiones en estos puntos son iguales al peso del hilo. Calcular: a) El ángulo que forman las tangentes al hilo en los puntos de amarre con la horizontal. b) Relación entre la longitud del hilo y la distancia entre los puntos de amarre. <i>Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.).</i> (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Para a) no hace falta la catenaria: haz el equilibrio del hilo entero.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>¿Cuánto vale la componente horizontal de la tensión?</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>La pendiente de la catenaria en $x=d$ es $\operatorname{tg}\alpha$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/x6-planteamiento.svg">
+<div class="figph" role="img" aria-label="Hilo de longitud 2L entre dos amarres a igual altura con tensión igual a su peso, y medio hilo aislado" style="aspect-ratio:330/190"></div>
+<figcaption>Planteamiento. Hilo homogéneo de longitud $2L$ y peso $p$ por unidad de longitud, amarrado en $A$ y $B$ (misma altura, separados $2d$); la tensión en cada amarre es igual al peso total del hilo, $T=2Lp$, y forma el ángulo $\alpha$ con la horizontal (en el dibujo, $T$ en $A$ y $B$). $V$ es el punto más bajo, donde la tensión es la horizontal $T_0$. A la derecha, medio hilo ($V$ a $B$) con $T_0$, su peso $Lp$ y $T_B$. Incógnitas: $\alpha$ y $L/d$. No está a escala. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>Longitud $2L$, peso $p$ por unidad de longitud, vano $2d$; $T_A=T_B=2Lp$ (cada tensión igual al peso total del hilo)</li>
+      <li>Ejes: $OY$ vertical por el punto más bajo $V$, $OX$ a la distancia $T_0/p$ por debajo de $V$</li>
+      <li>Incógnitas: $\alpha$ y $\dfrac{2L}{2d}=\dfrac{L}{d}$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: principio de solidificación: un hilo en equilibrio se trata como un sólido, $\sum\vec F=\vec 0$ (U §5.1, p. 205), para el hilo entero y para cada trozo</li>
+      <li>Base: [5.10] $\Rightarrow$ $y'=\operatorname{sh}\dfrac{p\,x}{T_0}$ (U §5.6, pp. 213-215)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión en $V$, horizontal; $\alpha$ ángulo de la tangente en el amarre con la horizontal.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama del hilo completo.</b> Peso $2Lp$ hacia abajo; en cada amarre, tensión $T=2Lp$ según la tangente, hacia arriba y hacia fuera. Por simetría, el mismo ángulo $\alpha$.</li>
+    <li><b>a) Equilibrio vertical:</b>
+      $$2\,T\operatorname{sen}\alpha=2Lp\ \Rightarrow\ 2(2Lp)\operatorname{sen}\alpha=2Lp\ \Rightarrow\ \operatorname{sen}\alpha=\frac12$$
+      $$\mathbf{\alpha=30^\circ}$$</li>
+    <li><b>Tensión mínima.</b> Medio hilo, de $V$ a $B$: en $V$ solo hay $T_0$, horizontal, y en $B$ la componente horizontal es $T\cos\alpha$:
+      $$T_0=T\cos\alpha=2Lp\,\frac{\sqrt3}{2}=\sqrt3\,pL\simeq1{,}732\,pL$$</li>
+    <li><b>Llevar el ángulo a la catenaria.</b> En $B$, $x=d$ y la pendiente es $\operatorname{tg}\alpha$:
+      $$\operatorname{sh}\frac{p\,d}{T_0}=\operatorname{tg}30^\circ=\frac{1}{\sqrt3}$$</li>
+    <li><b>Despejar $d$.</b> Con $\operatorname{argsh}u=\ln\left(u+\sqrt{1+u^2}\right)$: $\ln\left(\dfrac{1}{\sqrt3}+\dfrac{2}{\sqrt3}\right)=\ln\sqrt3=\dfrac12\ln3$. Entonces
+      $$d=\frac{T_0}{p}\cdot\frac12\ln3=\frac{\sqrt3}{2}\,L\ln3\simeq0{,}951\,L$$</li>
+    <li><b>b) Relación:</b>
+      $$\mathbf{\frac{2L}{2d}=\frac{L}{d}=\frac{2}{\sqrt3\,\ln3}\simeq1{,}051}$$
+      <span class="por">El hilo es solo un 5 % más largo que el vano. No depende de $p$.</span></li>
+    <li><b>Comprobación con el arco.</b> $s(d)=\dfrac{T_0}{p}\operatorname{sh}\dfrac{pd}{T_0}=\sqrt3L\cdot\dfrac{1}{\sqrt3}=L$ ✓. La flecha es $\dfrac{T_0}{p}\left(\operatorname{ch}\dfrac{pd}{T_0}-1\right)=(2-\sqrt3)L\simeq0{,}268\,L$.</li>
+  </ol>
+  <p><b>Resultado:</b> $\alpha=30^\circ$ y $L/d=2/(\sqrt3\ln3)\simeq1{,}051$.</p>
+
+  <div class="recipe"><b>Receta:</b> primero el equilibrio global (ángulos y $T_0$); después la catenaria, evaluada en el amarre, para la geometría.</div>
+  <div class="recipe"><b>Error típico:</b> usar $L$ en vez de $2L$ para el peso: el hilo entero mide $2L$ y pesa $2Lp$. Otro: tomar $d=L\cos30^\circ$, como si el hilo fuera recto.</div>
+
+  <p class="tambien"><b>Este problema ha caído en tres convocatorias.</b> Lo que varía: <b>Junio 2022 (1ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2022 (1ª semana) P-3">X</span> es el enunciado de arriba, con planteamiento obligatorio; <b>Septiembre 2010 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2010 (reserva) P-3">X</span> es el mismo texto sin planteamiento; <b>Septiembre 2018 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2018 (reserva) P-3">X</span> llama $q$ al peso por unidad de longitud (cambia $p$ por $q$: los resultados no dependen de él).</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y diagrama del hilo entero y de medio hilo.</li><li><b>Equilibrio:</b> el ángulo $\alpha$ (apartado a) y $T_0$.</li><li><b>Catenaria:</b> pendiente en el amarre, $d$ y la relación $L/d$ (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>
+</details>
+</details>
+<details class="sol" id="x7"><summary>X7 — Hilo apoyado en parte sobre un plano inclinado liso <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Junio 2016 (1ª semana) P-3">X</span></summary>
+<p class="enun">Un hilo homogéneo, flexible e inextensible, de longitud $L$ y peso $p$ por unidad de longitud, está sujeto por su extremo $A$ de forma que la tangente al hilo en ese punto forma un ángulo $\alpha$ con la horizontal. El extremo $B$ y una parte del hilo están apoyados sobre un plano inclinado liso que forma un ángulo $\beta$ con la horizontal. En la posición de equilibrio, calcular: a) La tensión del hilo en el punto $A$. b) La longitud $l$ de hilo que se apoya sobre el plano inclinado. (3,5 puntos.)</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>¿En qué dirección proyectas para que no salga la reacción del plano?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>¿Cuánto vale la tensión en un extremo libre?</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>¿Qué se conserva en el trozo que cuelga?</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/x7-planteamiento.svg">
+<div class="figph" role="img" aria-label="Hilo sujeto en A con parte apoyada en un plano inclinado liso y diagrama de fuerzas del hilo entero" style="aspect-ratio:330/196"></div>
+<figcaption>Planteamiento. Hilo homogéneo de longitud $L$ y peso $p$ por unidad de longitud, sujeto en $A$ con tangente a $\alpha$ sobre la horizontal. Un tramo $BC$ de longitud $l$ (incógnita) se apoya en el plano inclinado liso (ángulo $\beta$) y el resto $CA$ cuelga. A la derecha, las tres fuerzas sobre el hilo entero: $\vec T_A$, el peso $pL$ y la reacción normal $\vec N$ del plano. Incógnitas: $T_A$ y $l$. No está a escala. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (datos del examen)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$L$, $p$, $\alpha$, $\beta$; plano liso, así que su reacción $\vec N$ es normal a él</li>
+      <li>Lectura (el enunciado no lleva figura): $B$ es un extremo libre; el hilo sube por el plano desde $B$ hasta $C$, donde se despega, y cuelga entre $C$ y $A$, que está más arriba</li>
+      <li>Incógnitas: $T_A$ y $l=BC$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: principio de solidificación, $\sum\vec F=\vec 0$ para el hilo entero y para cada trozo (U §5.1, p. 205)</li>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] horizontal $\Rightarrow$ $T\cos\varphi=\text{cte}$ en el tramo que cuelga (solo actúa su peso, vertical; U §5.3, p. 209)</li>
+      <li>Plano liso: la reacción es normal, no entra en la proyección según el plano (U §5.8, pp. 219-220)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_C$ tensión en el punto $C$ donde el hilo se despega; $\varphi$ ángulo de la tangente con la horizontal.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama del hilo entero.</b> Peso $pL$ vertical; $\vec T_A$, a $\alpha$ con la horizontal; reacción $N$ del plano, normal a él. En $B$ no hay fuerza.</li>
+    <li><b>a) Proyectar sobre la dirección del plano</b> para que desaparezca $N$. $\vec T_A$ forma con el plano el ángulo $\alpha-\beta$ y el peso tiene componente $pL\operatorname{sen}\beta$:
+      $$T_A\cos(\alpha-\beta)=pL\operatorname{sen}\beta\ \Rightarrow\ \mathbf{T_A=\frac{p\,L\operatorname{sen}\beta}{\cos(\alpha-\beta)}}$$</li>
+    <li><b>Trozo apoyado $BC$,</b> de longitud $l$. Es recto. Según el plano, con $T_B=0$ por ser extremo libre:
+      $$T_C=p\,l\operatorname{sen}\beta$$
+      <span class="por">En $C$ el hilo es tangente al plano: $\vec T_C$ forma $\beta$ con la horizontal. (Un hilo no puede tener un ángulo sin una fuerza concentrada.)</span></li>
+    <li><b>Trozo que cuelga $CA$.</b> Solo actúa su peso, vertical: la componente horizontal de la tensión se conserva:
+      $$T_C\cos\beta=T_A\cos\alpha$$</li>
+    <li><b>b) Sustituir 2 y 3 en 4:</b>
+      $$p\,l\operatorname{sen}\beta\cos\beta=\frac{pL\operatorname{sen}\beta\cos\alpha}{\cos(\alpha-\beta)}\ \Rightarrow\ \mathbf{l=\frac{L\cos\alpha}{\cos\beta\,\cos(\alpha-\beta)}}$$</li>
+    <li><b>Comprobación con la vertical de $CA$:</b> $T_A\operatorname{sen}\alpha-T_C\operatorname{sen}\beta=p(L-l)$; se cumple al sustituir.</li>
+    <li><b>Validez.</b> $l\le L$ exige $\alpha\ge\beta$: el hilo que cuelga se curva hacia arriba y su pendiente crece de $C$ a $A$. Si $\alpha=\beta$, todo el hilo está apoyado, $l=L$ y $T_A=pL\operatorname{sen}\beta$.</li>
+  </ol>
+  <p><b>Resultado:</b> $T_A=\dfrac{pL\operatorname{sen}\beta}{\cos(\alpha-\beta)}$ y $l=\dfrac{L\cos\alpha}{\cos\beta\cos(\alpha-\beta)}$. <b>Ejemplo numérico</b> (propio): $L=10$ m, $p=20$ N/m, $\beta=30^\circ$ y $\alpha=60^\circ$ dan $T_A=115{,}5$ N, $l=6{,}67$ m y $T_C=66{,}7$ N <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> hilo con parte apoyada: equilibrio del conjunto en la dirección que elimina la reacción, equilibrio del trozo apoyado y componente horizontal constante en el que cuelga. No hace falta la ecuación de la catenaria.</div>
+  <div class="recipe"><b>Error típico:</b> tomar horizontal la tangente en $C$: solo lo es si el plano es horizontal. Otro: poner tensión en $B$.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> diagrama del conjunto y de los trozos $BC$ y $CA$.</li><li><b>Equilibrio:</b> $T_B=0$ y $T_A$ (apartado a).</li><li><b>Resultado:</b> tangencia en $C$, componente horizontal constante y la longitud $l$ (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>
+</details>
+</details>
+<details class="sol" id="e5"><summary>E5 — Puente colgante con los apoyos a distinta altura <span class="prio p2">🟡</span> <span class="src" data-l="E" data-ref="U Ejercicio 5.5, p. 226 (sol. pp. 235-237)">E</span></summary>
+<p class="enun">Un puente colgante está sujeto de un hilo que tiene sus extremos fijos en dos puntos $A$ y $B$ separados una distancia horizontal $l$ y entre los que existe un desnivel $d$. El punto $B$ se encuentra situado por debajo del $A$ y el desnivel que existe entre $B$ y el punto más bajo del hilo es $f$. El peso del tablero del puente y del sistema de sujeción equivale a una carga $q$ uniformemente repartida horizontalmente. Calcular la tensión en el punto más bajo del hilo.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>La carga va con $dx$, no con $ds$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Pon el origen en el punto más bajo.</p></details>
+<details class="mas pista"><summary>Pista 3</summary><p>Impón que $A$ y $B$ están en la curva y que $a+b=l$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/e5-planteamiento.svg">
+<div class="figph" role="img" aria-label="Puente colgante con apoyos a distinta altura: desnivel d, altura f de B sobre el punto más bajo y carga q por unidad de abscisa" style="aspect-ratio:330/238"></div>
+<figcaption>Planteamiento. Hilo de puente colgante entre $A$ y $B$, separados horizontalmente $l$ y con desnivel $d$ ($B$ más bajo). $O$ es el punto más bajo del hilo y $B$ está una altura $f$ por encima de él. El tablero reparte su peso como carga $q$ por unidad de abscisa. Ejes en $O$; $a$ y $b$ son las distancias horizontales de $A$ y $B$ a $O$ (incógnitas auxiliares con $a+b=l$). Incógnita: $T_0$. Escala vertical ampliada. <span class="src" data-l="P" data-ref="Diagrama propio de la fig. 5.7 de U (p. 216), con los datos del Ejercicio 5.5">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$l$ distancia horizontal entre $A$ y $B$; $d$ desnivel entre ellos ($B$ más bajo); $f$ altura de $B$ sobre el punto más bajo; $q$ carga por unidad de <b>abscisa</b> (repartida horizontalmente)</li>
+      <li>Ejes con origen en el punto más bajo $O$, $OY$ hacia arriba; $B$ y $A$ a distancias horizontales $b$ y $a$ de $O$ (a un lado y otro)</li>
+      <li>Incógnita: $T_0$, la tensión en $O$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] con la carga $q\,dx$ $\Rightarrow$ $T\dfrac{dx}{ds}=T_0$ y $d\!\left(T\dfrac{dy}{ds}\right)-q\,dx=0$ (U §5.3, p. 209, y §5.7, pp. 216-217)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión en el punto más bajo, horizontal; $a$, $b$ abscisas de $A$ y $B$ respecto a $O$.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$.</b> $-\vec T$, $\vec T+d\vec T$ y la carga $q\,dx$ hacia abajo (no $q\,ds$: el tablero es horizontal).</li>
+    <li><b>Horizontal:</b> $T\,dx/ds=T_0$, la tensión en $O$.</li>
+    <li><b>Vertical:</b> $T_0\,dy'=q\,dx$. Con $y'(0)=0$, $y'=\dfrac{q}{T_0}x$; con $y(0)=0$:
+      $$y=\frac{q}{2T_0}\,x^2$$</li>
+    <li><b>Los apoyos están en la parábola</b> ($A$ a altura $f+d$, $B$ a altura $f$):
+      $$f+d=\frac{q}{2T_0}a^2,\qquad f=\frac{q}{2T_0}b^2,\qquad a+b=l$$
+      <span class="por">Tres ecuaciones y tres incógnitas: $a$, $b$ y $T_0$.</span></li>
+    <li><b>Despejar $a$ y $b$ y sumarlas:</b>
+      $$a=\sqrt{\frac{2T_0}{q}}\sqrt{f+d},\quad b=\sqrt{\frac{2T_0}{q}}\sqrt f\ \Rightarrow\ l=\sqrt{\frac{2T_0}{q}}\left(\sqrt{f+d}+\sqrt f\right)$$</li>
+    <li><b>Tensión en el punto más bajo:</b>
+      $$\mathbf{T_0=\frac{q\,l^2}{2\left(\sqrt{f+d}+\sqrt f\right)^2}}$$</li>
+    <li><b>Forma equivalente.</b> Multiplicando y dividiendo por $\sqrt{f+d}-\sqrt f$, y como $(f+d)-f=d$:
+      $$T_0=\frac{q\,l^2}{2d}\;\frac{\sqrt{\frac{f+d}{f}}-1}{\sqrt{\frac{f+d}{f}}+1},\qquad b=\frac{l}{1+\sqrt{\frac{f+d}{f}}}$$</li>
+    <li><b>Caso conocido.</b> Con $d=0$ la del paso 6 da $T_0=\dfrac{q\,l^2}{8f}$, la de dos apoyos a igual altura.</li>
+  </ol>
+  <p><b>Resultado:</b> $T_0=\dfrac{q\,l^2}{2\left(\sqrt{f+d}+\sqrt f\right)^2}$. <b>Ejemplo numérico</b> (propio): $q=20$ kN/m, $l=120$ m, $d=12$ m y $f=4$ m: $\sqrt{16}+\sqrt4=6$, luego $T_0=\dfrac{20\cdot120^2}{2\cdot36}=4000$ kN; $b=40$ m, $a=80$ m y la tensión en el apoyo alto $T_A=\sqrt{4000^2+(20\cdot80)^2}=4308$ kN <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> carga por unidad de abscisa ⇒ parábola $y=q\,x^2/(2T_0)$. Los apoyos en la curva dan las ecuaciones que faltan.</div>
+  <div class="recipe"><b>Error típico:</b> suponer el punto más bajo a mitad del vano: con desnivel está más cerca del apoyo bajo. Otro: usar $q\,ds$ y escribir una catenaria.</div>
+</details>
+</details>
+<div class="nivel"><b>🟡 Práctica: 5 ejemplos propios y 2 ejercicios del libro</b><span>Polígono funicular, intrínsecas con números, catenaria frente a parábola, y el hilo sobre cilindro con y sin rozamiento; más el 5.1 (carga hacia un plano) y el 5.4 (placas que giran), de menor prioridad. Cada uno lleva su comprobación.</span></div>
+<details class="sol" id="p1"><summary>P1 — Polígono funicular con tres cargas <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §5.2, pp. 206-208)">P</span></summary>
+<p class="enun">Un hilo sin peso cuelga de $A(0,0)$ y $E(8,0)$ (m). En $x=2$, $4$ y $6$ m cuelgan cargas de 10, 20 y 30 N. La componente horizontal de la tensión es 40 N. Halla la figura y la tensión en cada tramo.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Calcula primero las reacciones verticales en $A$ y $E$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La pendiente de cada tramo es la componente vertical dividida entre 40 N.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/p1-planteamiento.svg">
+<div class="figph" role="img" aria-label="Hilo sin peso con tres cargas verticales colgadas entre A y E a igual altura" style="aspect-ratio:330/200"></div>
+<figcaption>Planteamiento. Hilo sin peso sujeto en $A(0,0)$ y $E(8,0)$ m con cargas de 10, 20 y 30 N en $x=2$, $4$ y $6$ m (nudos $B$, $C$, $D$). La componente horizontal de la tensión es $H=40$ N en todos los tramos. Incógnitas: la figura (profundidades de $B$, $C$, $D$) y la tensión de cada tramo. Es un <b>esbozo cualitativo</b>: la figura exacta es lo que se pide, y no está a escala. <span class="src" data-l="P" data-ref="Diagrama propio (ejemplo P1)">P</span></figcaption>
+</figure>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: en cada nudo, $\vec F_i+\vec T_{i-1}+\vec T_i=\vec 0$ (U §5.2, pp. 206-208). Cargas paralelas $\Rightarrow$ la componente horizontal de $\vec T$ es la misma en todos los tramos</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec T_{i-1}$, $\vec T_i$ tensiones de los tramos a ambos lados del nudo $i$; $\vec F_i$ la carga colgada de él.</p></div>
+  <ol class="steps">
+    <li><b>Reacciones verticales.</b> Momentos respecto a $A$: $8\,V_E=10\cdot2+20\cdot4+30\cdot6=280$, luego $V_E=35$ N y $V_A=60-35=25$ N.</li>
+    <li><b>Componente vertical por tramos.</b> Se resta cada carga al pasar su nudo: $25,\ 15,\ -5,\ -35$ N.</li>
+    <li><b>Pendientes</b> (vertical entre 40 N): hacia abajo $0{,}625$ y $0{,}375$; hacia arriba $0{,}125$ y $0{,}875$.</li>
+    <li><b>Figura.</b> Cada tramo avanza 2 m. Profundidades de los nudos: $1{,}25$ m, $2{,}00$ m y $1{,}75$ m, y vuelve a $0$ en $E$ ✓.</li>
+    <li><b>Tensiones,</b> $T=\sqrt{40^2+V^2}$: $47{,}2$ N, $42{,}7$ N, $40{,}3$ N y $53{,}2$ N.</li>
+  </ol>
+  <p><b>Resultado:</b> nudos a $1{,}25$, $2{,}00$ y $1{,}75$ m de profundidad; tensiones $47{,}2$, $42{,}7$, $40{,}3$ y $53{,}2$ N.</p>
+  <p><b>Enlace con la teoría.</b> Con muchas cargas pequeñas, el salto $F_i$ pasa a ser $\vec F\,ds$ y la ecuación del nudo se convierte en [5.1].</p>
+  <div class="recipe"><b>Receta:</b> componente horizontal constante; la vertical salta en cada nudo lo que vale la carga. La pendiente es el cociente.</div>
+  <div class="recipe"><b>Error típico:</b> suponer la misma tensión en todos los tramos: solo es igual su componente horizontal.</div>
+</details>
+</details>
+<details class="sol" id="p2"><summary>P2 — Ecuaciones intrínsecas en una polea lisa y en la catenaria <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §5.4, pp. 210-211)">P</span></summary>
+<p class="enun">a) Una cuerda sin peso abraza media polea <b>lisa</b> de radio $0{,}2$ m con tensión 60 N. Halla la fuerza por metro entre cuerda y polea. b) En la catenaria del ejemplo de X1 ($p=10$ N/m, $T_0=150$ N), halla el radio de curvatura en el vértice y en el apoyo $B$ ($T_B=250$ N).</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Polea lisa: $F_t=0$, luego $T$ es constante.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>En la catenaria, $F_n=-p\cos\varphi$ con $\cos\varphi=T_0/T$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ $dT+F_t\,ds=0$ y $\dfrac{T}{\rho}+F_n=0$ [5.4] (U §5.4, pp. 210-211)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\rho$ radio de curvatura; $F_n$ componente normal de la carga por unidad de longitud ($\vec n$ apunta al centro de curvatura).</p></div>
+  <ol class="steps">
+    <li><b>a) Tangente.</b> Polea lisa: $F_t=0\Rightarrow T=60$ N en todo el contacto.</li>
+    <li><b>Normal.</b> La polea empuja hacia fuera, $F_n=-N$: $N=\dfrac{T}{\rho}=\dfrac{60}{0{,}2}=300$ N/m.</li>
+    <li><b>Comprobación.</b> Sumando las componentes en el eje de simetría: $\displaystyle\int_0^\pi N R\operatorname{sen}\theta\,d\theta=2NR=120$ N, igual a $2T$ ✓.</li>
+    <li><b>b) Normal en la catenaria.</b> El peso da $F_n=-p\cos\varphi$, luego $\rho=\dfrac{T}{p\cos\varphi}$, con $\cos\varphi=T_0/T$.</li>
+    <li><b>Vértice:</b> $\rho=\dfrac{T_0}{p}=15$ m. <b>El radio de curvatura en el vértice es el parámetro.</b></li>
+    <li><b>Apoyo $B$:</b> $\cos\varphi=\dfrac{150}{250}=0{,}6$, luego $\rho=\dfrac{250}{10\cdot0{,}6}=41{,}67$ m.</li>
+    <li><b>Tangente en $B$:</b> $\dfrac{dT}{ds}=p\operatorname{sen}\varphi=10\cdot0{,}8=8$ N/m.</li>
+  </ol>
+  <p><b>Resultado:</b> a) $N=300$ N/m con $T=60$ N constante; b) $\rho=15$ m en el vértice y $41{,}67$ m en $B$, con $dT/ds=8$ N/m.</p>
+  <div class="recipe"><b>Receta:</b> la ecuación normal relaciona tensión, curvatura y carga normal: con dos se halla la tercera.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $F_n$ positiva hacia fuera: $\vec n$ apunta al centro de curvatura.</div>
+</details>
+</details>
+<details class="sol" id="p3"><summary>P3 — Catenaria con números y su parábola <span class="prio p2">🟡</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §5.6, pp. 215-216, y §5.7, pp. 218-219)">P</span></summary>
+<p class="enun">Un cable de 15 N/m tiene tensión mínima 900 N y vano de 60 m entre apoyos a igual altura. Calcula flecha, longitud y tensión máxima. Compara con la parábola.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Calcula primero el parámetro $T_0/p$.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La flecha es $y_B-T_0/p$, no $y_B$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{px}{T_0}$ [5.10] $\Rightarrow$ $s=\dfrac{T_0}{p}\operatorname{sh}\dfrac{px}{T_0}$ (integrar $ds$) y $T=p\,y$ (U §5.6, pp. 215-216)</li>
+      <li>Parábola: $y=\dfrac{q}{2T_0}x^2$ con $q=p$ (U §5.7, pp. 218-219)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión mínima; $s$ arco desde el vértice; $u=p\,x/T_0$.</p></div>
+  <ol class="steps">
+    <li><b>Parámetro:</b> $\dfrac{T_0}{p}=60$ m. En el apoyo, $x=30$ m y $u=\dfrac{px}{T_0}=0{,}5$.</li>
+    <li><b>Flecha:</b> $60\,(\operatorname{ch}0{,}5-1)=7{,}66$ m.</li>
+    <li><b>Longitud:</b> media, $60\operatorname{sh}0{,}5=31{,}27$ m; total, el doble, $62{,}53$ m.</li>
+    <li><b>Tensión máxima:</b> $900\operatorname{ch}0{,}5=1014{,}9$ N.</li>
+    <li><b>Parábola:</b> flecha $\dfrac{30^2}{2\cdot60}=7{,}50$ m; tensión $900\sqrt{1+0{,}5^2}=1006{,}2$ N.</li>
+    <li><b>Diferencia de flecha:</b> $2{,}1$ %. Sale del término que se desprecia en $\operatorname{ch}u=1+\dfrac{u^2}{2}+\dfrac{u^4}{24}+\dots$; la aproximación vale con $u$ pequeño, es decir, cable muy tenso.</li>
+  </ol>
+  <p><b>Resultado:</b> flecha $7{,}66$ m, longitud $62{,}53$ m y $T_{\max}=1014{,}9$ N; con la parábola, $7{,}50$ m y $1006{,}2$ N.</p>
+  <div class="recipe"><b>Receta:</b> calcula primero $T_0/p$ y $u=px/T_0$; todo lo demás son $\operatorname{sh}u$ y $\operatorname{ch}u$.</div>
+  <div class="recipe"><b>Error típico:</b> tomar $y_B$ como flecha: la flecha es $y_B-T_0/p$.</div>
+</details>
+</details>
+<details class="sol" id="p4"><summary>P4 — Cuerda enrollada en un cilindro con rozamiento <span class="prio p1">🔴</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §5.9, pp. 222-225)">P</span></summary>
+<p class="enun">Una cuerda da 3/4 de vuelta a un cilindro fijo con $\mu=0{,}3$. De un extremo cuelga una carga de 500 N. ¿Entre qué valores puede estar la fuerza del otro extremo sin que la cuerda deslice? ¿Y qué fuerza mínima basta con dos vueltas?</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>Decide hacia dónde se movería la cuerda: la tensión mayor está de ese lado.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>El ángulo va en radianes: $3/4$ de vuelta son $3\pi/2$.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/p4-planteamiento.svg">
+<div class="figph" role="img" aria-label="Cuerda que da 3/4 de vuelta a un cilindro con rozamiento, con una carga de 500 N en un extremo y la fuerza F en el otro" style="aspect-ratio:330/214"></div>
+<figcaption>Planteamiento. Cuerda que abraza 3/4 de vuelta ($3\pi/2$ rad) un cilindro fijo con $\mu=0{,}3$. De $A$ cuelga una carga de 500 N; en $B$ se aplica la fuerza $F$ (incógnita). Se busca el intervalo de $F$ sin deslizamiento. Las dos ramas de cuerda se cruzan en el dibujo, pero a distinta profundidad: una pasa por delante de la otra sin tocarse. <span class="src" data-l="P" data-ref="Diagrama propio (ejemplo P4)">P</span></figcaption>
+</figure>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $R_T\le\mu R_N$ (U §5.9, p. 222) y [5.17] $T_1=T_0\,e^{\mu(\alpha_1-\alpha_0)}$ (U §5.9, pp. 222-224); los pasos 1 y 2 la rehacen desde [5.16] con $\theta=\pi$, $\varphi=0$, por si no la recuerdas</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\alpha$ ángulo que fija cada punto del arco de contacto; $\mu$ coeficiente de rozamiento; el signo $+$ del exponente corresponde al lado hacia el que se movería el hilo.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$.</b> Tensiones, normal $N\,ds$ hacia fuera y rozamiento $R_T\,ds$ tangente. Normal: $N=T/\rho$. Tangente: $\left|dT/ds\right|=|R_T|\le\mu N$.</li>
+    <li><b>Eliminar $N$,</b> con $ds=\rho\,d\alpha$: $\left|\dfrac{dT}{T}\right|\le\mu\,d\alpha$. El radio desaparece.</li>
+    <li><b>Límite:</b> $\dfrac{T_{\text{mayor}}}{T_{\text{menor}}}=e^{\mu\Delta\alpha}$, con $\Delta\alpha=\dfrac34\cdot2\pi=\dfrac{3\pi}{2}$ <b>rad</b>: $e^{0{,}3\cdot4{,}712}=4{,}111$.</li>
+    <li><b>La carga está a punto de bajar</b> (500 N es la mayor): $F_{\min}=\dfrac{500}{4{,}111}=121{,}6$ N.</li>
+    <li><b>A punto de subir</b> (500 N es la menor): $F_{\max}=500\cdot4{,}111=2055{,}6$ N.</li>
+    <li><b>Equilibrio</b> para $121{,}6\le F\le2055{,}6$ N.</li>
+    <li><b>Dos vueltas:</b> $\Delta\alpha=4\pi$, factor $e^{0{,}3\cdot4\pi}=43{,}4$, y basta $F_{\min}=500/43{,}4=11{,}5$ N.</li>
+  </ol>
+  <p><b>Resultado:</b> $121{,}6\le F\le2055{,}6$ N con $3/4$ de vuelta; con dos vueltas basta $11{,}5$ N.</p>
+  <div class="recipe"><b>Receta:</b> decide hacia dónde deslizaría: la tensión mayor está en el lado hacia el que se movería la cuerda. Luego $T_{\text{mayor}}=T_{\text{menor}}\,e^{\mu\Delta\alpha}$.</div>
+  <div class="recipe"><b>Error típico:</b> poner el ángulo en grados o en vueltas. Otro: usar [5.17] cuando no hay deslizamiento inminente; entonces solo hay una desigualdad.</div>
+</details>
+</details>
+<details class="sol" id="p5"><summary>P5 — Hilo tenso sobre un cilindro liso: geodésica <span class="prio p1">🔴</span> <span class="src" data-l="P" data-ref="Ejemplo propio (aplica U §5.8, pp. 219-221)">P</span></summary>
+<p class="enun">Un hilo sin peso, con tensión 50 N, está apoyado en un cilindro liso de radio $0{,}3$ m. Da media vuelta mientras sube a razón de $0{,}4$ m por radián. Comprueba que es una figura de equilibrio y calcula la reacción por metro y la longitud.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>La reacción de una superficie lisa es normal al hilo: ¿qué dice la ecuación tangencial?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>El radio de curvatura de una hélice no es el radio del cilindro.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/p5-planteamiento.svg">
+<div class="figph" role="img" aria-label="Hilo tenso sobre un cilindro liso que da media vuelta mientras sube 0,4 m por radián" style="aspect-ratio:330/226"></div>
+<figcaption>Planteamiento. Hilo sin peso con tensión $T=50$ N apoyado sobre un cilindro liso de radio $0{,}3$ m; da media vuelta ($\pi$ rad) mientras sube $0{,}4$ m por radián (hélice). Se comprueba que es una figura de equilibrio y se calculan la reacción por unidad de longitud y la longitud del hilo. No está a escala. <span class="src" data-l="P" data-ref="Diagrama propio (ejemplo P5)">P</span></figcaption>
+</figure>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] con la reacción normal $\vec N\,ds$ $\Rightarrow$ [5.15], y con $\vec F=\vec 0$: $d\vec T+\vec N\,ds=\vec 0$ (U §5.8, pp. 220-221)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec N$ reacción de la superficie lisa por unidad de longitud, normal a ella.</p></div>
+  <ol class="steps">
+    <li><b>Tangente.</b> $\vec N$ es perpendicular al hilo $\Rightarrow dT=0$: $T=50$ N constante.</li>
+    <li><b>Normal.</b> $\dfrac{T}{\rho}\vec n+\vec N=\vec 0$: la normal principal del hilo coincide con la normal a la superficie, es decir, la curva es una <b>geodésica</b>.</li>
+    <li><b>Hélice.</b> $\vec r=(R\cos\theta,\ R\operatorname{sen}\theta,\ b\,\theta)$, con $\dfrac{ds}{d\theta}=\sqrt{R^2+b^2}=0{,}5$ m. Derivando dos veces respecto a $s$:
+      $$\frac{d^2\vec r}{ds^2}=-\frac{R}{R^2+b^2}(\cos\theta,\ \operatorname{sen}\theta,\ 0)$$
+      Va según el radio del cilindro, que es la normal a la superficie ✓.</li>
+    <li><b>Radio de curvatura:</b> $\rho=\dfrac{R^2+b^2}{R}=\dfrac{0{,}25}{0{,}3}=0{,}833$ m. No es el radio del cilindro.</li>
+    <li><b>Reacción:</b> $N=\dfrac{T}{\rho}=60$ N/m, hacia fuera.</li>
+    <li><b>Longitud:</b> $0{,}5\,\pi=1{,}571$ m; sube $0{,}4\,\pi=1{,}257$ m.</li>
+  </ol>
+  <p><b>Con el cilindro desenrollado</b> la hélice es una recta: por eso es una geodésica (entre puntos próximos, el camino más corto) y la forma del hilo tenso.</p>
+  <p><b>Resultado:</b> $T=50$ N constante, $\rho=0{,}833$ m, $N=60$ N/m y longitud $1{,}571$ m.</p>
+  <div class="recipe"><b>Receta:</b> sin fuerzas exteriores ni rozamiento: $T$ constante y geodésica; $N=T/\rho$.</div>
+  <div class="recipe"><b>Error típico:</b> usar $\rho=R$: solo vale si el hilo va por una sección recta.</div>
+</details>
+</details>
+<details class="sol" id="e1"><summary>E1 — Hilo sin peso atraído por un plano con fuerza $k/z^2$ <span class="prio p2">🟡</span> <span class="src" data-l="E" data-ref="U Ejercicio 5.1, p. 226 (sol. pp. 227-230)">E</span></summary>
+<p class="enun">Un hilo, de peso despreciable, es atraído por un plano con una fuerza por unidad de longitud inversamente proporcional al cuadrado de la distancia de cada punto del hilo al plano y dirigida perpendicularmente al plano. Llámese $k$ a la constante de proporcionalidad. a) Determinar la figura de equilibrio del hilo. b) Tensión del hilo en función de la ordenada del punto.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>La fuerza solo depende de $z$: ¿qué componentes de $T\,d\vec r/ds$ se conservan?</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>La tensión sale de $T-U=\text{cte}$, sin integrar la figura.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/e1-planteamiento.svg">
+<div class="figph" role="img" aria-label="Hilo sin peso atraído por un plano con fuerza inversamente proporcional al cuadrado de la distancia" style="aspect-ratio:330/214"></div>
+<figcaption>Planteamiento. Hilo sin peso atraído por el plano $z=0$ con una fuerza por unidad de longitud $F=k/z^2$ perpendicular al plano y hacia él; el hilo cuelga como un cable (la fuerza es más intensa cuanto más cerca del plano). El eje $OZ$ pasa por el punto de tangente paralela al plano, donde la distancia es $z_0$ y la tensión $T_0$. Las flechas son proporcionales a $k/z^2$. Dibujado con el ejemplo $k=6$, $T_0=6$, $z_0=2$. Incógnitas: la figura y $T(z)$. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio (Ejercicio 5.1 de U)">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$k$; plano atrayente $z=0$ y hilo en $z\gt0$; $\vec F=-\dfrac{k}{z^2}\vec k$, hacia el plano</li>
+      <li>Se definen $T_0$ y $z_0$: tensión y distancia al plano en el punto donde la tangente es paralela al plano; $OZ$ pasa por él</li>
+      <li>Incógnitas: la figura y $T(z)$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] $\Rightarrow$ $T\dfrac{dy}{ds}=T_0$ (la fuerza solo tiene componente $z$; U §5.3, p. 209)</li>
+      <li>Base: [5.1] $\Rightarrow$ con $\vec F=-\overrightarrow{\text{grad}}\,U$: $dT-dU=0$, es decir $T-U=\text{cte}$ (U §5.5, pp. 211-212)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $U$ energía potencial por unidad de longitud de la fuerza; $z'=dz/dy$.</p></div>
+  <ol class="steps">
+    <li><b>El hilo es plano.</b> $F_x=F_y=0$ $\Rightarrow$ $T\,dx/ds$ y $T\,dy/ds$ son constantes; su cociente también, y el hilo está en un plano perpendicular al que atrae. Se toma $OYZ$.</li>
+    <li><b>Paralela al plano:</b> $T\,dy/ds=T_0$, luego $T=T_0\sqrt{1+z'^2}$.</li>
+    <li><b>b) Tensión, por el potencial.</b> $F_z=-\dfrac{dU}{dz}=-\dfrac{k}{z^2}\Rightarrow U=-\dfrac{k}{z}$. Con $T-U=\text{cte}$ y $T(z_0)=T_0$:
+      $$\mathbf{T=T_0+\frac{k}{z_0}-\frac{k}{z}}$$
+      <span class="por">Crece al alejarse del plano y tiende a $T_0+k/z_0$.</span></li>
+    <li><b>Notación.</b> $a=k/T_0$ y $C=1+a/z_0\gt1$. Entonces $T/T_0=C-a/z$.</li>
+    <li><b>Ecuación de la figura.</b> Igualando 2 y 4: $\sqrt{1+z'^2}=C-\dfrac{a}{z}$. Se eleva al cuadrado y se separa:
+      $$dy=\frac{z\,dz}{\sqrt{(Cz-a)^2-z^2}}$$</li>
+    <li><b>Integrar.</b> El radicando es $(C^2-1)z^2-2aCz+a^2$. Completando cuadrados, el cambio que quita la raíz es
+      $$z=A+B\operatorname{ch}u,\qquad A=\frac{aC}{C^2-1},\quad B=\frac{a}{C^2-1}$$
+      y queda $dy=\dfrac{z\,du}{\sqrt{C^2-1}}$.</li>
+    <li><b>a) Figura,</b> con $y=0$ en $u=0$:
+      $$\mathbf{y=\frac{A\,u+B\operatorname{sh}u}{\sqrt{C^2-1}},\qquad z=A+B\operatorname{ch}u}$$
+      <span class="por">En $u=0$, $z=A+B=\dfrac{a}{C-1}=z_0$ ✓. La curva es simétrica y cóncava hacia arriba: el punto más cercano al plano es el centro y los amarres, más lejos, sostienen el hilo.</span></li>
+    <li><b>Comprobación.</b> Sustituida en [5.2], $d\!\left(T\dfrac{dz}{ds}\right)-\dfrac{k}{z^2}ds=0$ se cumple.</li>
+  </ol>
+  <p><b>Si el plano repele</b> ($\vec F=+\dfrac{k}{z^2}\vec k$). Con los mismos pasos, $T=T_0-\dfrac{k}{z_0}+\dfrac{k}{z}$. En el caso particular $T_0z_0=k$ las constantes se anulan y todo se simplifica: $\sqrt{1+z'^2}=\dfrac{k}{T_0z}$, que integrada da
+    $$y^2+z^2=\left(\frac{k}{T_0}\right)^2,\qquad T=\frac{k}{z}$$
+    Es una circunferencia con el centro en el plano. Con atracción esa curva no sirve: exigiría $T=-k/z\lt0$, y un hilo no trabaja a compresión.</p>
+  <p><b>Resultado:</b> $T=T_0+\dfrac{k}{z_0}-\dfrac{k}{z}$ y la figura paramétrica de arriba. <b>Ejemplo numérico</b> (propio): $k=6$ N·m, $T_0=6$ N y $z_0=2$ m dan $a=1$ m, $C=1{,}5$, $A=1{,}2$ m y $B=0{,}8$ m; en $u=1$: $y=1{,}914$ m, $z=2{,}434$ m y $T=6{,}535$ N; tensión límite lejos del plano, $9$ N <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> carga que solo depende de una coordenada: la tensión sale de $T-U=\text{cte}$; igualándola a $T_0\sqrt{1+z'^2}$ queda una ecuación de primer orden.</div>
+  <div class="recipe"><b>Error típico:</b> no comprobar el signo de $T$ al final: un hilo solo admite $T\gt0$. Otro: dibujar la curva sin mirar hacia dónde tira la carga; el hilo siempre se abomba hacia donde lo empuja la fuerza.</div>
+</details>
+</details>
+<details class="sol" id="e4"><summary>E4 — Hilo entre dos placas verticales que giran <span class="prio p3">⚪</span> <span class="src" data-l="E" data-ref="U Ejercicio 5.4, p. 226 (sol. pp. 234-235)">E</span></summary>
+<p class="enun">Un hilo flexible e inextensible, de peso $p$ por unidad de longitud, se encuentra sujeto por uno de sus extremos a un punto $P$ y está colocado sin holgura entre dos placas verticales sin rozamiento que giran con velocidad angular constante $\omega$ alrededor de un eje vertical que se encuentra a una distancia $d$ de $P$. Calcular la ecuación de la figura de equilibrio del hilo.</p>
+<p class="pistas-intro">Inténtalo primero; abre una pista solo si te atascas.</p>
+<details class="mas pista"><summary>Pista 1</summary><p>En ejes que giran el hilo está en reposo si añades la fuerza centrífuga.</p></details>
+<details class="mas pista"><summary>Pista 2</summary><p>Equilibra el trozo que cuelga por debajo de un punto: allí $T=0$ en el extremo libre.</p></details>
+<details class="mas pasos"><summary>Solución completa</summary>
+<figure class="fig" data-svg="../assets/figs/t08/e4-planteamiento.svg">
+<div class="figph" role="img" aria-label="Hilo sujeto en P entre dos placas verticales que giran alrededor de un eje a distancia d, con ejes x e Y y el elemento ds" style="aspect-ratio:330/206"></div>
+<figcaption>Planteamiento. Hilo de peso $p$ por unidad de longitud sujeto en $P$, a distancia $d$ del eje vertical de giro, entre dos placas verticales lisas que giran con $\omega$ constante (zona sombreada). En ejes que giran con las placas, $x$ es la distancia al eje e $Y$ la profundidad bajo $P$; el hilo está en reposo con las fuerzas $p\,ds$ (hacia abajo) y la centrífuga $F_c=\dfrac{p}{g}\omega^2x\,ds$ (hacia fuera). A la derecha el elemento $ds$. Incógnita: la figura $x(Y)$. No está a escala. <span class="src" data-l="P" data-ref="Diagrama propio de la fig. del Ejercicio 5.4 de U">P</span></figcaption>
+</figure>
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$p$, $\omega$, $d$, $g$; longitud $L$ del hilo (hace falta)</li>
+      <li>Ejes que giran con las placas: $x$ distancia al eje de giro, $Y$ profundidad por debajo de $P$. En esos ejes el hilo está en reposo si se añade la fuerza centrífuga. Las placas lo mantienen en su plano con reacciones perpendiculares a él, que no entran en las ecuaciones del plano</li>
+      <li>Incógnita: la figura $x(Y)$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] con las fuerzas por unidad de longitud $F_x$, $F_Y$ (U §5.3, p. 209)</li>
+      <li>Fuerza centrífuga sobre $ds$: masa $\dfrac{p\,ds}{g}$ por $\omega^2x$</li>
+      <li>Base: [5.1] $\Rightarrow$ $T-U=\text{cte}$ si $\vec F=-\overrightarrow{\text{grad}}\,U$ (U §5.5, pp. 211-212)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $x_G$ abscisa del centro de gravedad del trozo de hilo bajo un punto; $\sigma$ su longitud.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$.</b> $-\vec T$, $\vec T+d\vec T$, el peso $p\,ds$ hacia abajo y la fuerza centrífuga $\dfrac{p}{g}\omega^2x\,ds$ hacia fuera:
+      $$F_x=\frac{p}{g}\omega^2x,\qquad F_Y=p$$</li>
+    <li><b>Ecuaciones de equilibrio,</b> con $s$ medido desde $P$:
+      $$d\!\left(T\frac{dx}{ds}\right)+\frac{p}{g}\omega^2x\,ds=0,\qquad d\!\left(T\frac{dY}{ds}\right)+p\,ds=0$$
+      <span class="por">Ahora las dos componentes de la tensión varían: no hay un $T_0$ constante.</span></li>
+    <li><b>Integrar desde un punto $M$ hasta el extremo libre $B$,</b> donde $T=0$. Es el equilibrio del trozo que cuelga por debajo de $M$, de longitud $\sigma$:
+      $$T\frac{dY}{ds}=p\,\sigma,\qquad T\frac{dx}{ds}=\frac{p\,\omega^2}{g}\int_M^Bx\,ds=\frac{p\,\omega^2}{g}\,\sigma\,x_G$$</li>
+    <li><b>Dividir:</b> desaparecen $T$ y $p$:
+      $$\mathbf{\frac{dx}{dY}=\frac{\omega^2}{g}\,x_G,\qquad x_G=\frac{1}{\sigma}\int_M^Bx\,ds,\qquad x(Y=0)=d}$$
+      <span class="por">Es la ecuación de la figura y no depende de $p$. En el extremo libre $x_G=x$ y la pendiente es $\omega^2x/g$.</span></li>
+    <li><b>Giro lento o hilo corto</b> ($\omega^2L/g\ll1$). El hilo está casi vertical y $x$ apenas cambia a lo largo de él, así que $x_G\simeq x$:
+      $$\frac{dx}{dY}\simeq\frac{\omega^2}{g}\,x\ \Rightarrow\ \ln\frac{x}{d}=\frac{\omega^2}{g}Y\ \Rightarrow\ \mathbf{x\simeq d\,e^{\,\omega^2Y/g}}$$
+      <span class="por">Vale en primer orden de $\omega^2L/g$; a ese orden la exponencial equivale a $x\simeq d\,(1+\omega^2Y/g)$. Si $OY$ se toma hacia arriba, $Y=-y$.</span></li>
+    <li><b>Caso general.</b> La ecuación del paso 4 no tiene solución elemental; se integra numéricamente desde $B$, ajustando $x_B$ hasta que $x=d$ en $P$.</li>
+    <li><b>Tensión.</b> Con $U=-pY-\dfrac{p\,\omega^2}{2g}x^2$ y $T=0$ en $B$:
+      $$T=p\,(Y_B-Y)+\frac{p\,\omega^2}{2g}\,(x_B^2-x^2)$$</li>
+  </ol>
+  <p><b>Resultado:</b> ecuación de la figura $\dfrac{dx}{dY}=\dfrac{\omega^2}{g}x_G$, y en giro lento $x\simeq d\,e^{\omega^2Y/g}$. <b>Ejemplo numérico</b> (propio): $d=0{,}5$ m, $\omega=3$ rad/s, $L=1$ m, $p=10$ N/m y $g=9{,}8$ m/s$^2$ ($\omega^2/g=0{,}918$ m$^{-1}$). Integrando el paso 4: extremo libre en $x_B=1{,}172$ m e $Y_B=0{,}739$ m; centro de gravedad en $x_G=0{,}825$ m; pendiente en $P$, $dx/dY=0{,}758$; tensión en $P$, $12{,}55$ N. La fórmula aproximada daría $x=0{,}985$ m a esa profundidad y pendiente $0{,}459$ en $P$: aquí $\omega^2L/g$ no es pequeño y se queda corta <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> hilo en reposo en ejes que giran: añade la fuerza centrífuga y plantea el equilibrio del trozo hasta el extremo libre, donde $T=0$.</div>
+  <div class="recipe"><b>Error típico:</b> igualar solo las componentes normales de peso y fuerza centrífuga, sin el término $T/\rho$ de [5.4]. Si $F_n$ fuera cero, el hilo sería recto.</div>
+</details>
+</details>
+<div class="nivel"><b>🔎 Encuentra el error</b><span>Cuatro soluciones con un fallo típico. Localiza dónde se rompe antes de abrir la respuesta: es la mejor forma de que no te pase en el examen.</span></div>
+<details class="mas"><summary>1. El peso con $dx$ en vez de $ds$ <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del X1)">P</span></summary>
+<p class="enun">Un cable de peso $p$ por unidad de longitud cuelga de dos puntos a igual altura, con $T_0$ en el punto más bajo. Se pide su ecuación.</p>
+<p><b>Solución con fallo.</b> «El peso de un elemento es $p\,dx$. Entonces $T_0\,y''=p$ y, con $y(0)=y'(0)=0$, $y=\dfrac{p}{2T_0}x^2$: es una parábola.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>El peso del elemento de hilo es $p\,ds$ (peso por <b>unidad de longitud</b> de hilo), no $p\,dx$. Con $ds=\sqrt{1+y'^2}\,dx$ la ecuación es $T_0\,y''=p\sqrt{1+y'^2}$ y la solución es la catenaria $y=\frac{T_0}{p}\operatorname{ch}\frac{px}{T_0}$. La parábola solo vale si la carga va por unidad de abscisa (el tablero de un puente) o como aproximación con cable muy tenso: con $p=15$ N/m, $T_0=900$ N y $x=30$ m da una flecha de $7{,}50$ m en vez de $7{,}66$ m.</p></details></details>
+<details class="mas"><summary>2. Tensión del mismo valor en todo el hilo <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del P1)">P</span></summary>
+<p class="enun">En el hilo con tres cargas del P1 ($H=40$ N), se pide la tensión en cada tramo.</p>
+<p><b>Solución con fallo.</b> «La tensión es $T=H=40$ N en todo el hilo, porque no hay fuerzas horizontales.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>Solo la <b>componente horizontal</b> es constante. La vertical cambia en cada nudo lo que vale la carga ($25,15,-5,-35$ N) y $T=\sqrt{40^2+V^2}$ vale $47{,}2$, $42{,}7$, $40{,}3$ y $53{,}2$ N. La tensión es mínima donde el hilo es horizontal (tercer tramo) y máxima junto al apoyo más cargado.</p></details></details>
+<details class="mas"><summary>3. El signo de la carga normal <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del X2)">P</span></summary>
+<p class="enun">Un hilo sin peso sufre una carga $q$ constante perpendicular a él. Se pide su radio de curvatura.</p>
+<p><b>Solución con fallo.</b> «$T/\rho+F_n=0$ con $F_n=+q$: $\rho=-T_0/q$.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>$\vec n$ apunta al centro de curvatura y la carga que equilibra la curvatura empuja al lado <b>convexo</b>: $F_n=-q$. Entonces $\rho=T_0/q\gt0$. Un radio negativo es la señal de que el signo de $F_n$ está mal. Con $q=40$ N/m y $T_0=60$ N, $\rho=1{,}5$ m.</p></details></details>
+<details class="mas"><summary>4. Ángulo en grados en la relación [5.17] <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del P4)">P</span></summary>
+<p class="enun">Una cuerda da $3/4$ de vuelta a un cilindro con $\mu=0{,}3$ y sostiene una carga de 500 N. ¿Fuerza mínima en el otro extremo?</p>
+<p><b>Solución con fallo.</b> «$\Delta\alpha=270$, $e^{0{,}3\cdot270}$ es enorme: no hace falta fuerza.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>En [5.17] el ángulo va en <b>radianes</b>: $\Delta\alpha=\frac34\cdot2\pi=\frac{3\pi}{2}$, y $e^{0{,}3\cdot4{,}712}=4{,}111$. La fuerza mínima es $500/4{,}111=121{,}6$ N, no cero.</p></details></details>
+<div class="nivel"><b>📝 Preguntas de teoría</b><span>En este tema ha caído teoría catorce veces (seis preguntas distintas): estas son las preguntas, con su guion.</span></div>
+<div class="box tip"><span class="h">Si te toca una pregunta de teoría</span>
+<p>Estas son las preguntas que han caído (valen 3 puntos, salvo una de 3,5). Estructura que funciona: definiciones, <b>dibujo</b> (cuando el enunciado lo pide, es obligatorio), planteamiento del elemento $ds$, ecuaciones, resultado con interpretación y un ejemplo. Los guiones están en la <b>respuesta modelo</b> de abajo.</p>
+  <span class="src" data-l="P" data-ref="Guion propio sobre las preguntas de teoría del tema 8 (ver examenes_por_tema)">P</span></div>
+<details class="mas"><summary>Respuesta modelo de teoría: «Ecuación fundamental del equilibrio de hilos» <span class="src" data-l="X" data-ref="Examen Septiembre 2011 (ordinaria) P-1">X</span></summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §5.3, p. 209; el examen solo indica el título y 3 puntos">P</span></span>
+<p>Orden que conviene seguir (el examen sólo da el título y 3 puntos): definiciones, dibujo del elemento, deducción y resultado con interpretación. Nombra cada fórmula que uses.</p>
+<ol>
+<li><b>Hilo y tensión.</b> Cuerpo flexible e inextensible; la fuerza entre dos partes es tangente: $\vec T=T\vec t$, $T\gt0$. Los hilos con cargas puntuales forman un polígono funicular (§5.2).</li>
+<li><b>Dibujo.</b> Un elemento $ds$ con $-\vec T$, $\vec T+d\vec T$ y $\vec F\,ds$ ($\vec F$ por unidad de longitud); ver <a href="#s3">la figura de la sección 3</a>.</li>
+<li><b>Condición.</b> El elemento es un punto material en equilibrio: $-\vec T+(\vec T+d\vec T)+\vec F\,ds=\vec 0$, es decir, <b>$d\vec T+\vec F\,ds=\vec 0$ [5.1]</b>.</li>
+<li><b>Forma cartesiana [5.2].</b> Con $\vec T=T\,d\vec r/ds$: $d\!\left(T\frac{dx}{ds}\right)+F_x\,ds=0$, y lo mismo en $y$ y $z$. Son tres ecuaciones con las incógnitas $T$ y la figura.</li>
+<li><b>Consecuencias.</b> Si una componente de $\vec F$ es nula, la correspondiente de $T\,d\vec r/ds$ es constante; si hay dos componentes nulas, la figura es plana.</li>
+<li><b>Ejemplo.</b> Peso: $F_x=0$, $F_y=-p$ ⇒ $T\,dx/ds=T_0$ y $d(T_0\,y')=p\,ds$ (catenaria).</li>
+</ol>
+<p><b>Errores que conviene evitar:</b> poner $\vec F$ por unidad de abscisa en vez de longitud, olvidar $-\vec T$ en el dibujo, o suponer $T$ constante.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Ecuaciones intrínsecas de equilibrio de hilos» <span class="src" data-l="X" data-ref="Examen Septiembre 2013 (ordinaria) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2017 (1ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2018 (2ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2024 (1ª semana) P-1">X</span></summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §5.4, pp. 210-211; el examen solo indica el título, el gráfico (2024) y 3 puntos (3,5 en 2017)">P</span></span>
+<p>Orden que conviene seguir (el examen sólo da el título y los puntos; en 2024 pide además un gráfico): triedro, dibujo, deducción, interpretación y ejemplo.</p>
+<ol>
+<li><b>Triedro de Frénet.</b> $\vec t=d\vec r/ds$ tangente, $\vec n$ normal principal (hacia el centro de curvatura) y $\vec b=\vec t\times\vec n$; $d\vec t/ds=\vec n/\rho$ con $\rho$ el radio de curvatura.</li>
+<li><b>Dibujo.</b> La curva con el triedro en un punto y el elemento $ds$ con $-\vec T$, $\vec T+d\vec T$ y $\vec F\,ds$ descompuesta en $F_t$, $F_n$, $F_b$ (ver <a href="#s4">la figura de la sección 4</a>).</li>
+<li><b>Deducción.</b> $\vec T=T\vec t$ ⇒ $d\vec T=dT\,\vec t+T\,d\vec t=dT\,\vec t+\dfrac{T}{\rho}ds\,\vec n$. Se sustituye en [5.1] y se proyecta.</li>
+<li><b>Resultado [5.4].</b> $dT+F_t\,ds=0$, $\dfrac T\rho+F_n=0$, $F_b=0$.</li>
+<li><b>Interpretación.</b> La tensión solo varía con la carga tangente; $F_n$ es negativa (la carga empuja hacia el lado convexo) y da la curvatura; $F_b=0$: la carga está en el plano osculador en cada punto (eso no obliga a que el hilo sea plano: una hélice tensa sobre un cilindro liso también lo cumple; es plano, por ejemplo, si todas las cargas son paralelas a una dirección fija).</li>
+<li><b>Ejemplo.</b> Carga perpendicular constante $q$: $T=T_0$ y $\rho=T_0/q$, arco de circunferencia (ejercicio X2). Polea lisa: $T$ constante y $N=T/\rho$.</li>
+</ol>
+<p><b>Errores que conviene evitar:</b> el signo de $F_n$, confundir $\vec n$ con $\vec b$, o usar [5.4] con una carga dada en cartesianas sin proyectarla.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Hilo sometido a un sistema continuo de fuerzas: integrales generales» <span class="src" data-l="X" data-ref="Examen Junio 2014 (2ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2017 (ordinaria) P-1">X</span></summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §5.3, pp. 208-210, y §5.5, pp. 211-212; el examen solo indica el título y 3 puntos">P</span></span>
+<p>Orden que sigue U §5.3 (pp. 208-210): del elemento $ds$ a la solución general con seis constantes y su ajuste.</p>
+<ol>
+<li><b>Dibujo del elemento $ds$.</b> Hilo con un sentido fijado y un elemento $ds$ con $-\vec T$, $\vec T+d\vec T$ (tangentes, porque el hilo es perfectamente flexible) y $\vec F\,ds$, con $\vec F$ por unidad de longitud (ver <a href="#s3">la figura de la sección 3</a>).</li>
+<li><b>Ecuación fundamental.</b> $-\vec T+(\vec T+d\vec T)+\vec F\,ds=\vec 0$, es decir, <b>$d\vec T+\vec F\,ds=\vec 0$ [5.1]</b>.</li>
+<li><b>Tres ecuaciones escalares [5.2].</b> Con los cosenos directores de la tangente, $\cos\alpha=dx/ds$, $\cos\beta=dy/ds$, $\cos\gamma=dz/ds$, es $\vec T=T\left(\frac{dx}{ds}\vec i+\frac{dy}{ds}\vec j+\frac{dz}{ds}\vec k\right)$ y [5.1] da $d\!\left(T\frac{dx}{ds}\right)+F_x\,ds=0$ y análogas en $y$ y $z$.</li>
+<li><b>Solución general.</b> Son tres ecuaciones diferenciales de segundo orden, así que la solución general tiene <b>seis constantes</b>: $x=x(s,C_1,\dots,C_6)$ y lo mismo para $y$, $z$ y $T$.</li>
+<li><b>Condiciones de contorno.</b> Las seis constantes se determinan con las condiciones del problema, por ejemplo los puntos donde se sujetan los extremos del hilo.</li>
+<li><b>Casos que simplifican.</b> Si una componente de $\vec F$ es nula, $T\,dx/ds$ (o la que sea) es una integral primera constante; con dos componentes nulas, la figura es plana. Si $\vec F=-\overrightarrow{\text{grad}}\,U$, la tangencial de [5.4] da $T-U=\text{cte}$ (§5.5): la tensión sin conocer la figura.</li>
+<li><b>Ejemplo.</b> Peso con $OY$ vertical: $T\,dx/ds=T_0$ y $T-p\,y=\text{cte}$ ⇒ con $OX$ a $T_0/p$ del punto más bajo, $T=p\,y$ (ejercicio X1). Carga hacia un plano $k/z^2$: $T=T_0+k/z_0-k/z$ (E1).</li>
+</ol>
+<p><b>Errores que conviene evitar:</b> decir que hay tres constantes en vez de seis, no explicar cómo se fijan, o el signo de $U$.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Hilo sometido a la acción de su propio peso. Catenaria» <span class="src" data-l="X" data-ref="Examen Septiembre 2012 (ordinaria) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2014 (reserva) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Septiembre 2015 (reserva) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2016 (2ª semana) P-1">X</span> <span class="src" data-l="X" data-ref="Examen Junio 2024 (2ª semana) P-1">X</span></summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §5.6, pp. 212-216; el examen solo indica el título, 3 puntos y, en 2024, gráfico y diagrama del cuerpo libre">P</span></span>
+<p>Orden que conviene seguir (en 2024 se piden gráfico y diagrama del cuerpo libre, que van en el paso 2):</p>
+<ol>
+<li><b>Definición.</b> Curva que forma un hilo homogéneo, pesado, flexible e inextensible suspendido de dos puntos.</li>
+<li><b>Dibujo y DCL.</b> El hilo con ejes ($OY$ vertical por el punto más bajo $V$) y el elemento $ds$ con $-\vec T$, $\vec T+d\vec T$ y $p\,ds$ (ver <a href="#s6">la figura de la sección 6</a>).</li>
+<li><b>La figura es plana</b> (U pp. 212-213). Con $OY$ vertical, $F_x=F_z=0$: $T\,dx/ds=a$ y $T\,dz/ds=b$; dividiendo, $dz/dx=b/a$ ⇒ $b\,x-a\,z=c$, un plano vertical. Se trabaja en $OXY$.</li>
+<li><b>Ecuaciones.</b> $F_x=0$, $F_y=-p$: $T\,dx/ds=T_0$ [5.8] y $d(T_0\,y')=p\,ds$ con $ds=\sqrt{1+y'^2}\,dx$.</li>
+<li><b>Integración.</b> $\dfrac{dy'}{\sqrt{1+y'^2}}=\dfrac p{T_0}dx$ [5.9] ⇒ $y'=\operatorname{sh}\dfrac{px}{T_0}$ ⇒ <b>$y=\dfrac{T_0}p\operatorname{ch}\dfrac{px}{T_0}$ [5.10]</b>, con el eje $OX$ a $T_0/p$ de $V$.</li>
+<li><b>Tensión [5.11].</b> $T=T_0\sqrt{1+y'^2}=T_0\operatorname{ch}\dfrac{px}{T_0}=p\,y$; mínima en $V$.</li>
+<li><b>Ejemplo y casos.</b> Longitud $s=\frac{T_0}p\operatorname{sh}\frac{px}{T_0}$; $T^2=T_0^2+(p\,s)^2$; con $p=15$ N/m, $T_0=900$ N y vano $60$ m, flecha $7{,}66$ m y $T_{\max}=1014{,}9$ N. Si la carga va por unidad de abscisa, parábola.</li>
+</ol>
+<p><b>Errores que conviene evitar:</b> peso con $dx$, no decir dónde está $OX$ o confundir flecha con $y_B$.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Hilo en equilibrio sobre una superficie con rozamiento» <span class="src" data-l="X" data-ref="Examen Junio 2023 (2ª semana) P-1">X</span></summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §5.9, pp. 222-225; el examen solo indica el título, gráfico y diagrama del cuerpo libre obligatorios, y 3 puntos">P</span></span>
+<p>Orden que conviene seguir (el enunciado exige gráfico y diagrama del cuerpo libre):</p>
+<ol>
+<li><b>Dibujo y DCL.</b> El hilo sobre la superficie y el elemento $ds$ con $-\vec T$, $\vec T+d\vec T$, $\vec F\,ds$ y la reacción $\vec R\,ds=(\vec R_N+\vec R_T)\,ds$, con $\vec R_N$ normal a la superficie y $\vec R_T$ tangente a ella (ver <a href="#s9">las figuras de la sección 9</a>).</li>
+<li><b>Ley de Coulomb.</b> En reposo, $R_T\le\mu\,R_N$.</li>
+<li><b>Ángulos.</b> $\theta$: la normal $\vec N$ con $\vec n$, medido de $\vec n$ hacia $\vec b$; $\varphi$: $\vec R_T$ con $\vec t$.</li>
+<li><b>Ecuaciones [5.16].</b> $\frac{dT}{ds}+F_t+R_T\cos\varphi=0$; $\frac T\rho+F_n+R_N\cos\theta-R_T\operatorname{sen}\varphi\operatorname{sen}\theta=0$; $F_b+R_N\operatorname{sen}\theta+R_T\operatorname{sen}\varphi\cos\theta=0$, junto con $R_T\le\mu R_N$ y la ecuación de la superficie.</li>
+<li><b>Caso del cilindro.</b> Sin fuerzas exteriores, $\theta=\pi$, $\varphi=0$: $R_N=T/\rho$, $\left|\frac{dT}{ds}\right|\le\mu\frac T\rho$; con $ds=\rho\,d\alpha$, $\left|\frac{dT}T\right|\le\mu\,d\alpha$. En deslizamiento inminente, <b>$T_1=T_0\,e^{\mu(\alpha_1-\alpha_0)}$ [5.17]</b>, con la tensión mayor en el lado hacia el que se movería el hilo.</li>
+<li><b>Aplicaciones</b> (U p. 225). La tensión crece exponencialmente muy deprisa con el ángulo abrazado: es el fundamento de las transmisiones por correas, las poleas, etc.</li>
+<li><b>Ejemplo.</b> $\mu=0{,}3$, $3/4$ de vuelta ($3\pi/2$ rad) y carga de 500 N: $e^{0{,}3\cdot3\pi/2}=4{,}111$ ⇒ equilibrio para $121{,}6\le F\le2055{,}6$ N (ejercicio P4).</li>
+</ol>
+<p><b>Errores que conviene evitar:</b> poner el ángulo en grados, usar la igualdad sin deslizamiento inminente o el lado equivocado.</p></div>
+</details>
+<details class="mas"><summary>Respuesta modelo de teoría: «Hilo sobre una superficie sin rozamiento» <span class="src" data-l="X" data-ref="Examen Junio 2025 (2ª semana) P-1">X</span></summary>
+<div class="box thm"><span class="h">Cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §5.8, pp. 219-221; el examen solo indica el título y 3 puntos">P</span></span>
+<p>Orden que conviene seguir (el examen sólo da el título y 3 puntos):</p>
+<ol>
+<li><b>Dibujo.</b> El hilo sobre la superficie $f(x,y,z)=0$ y el elemento $ds$ con $-\vec T$, $\vec T+d\vec T$, la carga $\vec F\,ds$ y la reacción normal $\vec N\,ds$ (ver <a href="#s8">la figura de la sección 8</a>).</li>
+<li><b>Reacción.</b> Sin rozamiento es normal a la superficie: $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$.</li>
+<li><b>Ecuación [5.15].</b> $d\vec T+(\vec F+\vec N)\,ds=\vec 0$. En componentes (U p. 220): $d\!\left(T\frac{dx}{ds}\right)+F_x\,ds+\lambda\frac{\partial f}{\partial x}\,ds=0$ y las análogas en $y$ y $z$, más $\left(\frac{dx}{ds}\right)^2+\left(\frac{dy}{ds}\right)^2+\left(\frac{dz}{ds}\right)^2=1$ y $f(x,y,z)=0$: <b>cinco ecuaciones</b> para $x,y,z,\lambda,T$ en función de $s$.</li>
+<li><b>Caso sin cargas</b> (U p. 221: fuerzas exteriores despreciables frente a las reacciones normales, sin rozamiento y hilo totalmente apoyado). $\vec F=\vec 0$: $\vec N\perp\vec t$ ⇒ $dT=0$ ($T$ constante) y $\frac T\rho\vec n+\vec N=\vec 0$ ⇒ la normal principal coincide con la normal a la superficie: <b>geodésica</b>.</li>
+<li><b>Interpretación.</b> Entre puntos próximos es el camino más corto sobre la superficie; la reacción por unidad de longitud vale $N=T/\rho$.</li>
+<li><b>Ejemplo.</b> Hélice sobre un cilindro, $R=0{,}3$ m, $b=0{,}4$ m, $T=50$ N: $\rho=\frac{R^2+b^2}{R}=0{,}833$ m y $N=60$ N/m (ejercicio P5).</li>
+</ol>
+<p><b>Errores que conviene evitar:</b> tomar $\rho=R$ en una hélice, o escribir la reacción con componente tangente (sin rozamiento no la tiene).</p></div>
+</details>
+<h2 id="chuleta"><span class="n">11</span>Chuleta, errores frecuentes y lista de comprobación</h2>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, p. 203, sólo enumera epígrafes)</th></tr>
+<tr><td>Ecuación fundamental [5.1]</td><td>$d\vec T+\vec F\,ds=\vec 0$, con $\vec F$ por unidad de longitud y $\vec T=T\vec t$ tangente, $T\gt0$</td></tr>
+<tr><td>Principio de solidificación (§5.1)</td><td>Un hilo en equilibrio, entero o por trozos, cumple $\sum\vec F=\vec 0$ y $\sum\vec M=\vec 0$ con las tensiones de los cortes</td></tr>
+<tr><td>Curva plana</td><td>$ds=\sqrt{1+y'^2}\,dx$</td></tr>
+<tr><td>Catenaria [5.10]</td><td>$y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{p\,x}{T_0}$, con $OX$ a la distancia $T_0/p$ bajo el punto más bajo</td></tr>
+<tr><td>Coulomb (§5.9)</td><td>$R_T\le\mu\,R_N$ para la reacción de la superficie en reposo</td></tr>
+<tr><td>Hilo sobre un cilindro rugoso [5.17]</td><td>$T_1=T_0\,e^{\mu(\alpha_1-\alpha_0)}$ (deslizamiento inminente; $\alpha$ en radianes; $T$ mayor en el lado hacia el que se movería el hilo)</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>En cartesianas [5.2]</td><td>$d\!\left(T\dfrac{dx}{ds}\right)+F_x\,ds=0$ y análogas: [5.1] proyectada sobre los ejes con $\vec T=T\,d\vec r/ds$; si $F_x=0$, $T\,dx/ds$ es constante</td></tr>
+<tr><td>Intrínsecas [5.4]</td><td>$dT+F_t\,ds=0$; $\dfrac T\rho+F_n=0$ ($F_n\lt0$); $F_b=0$: [5.1] proyectada en el triedro de Frénet con $d\vec t=\frac{ds}{\rho}\vec n$</td></tr>
+<tr><td>[5.8] $T\dfrac{dx}{ds}=T_0$</td><td>la primera de [5.2] con $F_x=0$</td></tr>
+<tr><td>[5.11] $T=T_0\sqrt{1+y'^2}=T_0\operatorname{ch}\dfrac{px}{T_0}=p\,y$</td><td>despejar $T$ en [5.8]; con [5.10] y $1+\operatorname{sh}^2=\operatorname{ch}^2$</td></tr>
+<tr><td>Ecuación maestra $T_0\,y''=q_x$</td><td>[5.8] en la segunda de [5.2]; con peso por unidad de longitud, $q_x=p\sqrt{1+y'^2}$ (separable: [5.9] $\frac{dy'}{\sqrt{1+y'^2}}=\frac p{T_0}dx$)</td></tr>
+<tr><td>Arco y tensión en la catenaria</td><td>$s=\dfrac{T_0}{p}\operatorname{sh}\dfrac{px}{T_0}$ (integrar $ds$) y $T^2=T_0^2+(p\,s)^2$; en los apoyos de un hilo de longitud $L$, $T_A=\sqrt{T_0^2+(pL/2)^2}$</td></tr>
+<tr><td>Puente colgante</td><td>$y=\dfrac q{2T_0}x^2$ (ecuación maestra con $q_x=q$); flecha $f$ con vano $l$ a igual altura: $T_0=\dfrac{q\,l^2}{8f}$</td></tr>
+<tr><td>Parábola como aproximación</td><td>$\operatorname{ch}u=1+\frac{u^2}{2}+\dots$: $y\simeq\dfrac{T_0}{q}\left(1+\dfrac{q^2x^2}{2T_0^2}\right)$ con $u=\frac{qx}{T_0}$ pequeño</td></tr>
+<tr><td>Potencial</td><td>$T-U=\text{cte}$ si $\vec F=-\overrightarrow{\text{grad}}\,U$: la tangencial de [5.4] con $F_t\,ds=-dU$</td></tr>
+<tr><td>Hilo sobre superficie lisa</td><td>[5.15] $d\vec T+(\vec F+\vec N)\,ds=\vec 0$, con $\vec N=\lambda\,\overrightarrow{\text{grad}}\,f$; sin $\vec F$: $T$ constante, $\vec n\parallel\vec N$ (geodésica), $N=T/\rho$</td></tr>
+<tr><td>Hilo sobre superficie rugosa [5.16]</td><td>[5.1] con $\vec R=\vec R_N+\vec R_T$: $\frac{dT}{ds}+F_t+R_T\cos\varphi=0$; $\frac T\rho+F_n+R_N\cos\theta-R_T\operatorname{sen}\varphi\operatorname{sen}\theta=0$; $F_b+R_N\operatorname{sen}\theta+R_T\operatorname{sen}\varphi\cos\theta=0$. El caso del cilindro, $\theta=\pi$, $\varphi=0$, es [5.17] (base)</td></tr>
+<tr><td>Polígono funicular</td><td>$\vec F_i+\vec T_{i-1}+\vec T_i=\vec 0$ en cada nudo: la proyección de $\vec T$ perpendicular a las cargas es constante ($H$); la otra salta $F_i$ en cada nudo</td></tr>
+</table>
+<div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
+<ul>
+<li>Olvidar dónde está $OX$: con el origen en el vértice la catenaria lleva un $-T_0/p$ y la tensión ya no es $p\,y$.</li>
+<li>Confundir «por unidad de longitud» ($ds$) con «por unidad de abscisa» ($dx$): da catenaria o parábola.</li>
+<li>Integrar sin fijar las dos constantes con condiciones en el punto más bajo.</li>
+<li>Dar la tensión sin decir en qué punto o respecto a qué origen; o decir $T$ constante cuando solo lo es una componente.</li>
+<li>Usar [5.17] sin deslizamiento inminente, con grados, o con el signo del lado equivocado.</li>
+<li>En problemas de examen: no escribir el planteamiento (ejes, diagrama de $ds$, ecuaciones), que se valora.</li>
+</ul>
+  <span class="src" data-l="P" data-ref="Explicación propia">P</span></div>
+<ul class="checklist">
+  <li>Sé dibujar el diagrama del elemento $ds$ con $-\vec T$, $\vec T+d\vec T$ y la carga por unidad de longitud, y escribir [5.1] y [5.2].</li>
+  <li>Sé escribir las integrales generales de un hilo (de [5.1] a [5.2], solución con seis constantes y condiciones de contorno) y decir cuándo la figura es plana.</li>
+  <li>Sé deducir $T\,dx/ds=T_0$ y por qué la componente horizontal se conserva con cargas verticales.</li>
+  <li>Sé obtener la catenaria $y=\frac{T_0}{p}\operatorname{ch}\frac{px}{T_0}$ y la tensión $T=T_0\operatorname{ch}\frac{px}{T_0}=p\,y$, y decir dónde pongo $OX$ (X1).</li>
+  <li>Sé usar las ecuaciones intrínsecas [5.4] con carga normal al hilo, o con una figura conocida y carga desconocida (X2, X3, X4).</li>
+  <li>Sé tratar un peso variable (proporcional a $T$) y separar variables (X5).</li>
+  <li>Sé combinar el equilibrio del hilo entero o de medio hilo con la catenaria en el amarre (X6).</li>
+  <li>Sé aplicar el principio de solidificación a un hilo apoyado en un plano inclinado liso y por trozos (X7).</li>
+  <li>Sé distinguir carga por unidad de longitud (catenaria) y por unidad de abscisa (parábola) y resolver un puente con desnivel (E5).</li>
+  <li>Sé usar $T-U=\text{cte}$ y resolver un hilo en ejes que giran (E1, E4).</li>
+  <li>Sé resolver un polígono funicular y las ecuaciones intrínsecas con números (P1, P2) y comparar catenaria y parábola (P3).</li>
+  <li>Sé escribir la reacción de una superficie lisa (geodésica, $N=T/\rho$) y aplicar $T_1=T_0\,e^{\mu\Delta\alpha}$ con el lado correcto (P4, P5).</li>
+  <li>Sé escribir un guion de cada una de las seis preguntas de teoría del tema, con su dibujo.</li>
+</ul>
+<h2 id="fuentes"><span class="n">★</span>Fuentes de este tema</h2>
+<details class="fuentes-toggle">
+<summary>Mostrar lista de fuentes</summary>
+<div id="panel-fuentes"></div>
+</details>
+
+<footer>Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U. Los ejemplos numéricos propios están marcados con fuente P.</footer>
+</main>
+</div>
+</body>
+</html>

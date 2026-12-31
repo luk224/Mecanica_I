@@ -1,0 +1,41 @@
+<p class="enun">Un hilo perfectamente flexible, inextensible, de peso despreciable y longitud $L$, está sometido a la acción de una carga $q$ por unidad de longitud, constante, que es perpendicular al hilo en todos sus puntos. Determinar: a) Ecuación de la figura de equilibrio del hilo. b) Tensión del hilo. (3,5 puntos.)</p>
+  {{fig:x2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$q$ módulo de la carga por unidad de longitud (constante); $L$ longitud del hilo; peso despreciable</li>
+      <li>Suposición: la carga actúa siempre en un mismo plano (por ejemplo, una presión sobre una tira), así que la figura es plana</li>
+      <li>Incógnitas: la figura y $T$ (se expresará con $q$, $L$ y el ángulo $\theta_2-\theta_1$ que abarca el hilo desde el centro, porque el enunciado no da la posición de los amarres)</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $d\vec T+\vec F\,ds=\vec 0$ [5.1] (U §5.3, p. 209) $\Rightarrow$ con $\vec T=T\vec t$ y Frénet, $d\vec t/ds=\vec n/\rho$: $dT+F_t\,ds=0$, $\dfrac{T}{\rho}+F_n=0$, $F_b=0$ [5.4] (U §5.4, pp. 210-211)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $\vec t$, $\vec n$, $\vec b$ triedro intrínseco ($\vec n$ hacia el centro de curvatura); $\rho$ radio de curvatura; $F_t,F_n,F_b$ componentes de la carga por unidad de longitud.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$ y signo de la carga.</b> Las dos tensiones, al no ser paralelas, tiran hacia el lado cóncavo; la carga debe empujar hacia el <b>convexo</b>, en sentido contrario a $\vec n$:
+      $$F_t=0,\qquad F_n=-q,\qquad F_b=0$$</li>
+    <li><b>Ecuación tangencial:</b> $dT=0$, luego $T=T_0$ es <b>constante</b> en todo el hilo.</li>
+    <li><b>Ecuación normal:</b>
+      $$\frac{T_0}{\rho}-q=0\ \Rightarrow\ \rho=\frac{T_0}{q}=\text{cte}$$</li>
+    <li><b>De la curvatura a la curva.</b> Si $\varphi$ es el ángulo de la tangente con $OX$, $d\varphi/ds=1/\rho=q/T_0$; midiendo $s$ desde donde $\varphi=0$, $\varphi=qs/T_0$. Integrando $dx=\cos\varphi\,ds$ y $dy=\operatorname{sen}\varphi\,ds$:
+      $$x=\frac{T_0}{q}\operatorname{sen}\frac{qs}{T_0},\qquad y=\frac{T_0}{q}\left(1-\cos\frac{qs}{T_0}\right)$$</li>
+    <li><b>a) Figura.</b> Eliminando $s$ y llevando el origen al centro:
+      $$\mathbf{x^2+y^2=\left(\frac{T_0}{q}\right)^2}$$
+      <span class="por">Es un arco de circunferencia de radio $T_0/q$.</span></li>
+    <li><b>b) Tensión.</b> Si los amarres se ven desde el centro bajo los ángulos $\theta_1$ y $\theta_2$, $L=\displaystyle\int_{\theta_1}^{\theta_2}\rho\,d\theta=\frac{T_0}{q}(\theta_2-\theta_1)$:
+      $$\mathbf{T=T_0=\frac{q\,L}{\theta_2-\theta_1}}$$
+      <span class="por">Es la misma en todos los puntos.</span></li>
+    <li><b>Si el dato es la distancia $c$ entre amarres</b> en vez de los ángulos, la cuerda del arco da la ecuación para $T_0$:
+      $$c=\frac{2T_0}{q}\operatorname{sen}\frac{qL}{2T_0}$$</li>
+  </ol>
+  <p><b>Resultado:</b> arco de circunferencia $x^2+y^2=(T_0/q)^2$ y tensión constante $T=qL/(\theta_2-\theta_1)$. <b>Ejemplo numérico</b> (propio): $q=40$ N/m, $L=3$ m y $\theta_2-\theta_1=2$ rad dan $T_0=60$ N, radio $1{,}5$ m y distancia entre amarres $2{,}52$ m <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> carga normal al hilo ⇒ ecuaciones intrínsecas: la tangente dice que $T$ es constante y la normal da el radio de curvatura. Curvatura constante ⇒ circunferencia.</div>
+  <div class="recipe"><b>Error típico:</b> poner $F_n=+q$: saldría $\rho=-T_0/q$, sin sentido ($F_n$ es negativa en un hilo tenso y curvado). Otro: dar $T_0$ como respuesta final sin relacionarla con $q$, $L$ y los amarres.</div>
+
+  <p class="tambien"><b>Este problema ha caído en dos convocatorias</b> con el mismo texto, y es el ejercicio 5.3 del libro <span class="src" data-l="E" data-ref="U Ejercicio 5.3, p. 226 (sol. pp. 233-234)">E</span>: <b>Junio 2014 (1ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2014 (1ª semana) P-3">X</span> y <b>Septiembre 2013 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2013 (reserva) P-3">X</span>.</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> triedro intrínseco y diagrama de $ds$, con el sentido de la carga.</li><li><b>Ecuaciones:</b> [5.4] con $F_t=0$, $F_n=-q$, $F_b=0$.</li><li><b>Figura:</b> $T$ constante, $\rho$ constante y de ahí la circunferencia (apartado a).</li><li><b>Tensión:</b> relación con $L$ y los amarres (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

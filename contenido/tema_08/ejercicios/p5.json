@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Hilo sobre superficie lisa: geodésica",
+  "metodo": "Sin fuerzas exteriores: $T$ constante, $\\vec n$ normal a la superficie y $N=T/\\rho$"
+ },
+ "id": "p5",
+ "etiqueta": "P5",
+ "titulo": "Hilo tenso sobre un cilindro liso: geodésica",
+ "prio": "<span class=\"prio p1\">🔴</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §5.8, pp. 219-221)",
+  "txt": "P"
+ },
+ "pistas": [
+  "La reacción de una superficie lisa es normal al hilo: ¿qué dice la ecuación tangencial?",
+  "El radio de curvatura de una hélice no es el radio del cilindro."
+ ]
+}

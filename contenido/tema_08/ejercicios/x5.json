@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "4 convoc. · U 5.6",
+  "tipo": "Peso variable proporcional a $T$",
+  "metodo": "Peso con $A=kT$, sustituir $T=T_0\\,ds/dx$ y separar variables: $\\dfrac{dy'}{1+y'^2}=K\\,dx$"
+ },
+ "id": "x5",
+ "etiqueta": "X5",
+ "titulo": "Cable con sección proporcional a la tensión (cable de igual resistencia)",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2026 (2ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Escribe el peso de $ds$ con la sección $A=kT$.",
+  "La $T$ del peso también se sustituye por $T_0\\,ds/dx$.",
+  "$\\displaystyle\\int\\frac{dy'}{1+y'^2}$ es un arco tangente."
+ ]
+}

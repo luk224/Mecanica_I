@@ -1,0 +1,17 @@
+<div class="nivel"><b>🔎 Encuentra el error</b><span>Cuatro soluciones con un fallo típico. Localiza dónde se rompe antes de abrir la respuesta: es la mejor forma de que no te pase en el examen.</span></div>
+<details class="mas"><summary>1. El peso con $dx$ en vez de $ds$ <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del X1)">P</span></summary>
+<p class="enun">Un cable de peso $p$ por unidad de longitud cuelga de dos puntos a igual altura, con $T_0$ en el punto más bajo. Se pide su ecuación.</p>
+<p><b>Solución con fallo.</b> «El peso de un elemento es $p\,dx$. Entonces $T_0\,y''=p$ y, con $y(0)=y'(0)=0$, $y=\dfrac{p}{2T_0}x^2$: es una parábola.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>El peso del elemento de hilo es $p\,ds$ (peso por <b>unidad de longitud</b> de hilo), no $p\,dx$. Con $ds=\sqrt{1+y'^2}\,dx$ la ecuación es $T_0\,y''=p\sqrt{1+y'^2}$ y la solución es la catenaria $y=\frac{T_0}{p}\operatorname{ch}\frac{px}{T_0}$. La parábola solo vale si la carga va por unidad de abscisa (el tablero de un puente) o como aproximación con cable muy tenso: con $p=15$ N/m, $T_0=900$ N y $x=30$ m da una flecha de $7{,}50$ m en vez de $7{,}66$ m.</p></details></details>
+<details class="mas"><summary>2. Tensión del mismo valor en todo el hilo <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del P1)">P</span></summary>
+<p class="enun">En el hilo con tres cargas del P1 ($H=40$ N), se pide la tensión en cada tramo.</p>
+<p><b>Solución con fallo.</b> «La tensión es $T=H=40$ N en todo el hilo, porque no hay fuerzas horizontales.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>Solo la <b>componente horizontal</b> es constante. La vertical cambia en cada nudo lo que vale la carga ($25,15,-5,-35$ N) y $T=\sqrt{40^2+V^2}$ vale $47{,}2$, $42{,}7$, $40{,}3$ y $53{,}2$ N. La tensión es mínima donde el hilo es horizontal (tercer tramo) y máxima junto al apoyo más cargado.</p></details></details>
+<details class="mas"><summary>3. El signo de la carga normal <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del X2)">P</span></summary>
+<p class="enun">Un hilo sin peso sufre una carga $q$ constante perpendicular a él. Se pide su radio de curvatura.</p>
+<p><b>Solución con fallo.</b> «$T/\rho+F_n=0$ con $F_n=+q$: $\rho=-T_0/q$.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>$\vec n$ apunta al centro de curvatura y la carga que equilibra la curvatura empuja al lado <b>convexo</b>: $F_n=-q$. Entonces $\rho=T_0/q\gt0$. Un radio negativo es la señal de que el signo de $F_n$ está mal. Con $q=40$ N/m y $T_0=60$ N, $\rho=1{,}5$ m.</p></details></details>
+<details class="mas"><summary>4. Ángulo en grados en la relación [5.17] <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del P4)">P</span></summary>
+<p class="enun">Una cuerda da $3/4$ de vuelta a un cilindro con $\mu=0{,}3$ y sostiene una carga de 500 N. ¿Fuerza mínima en el otro extremo?</p>
+<p><b>Solución con fallo.</b> «$\Delta\alpha=270$, $e^{0{,}3\cdot270}$ es enorme: no hace falta fuerza.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>En [5.17] el ángulo va en <b>radianes</b>: $\Delta\alpha=\frac34\cdot2\pi=\frac{3\pi}{2}$, y $e^{0{,}3\cdot4{,}712}=4{,}111$. La fuerza mínima es $500/4{,}111=121{,}6$ N, no cero.</p></details></details>

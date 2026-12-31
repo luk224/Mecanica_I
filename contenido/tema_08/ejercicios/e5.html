@@ -1,0 +1,33 @@
+<p class="enun">Un puente colgante está sujeto de un hilo que tiene sus extremos fijos en dos puntos $A$ y $B$ separados una distancia horizontal $l$ y entre los que existe un desnivel $d$. El punto $B$ se encuentra situado por debajo del $A$ y el desnivel que existe entre $B$ y el punto más bajo del hilo es $f$. El peso del tablero del puente y del sistema de sujeción equivale a una carga $q$ uniformemente repartida horizontalmente. Calcular la tensión en el punto más bajo del hilo.</p>
+  {{fig:e5-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$l$ distancia horizontal entre $A$ y $B$; $d$ desnivel entre ellos ($B$ más bajo); $f$ altura de $B$ sobre el punto más bajo; $q$ carga por unidad de <b>abscisa</b> (repartida horizontalmente)</li>
+      <li>Ejes con origen en el punto más bajo $O$, $OY$ hacia arriba; $B$ y $A$ a distancias horizontales $b$ y $a$ de $O$ (a un lado y otro)</li>
+      <li>Incógnita: $T_0$, la tensión en $O$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] con la carga $q\,dx$ $\Rightarrow$ $T\dfrac{dx}{ds}=T_0$ y $d\!\left(T\dfrac{dy}{ds}\right)-q\,dx=0$ (U §5.3, p. 209, y §5.7, pp. 216-217)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión en el punto más bajo, horizontal; $a$, $b$ abscisas de $A$ y $B$ respecto a $O$.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama de $ds$.</b> $-\vec T$, $\vec T+d\vec T$ y la carga $q\,dx$ hacia abajo (no $q\,ds$: el tablero es horizontal).</li>
+    <li><b>Horizontal:</b> $T\,dx/ds=T_0$, la tensión en $O$.</li>
+    <li><b>Vertical:</b> $T_0\,dy'=q\,dx$. Con $y'(0)=0$, $y'=\dfrac{q}{T_0}x$; con $y(0)=0$:
+      $$y=\frac{q}{2T_0}\,x^2$$</li>
+    <li><b>Los apoyos están en la parábola</b> ($A$ a altura $f+d$, $B$ a altura $f$):
+      $$f+d=\frac{q}{2T_0}a^2,\qquad f=\frac{q}{2T_0}b^2,\qquad a+b=l$$
+      <span class="por">Tres ecuaciones y tres incógnitas: $a$, $b$ y $T_0$.</span></li>
+    <li><b>Despejar $a$ y $b$ y sumarlas:</b>
+      $$a=\sqrt{\frac{2T_0}{q}}\sqrt{f+d},\quad b=\sqrt{\frac{2T_0}{q}}\sqrt f\ \Rightarrow\ l=\sqrt{\frac{2T_0}{q}}\left(\sqrt{f+d}+\sqrt f\right)$$</li>
+    <li><b>Tensión en el punto más bajo:</b>
+      $$\mathbf{T_0=\frac{q\,l^2}{2\left(\sqrt{f+d}+\sqrt f\right)^2}}$$</li>
+    <li><b>Forma equivalente.</b> Multiplicando y dividiendo por $\sqrt{f+d}-\sqrt f$, y como $(f+d)-f=d$:
+      $$T_0=\frac{q\,l^2}{2d}\;\frac{\sqrt{\frac{f+d}{f}}-1}{\sqrt{\frac{f+d}{f}}+1},\qquad b=\frac{l}{1+\sqrt{\frac{f+d}{f}}}$$</li>
+    <li><b>Caso conocido.</b> Con $d=0$ la del paso 6 da $T_0=\dfrac{q\,l^2}{8f}$, la de dos apoyos a igual altura.</li>
+  </ol>
+  <p><b>Resultado:</b> $T_0=\dfrac{q\,l^2}{2\left(\sqrt{f+d}+\sqrt f\right)^2}$. <b>Ejemplo numérico</b> (propio): $q=20$ kN/m, $l=120$ m, $d=12$ m y $f=4$ m: $\sqrt{16}+\sqrt4=6$, luego $T_0=\dfrac{20\cdot120^2}{2\cdot36}=4000$ kN; $b=40$ m, $a=80$ m y la tensión en el apoyo alto $T_A=\sqrt{4000^2+(20\cdot80)^2}=4308$ kN <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> carga por unidad de abscisa ⇒ parábola $y=q\,x^2/(2T_0)$. Los apoyos en la curva dan las ecuaciones que faltan.</div>
+  <div class="recipe"><b>Error típico:</b> suponer el punto más bajo a mitad del vano: con desnivel está más cerca del apoyo bajo. Otro: usar $q\,ds$ y escribir una catenaria.</div>

@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc. · U 5.4",
+  "tipo": "Carga normal al hilo",
+  "metodo": "Ecuaciones intrínsecas [5.4]: $T=\\text{cte}$ y $\\rho=T_0/q$"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Hilo sin peso con carga constante perpendicular al hilo",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2014 (1ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "¿Tiene la carga componente tangente? ¿Qué dice entonces la ecuación tangencial?",
+  "Una curva plana de curvatura constante es un arco de circunferencia.",
+  "La longitud del arco es $L=\\rho\\,\\Delta\\theta$."
+ ]
+}

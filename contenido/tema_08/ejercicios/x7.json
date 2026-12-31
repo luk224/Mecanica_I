@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U 5.1 y 5.8",
+  "tipo": "Hilo en parte apoyado: equilibrio por trozos",
+  "metodo": "Proyectar según el plano para eliminar $N$; componente horizontal constante en el tramo que cuelga"
+ },
+ "id": "x7",
+ "etiqueta": "X7",
+ "titulo": "Hilo apoyado en parte sobre un plano inclinado liso",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2016 (1ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "¿En qué dirección proyectas para que no salga la reacción del plano?",
+  "¿Cuánto vale la tensión en un extremo libre?",
+  "¿Qué se conserva en el trozo que cuelga?"
+ ]
+}

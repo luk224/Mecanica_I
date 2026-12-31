@@ -1,0 +1,38 @@
+<p class="enun">Un hilo, de peso despreciable, es atraído por un plano con una fuerza por unidad de longitud inversamente proporcional al cuadrado de la distancia de cada punto del hilo al plano y dirigida perpendicularmente al plano. Llámese $k$ a la constante de proporcionalidad. a) Determinar la figura de equilibrio del hilo. b) Tensión del hilo en función de la ordenada del punto.</p>
+  {{fig:e1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$k$; plano atrayente $z=0$ y hilo en $z\gt0$; $\vec F=-\dfrac{k}{z^2}\vec k$, hacia el plano</li>
+      <li>Se definen $T_0$ y $z_0$: tensión y distancia al plano en el punto donde la tangente es paralela al plano; $OZ$ pasa por él</li>
+      <li>Incógnitas: la figura y $T(z)$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] $\Rightarrow$ $T\dfrac{dy}{ds}=T_0$ (la fuerza solo tiene componente $z$; U §5.3, p. 209)</li>
+      <li>Base: [5.1] $\Rightarrow$ con $\vec F=-\overrightarrow{\text{grad}}\,U$: $dT-dU=0$, es decir $T-U=\text{cte}$ (U §5.5, pp. 211-212)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $U$ energía potencial por unidad de longitud de la fuerza; $z'=dz/dy$.</p></div>
+  <ol class="steps">
+    <li><b>El hilo es plano.</b> $F_x=F_y=0$ $\Rightarrow$ $T\,dx/ds$ y $T\,dy/ds$ son constantes; su cociente también, y el hilo está en un plano perpendicular al que atrae. Se toma $OYZ$.</li>
+    <li><b>Paralela al plano:</b> $T\,dy/ds=T_0$, luego $T=T_0\sqrt{1+z'^2}$.</li>
+    <li><b>b) Tensión, por el potencial.</b> $F_z=-\dfrac{dU}{dz}=-\dfrac{k}{z^2}\Rightarrow U=-\dfrac{k}{z}$. Con $T-U=\text{cte}$ y $T(z_0)=T_0$:
+      $$\mathbf{T=T_0+\frac{k}{z_0}-\frac{k}{z}}$$
+      <span class="por">Crece al alejarse del plano y tiende a $T_0+k/z_0$.</span></li>
+    <li><b>Notación.</b> $a=k/T_0$ y $C=1+a/z_0\gt1$. Entonces $T/T_0=C-a/z$.</li>
+    <li><b>Ecuación de la figura.</b> Igualando 2 y 4: $\sqrt{1+z'^2}=C-\dfrac{a}{z}$. Se eleva al cuadrado y se separa:
+      $$dy=\frac{z\,dz}{\sqrt{(Cz-a)^2-z^2}}$$</li>
+    <li><b>Integrar.</b> El radicando es $(C^2-1)z^2-2aCz+a^2$. Completando cuadrados, el cambio que quita la raíz es
+      $$z=A+B\operatorname{ch}u,\qquad A=\frac{aC}{C^2-1},\quad B=\frac{a}{C^2-1}$$
+      y queda $dy=\dfrac{z\,du}{\sqrt{C^2-1}}$.</li>
+    <li><b>a) Figura,</b> con $y=0$ en $u=0$:
+      $$\mathbf{y=\frac{A\,u+B\operatorname{sh}u}{\sqrt{C^2-1}},\qquad z=A+B\operatorname{ch}u}$$
+      <span class="por">En $u=0$, $z=A+B=\dfrac{a}{C-1}=z_0$ ✓. La curva es simétrica y cóncava hacia arriba: el punto más cercano al plano es el centro y los amarres, más lejos, sostienen el hilo.</span></li>
+    <li><b>Comprobación.</b> Sustituida en [5.2], $d\!\left(T\dfrac{dz}{ds}\right)-\dfrac{k}{z^2}ds=0$ se cumple.</li>
+  </ol>
+  <p><b>Si el plano repele</b> ($\vec F=+\dfrac{k}{z^2}\vec k$). Con los mismos pasos, $T=T_0-\dfrac{k}{z_0}+\dfrac{k}{z}$. En el caso particular $T_0z_0=k$ las constantes se anulan y todo se simplifica: $\sqrt{1+z'^2}=\dfrac{k}{T_0z}$, que integrada da
+    $$y^2+z^2=\left(\frac{k}{T_0}\right)^2,\qquad T=\frac{k}{z}$$
+    Es una circunferencia con el centro en el plano. Con atracción esa curva no sirve: exigiría $T=-k/z\lt0$, y un hilo no trabaja a compresión.</p>
+  <p><b>Resultado:</b> $T=T_0+\dfrac{k}{z_0}-\dfrac{k}{z}$ y la figura paramétrica de arriba. <b>Ejemplo numérico</b> (propio): $k=6$ N·m, $T_0=6$ N y $z_0=2$ m dan $a=1$ m, $C=1{,}5$, $A=1{,}2$ m y $B=0{,}8$ m; en $u=1$: $y=1{,}914$ m, $z=2{,}434$ m y $T=6{,}535$ N; tensión límite lejos del plano, $9$ N <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> carga que solo depende de una coordenada: la tensión sale de $T-U=\text{cte}$; igualándola a $T_0\sqrt{1+z'^2}$ queda una ecuación de primer orden.</div>
+  <div class="recipe"><b>Error típico:</b> no comprobar el signo de $T$ al final: un hilo solo admite $T\gt0$. Otro: dibujar la curva sin mirar hacia dónde tira la carga; el hilo siempre se abomba hacia donde lo empuja la fuerza.</div>

@@ -1,0 +1,41 @@
+<p class="enun">Un hilo uniforme de longitud $2L$ y peso $p$ por unidad de longitud está sujeto por sus extremos a dos puntos situados a la misma altura y separados una distancia $2d$. Las tensiones en estos puntos son iguales al peso del hilo. Calcular: a) El ángulo que forman las tangentes al hilo en los puntos de amarre con la horizontal. b) Relación entre la longitud del hilo y la distancia entre los puntos de amarre. <i>Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.).</i> (3,5 puntos.)</p>
+  {{fig:x6-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>Longitud $2L$, peso $p$ por unidad de longitud, vano $2d$; $T_A=T_B=2Lp$ (cada tensión igual al peso total del hilo)</li>
+      <li>Ejes: $OY$ vertical por el punto más bajo $V$, $OX$ a la distancia $T_0/p$ por debajo de $V$</li>
+      <li>Incógnitas: $\alpha$ y $\dfrac{2L}{2d}=\dfrac{L}{d}$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: principio de solidificación: un hilo en equilibrio se trata como un sólido, $\sum\vec F=\vec 0$ (U §5.1, p. 205), para el hilo entero y para cada trozo</li>
+      <li>Base: [5.10] $\Rightarrow$ $y'=\operatorname{sh}\dfrac{p\,x}{T_0}$ (U §5.6, pp. 213-215)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión en $V$, horizontal; $\alpha$ ángulo de la tangente en el amarre con la horizontal.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama del hilo completo.</b> Peso $2Lp$ hacia abajo; en cada amarre, tensión $T=2Lp$ según la tangente, hacia arriba y hacia fuera. Por simetría, el mismo ángulo $\alpha$.</li>
+    <li><b>a) Equilibrio vertical:</b>
+      $$2\,T\operatorname{sen}\alpha=2Lp\ \Rightarrow\ 2(2Lp)\operatorname{sen}\alpha=2Lp\ \Rightarrow\ \operatorname{sen}\alpha=\frac12$$
+      $$\mathbf{\alpha=30^\circ}$$</li>
+    <li><b>Tensión mínima.</b> Medio hilo, de $V$ a $B$: en $V$ solo hay $T_0$, horizontal, y en $B$ la componente horizontal es $T\cos\alpha$:
+      $$T_0=T\cos\alpha=2Lp\,\frac{\sqrt3}{2}=\sqrt3\,pL\simeq1{,}732\,pL$$</li>
+    <li><b>Llevar el ángulo a la catenaria.</b> En $B$, $x=d$ y la pendiente es $\operatorname{tg}\alpha$:
+      $$\operatorname{sh}\frac{p\,d}{T_0}=\operatorname{tg}30^\circ=\frac{1}{\sqrt3}$$</li>
+    <li><b>Despejar $d$.</b> Con $\operatorname{argsh}u=\ln\left(u+\sqrt{1+u^2}\right)$: $\ln\left(\dfrac{1}{\sqrt3}+\dfrac{2}{\sqrt3}\right)=\ln\sqrt3=\dfrac12\ln3$. Entonces
+      $$d=\frac{T_0}{p}\cdot\frac12\ln3=\frac{\sqrt3}{2}\,L\ln3\simeq0{,}951\,L$$</li>
+    <li><b>b) Relación:</b>
+      $$\mathbf{\frac{2L}{2d}=\frac{L}{d}=\frac{2}{\sqrt3\,\ln3}\simeq1{,}051}$$
+      <span class="por">El hilo es solo un 5 % más largo que el vano. No depende de $p$.</span></li>
+    <li><b>Comprobación con el arco.</b> $s(d)=\dfrac{T_0}{p}\operatorname{sh}\dfrac{pd}{T_0}=\sqrt3L\cdot\dfrac{1}{\sqrt3}=L$ ✓. La flecha es $\dfrac{T_0}{p}\left(\operatorname{ch}\dfrac{pd}{T_0}-1\right)=(2-\sqrt3)L\simeq0{,}268\,L$.</li>
+  </ol>
+  <p><b>Resultado:</b> $\alpha=30^\circ$ y $L/d=2/(\sqrt3\ln3)\simeq1{,}051$.</p>
+
+  <div class="recipe"><b>Receta:</b> primero el equilibrio global (ángulos y $T_0$); después la catenaria, evaluada en el amarre, para la geometría.</div>
+  <div class="recipe"><b>Error típico:</b> usar $L$ en vez de $2L$ para el peso: el hilo entero mide $2L$ y pesa $2Lp$. Otro: tomar $d=L\cos30^\circ$, como si el hilo fuera recto.</div>
+
+  <p class="tambien"><b>Este problema ha caído en tres convocatorias.</b> Lo que varía: <b>Junio 2022 (1ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2022 (1ª semana) P-3">X</span> es el enunciado de arriba, con planteamiento obligatorio; <b>Septiembre 2010 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2010 (reserva) P-3">X</span> es el mismo texto sin planteamiento; <b>Septiembre 2018 (reserva)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2018 (reserva) P-3">X</span> llama $q$ al peso por unidad de longitud (cambia $p$ por $q$: los resultados no dependen de él).</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y diagrama del hilo entero y de medio hilo.</li><li><b>Equilibrio:</b> el ángulo $\alpha$ (apartado a) y $T_0$.</li><li><b>Catenaria:</b> pendiente en el amarre, $d$ y la relación $L/d$ (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

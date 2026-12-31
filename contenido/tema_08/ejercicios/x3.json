@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U 5.4",
+  "tipo": "Problema inverso: de la figura a la carga",
+  "metodo": "$T\\cos\\varphi=T_0$ (horizontal) y $T/\\rho=p\\cos\\varphi$ (normal) con $\\rho=r$"
+ },
+ "id": "x3",
+ "etiqueta": "X3",
+ "titulo": "La figura es una semicircunferencia: ¿cómo varía el peso?",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2012 (2ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "La figura ya la tienes: la incógnita es la carga.",
+  "El radio de curvatura de una circunferencia es el radio.",
+  "Combina la ecuación normal con $T\\cos\\varphi=T_0$."
+ ]
+}

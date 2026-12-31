@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Hilo en reposo en ejes que giran",
+  "metodo": "Añadir la fuerza centrífuga y plantear el equilibrio del trozo hasta el extremo libre ($T=0$)"
+ },
+ "id": "e4",
+ "etiqueta": "E4",
+ "titulo": "Hilo entre dos placas verticales que giran",
+ "prio": "<span class=\"prio p3\">⚪</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 5.4, p. 226 (sol. pp. 234-235)",
+  "txt": "E"
+ },
+ "pistas": [
+  "En ejes que giran el hilo está en reposo si añades la fuerza centrífuga.",
+  "Equilibra el trozo que cuelga por debajo de un punto: allí $T=0$ en el extremo libre."
+ ]
+}

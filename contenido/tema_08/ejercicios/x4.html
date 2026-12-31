@@ -1,0 +1,40 @@
+<p class="enun">La ecuación de equilibrio de un cable suspendido de dos puntos $A$ y $B$, situados a la misma altura y separados una distancia de 20 m, es $y=a\cos\dfrac{\pi x}{b}$ respecto a unos ejes tales que el origen de coordenadas se encuentra situado en el punto medio de $AB$, el sentido positivo de $OX$ está dirigido hacia el punto $B$ y el sentido positivo de $OY$ coincide con la vertical descendente. Las coordenadas del punto más bajo, en estos ejes, son $(0,2)$. Calcular: a) La ley de variación de la densidad lineal de carga en función de $x$. b) Densidad de carga $q_0$ en el punto más bajo. (3,5 puntos.)</p>
+  {{fig:x4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$A(-10,0)$ y $B(10,0)$ m; punto más bajo $(0,2)$ m; ejes del enunciado con $OY$ <b>hacia abajo</b>, así que la carga vertical es positiva, $F_y=+q$</li>
+      <li>Suposición: $q$ es la carga vertical por unidad de <b>longitud de cable</b> (la de [5.1]); el resultado se da en función de la tensión $T_0$ del punto más bajo, que el enunciado no da</li>
+      <li>Incógnitas: $a$, $b$, $q(x)$ y $q_0$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: [5.1] $\Rightarrow$ [5.2] con carga vertical $\Rightarrow$ $T\dfrac{dx}{ds}=T_0$ y $d\!\left(T\dfrac{dy}{ds}\right)+q\,ds=0$ (U §5.3, p. 209; $OY$ hacia abajo)</li>
+      <li>Base: $ds=\sqrt{1+y'^2}\,dx$ (geometría)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $T_0$ tensión en el punto más bajo; $q$ carga por unidad de longitud de cable.</p></div>
+  <ol class="steps">
+    <li><b>Constante $a$.</b> El punto $(0,2)$ está en la curva: $2=a\cos0$, luego $\mathbf{a=2}$ <b>m</b>.</li>
+    <li><b>Constante $b$.</b> $B(10,0)$ está en la curva: $\cos\dfrac{10\pi}{b}=0$. La primera solución es $\dfrac{10\pi}{b}=\dfrac{\pi}{2}$, luego $\mathbf{b=20}$ <b>m</b>. Las demás ($b=20/3,\dots$) harían que el cable cruzara la recta $AB$ y pasara por encima.
+      $$y=2\cos\frac{\pi x}{20},\quad y'=-\frac{\pi}{10}\operatorname{sen}\frac{\pi x}{20},\quad y''=-\frac{\pi^2}{200}\cos\frac{\pi x}{20}$$</li>
+    <li><b>Horizontal.</b> La carga es vertical: $T\,\dfrac{dx}{ds}=T_0$.</li>
+    <li><b>Vertical.</b> Como $T\,dy/ds=T_0y'$:
+      $$T_0\,dy'+q\,ds=0\ \Rightarrow\ q=-T_0\,y''\frac{dx}{ds}=\frac{-T_0\,y''}{\sqrt{1+y'^2}}$$
+      <span class="por">El signo menos es del eje descendente: $y''\lt0$ y sale $q\gt0$.</span></li>
+    <li><b>a) Sustituir:</b>
+      $$\mathbf{q(x)=\frac{\pi^2T_0}{200}\;\frac{\cos\dfrac{\pi x}{20}}{\sqrt{1+\dfrac{\pi^2}{100}\operatorname{sen}^2\dfrac{\pi x}{20}}}}$$
+      <span class="por">Con números, $\pi^2/200=0{,}0493$ m$^{-1}$ y $\pi^2/100=0{,}0987$.</span></li>
+    <li><b>b) En el punto más bajo,</b> $x=0$:
+      $$\mathbf{q_0=\frac{\pi^2}{200}\,T_0\simeq0{,}0493\,T_0}$$
+      <span class="por">$T_0$ en N y $q_0$ en N/m. La ley queda $q=q_0\cos\frac{\pi x}{20}\Big/\sqrt{1+\frac{\pi^2}{100}\operatorname{sen}^2\frac{\pi x}{20}}$.</span></li>
+    <li><b>En los apoyos</b> ($x=\pm10$ m) $q=0$: la carga se concentra en el centro.</li>
+  </ol>
+  <p><b>Si la densidad se mide por metro de horizontal</b> (como en un puente colgante), $q\,dx$ sustituye a $q\,ds$ y desaparece la raíz: $q_h=-T_0\,y''=q_0\cos\dfrac{\pi x}{20}$. El valor $q_0$ del punto más bajo es el mismo, porque allí $dx=ds$.</p>
+  <p><b>Resultado:</b> $a=2$ m, $b=20$ m, $q(x)$ como arriba y $q_0=\dfrac{\pi^2}{200}T_0$. <b>Ejemplo numérico</b> (propio): con $T_0=1000$ N, $q_0=49{,}3$ N/m; en $x=5$ m, $q=34{,}1$ N/m por metro de cable y $34{,}9$ N/m por metro de horizontal <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> fija las constantes con los puntos conocidos, deriva dos veces y usa $q=T_0|y''|/\sqrt{1+y'^2}$ (por unidad de longitud de cable) o $q=T_0|y''|$ (por unidad de abscisa).</div>
+  <div class="recipe"><b>Error típico:</b> no ver que $b$ sale de los apoyos ($b=20$ m, no $10$). Otro: copiar $T_0\,y''=q$ del caso con $OY$ hacia arriba y obtener una carga negativa.</div>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Constantes:</b> $a$ y $b$ con los puntos del enunciado.</li><li><b>Planteamiento:</b> ejes, signo de la carga y $T\,dx/ds=T_0$.</li><li><b>Resultado:</b> $q(x)$ y $q_0$, con la mención de que dependen de $T_0$.</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

@@ -1,0 +1,48 @@
+<p class="enun">Un cable homogéneo, flexible, inextensible y de peso $p$ por unidad de longitud, se encuentra suspendido de dos puntos situados a igual altura. Sabiendo que la tensión en el punto más bajo del hilo es $T_0$, calcular: a) Ecuación de la figura de equilibrio del hilo en coordenadas cartesianas. b) Tensión en un punto cualquiera del hilo. <i>Debe incluir un breve planteamiento del problema (sistema de referencia, teoremas utilizados, etc.).</i> (3,5 puntos.)</p>
+  {{fig:x1-planteamiento}}
+  <div class="box def datos"><span class="h">Datos y suposiciones</span>
+    <ul>
+      <li>$p$ peso por unidad de <b>longitud</b>; $T_0$ tensión en el punto más bajo $V$</li>
+      <li>Suposición: ejes en el plano del hilo, $OY$ vertical hacia arriba por $V$ (eje de simetría, porque los apoyos están a igual altura) y $OX$ horizontal a la distancia $T_0/p$ por debajo de $V$ (se justifica en el paso 7)</li>
+      <li>Incógnitas: $y(x)$ y $T(x)$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+    <ul>
+      <li>Base: $d\vec T+\vec F\,ds=\vec 0$ [5.1] $\Rightarrow$ en cartesianas $d\!\left(T\dfrac{dx}{ds}\right)+F_x\,ds=0$ y $d\!\left(T\dfrac{dy}{ds}\right)+F_y\,ds=0$ [5.2] (U §5.3, p. 209)</li>
+      <li>Base: $ds=\sqrt{1+y'^2}\,dx$ (geometría)</li>
+    </ul>
+    <p class="donde"><b>Donde:</b> $s$ arco medido sobre el hilo, $y'=dy/dx$; $\vec F$ fuerza exterior por unidad de longitud, aquí el peso, $F_x=0$, $F_y=-p$.</p></div>
+  <ol class="steps">
+    <li><b>Diagrama del cuerpo libre del elemento $ds$.</b> Tres fuerzas: $-\vec T$ en un extremo, $\vec T+d\vec T$ en el otro y el peso $p\,ds$ hacia abajo.</li>
+    <li><b>La figura es plana.</b> Sin fuerzas horizontales, $T\,dx/ds$ y $T\,dz/ds$ son constantes; su cociente $dz/dx$ también, y eso es un plano vertical. Se trabaja en $OXY$.</li>
+    <li><b>Ecuación horizontal</b> de [5.2]:
+      $$d\!\left(T\frac{dx}{ds}\right)=0\ \Rightarrow\ T\frac{dx}{ds}=T_0$$
+      <span class="por">La constante es $T_0$ porque en $V$ la tangente es horizontal, $dx=ds$, y allí la tensión vale $T_0$.</span></li>
+    <li><b>Ecuación vertical.</b> De 3, $T=T_0\,ds/dx$, luego $T\,dy/ds=T_0\,y'$:
+      $$d(T_0\,y')-p\,ds=0$$</li>
+    <li><b>Dejar solo $x$ e $y'$,</b> con $ds=\sqrt{1+y'^2}\,dx$:
+      $$\frac{dy'}{\sqrt{1+y'^2}}=\frac{p}{T_0}\,dx$$</li>
+    <li><b>Primera integral.</b> $\operatorname{argsh}y'=\dfrac{p}{T_0}x+C$, y en $V$ ($x=0$, $y'=0$) $C=0$:
+      $$y'=\operatorname{sh}\frac{p\,x}{T_0}$$</li>
+    <li><b>a) Segunda integral:</b> $y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{px}{T_0}+D$. Se coloca $OX$ a la distancia $T_0/p$ por debajo de $V$, es decir $y(0)=T_0/p$ y $D=0$:
+      $$\mathbf{y=\frac{T_0}{p}\operatorname{ch}\frac{p\,x}{T_0}}$$
+      <span class="por">Es la catenaria, de parámetro $T_0/p$.</span></li>
+    <li><b>b) Tensión.</b> $T=T_0\dfrac{ds}{dx}=T_0\sqrt{1+\operatorname{sh}^2\dfrac{px}{T_0}}$, y como $1+\operatorname{sh}^2=\operatorname{ch}^2$:
+      $$\mathbf{T=T_0\operatorname{ch}\frac{p\,x}{T_0}=p\,y}$$
+      <span class="por">Es mínima en $V$ y máxima en los apoyos; con este origen la tensión es el peso de una longitud de hilo igual a su ordenada $y$ (U p. 216).</span></li>
+    <li><b>Si se conoce la longitud $L$</b> (hay convocatorias que la dan). El arco desde $V$ es $s=\displaystyle\int_0^x\operatorname{ch}\frac{px}{T_0}dx=\frac{T_0}{p}\operatorname{sh}\frac{px}{T_0}$; por simetría, en los extremos $s=L/2$:
+      $$x_{A,B}=\mp\frac{T_0}{p}\operatorname{argsh}\frac{pL}{2T_0},\qquad T_A=T_B=\sqrt{T_0^2+\left(\frac{pL}{2}\right)^2}$$
+      <span class="por">$L$ no entra en la ecuación de la curva: solo fija dónde están los apoyos.</span></li>
+    <li><b>Comprobación.</b> $T_0\,y''=p\operatorname{ch}\dfrac{px}{T_0}=p\sqrt{1+y'^2}$: se cumple la ecuación del paso 5.</li>
+  </ol>
+  <p><b>Resultado:</b> $y=\dfrac{T_0}{p}\operatorname{ch}\dfrac{px}{T_0}$ y $T=T_0\operatorname{ch}\dfrac{px}{T_0}=p\,y$. <b>Ejemplo numérico</b> (propio): $p=10$ N/m, $T_0=150$ N y $L=40$ m dan parámetro $T_0/p=15$ m; $T_B=\sqrt{150^2+200^2}=250$ N; $y_B=T_B/p=25$ m, es decir flecha $25-15=10$ m; $x_B=15\ln3=16{,}48$ m, o sea un vano de $32{,}96$ m <span class="src" data-l="P" data-ref="Ejemplo numérico propio">P</span>.</p>
+
+  <div class="recipe"><b>Receta:</b> cargas verticales ⇒ la componente horizontal $T\,dx/ds=T_0$ se conserva; sustitúyela en la ecuación vertical y separa variables en $y'$ y $x$. Dos integrales, dos condiciones en el punto más bajo.</div>
+  <div class="recipe"><b>Error típico:</b> escribir el peso como $p\,dx$: eso da una parábola (puente colgante), no la catenaria; el peso va con $ds$. Otro: no decir dónde está $OX$: con el origen en $V$ la ecuación es $y=\frac{T_0}{p}\left(\operatorname{ch}\frac{px}{T_0}-1\right)$ y ya no vale $T=p\,y$.</div>
+
+  <p class="tambien"><b>Este problema ha caído en cuatro convocatorias.</b> Lo que varía: <b>Junio 2023 (2ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2023 (2ª semana) P-3">X</span> es el enunciado de arriba, con planteamiento obligatorio; <b>Junio 2010 (2ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2010 (2ª semana) P-2">X</span> y <b>Junio 2015 (1ª semana)</b> <span class="src" data-l="X" data-ref="Examen Junio 2015 (1ª semana) P-2">X</span> son el mismo texto sin la frase del planteamiento; <b>Septiembre 2019 (ordinaria)</b> <span class="src" data-l="X" data-ref="Examen Septiembre 2019 (ordinaria) P-3">X</span> da la longitud $L$ del hilo y pide la ecuación «en unos ejes $OXY$ en los que el eje $OY$ es el eje de simetría» (misma resolución; el paso 9 recoge el uso de $L$).</p>
+
+  <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Explicación propia; el examen solo indica 3,5 puntos por problema">P</span>
+    <p>El enunciado solo fija 3,5 puntos para todo el problema (no indica cuánto vale cada apartado). Conviene que aparezcan, en este orden:</p>
+    <ul><li><b>Planteamiento:</b> ejes y diagrama de $ds$ con $-\vec T$, $\vec T+d\vec T$ y $p\,ds$.</li><li><b>Ecuaciones:</b> [5.2], $T\,dx/ds=T_0$ con su porqué y la separación de variables.</li><li><b>Integración:</b> las dos condiciones en el punto más bajo y la ecuación de la figura (apartado a).</li><li><b>Resultado:</b> la tensión $T=T_0\operatorname{ch}(px/T_0)$ (apartado b).</li></ul>
+    <p>Escribe siempre el planteamiento (ejes, relaciones y teoremas que usas): permite valorar el método.</p></div>

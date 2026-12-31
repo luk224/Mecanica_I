@@ -1,0 +1,35 @@
+<svg class="fig" viewBox="0 0 330 214" width="100%" role="img" aria-label="Hilo cuya figura de equilibrio es una semicircunferencia, con el ángulo phi y el elemento ds en un punto P">
+  <defs><marker id="max3planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx3planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx3planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx3planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx3planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx3planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="14" y1="66.0" x2="216" y2="66.0" stroke="var(--fg)" stroke-width="1.3"/>
+  <line x1="208" y1="66.0" x2="216" y2="66.0" stroke="var(--fg)" stroke-width="1.3" fill="none" marker-end="url(#mfx3planteamie)"/>
+  <text x="214" y="59.0" class="sm bd" text-anchor="middle">X</text>
+  <line x1="108.0" y1="80.0" x2="108.0" y2="14" stroke="var(--fg)" stroke-width="1.3"/>
+  <line x1="108.0" y1="22" x2="108.0" y2="14" stroke="var(--fg)" stroke-width="1.3" fill="none" marker-end="url(#mfx3planteamie)"/>
+  <text x="115.0" y="20" class="sm bd" text-anchor="start">Y</text>
+  <text x="101.0" y="59.0" class="sm bd" text-anchor="end">O</text>
+  <path d="M 30.0 66.0 L 30.1 69.1 L 30.2 72.1 L 30.5 75.2 L 31.0 78.2 L 31.5 81.2 L 32.2 84.2 L 32.9 87.2 L 33.8 90.1 L 34.8 93.0 L 35.9 95.8 L 37.2 98.7 L 38.5 101.4 L 39.9 104.1 L 41.5 106.8 L 43.1 109.3 L 44.9 111.8 L 46.7 114.3 L 48.7 116.7 L 50.7 118.9 L 52.8 121.2 L 55.1 123.3 L 57.3 125.3 L 59.7 127.3 L 62.2 129.1 L 64.7 130.9 L 67.2 132.5 L 69.9 134.1 L 72.6 135.5 L 75.3 136.8 L 78.2 138.1 L 81.0 139.2 L 83.9 140.2 L 86.8 141.1 L 89.8 141.8 L 92.8 142.5 L 95.8 143.0 L 98.8 143.5 L 101.9 143.8 L 104.9 143.9 L 108.0 144.0 L 111.1 143.9 L 114.1 143.8 L 117.2 143.5 L 120.2 143.0 L 123.2 142.5 L 126.2 141.8 L 129.2 141.1 L 132.1 140.2 L 135.0 139.2 L 137.8 138.1 L 140.7 136.8 L 143.4 135.5 L 146.1 134.1 L 148.8 132.5 L 151.3 130.9 L 153.8 129.1 L 156.3 127.3 L 158.7 125.3 L 160.9 123.3 L 163.2 121.2 L 165.3 118.9 L 167.3 116.7 L 169.3 114.3 L 171.1 111.8 L 172.9 109.3 L 174.5 106.8 L 176.1 104.1 L 177.5 101.4 L 178.8 98.7 L 180.1 95.8 L 181.2 93.0 L 182.2 90.1 L 183.1 87.2 L 183.8 84.2 L 184.5 81.2 L 185.0 78.2 L 185.5 75.2 L 185.8 72.1 L 185.9 69.1 L 186.0 66.0" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <circle cx="30.0" cy="66.0" r="4.5" fill="var(--fg)"/>
+  <circle cx="186.0" cy="66.0" r="4.5" fill="var(--fg)"/>
+  <line x1="108.0" y1="66.0" x2="108.0" y2="152.0" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="108.0" y1="66.0" x2="167.8" y2="116.1" stroke="var(--mut)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M 108.0 96.0 A 30 30 0 0 0 131.0 85.3" fill="none" stroke="var(--fg)" stroke-width="1.3"/>
+  <text x="118.0" y="110.0" class="sm bd" text-anchor="start">φ</text>
+  <text x="146.9" y="88.1" class="sm bd" text-anchor="start">r</text>
+  <circle cx="167.8" cy="116.1" r="4.5" fill="var(--fg)"/>
+  <text x="174.8" y="120.1" class="sm bd" text-anchor="start">P</text>
+  <text x="112.0" y="164.0" class="sm" text-anchor="middle">punto más bajo: φ = 0</text>
+  <text x="14" y="192" class="sm" text-anchor="start">figura: semicircunferencia de radio r</text>
+  <text x="14" y="208" class="sm" text-anchor="start">incógnita: p(φ), peso por unidad de longitud</text>
+  <path d="M 248.2 138.0 L 248.5 137.7 L 248.8 137.4 L 249.1 137.2 L 249.4 136.9 L 249.7 136.6 L 250.0 136.3 L 250.3 136.0 L 250.6 135.7 L 250.9 135.4 L 251.2 135.1 L 251.5 134.8 L 251.8 134.5 L 252.1 134.2 L 252.3 133.9 L 252.6 133.6 L 252.9 133.3 L 253.2 133.0 L 253.5 132.6 L 253.7 132.3 L 254.0 132.0 L 254.3 131.7 L 254.5 131.4 L 254.8 131.0 L 255.1 130.7 L 255.3 130.4 L 255.6 130.0 L 255.8 129.7 L 256.1 129.4 L 256.3 129.0 L 256.6 128.7 L 256.8 128.4 L 257.1 128.0 L 257.3 127.7 L 257.6 127.3 L 257.8 127.0 L 258.0 126.7 L 258.3 126.3 L 258.5 126.0 L 258.7 125.6 L 258.9 125.2" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <circle cx="248.2" cy="138.0" r="3.2" fill="var(--fg)"/>
+  <circle cx="258.9" cy="125.2" r="3.2" fill="var(--fg)"/>
+  <line x1="248.2" y1="138.0" x2="233.3" y2="151.4" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgx3planteamie)"/>
+  <line x1="258.9" y1="125.2" x2="269.5" y2="108.3" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgx3planteamie)"/>
+  <text x="231.1" y="164.4" class="sm bd" text-anchor="end">−T</text>
+  <text x="271.1" y="104.7" class="sm bd" text-anchor="start">T+dT</text>
+  <line x1="254.0" y1="132.0" x2="254.0" y2="162.0" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbx3planteamie)"/>
+  <text x="254.0" y="176.0" class="sm bd" text-anchor="middle">p ds</text>
+  <line x1="254.0" y1="132.0" x2="232.6" y2="114.0" stroke="var(--acc)" stroke-width="2" fill="none" marker-end="url(#max3planteamie)"/>
+  <text x="229.6" y="110.0" class="sm bd" text-anchor="end">n</text>
+  <text x="254" y="84" class="sm" text-anchor="middle">elemento ds en P</text>
+</svg>

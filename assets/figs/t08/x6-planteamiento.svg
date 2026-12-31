@@ -1,0 +1,38 @@
+<svg class="fig" viewBox="0 0 330 190" width="100%" role="img" aria-label="Hilo de longitud 2L entre dos amarres a igual altura con tensión igual a su peso, y medio hilo aislado">
+  <defs><marker id="max6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx6planteamie" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <path d="M 48.6 106.1 L 49.8 106.8 L 51.0 107.5 L 52.3 108.1 L 53.5 108.8 L 54.7 109.4 L 56.0 110.0 L 57.2 110.6 L 58.4 111.2 L 59.7 111.7 L 60.9 112.3 L 62.2 112.8 L 63.4 113.3 L 64.6 113.7 L 65.9 114.2 L 67.1 114.6 L 68.3 115.1 L 69.6 115.5 L 70.8 115.9 L 72.0 116.2 L 73.3 116.6 L 74.5 116.9 L 75.8 117.2 L 77.0 117.5 L 78.2 117.8 L 79.5 118.1 L 80.7 118.3 L 81.9 118.6 L 83.2 118.8 L 84.4 119.0 L 85.6 119.2 L 86.9 119.3 L 88.1 119.5 L 89.3 119.6 L 90.6 119.7 L 91.8 119.8 L 93.1 119.9 L 94.3 119.9 L 95.5 120.0 L 96.8 120.0 L 98.0 120.0 L 99.2 120.0 L 100.5 120.0 L 101.7 119.9 L 102.9 119.9 L 104.2 119.8 L 105.4 119.7 L 106.7 119.6 L 107.9 119.5 L 109.1 119.3 L 110.4 119.2 L 111.6 119.0 L 112.8 118.8 L 114.1 118.6 L 115.3 118.3 L 116.5 118.1 L 117.8 117.8 L 119.0 117.5 L 120.2 117.2 L 121.5 116.9 L 122.7 116.6 L 124.0 116.2 L 125.2 115.9 L 126.4 115.5 L 127.7 115.1 L 128.9 114.6 L 130.1 114.2 L 131.4 113.7 L 132.6 113.3 L 133.8 112.8 L 135.1 112.3 L 136.3 111.7 L 137.6 111.2 L 138.8 110.6 L 140.0 110.0 L 141.3 109.4 L 142.5 108.8 L 143.7 108.1 L 145.0 107.5 L 146.2 106.8 L 147.4 106.1" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <line x1="98.0" y1="124.0" x2="98.0" y2="20" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  <circle cx="48.6" cy="106.1" r="4.5" fill="var(--fg)"/>
+  <line x1="48.6" y1="106.1" x2="15.7" y2="87.1" stroke="var(--X)" stroke-width="2.8" fill="none" marker-end="url(#mgx6planteamie)"/>
+  <text x="11.7" y="83.1" class="sm bd" text-anchor="end">T</text>
+  <text x="56.6" y="122.1" class="sm bd" text-anchor="middle">A</text>
+  <line x1="48.6" y1="106.1" x2="12.6" y2="106.1" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  
+  <circle cx="147.4" cy="106.1" r="4.5" fill="var(--fg)"/>
+  <line x1="147.4" y1="106.1" x2="180.3" y2="87.1" stroke="var(--X)" stroke-width="2.8" fill="none" marker-end="url(#mgx6planteamie)"/>
+  <text x="184.3" y="83.1" class="sm bd" text-anchor="start">T</text>
+  <text x="139.4" y="122.1" class="sm bd" text-anchor="middle">B</text>
+  <line x1="147.4" y1="106.1" x2="183.4" y2="106.1" stroke="var(--mut)" stroke-width="1.0" stroke-dasharray="4 3"/>
+  
+  <text x="185.4" y="110.1" class="sm bd" text-anchor="start">α</text>
+  <text x="10.6" y="110.1" class="sm bd" text-anchor="end">α</text>
+  <circle cx="98.0" cy="120.0" r="3.5" fill="var(--fg)"/>
+  <text x="104.0" y="135.0" class="sm bd" text-anchor="start">V</text>
+  <line x1="98.0" y1="142.0" x2="98.0" y2="176.0" stroke="var(--A)" stroke-width="2.8" fill="none" marker-end="url(#mbx6planteamie)"/>
+  <text x="104.0" y="174.0" class="sm bd" text-anchor="start">peso 2Lp</text>
+  <line x1="48.6" y1="38" x2="147.4" y2="38" stroke="var(--mut)" stroke-width="1.1"/>
+  <line x1="48.6" y1="34" x2="48.6" y2="42" stroke="var(--mut)" stroke-width="1.1"/>
+  <line x1="147.4" y1="34" x2="147.4" y2="42" stroke="var(--mut)" stroke-width="1.1"/>
+  <text x="98.0" y="52" class="sm bd" text-anchor="middle">2d</text>
+  <text x="98.0" y="16" class="sm" text-anchor="middle">hilo de longitud 2L</text>
+  <path d="M 212.0 124.0 L 213.8 124.0 L 215.6 124.0 L 217.4 123.9 L 219.1 123.8 L 220.9 123.7 L 222.7 123.6 L 224.5 123.4 L 226.3 123.2 L 228.1 123.0 L 229.9 122.8 L 231.6 122.5 L 233.4 122.2 L 235.2 121.9 L 237.0 121.6 L 238.8 121.2 L 240.6 120.8 L 242.3 120.4 L 244.1 120.0 L 245.9 119.5 L 247.7 119.1 L 249.5 118.6 L 251.3 118.0 L 253.1 117.5 L 254.8 116.9 L 256.6 116.3 L 258.4 115.6 L 260.2 115.0 L 262.0 114.3 L 263.8 113.6 L 265.6 112.8 L 267.3 112.0 L 269.1 111.2 L 270.9 110.4 L 272.7 109.6 L 274.5 108.7 L 276.3 107.8 L 278.1 106.9 L 279.8 105.9 L 281.6 104.9 L 283.4 103.9" fill="none" stroke="var(--fg)" stroke-width="3"/>
+  <circle cx="212.0" cy="124.0" r="3.5" fill="var(--fg)"/>
+  <circle cx="283.4" cy="103.9" r="3.5" fill="var(--fg)"/>
+  <line x1="212.0" y1="124.0" x2="186.0" y2="124.0" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgx6planteamie)"/>
+  <text x="198.0" y="138.0" class="sm bd" text-anchor="middle">T<tspan dy="3" font-size="9">0</tspan><tspan dy="-3"></tspan></text>
+  <line x1="283.4" y1="103.9" x2="300.7" y2="93.9" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgx6planteamie)"/>
+  <text x="302.7" y="91.9" class="sm bd" text-anchor="start">T<tspan dy="3" font-size="9">B</tspan><tspan dy="-3"></tspan></text>
+  <line x1="247.7" y1="119.1" x2="247.7" y2="151.1" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbx6planteamie)"/>
+  <text x="253.7" y="155.1" class="sm bd" text-anchor="start">Lp</text>
+  <text x="258.0" y="50" class="sm" text-anchor="middle">medio hilo V–B</text>
+</svg>

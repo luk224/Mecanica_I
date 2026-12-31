@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Cargas discretas: polígono funicular",
+  "metodo": "Componente horizontal constante; la vertical salta en cada nudo lo que vale la carga"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "Polígono funicular con tres cargas",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §5.2, pp. 206-208)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Calcula primero las reacciones verticales en $A$ y $E$.",
+  "La pendiente de cada tramo es la componente vertical dividida entre 40 N."
+ ]
+}

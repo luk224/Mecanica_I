@@ -1,0 +1,17 @@
+<div class="nivel"><b>🔎 Encuentra el error</b><span>Cuatro soluciones con un fallo típico. Localiza dónde se rompe antes de abrir la respuesta: es la mejor forma de que no te pase en el examen.</span></div>
+<details class="mas"><summary>1. El signo del trabajo del rozamiento <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del X1)">P</span></summary>
+<p class="enun">Un coche circula a $20$ m/s y frena hasta pararse tras $30$ m, deslizando. Se pide el coeficiente de rozamiento.</p>
+<p><b>Solución con fallo.</b> «Energía cinética: $\mu mg\,d=\frac12m\cdot0-\frac12mv^2=-\frac12mv^2$, luego $\mu=-\frac{v^2}{2gd}$.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>El trabajo del rozamiento es <b>negativo</b> (opuesto al desplazamiento): $T=-\mu mg\,d$. Entonces $-\mu mg\,d=-\frac12mv^2$ y $\mu=\frac{v^2}{2gd}=\frac{400}{588}=0{,}680$. Un coeficiente de rozamiento negativo es la señal de que el signo está mal.</p></details></details>
+<details class="mas"><summary>2. La velocidad límite con resistencia cuadrática <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del P2)">P</span></summary>
+<p class="enun">Un punto cae en un fluido con $R=mg\,k\,v^2$, $k=0{,}0004$ s$^2$/m$^2$. ¿Cuál es su velocidad límite?</p>
+<p><b>Solución con fallo.</b> «La velocidad límite es $\lambda=1/k=2500$ m/s.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>La velocidad límite cumple $\phi(\lambda)=1$, es decir, $k\lambda^2=1$, de modo que $\lambda=1/\sqrt k=50$ m/s. $\lambda=1/k$ solo vale con $R=mg\,k\,v$ (lineal). Las unidades lo delatan: $k$ está en s$^2$/m$^2$ y $1/k$ no sería una velocidad.</p></details></details>
+<details class="mas"><summary>3. Se integra en $t$ una aceleración que depende de $x$ <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del X4)">P</span></summary>
+<p class="enun">Una fuerza $F=-m\,v_0^2e^{-x}$ actúa sobre un punto que parte de $x=0$ con $\dot x=\sqrt2\,v_0$. Se pide $\dot x$.</p>
+<p><b>Solución con fallo.</b> «$\ddot x=-v_0^2e^{-x}$, integro respecto a $t$: $\dot x=-v_0^2e^{-x}\,t+\sqrt2\,v_0$.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>$x$ no es constante: es función de $t$. Hay que multiplicar por $dx$: $\dot x\,d\dot x=-v_0^2e^{-x}dx$, de donde $\frac{\dot x^2}2=v_0^2e^{-x}+C$ y, con $C=0$, $\dot x=\sqrt2\,v_0\,e^{-x/2}$. En un instante $t$ posterior, $\dot x=\frac{2v_0}{\sqrt2+v_0t}$, no lineal en $t$.</p></details></details>
+<details class="mas"><summary>4. Resistencia con signo contrario al subir <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores (datos del X5)">P</span></summary>
+<p class="enun">Se lanza un objeto de peso $P$ hacia arriba con $v_0$ y $R=k\,v$. Se pide la altura máxima.</p>
+<p><b>Solución con fallo.</b> «Al subir, la resistencia va hacia arriba (frena): $\frac Pg\dot v=-P+kv$.»</p>
+<details class="mas"><summary>¿Qué falla?</summary><p>La resistencia se opone a la <b>velocidad</b>, que al subir es hacia arriba; luego la resistencia va <b>hacia abajo</b>, como el peso: $\frac Pg\dot v=-P-kv$. Con el signo malo y estos datos ($P=10$ N, $k=0{,}5$ N·s/m, $v_0=20$ m/s, de modo que $P/k=20$ m/s $=v_0$) la ecuación da $\dot v=0$: velocidad constante de $20$ m/s para siempre y nunca hay altura máxima. La altura correcta es $12{,}52$ m, menor que en el vacío ($20{,}41$ m).</p></details></details>

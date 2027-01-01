@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc. · U Ej. 6.4",
+  "tipo": "$F(x)$ en el plano: cada eje por separado",
+  "metodo": "$\\dot x\\,d\\dot x=\\ddot x\\,dx$ para la primera integral; sacar la raíz con su signo y separar variables"
+ },
+ "id": "x4",
+ "etiqueta": "X4",
+ "titulo": "Fuerza horizontal $m\\,v_0^2\\,e^{-x}$",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2013 (2ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "¿Qué pasa en $OY$?",
+  "Si $\\ddot x$ depende de $x$, multiplica por $dx$.",
+  "No despejes $t$: compara las dos ecuaciones horarias."
+ ]
+}

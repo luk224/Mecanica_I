@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Ecuaciones intrínsecas con números",
+  "metodo": "[6.6]: $F_t$ cambia el módulo de $\\vec v$; $F_n=mv^2/\\rho$ da la curvatura"
+ },
+ "id": "p1",
+ "etiqueta": "P1",
+ "titulo": "Ecuaciones intrínsecas en un tiro",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §6.4, pp. 250-251)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Solo actúa el peso.",
+  "Proyecta el peso sobre $\\vec t$ y $\\vec n$."
+ ]
+}

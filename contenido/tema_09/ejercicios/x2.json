@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc. · U §6.3",
+  "tipo": "Varias fuerzas (repulsión y resorte) en el plano",
+  "metodo": "Sumar las fuerzas como vectores ($k\\,\\overrightarrow{OB}$, constante), integrar [6.5] y eliminar $t$"
+ },
+ "id": "x2",
+ "etiqueta": "X2",
+ "titulo": "Bola con resorte y fuerza repulsiva",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2010 (2ª semana) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "Escribe cada fuerza como $k$ por un vector.",
+  "¿Qué vector es $\\overrightarrow{OA}+\\overrightarrow{AB}$?",
+  "Con fuerza constante, ¿qué curva sale?"
+ ]
+}

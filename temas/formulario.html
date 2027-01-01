@@ -48,7 +48,7 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
   <div class="kick">Formulario y resumen</div>
   <h1>Fórmulas y resumen de los 12 temas</h1>
   <p>Todas las fórmulas del curso organizadas por tema: primero lo imprescindible con <b>cuándo se usa</b> cada una, y debajo la chuleta completa. Al final, un resumen de una página con la idea de cada tema.</p>
-  <div class="chips"><span><a href="#f1">Bloque 1. Cinemática del punto y de los sistemas</a></span><span><a href="#f3">Bloque 2. Cinemática del movimiento relativo</a></span><span><a href="#f4">Bloque 3. Movimiento plano y esférico</a></span><span><a href="#f6">Bloque 4. Estática del punto y de los sistemas</a></span><span><a href="#f8">Bloque 5. Estática de hilos</a></span><span><a href="#cte">Constantes</a></span><span><a href="#resumen">Resumen final</a></span></div>
+  <div class="chips"><span><a href="#f1">Bloque 1. Cinemática del punto y de los sistemas</a></span><span><a href="#f3">Bloque 2. Cinemática del movimiento relativo</a></span><span><a href="#f4">Bloque 3. Movimiento plano y esférico</a></span><span><a href="#f6">Bloque 4. Estática del punto y de los sistemas</a></span><span><a href="#f8">Bloque 5. Estática de hilos</a></span><span><a href="#f9">Bloque 6. Dinámica del punto</a></span><span><a href="#cte">Constantes</a></span><span><a href="#resumen">Resumen final</a></span></div>
 </header>
 
 
@@ -426,6 +426,56 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <p class="ir"><a href="tema_08_estatica_hilos.html">→ Abrir el tema 8 completo</a></p>
 </section>
 <p class="form-bloque">Bloque 6. Dinámica del punto · Temas 9-12</p>
+<section class="form-tema" id="f9">
+<h2 id="f9-t"><span class="n">9</span> Dinámica del punto material libre</h2>
+<p class="lema">Dinámica del punto material libre</p>
+<h3>Lo imprescindible y cuándo se usa</h3>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, p. 241, sólo enumera epígrafes)</th></tr>
+<tr><td>$\vec F=m\,\vec a$ [6.4]</td><td>Ecuación fundamental. En cartesianas, $F_x=m\ddot x$, $F_y=m\ddot y$, $F_z=m\ddot z$ [6.5].</td></tr>
+<tr><td>$\vec a=\dfrac{dv}{dt}\,\vec t+\dfrac{v^2}\rho\,\vec n$ (tema 1)</td><td>Aceleración en el triedro de Frénet: da las ecuaciones intrínsecas.</td></tr>
+<tr><td>$\vec p=m\vec v$ y $\vec L_O=\vec r\wedge m\vec v$ [6.9]</td><td>Definiciones de cantidad de movimiento y de momento cinético.</td></tr>
+<tr><td>$dT=\vec F\cdot d\vec r$ [6.12]</td><td>Trabajo elemental; con $E_c=\frac12mv^2$ da la energía cinética.</td></tr>
+<tr><td>$R=m\,g\,\phi(v)$, opuesta a $\vec v$ (§6.9)</td><td>Resistencia del medio; la velocidad límite $\lambda$ cumple $\phi(\lambda)=1$.</td></tr>
+<tr><td>Peso $\vec F=-mg\,\vec\jmath$</td><td>La fuerza del tiro en el vacío (§6.10).</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>$F_t=m\dfrac{dv}{dt},\ F_n=m\dfrac{v^2}\rho,\ F_b=0$ [6.6]</td><td>[6.4] con la aceleración intrínseca: se igualan componentes.</td></tr>
+<tr><td>$\dfrac{d\vec p}{dt}=\vec F$ [6.7]</td><td>Derivar $m\vec v$ con $m$ constante y usar [6.4]; integrada, $\Delta\vec p=\int\vec F\,dt$.</td></tr>
+<tr><td>$\dfrac{d\vec L_O}{dt}=\vec r\wedge\vec F$ [6.11]</td><td>Derivar $\vec r\wedge m\vec v$: $\vec v\wedge m\vec v=\vec0$ y el otro sumando es $\vec r\wedge\vec F$.</td></tr>
+<tr><td>$T_A^B=\frac12mv_B^2-\frac12mv_A^2$ [6.16]</td><td>[6.4] multiplicada por $d\vec r=\vec v\,dt$: $\vec F\cdot d\vec r=d\left(\frac12mv^2\right)$. Con $\vec F=-\overrightarrow{\text{grad}}\,U$: $\frac12mv^2+U=\text{cte}$.</td></tr>
+<tr><td>Rectilíneo con $F(t)$, $F(v)$, $F(x)$ (§6.8)</td><td>[6.4] en una recta con $\frac{dv}{dt}=v\frac{dv}{dx}$: separar variables en $t$, $v$ o $x$.</td></tr>
+<tr><td>$\dfrac{dv}{dt}=-g\,[\phi(\lambda)-\phi(v)]$ [6.21]</td><td>[6.4] con peso y resistencia [6.20] y $1=\phi(\lambda)$; integrar da [6.22] y [6.23].</td></tr>
+<tr><td>Tiro en el vacío: $y=x\operatorname{tg}\alpha-\dfrac{g\,x^2}{2v_0^2\cos^2\alpha}$, alcance $\dfrac{v_0^2\operatorname{sen}2\alpha}g$, parábola de seguridad $y=\dfrac{v_0^4-g^2x^2}{2g\,v_0^2}$</td><td>Integrar $\vec F=-mg\,\vec\jmath$ dos veces y eliminar $t$; $y=0$; y anular el radicando de $\operatorname{tg}\alpha$.</td></tr>
+<tr><td>$m\dfrac{dv}{dt}=-mg[\operatorname{sen}\alpha+\phi(v)]$ [6.27] y $v\dfrac{d\alpha}{dt}=-g\cos\alpha$ [6.28]</td><td>[6.6] con el peso y la resistencia tangente.</td></tr>
+</table>
+<details class="chul" open><summary>Chuleta completa del tema 9</summary>
+<table>
+<tr><th colspan="2">Fórmulas base (elección propia: el Esquema-resumen del capítulo de U, p. 241, sólo enumera epígrafes)</th></tr>
+<tr><td>Ecuación fundamental [6.4] y [6.5]</td><td>$\vec F=m\vec a$, con $\vec F$ la resultante; $F_x=m\ddot x$, $F_y=m\ddot y$, $F_z=m\ddot z$</td></tr>
+<tr><td>Aceleración intrínseca (tema 1)</td><td>$\vec a=\dfrac{dv}{dt}\,\vec t+\dfrac{v^2}\rho\,\vec n$</td></tr>
+<tr><td>Definiciones [6.9]</td><td>$\vec p=m\vec v$; $\vec L_O=\vec r\wedge m\vec v$</td></tr>
+<tr><td>Trabajo [6.12]</td><td>$dT=\vec F\cdot d\vec r$; $E_c=\frac12mv^2$</td></tr>
+<tr><td>Resistencia (§6.9)</td><td>$R=m\,g\,\phi(v)$, opuesta a $\vec v$, con $\phi$ función del módulo (al bajar $v=-|v|$); velocidad límite $\lambda$ con $\phi(\lambda)=1$</td></tr>
+<tr><td>Peso (§6.10)</td><td>$\vec F=-mg\,\vec\jmath$ en el tiro, con $OY$ vertical hacia arriba</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Intrínsecas [6.6]</td><td>$F_t=m\dfrac{dv}{dt}$; $F_n=m\dfrac{v^2}\rho$; $F_b=0$: [6.4] con la aceleración intrínseca</td></tr>
+<tr><td>Cantidad de movimiento [6.7]-[6.8]</td><td>$\dfrac{d\vec p}{dt}=\vec F$, $\Delta\vec p=\int\vec F\,dt$: derivar $m\vec v$ con $m$ constante; proyección sobre un eje fijo: $F_u=\dfrac{d}{dt}(m\vec v\cdot\vec u)$</td></tr>
+<tr><td>Momento cinético [6.11]</td><td>$\dfrac{d\vec L_O}{dt}=\vec r\wedge\vec F$: derivar [6.9]; $\vec v\wedge m\vec v=\vec0$. Fuerza central: $\vec L_O$ constante; si $F$ corta o es paralela a un eje, $L$ axial constante</td></tr>
+<tr><td>Energía cinética [6.16]</td><td>$T_A^B=\frac12mv_B^2-\frac12mv_A^2$: [6.4] por $d\vec r=\vec v\,dt$. Con $\vec F=-\overrightarrow{\text{grad}}\,U$: $\frac12mv^2+U=\text{cte}$</td></tr>
+<tr><td>Rectilíneo, $F(t)$ [6.18]</td><td>$m\,dv=F(t)\,dt$ e integrar dos veces</td></tr>
+<tr><td>Rectilíneo, $F(v)$ [6.19]</td><td>$t-t_0=m\displaystyle\int\frac{dv}{F(v)}$; con $dt=dx/v$, $dx=\dfrac{m\,v\,dv}{F(v)}$</td></tr>
+<tr><td>Rectilíneo, $F(x)$</td><td>$m\,v\,dv=F\,dx$: $v^2=v_0^2+\frac2m\int F\,dx$; después $t=\int dx/v$</td></tr>
+<tr><td>Medio resistente [6.20]-[6.23]</td><td>$\dfrac{dv}{dt}=-g[\phi(\lambda)-\phi(v)]$; $t$ y $x$ por integrales de $\frac{dv}{\phi(\lambda)-\phi(v)}$ y $\frac{v\,dv}{\phi(\lambda)-\phi(v)}$. Subida: $-g[1+\phi]$</td></tr>
+<tr><td>Con $\phi=kv^2$ (desde el reposo)</td><td>$\lambda=\dfrac1{\sqrt k}$; $v=-\lambda\operatorname{th}\dfrac{gt}\lambda$; $x=x_0-\dfrac{\lambda^2}g\ln\operatorname{ch}\dfrac{gt}\lambda$. Con $\phi=kv$: $\lambda=\frac1k$ y $v=-\lambda(1-e^{-gt/\lambda})$</td></tr>
+<tr><td>Tiro en el vacío</td><td>$x=v_0\cos\alpha\,t$, $y=v_0\operatorname{sen}\alpha\,t-\frac12gt^2$; trayectoria $y=x\operatorname{tg}\alpha-\dfrac{g\,x^2}{2v_0^2}(1+\operatorname{tg}^2\alpha)$: integrar el peso y eliminar $t$</td></tr>
+<tr><td>Alcance y ángulos</td><td>$x_\text{máx}=\dfrac{v_0^2\operatorname{sen}2\alpha}g$ ($y=0$); máximo a $45^\circ$; $\operatorname{tg}\alpha=\dfrac{v_0^2\pm\sqrt{v_0^4-g^2x^2-2gv_0^2y}}{gx}$ para batir $(x,y)$</td></tr>
+<tr><td>Parábola de seguridad</td><td>$y=\dfrac{v_0^4-g^2x^2}{2g\,v_0^2}$: radicando nulo; vértice $\frac{v_0^2}{2g}$ y alcance máximo $\frac{v_0^2}g$</td></tr>
+<tr><td>Tiro con resistencia $R=mkv$</td><td>$x=\dfrac{v_0\cos\alpha}k(1-e^{-kt})$; $y=\left(\dfrac{v_0\operatorname{sen}\alpha}k+\dfrac g{k^2}\right)(1-e^{-kt})-\dfrac{gt}k$; asíntota $x=\dfrac{v_0\cos\alpha}k$: cartesianas por ejes</td></tr>
+<tr><td>Medio resistente curvilíneo [6.27]-[6.29]</td><td>$m\dfrac{dv}{dt}=-mg[\operatorname{sen}\alpha+\phi(v)]$; $v\dfrac{d\alpha}{dt}=-g\cos\alpha$; $\dfrac{dv}{v\,d\alpha}=\operatorname{tg}\alpha+\dfrac{\phi(v)}{\cos\alpha}$: [6.6] con peso y $R$</td></tr>
+</table>
+</details>
+<p class="ir"><a href="tema_09_dinamica_punto_libre.html">→ Abrir el tema 9 completo</a></p>
+</section>
 <h2 id="resumen">Resumen de los 12 temas</h2>
 <p>Una idea y un error típico por tema. El detalle está en cada tema («El tema en 5 minutos»).</p>
 <div class="resumen-grid">
@@ -453,6 +503,9 @@ details.chul[open]>summary{border-bottom:1px solid var(--bd);margin-bottom:8px}
 <div class="rcard"><h3><a href="tema_08_estatica_hilos.html"><span>8</span>Estática de hilos</a></h3>
 <p>Cada elemento $ds$ del hilo está en equilibrio: $d\vec T+\vec F\,ds=\vec 0$, con $\vec T=T\vec t$ tangente y $\vec F$ por unidad de longitud. Con peso, $T\,dx/ds=T_0$ y la catenaria $y=\frac{T_0}{p}\operatorname{ch}\frac{px}{T_0}$, $T=p\,y$; con carga por unidad de abscisa, parábola $T_0\,y''=q$. Intrínsecas: $\frac T\rho+F_n=0$. Sobre cilindro rugoso, $T_1=T_0\,e^{\mu\Delta\alpha}$.</p>
 <p class="ojo"><b>Ojo:</b> El peso va con $ds$ (catenaria), no con $dx$ (parábola); solo la componente horizontal de $T$ es constante; $F_n$ es negativa; en [5.17] el ángulo va en radianes y la tensión mayor está en el lado hacia el que se movería el hilo.</p></div>
+<div class="rcard"><h3><a href="tema_09_dinamica_punto_libre.html"><span>9</span>Dinámica del punto material libre</a></h3>
+<p>Todo sale de $\vec F=m\vec a$: proyectada en cartesianas o intrínsecas, o integrada una vez (cantidad de movimiento, momento cinético, energía cinética). En una recta, $F(t)$, $F(v)$ o $F(x)$ se separan variables; con resistencia $R=mg\phi(v)$ la velocidad límite cumple $\phi(\lambda)=1$; el tiro en el vacío es una parábola con alcance $v_0^2\operatorname{sen}2\alpha/g$ y parábola de seguridad $y=(v_0^4-g^2x^2)/(2gv_0^2)$.</p>
+<p class="ojo"><b>Ojo:</b> Signo de la resistencia (siempre opuesta a $\vec v$), $\lambda=1/\sqrt k$ con $R\propto v^2$, $m=P/g$, restar vectores (no módulos) en el impulso, dos ángulos en el tiro y declarar las hipótesis que falten (carretera horizontal, longitud natural del resorte, desde dónde se mide $4R$).</p></div>
 </div>
 
 <footer>Fórmulas tomadas de la chuleta de cada tema (fuente principal: U, Artés, Mecánica 2.ª ed.). Página generada: se edita en cada tema.</footer>

@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U §6.7",
+  "tipo": "Velocidades y distancia, sin tiempo: fuerza constante",
+  "metodo": "Teorema de la energía cinética: trabajo del rozamiento $=-\\mu mg\\,d$ igual a $\\Delta E_c$"
+ },
+ "id": "x1",
+ "etiqueta": "X1",
+ "titulo": "Automóvil que frena deslizando",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2011 (ordinaria) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "¿Qué fuerza horizontal hay?",
+  "¿Te dan el tiempo? Entonces, ¿qué teorema lo evita?",
+  "¿Qué fuerzas trabajan?"
+ ]
+}

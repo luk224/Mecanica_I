@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Momento cinético: qué se conserva",
+  "metodo": "Busca un punto o un eje respecto del cual el momento de la fuerza sea nulo"
+ },
+ "id": "p6",
+ "etiqueta": "P6",
+ "titulo": "Momento cinético",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §6.6, pp. 253-255)",
+  "txt": "P"
+ },
+ "pistas": [
+  "La tensión pasa siempre por $O$.",
+  "Una fuerza paralela al eje $OZ$ no tiene momento respecto de $OZ$."
+ ]
+}

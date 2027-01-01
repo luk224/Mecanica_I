@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Tiro en el vacío: alcance y parábola de seguridad",
+  "metodo": "Para «¿con qué ángulo?»: $1/\\cos^2\\alpha=1+\\operatorname{tg}^2\\alpha$ y resolver en $\\operatorname{tg}\\alpha$; «¿se puede?»: signo del radicando"
+ },
+ "id": "p4",
+ "etiqueta": "P4",
+ "titulo": "Alcance, dos ángulos y parábola de seguridad",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §6.10, pp. 265-268)",
+  "txt": "P"
+ },
+ "pistas": [
+  "El alcance sale de $y=0$.",
+  "Usa $1/\\cos^2\\alpha=1+\\operatorname{tg}^2\\alpha$."
+ ]
+}

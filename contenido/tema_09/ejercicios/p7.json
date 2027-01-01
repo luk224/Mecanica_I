@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Energía cinética con fuerza conservativa",
+  "metodo": "Fuerzas con potencial: conservación; si hay otras, $\\Delta(\\tfrac12mv^2+U)$ = trabajo de esas otras"
+ },
+ "id": "p7",
+ "etiqueta": "P7",
+ "titulo": "Energía cinética y potencial",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §6.7, pp. 255-257)",
+  "txt": "P"
+ },
+ "pistas": [
+  "El peso deriva de $U=mgy$.",
+  "Con resistencia, el trabajo total incluye la resistencia."
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "1 convoc. · U §6.8.2",
+  "tipo": "$F(v)$: lanzamiento vertical con resistencia lineal",
+  "metodo": "Separar variables dos veces: $\\frac{m\\,dv}{F(v)}=dt$ para el tiempo, $\\frac{m\\,v\\,dv}{F(v)}=dz$ para la altura"
+ },
+ "id": "x5",
+ "etiqueta": "X5",
+ "titulo": "Lanzamiento vertical con resistencia proporcional a la velocidad",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Junio 2022 (1ª semana) P-2",
+  "txt": "X"
+ },
+ "pistas": [
+  "Al subir, ¿hacia dónde van el peso y la resistencia?",
+  "¿Qué vale $v$ arriba?",
+  "Para la altura, cambia $dt$ por $dz/v$."
+ ]
+}

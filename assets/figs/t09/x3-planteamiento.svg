@@ -1,0 +1,27 @@
+<svg class="fig" viewBox="0 0 330 176" width="100%" role="img" aria-label="Punto material atraído por otro situado en el origen, sobre el eje OX, que parte de x igual a R, con un recorrido de 4R y una distancia de 4R al centro indicados">
+  <defs><marker id="max3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx3plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="14" y1="108" x2="312" y2="108" stroke="var(--fg)" stroke-width="1.5"/>
+  <line x1="309.0" y1="108.0" x2="312" y2="108" stroke="var(--fg)" stroke-width="1.5" fill="none" marker-end="url(#mfx3plant)"/>
+  <text x="316" y="112" class="sm bd" text-anchor="start">X</text>
+  <circle cx="30" cy="108" r="8" fill="var(--E)" fill-opacity="0.3" stroke="var(--E)" stroke-width="1.5"/>
+  <text x="30" y="93" class="sm bd" text-anchor="middle">M (O)</text>
+  <circle cx="84" cy="108" r="6" fill="var(--mut)" fill-opacity="0.4" stroke="var(--mut)" stroke-width="1.5"/>
+  <text x="86" y="93" class="sm bd" text-anchor="middle">m</text>
+  <line x1="91" y1="108" x2="135.0" y2="108.0" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgx3plant)"/>
+  <text x="138" y="100" class="sm bd" text-anchor="middle" style="fill:var(--X)">v<tspan dy="3" font-size="9">0</tspan><tspan dy="-3"></tspan></text>
+  <line x1="77" y1="108" x2="57.0" y2="108.0" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbx3plant)"/>
+  <text x="62" y="125" class="sm bd" text-anchor="middle" style="fill:var(--A)">F</text>
+  <line x1="84" y1="104" x2="84" y2="112" stroke="var(--fg)" stroke-width="1.3"/>
+  <text x="84" y="125" class="sm bd" text-anchor="middle">R</text>
+  <line x1="84" y1="66" x2="300" y2="66" stroke="var(--mut)" stroke-width="1.2"/>
+  <line x1="84" y1="61" x2="84" y2="71" stroke="var(--mut)" stroke-width="1.2"/>
+  <line x1="300" y1="61" x2="300" y2="71" stroke="var(--mut)" stroke-width="1.2"/>
+  <line x1="84" y1="71" x2="84" y2="86" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="192.0" y="56" class="sm bd" text-anchor="middle">recorrido 4R</text>
+  <line x1="30" y1="146" x2="246" y2="146" stroke="var(--mut)" stroke-width="1.2"/>
+  <line x1="30" y1="141" x2="30" y2="151" stroke="var(--mut)" stroke-width="1.2"/>
+  <line x1="246" y1="141" x2="246" y2="151" stroke="var(--mut)" stroke-width="1.2"/>
+  <line x1="30" y1="146" x2="30" y2="118" stroke="var(--mut)" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="138.0" y="166" class="sm bd" text-anchor="middle">a una distancia 4R del centro O</text>
+  <text x="316" y="26" class="sm bd" text-anchor="end">F = −GMm / x²</text>
+</svg>

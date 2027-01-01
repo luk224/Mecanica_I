@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "2 convoc. · U Ej. 6.2",
+  "tipo": "Dos móviles en un medio viscoso: encuentro",
+  "metodo": "Una sola ecuación $m\\ddot z=-mg-k\\dot z$ para los dos; integrar con sus condiciones iniciales e igualar posiciones"
+ },
+ "id": "x6",
+ "etiqueta": "X6",
+ "titulo": "Encuentro de dos puntos en un medio viscoso",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2025 (ordinaria) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "Escribe $-k\\dot z$ y comprueba el signo subiendo y bajando.",
+  "Mismas ecuaciones, distintas constantes.",
+  "Resta antes de despejar."
+ ]
+}

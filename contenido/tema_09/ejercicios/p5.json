@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Impulso y cantidad de movimiento",
+  "metodo": "$\\Delta\\vec p=\\int\\vec F\\,dt$, por componentes"
+ },
+ "id": "p5",
+ "etiqueta": "P5",
+ "titulo": "Cantidad de movimiento e impulso",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §6.5, pp. 251-253)",
+  "txt": "P"
+ },
+ "pistas": [
+  "La cantidad de movimiento es un vector.",
+  "Si $F$ depende de $t$, integra $m\\,dv=F\\,dt$."
+ ]
+}

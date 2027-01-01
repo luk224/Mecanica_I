@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "4 convoc. · U Ej. 6.3 y §6.8.3",
+  "tipo": "Fuerza que depende de la posición: velocidad de escape",
+  "metodo": "$d(\\tfrac12mv^2)=F(x)\\,dx$; «energía mínima» $=$ llegar al infinito con $v=0$"
+ },
+ "id": "x3",
+ "etiqueta": "X3",
+ "titulo": "Energía mínima para escapar de una atracción $GMm/x^2$",
+ "prio": "<span class=\"prio p1\">🔴 examen real</span>",
+ "src": {
+  "l": "X",
+  "ref": "Examen Septiembre 2013 (ordinaria) P-3",
+  "txt": "X"
+ },
+ "pistas": [
+  "¿De qué depende la fuerza?",
+  "¿Con qué velocidad llega al infinito si se le da lo justo?",
+  "Dibuja la posición: ¿$4R$ desde dónde?"
+ ]
+}

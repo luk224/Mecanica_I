@@ -1,0 +1,29 @@
+<svg class="fig" viewBox="0 0 330 176" width="100%" role="img" aria-label="Segundo principio, fuerza resultante y aceleración con la misma dirección, y tercer principio, acción y reacción entre dos cuerpos">
+  <defs><marker id="manewton" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbnewton" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmnewton" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgnewton" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpnewton" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfnewton" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <text x="92" y="16" class="sm bd" text-anchor="middle">2.º principio</text>
+  <text x="245" y="16" class="sm bd" text-anchor="middle">3.er principio</text>
+  <path d="M 70 112 L 132 82 L 152 24 L 90 54 Z" fill="var(--acc)" fill-opacity="0.1" stroke="none"/>
+  <line x1="132" y1="82" x2="152" y2="24" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="90" y1="54" x2="152" y2="24" stroke="var(--mut)" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <line x1="70" y1="112" x2="132" y2="82" stroke="var(--fg)" stroke-width="2.6" fill="none" marker-end="url(#mfnewton)"/>
+  <line x1="70" y1="112" x2="90" y2="54" stroke="var(--fg)" stroke-width="2.6" fill="none" marker-end="url(#mfnewton)"/>
+  <line x1="70" y1="112" x2="152" y2="24" stroke="var(--acc)" stroke-width="2.6" fill="none" marker-end="url(#manewton)"/>
+  <line x1="128" y1="128" x2="157.9" y2="95.9" stroke="var(--X)" stroke-width="3" fill="none" marker-end="url(#mgnewton)"/>
+  <circle cx="70" cy="112" r="9" fill="var(--mut)" fill-opacity="0.3" stroke="var(--mut)" stroke-width="1.5"/>
+  <text x="137" y="96" class="sm bd" text-anchor="start">F<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"></tspan></text>
+  <text x="84" y="52" class="sm bd" text-anchor="end">F<tspan dy="3" font-size="9">2</tspan><tspan dy="-3"></tspan></text>
+  <text x="158" y="22" class="sm bd" text-anchor="start" style="fill:var(--acc)">F</text>
+  <text x="166" y="100" class="sm bd" text-anchor="start" style="fill:var(--X)">a</text>
+  <text x="92" y="150" class="sm bd" text-anchor="middle">F = F<tspan dy="3" font-size="9">1</tspan><tspan dy="-3"> + F</tspan><tspan dy="3" font-size="9">2</tspan><tspan dy="-3"> = m a</tspan></text>
+  <text x="92" y="166" class="sm" text-anchor="middle">a ∥ F, mismo sentido</text>
+  <circle cx="205" cy="100" r="10" fill="var(--mut)" fill-opacity="0.25" stroke="var(--mut)" stroke-width="1.5"/>
+  <circle cx="285" cy="100" r="10" fill="var(--mut)" fill-opacity="0.25" stroke="var(--mut)" stroke-width="1.5"/>
+  <text x="205" y="127" class="sm bd" text-anchor="middle">A</text>
+  <text x="285" y="127" class="sm bd" text-anchor="middle">O</text>
+  <line x1="217" y1="100" x2="243.0" y2="100.0" stroke="var(--A)" stroke-width="2.6" fill="none" marker-end="url(#mbnewton)"/>
+  <line x1="273" y1="100" x2="247.0" y2="100.0" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgnewton)"/>
+  <text x="230" y="88" class="sm bd" text-anchor="middle" style="fill:var(--A)">F<tspan dy="3" font-size="9">A</tspan><tspan dy="-3"></tspan></text>
+  <text x="260" y="88" class="sm bd" text-anchor="middle" style="fill:var(--X)">F<tspan dy="3" font-size="9">O</tspan><tspan dy="-3"></tspan></text>
+  <text x="245" y="150" class="sm bd" text-anchor="middle">F<tspan dy="3" font-size="9">A</tspan><tspan dy="-3"> = −F</tspan><tspan dy="3" font-size="9">O</tspan><tspan dy="-3"></tspan></text>
+  <text x="245" y="166" class="sm" text-anchor="middle">misma recta de acción</text>
+</svg>

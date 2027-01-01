@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Velocidad límite",
+  "metodo": "$\\phi(\\lambda)=1$ sin integrar; $v(t)$ separando variables: $\\operatorname{th}$ desde el reposo, $\\operatorname{cth}$ si parte por encima"
+ },
+ "id": "p2",
+ "etiqueta": "P2",
+ "titulo": "Velocidad límite con resistencia lineal y cuadrática",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §6.9, pp. 261-265)",
+  "txt": "P"
+ },
+ "pistas": [
+  "La velocidad límite sale de igualar $R$ al peso.",
+  "Usa la rapidez $u=-\\dot x$."
+ ]
+}

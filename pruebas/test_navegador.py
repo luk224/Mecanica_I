@@ -28,9 +28,9 @@ class Navegador(unittest.TestCase):
     def test_formulas_y_figuras(self):
         with servidor() as base:
             for p in paginas():
-                # copia con todas las soluciones abiertas: así también se cargan las figuras de los ejercicios
+                # copia con todos los desplegables abiertos (soluciones, guiones de teoría…): así también se cargan las figuras de los ejercicios
                 copia = TEMAS / ('_tmp_' + p.name)
-                copia.write_text(leer(p).replace('<details class="sol"', '<details open class="sol"').replace('<details class="mas pasos"', '<details open class="mas pasos"'), encoding='utf8')
+                copia.write_text(re.sub(r'<details(?![^>]*\bopen)', '<details open', leer(p)), encoding='utf8')
                 dom = volcar_dom(base + f'temas/_tmp_{p.name}')
                 with self.subTest(pagina=p.name):
                     self.assertGreater(dom.count('class="katex"'), 50, 'KaTeX no ha renderizado')

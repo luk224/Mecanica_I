@@ -1,0 +1,33 @@
+<svg class="fig" viewBox="0 0 330 206" width="100%" role="img" aria-label="Dos sistemas de ejes, uno fijo y otro que se traslada con velocidad constante v a lo largo del eje Y, y un punto P">
+  <defs><marker id="magalileo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbgalileo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmgalileo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mggalileo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpgalileo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfgalileo" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="62" y1="150" x2="18.6" y2="182.2" stroke="var(--fg)" stroke-width="1.6"/>
+  <line x1="62" y1="150" x2="158" y2="150" stroke="var(--fg)" stroke-width="1.6"/>
+  <line x1="62" y1="150" x2="62" y2="58" stroke="var(--fg)" stroke-width="1.6"/>
+  <line x1="152" y1="150" x2="160" y2="150" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfgalileo)"/>
+  <line x1="62" y1="64" x2="62" y2="56" stroke="var(--fg)" stroke-width="1.6" fill="none" marker-end="url(#mfgalileo)"/>
+  <text x="15.6" y="194.2" class="sm bd" text-anchor="end">X</text>
+  <text x="165" y="154" class="sm bd" text-anchor="start">Y</text>
+  <text x="67" y="54" class="sm bd" text-anchor="start">Z</text>
+  <line x1="180" y1="150" x2="136.6" y2="182.2" stroke="var(--acc)" stroke-width="1.6"/>
+  <line x1="180" y1="150" x2="276" y2="150" stroke="var(--acc)" stroke-width="1.6"/>
+  <line x1="180" y1="150" x2="180" y2="58" stroke="var(--acc)" stroke-width="1.6"/>
+  <line x1="270" y1="150" x2="278" y2="150" stroke="var(--acc)" stroke-width="1.6" fill="none" marker-end="url(#magalileo)"/>
+  <line x1="180" y1="64" x2="180" y2="56" stroke="var(--acc)" stroke-width="1.6" fill="none" marker-end="url(#magalileo)"/>
+  <text x="133.6" y="194.2" class="sm bd" text-anchor="end" style="fill:var(--acc)">x</text>
+  <text x="283" y="154" class="sm bd" text-anchor="start" style="fill:var(--acc)">y</text>
+  <text x="185" y="54" class="sm bd" text-anchor="start" style="fill:var(--acc)">z</text>
+  <text x="74" y="166" class="sm bd" text-anchor="start">O</text>
+  <text x="192" y="166" class="sm bd" text-anchor="start" style="fill:var(--acc)">o</text>
+  <line x1="240" y1="176" x2="300.0" y2="176.0" stroke="var(--A)" stroke-width="2.4" fill="none" marker-end="url(#mbgalileo)"/>
+  <text x="270" y="192" class="sm bd" text-anchor="middle" style="fill:var(--A)">v</text>
+  <line x1="62" y1="134" x2="180" y2="134" stroke="var(--mut)" stroke-width="1.2"/>
+  <line x1="62" y1="129" x2="62" y2="139" stroke="var(--mut)" stroke-width="1.2"/>
+  <line x1="180" y1="129" x2="180" y2="139" stroke="var(--mut)" stroke-width="1.2"/>
+  <text x="84" y="128" class="sm" text-anchor="middle">v t</text>
+  <line x1="62" y1="150" x2="230" y2="88" stroke="var(--fg)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="180" y1="150" x2="230" y2="88" stroke="var(--acc)" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <circle cx="230" cy="88" r="4.5" fill="var(--fg)"/>
+  <text x="238" y="84" class="sm bd" text-anchor="start">P</text>
+  <text x="12" y="16" class="sm bd" text-anchor="start">X = x,  Z = z,  T = t</text>
+  <text x="12" y="32" class="sm bd" text-anchor="start">Y = y + v t   [6.1]</text>
+</svg>

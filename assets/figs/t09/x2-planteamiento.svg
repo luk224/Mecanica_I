@@ -1,0 +1,29 @@
+<svg class="fig" viewBox="0 0 330 196" width="100%" role="img" aria-label="Plano horizontal OXY visto desde arriba con el origen O, el punto B, el punto medio M, la posición inicial de la bola y las dos fuerzas en un punto genérico">
+  <defs><marker id="max2plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--acc)"/></marker><marker id="mbx2plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--A)"/></marker><marker id="mmx2plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--mut)"/></marker><marker id="mgx2plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--X)"/></marker><marker id="mpx2plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--E)"/></marker><marker id="mfx2plant" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" refX="9" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="var(--fg)"/></marker></defs>
+  <line x1="36" y1="172" x2="306" y2="172" stroke="var(--fg)" stroke-width="1.5"/>
+  <line x1="303.0" y1="172.0" x2="306" y2="172" stroke="var(--fg)" stroke-width="1.5" fill="none" marker-end="url(#mfx2plant)"/>
+  <text x="312" y="176" class="sm bd" text-anchor="start">X</text>
+  <line x1="46" y1="182" x2="46" y2="16" stroke="var(--fg)" stroke-width="1.5"/>
+  <line x1="46.0" y1="19.0" x2="46" y2="16" stroke="var(--fg)" stroke-width="1.5" fill="none" marker-end="url(#mfx2plant)"/>
+  <text x="52" y="20" class="sm bd" text-anchor="start">Y</text>
+  <circle cx="46" cy="172" r="3.5" fill="var(--fg)"/>
+  <circle cx="250" cy="172" r="4.5" fill="var(--fg)"/>
+  <circle cx="148.0" cy="172" r="3.5" fill="var(--mut)"/>
+  <circle cx="46" cy="52" r="4.5" fill="var(--fg)"/>
+  <text x="38" y="188" class="sm bd" text-anchor="end">O</text>
+  <text x="250" y="189" class="sm bd" text-anchor="middle">B (b, 0)</text>
+  <text x="148.0" y="189" class="sm bd" text-anchor="middle">M</text>
+  <text x="54" y="50" class="sm bd" text-anchor="start">(0, d)</text>
+  <line x1="46" y1="52" x2="46.0" y2="92.0" stroke="var(--X)" stroke-width="2.6" fill="none" marker-end="url(#mgx2plant)"/>
+  <text x="56" y="88" class="sm bd" text-anchor="start" style="fill:var(--X)">v<tspan dy="3" font-size="9">0</tspan><tspan dy="-3"></tspan></text>
+  <line x1="46" y1="172" x2="150" y2="108" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="150" y1="108" x2="250" y2="172" stroke="var(--mut)" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <line x1="150" y1="108" x2="192.6" y2="81.8" stroke="var(--E)" stroke-width="2.6" fill="none" marker-end="url(#mpx2plant)"/>
+  <text x="199.4" y="81.6" class="sm bd" text-anchor="start">F<tspan dy="3" font-size="9">O</tspan><tspan dy="-3"></tspan></text>
+  <line x1="150" y1="108" x2="192.1" y2="135.0" stroke="var(--acc)" stroke-width="2.6" fill="none" marker-end="url(#max2plant)"/>
+  <text x="198.9" y="143.3" class="sm bd" text-anchor="start">F<tspan dy="3" font-size="9">B</tspan><tspan dy="-3"></tspan></text>
+  <circle cx="150" cy="108" r="4.5" fill="var(--fg)"/>
+  <text x="144" y="100" class="sm bd" text-anchor="end">A (x, y)</text>
+  <text x="300" y="40" class="sm" text-anchor="end">Datos: m, k, b, d, v<tspan dy="3" font-size="9">0</tspan><tspan dy="-3"></tspan></text>
+  <text x="300" y="56" class="sm" text-anchor="end">plano horizontal</text>
+</svg>

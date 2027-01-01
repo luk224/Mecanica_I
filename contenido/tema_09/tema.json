@@ -1,0 +1,1473 @@
+{
+ "num": 9,
+ "figuras": {
+  "galileo": {
+   "w": "330",
+   "h": "206",
+   "label": "Dos sistemas de ejes, uno fijo y otro que se traslada con velocidad constante v a lo largo del eje Y, y un punto P",
+   "pie": "Transformación de Galileo [6.1]. Los ejes $oxyz$ (azul) se trasladan respecto de $OXYZ$ con velocidad constante $\\vec v$ a lo largo de $OY$: cada instante el origen $o$ está a la distancia $vt$ de $O$. Un mismo punto $P$ tiene $X=x$, $Z=z$ e $Y=y+vt$, y el tiempo es el mismo. Derivando dos veces, la aceleración de $P$ es la misma en ambos sistemas, así que las leyes de la dinámica no cambian: los dos son <b>inerciales</b>.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 6.1 de U (p. 244)",
+    "txt": "P"
+   }
+  },
+  "newton": {
+   "w": "330",
+   "h": "176",
+   "label": "Segundo principio, fuerza resultante y aceleración con la misma dirección, y tercer principio, acción y reacción entre dos cuerpos",
+   "pie": "<b>Izquierda</b>: segundo principio [6.4]. Las fuerzas que actúan sobre el punto se suman como vectores (paralelogramo) y la aceleración (en verde) tiene la dirección y el sentido de la resultante $\\vec F$; la masa $m$ es la constante de proporcionalidad. <b>Derecha</b>: tercer principio. Las acciones entre dos cuerpos $A$ y $O$ son iguales, de sentidos opuestos y con la misma línea de acción (aquí, una atracción mutua).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §6.2, pp. 244-247, figs. 6.2 y 6.3)",
+    "txt": "P"
+   }
+  },
+  "triedro-fuerza": {
+   "w": "330",
+   "h": "214",
+   "label": "Trayectoria con el triedro intrínseco en un punto y la fuerza descompuesta en componente tangencial y normal",
+   "pie": "Triedro intrínseco en un punto $P$ de la trayectoria: $\\vec t$ tangente (en el sentido del movimiento), $\\vec n$ normal principal <b>hacia el centro de curvatura</b> $C$ (a la distancia $\\rho$) y $\\vec b=\\vec t\\wedge\\vec n$ perpendicular al papel. La fuerza $\\vec F$ está en el plano de $\\vec t$ y $\\vec n$ y se descompone en $F_t$, que cambia el módulo de la velocidad, y $F_n$, que curva la trayectoria. Aquí $F_t\\lt0$ (el punto frena) y $F_n\\gt0$. Dibujo cualitativo.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §6.4, pp. 250-251)",
+    "txt": "P"
+   }
+  },
+  "impulso": {
+   "w": "330",
+   "h": "196",
+   "label": "Fuerza variable en el tiempo con el área bajo la curva como impulso, y el triángulo de vectores p1, p2 y J",
+   "pie": "<b>Izquierda</b>: el impulso $\\vec J=\\int\\vec F\\,dt$ de una fuerza que actúa un tiempo corto es el área bajo $F(t)$ (componente a componente). <b>Derecha</b>: por [6.7] ese impulso es la <b>variación de la cantidad de movimiento</b>, $\\vec J=\\vec p_2-\\vec p_1$: los tres vectores forman un triángulo. Vectores a escala con los datos del ejercicio P5 ($m\\vec v_1=(8,0)$ y $m\\vec v_2=(-4{,}8;\\,3{,}6)$ N·s); la curva $F(t)$ es solo cualitativa.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §6.5, pp. 251-253; datos del ejercicio P5)",
+    "txt": "P"
+   }
+  },
+  "momento-cinetico": {
+   "w": "330",
+   "h": "180",
+   "label": "Punto con su vector de posición r respecto de O, su cantidad de movimiento m v y el momento cinético, y una fuerza que pasa por O",
+   "pie": "Momento cinético respecto de $O$ [6.9]: $\\vec L_O=\\vec r\\wedge m\\vec v$, el momento de la cantidad de movimiento. Es perpendicular al plano de $\\vec r$ y $\\vec v$ (aquí entra en el papel, por la regla del tornillo). Por [6.11], $d\\vec L_O/dt=\\vec r\\wedge\\vec F$: si la fuerza (naranja) pasa siempre por $O$, es decir, es una fuerza central, su momento respecto de $O$ es nulo y $\\vec L_O$ es constante.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 6.4 de U (p. 253)",
+    "txt": "P"
+   }
+  },
+  "trabajo-energia": {
+   "w": "330",
+   "h": "218",
+   "label": "Punto que recorre una curva de A a B bajo una fuerza F, con el desplazamiento elemental dr y las velocidades en A y en B",
+   "pie": "Teorema de la energía cinética. En cada elemento de la trayectoria, el trabajo elemental es $dT=\\vec F\\cdot d\\vec r$ [6.12]; solo trabaja la componente de la fuerza <b>según la tangente</b> ($F\\cos\\varphi$). Sumando de $A$ a $B$ [6.13], el trabajo total es la variación de $\\tfrac12 mv^2$ [6.16]: no hace falta conocer el tiempo ni la forma exacta de la trayectoria si sabes integrar $\\vec F\\cdot d\\vec r$. Dibujo cualitativo.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §6.7, pp. 255-256)",
+    "txt": "P"
+   }
+  },
+  "rectilineo-fx": {
+   "w": "330",
+   "h": "206",
+   "label": "Gráfica de una fuerza que depende solo de la posición, F(x) = −GMm/x², con el área bajo la curva como trabajo",
+   "pie": "Movimiento rectilíneo con $F=F(x)$ (U §6.8.3). La ecuación $m\\ddot x=F(x)$ se integra por el teorema de la energía cinética: $d\\left(\\tfrac12mv^2\\right)=F(x)\\,dx$, es decir, $\\tfrac12mv_B^2-\\tfrac12mv_A^2=\\int_A^B F\\,dx$, entre dos posiciones $A$ y $B$, el <b>área</b> bajo $F(x)$. Ejemplo: la atracción $F=-GMm/x^2$ con $x\\ge R$ (ejercicio X3); el área es negativa porque la fuerza frena al punto que se aleja. Gráfica cualitativa (unidades de $R$).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §6.8.3, pp. 260-261)",
+    "txt": "P"
+   }
+  },
+  "resistencia-dcl": {
+   "w": "330",
+   "h": "212",
+   "label": "Diagramas de cuerpo libre de un punto pesado en un medio resistente al bajar y al subir, con el eje OX hacia arriba",
+   "pie": "Medio resistente (U §6.9). Con el eje $OX$ vertical <b>hacia arriba</b>, el peso es siempre $-mg$ y la resistencia $R(v)=mg\\,\\phi(v)$ tiene <b>sentido contrario a la velocidad</b>. <b>Al bajar</b> ($v\\lt0$) la resistencia va hacia arriba: $m\\ddot x=-mg+R$ [6.20]. <b>Al subir</b> ($v\\gt0$) va hacia abajo: $m\\ddot x=-mg[1+\\phi(v)]$. Por eso al subir se frena más que en el vacío, y al bajar menos.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 6.5 de U (p. 262)",
+    "txt": "P"
+   }
+  },
+  "velocidad-limite": {
+   "w": "330",
+   "h": "214",
+   "label": "Rapidez en función del tiempo de un punto que cae desde el reposo con resistencia proporcional a v y a v cuadrado, con la asíntota velocidad límite",
+   "pie": "Caída desde el reposo en un medio resistente con velocidad límite $\\lambda=50$ m/s. Al principio la resistencia es casi nula y la rapidez crece como en el vacío ($gt$, a trazos). Después la resistencia crece, la aceleración $g[1-\\phi(u)]$ disminuye y la curva tiende a la <b>asíntota horizontal</b> $u=\\lambda$, donde $\\phi(\\lambda)=1$ (resistencia = peso). Con $R\\propto v$ es $u=\\lambda(1-e^{-gt/\\lambda})$; con $R\\propto v^2$, $u=\\lambda\\operatorname{th}(gt/\\lambda)$ (ejercicio P2).",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §6.9, pp. 261-265; datos del ejercicio P2)",
+    "txt": "P"
+   }
+  },
+  "tiro-vacio": {
+   "w": "330",
+   "h": "200",
+   "label": "Trayectorias parabólicas de un punto pesado en el vacío lanzado con la misma rapidez a 30, 45 y 60 grados",
+   "pie": "Punto pesado en el vacío lanzado desde el origen con $v_0=20$ m/s. La trayectoria es una parábola de eje vertical, $y=x\\tan\\alpha-\\dfrac{g\\,x^2}{2v_0^2\\cos^2\\alpha}$. El alcance $x_\\text{máx}=v_0^2\\operatorname{sen}2\\alpha/g$ es máximo a $45^\\circ$ ($40{,}82$ m) y <b>el mismo para dos ángulos complementarios</b>: $30^\\circ$ y $60^\\circ$ dan $35{,}35$ m (tiro rasante y tiro por elevación). Escalas iguales en los dos ejes.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §6.10, pp. 265-267; datos del ejercicio P4)",
+    "txt": "P"
+   }
+  },
+  "parabola-seguridad": {
+   "w": "330",
+   "h": "184",
+   "label": "Familia de trayectorias con la misma rapidez inicial y su envolvente, la parábola de seguridad, con un punto alcanzable y otro no",
+   "pie": "Con $v_0=20$ m/s y todos los ángulos $\\alpha$ (trazos grises: algunos de ellos) y $x$ en metros, las trayectorias llenan la región bajo su <b>envolvente</b>, la parábola de seguridad $y=\\dfrac{v_0^4-g^2x^2}{2g\\,v_0^2}$ (naranja): fuera de ella no se puede batir ningún punto. Un punto de dentro, como $(20;\\,10)$ m, se alcanza con <b>dos</b> ángulos: $44{,}4^\\circ$ (tiro rasante, azul) y $72{,}1^\\circ$ (tiro por elevación, verde). En la frontera hay un solo ángulo, y el punto $(20;\\,18)$ m (marcador hueco), que queda por encima de la parábola ($15{,}51$ m en $x=20$), no se alcanza. Escalas iguales en los dos ejes.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 6.6 de U (p. 268; datos del ejercicio P4)",
+    "txt": "P"
+   }
+  },
+  "tiro-resistencia": {
+   "w": "330",
+   "h": "214",
+   "label": "Trayectoria de un punto pesado lanzado con resistencia proporcional a la velocidad, con su asíntota vertical, comparada con la parábola del vacío",
+   "pie": "Tiro con resistencia $R=mkv$ (ejercicio E1): $v_0=20$ m/s, $\\alpha=60^\\circ$, $k=0{,}5$ s$^{-1}$. La trayectoria (azul) cae <b>más abrupta</b> que la parábola del vacío (a trazos) y tiene una <b>asíntota vertical</b> en $x=v_0\\cos\\alpha/k=20$ m: $x$ no puede pasar de ahí, mientras $y\\to-\\infty$ con velocidad límite $g/k$. Vuelve a $y=0$ a $15{,}24$ m del origen (en el vacío, a $35{,}35$ m). Los ejes tienen escalas distintas.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 6.7 de U (p. 269) y del ejercicio 6.1 (p. 272)",
+    "txt": "P"
+   }
+  },
+  "x1-planteamiento": {
+   "w": "330",
+   "h": "186",
+   "label": "Automóvil que frena deslizando sobre una carretera horizontal, con su diagrama de cuerpo libre, los ejes y la distancia d",
+   "pie": "Planteamiento. Carretera recta y horizontal (se supone), ruedas bloqueadas, coche tratado como punto de masa $m$. Ejes $OX$ en el sentido de la marcha y $OY$ vertical hacia arriba; origen donde empieza a deslizar. Sobre el coche actúan el peso $m\\vec g$, la normal $\\vec N$ y el rozamiento $\\vec F_r$ hacia atrás (con deslizamiento vale $\\mu N$). Datos: $v$ y $d$. Incógnita: $\\mu$. No está a escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x2-planteamiento": {
+   "w": "330",
+   "h": "196",
+   "label": "Plano horizontal OXY visto desde arriba con el origen O, el punto B, el punto medio M, la posición inicial de la bola y las dos fuerzas en un punto genérico",
+   "pie": "Planteamiento. Plano horizontal $OXY$ visto desde arriba (peso y reacción del plano se compensan). La bola parte de $(0,d)$ con $\\vec v_0$ hacia $O$. En una posición cualquiera $A(x,y)$ actúan la <b>repulsión</b> $\\vec F_O$ (proporcional a $OA$, alejando de $O$) y el <b>resorte</b> $\\vec F_B$ (proporcional a $AB$, hacia $B$; se supone longitud natural nula), con la misma constante $k$. $M$ es el punto medio de $OB$. Sin resultantes ni escala. Incógnitas: $\\vec F$, la trayectoria y $v_0$.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x3-planteamiento": {
+   "w": "330",
+   "h": "176",
+   "label": "Punto material atraído por otro situado en el origen, sobre el eje OX, que parte de x igual a R, con un recorrido de 4R y una distancia de 4R al centro indicados",
+   "pie": "Planteamiento. El punto que atrae, de masa $M$, está en $O$; el punto $m$ parte de $x=R$ alejándose sobre $OX$ con velocidad inicial $\\vec v_0$ (se supone la mínima que le permite llegar al infinito). La única fuerza $\\vec F$ es la atracción, hacia $O$, de módulo $GMm/x^2$. Se marcan las dos lecturas posibles de «$4R$»: un recorrido de $4R$ desde el punto de partida o una distancia de $4R$ al centro; el enunciado de cada apartado dice cuál se pide. Sin escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x4-planteamiento": {
+   "w": "330",
+   "h": "198",
+   "label": "Ejes OXY con la velocidad inicial de módulo 2v0 a 45 grados y una fuerza paralela a OX dirigida hacia el eje OY en un punto genérico",
+   "pie": "Planteamiento. Ejes $OXY$ del enunciado; el punto sale del origen con $\\vec v$ de módulo $2v_0$ formando $45^\\circ$ con $OX$ (hacia el primer cuadrante). En un punto cualquiera $P(x,y)$ con $x\\gt0$, la fuerza es <b>paralela a $OX$ y dirigida hacia $OY$</b>, es decir, hacia la izquierda, y su módulo $mv_0^2e^{-x}$ depende solo de $x$. En $OY$ no hay fuerza. Incógnitas: $\\vec v(t)$ y la trayectoria. Sin escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x5-planteamiento": {
+   "w": "330",
+   "h": "196",
+   "label": "Objeto lanzado verticalmente hacia arriba con su peso y la resistencia proporcional a la velocidad, y el eje OZ",
+   "pie": "Planteamiento. Eje $OZ$ vertical hacia arriba con origen en el punto de lanzamiento; velocidad de lanzamiento $v_0$ (el enunciado no le da nombre). Al subir, el peso $\\vec P$ y la resistencia $k\\,v$ (opuesta a la velocidad) van <b>hacia abajo</b>; la masa es $m=P/g$. La altura máxima $z_\\text{máx}$ es donde $v=0$. Incógnitas: $z_\\text{máx}$ y el tiempo que tarda en alcanzarla. Sin escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "x6-planteamiento": {
+   "w": "330",
+   "h": "200",
+   "label": "Dos puntos materiales en la misma vertical en un medio viscoso, uno que se deja caer desde la altura h y otro que se lanza hacia arriba con velocidad v0, con sus fuerzas",
+   "pie": "Planteamiento. Eje $OZ$ vertical hacia arriba con origen en la horizontal; los dos puntos (misma masa $m$, mismo medio con constante $k$) están en la misma vertical y aquí se han separado para verlos. <b>Móvil 1</b>: parte de $z=h$ en reposo (punto hueco, sin resistencia todavía); en una posición cualquiera lleva $v_1$ hacia abajo y la resistencia $kv_1$ hacia arriba. <b>Móvil 2</b>: se lanza desde $z=0$ con $v_0$ hacia arriba; en una posición cualquiera lleva $v_2$ hacia arriba y la resistencia $kv_2$ hacia abajo. La resistencia siempre se opone a la velocidad: una sola ecuación, $m\\ddot z=-mg-k\\dot z$, vale para los dos. Incógnitas: las ecuaciones horarias, el instante de encuentro y la condición. Sin escala.",
+   "src": {
+    "l": "P",
+    "ref": "Esquema de planteamiento propio (datos del examen)",
+    "txt": "P"
+   }
+  },
+  "e1-planteamiento": {
+   "w": "330",
+   "h": "196",
+   "label": "Punto pesado lanzado con velocidad inicial formando un ángulo alfa con la horizontal en un medio que opone una resistencia proporcional a la velocidad, con sus fuerzas en un punto de la trayectoria",
+   "pie": "Planteamiento (como la fig. 6.8 de U, p. 273). Plano vertical de $\\vec v_0$, $OX$ horizontal y $OY$ vertical hacia arriba; el punto sale de $O$ con $v_0$ formando $\\alpha$ con la horizontal. En un punto cualquiera actúan el peso $m\\vec g$ y la resistencia $\\vec R=-mk\\vec v$, tangente a la trayectoria y de sentido contrario a la velocidad (esbozo a trazos). Incógnitas: las ecuaciones horarias, la trayectoria y sus asíntotas. Sin escala.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio de la fig. 6.8 de U (p. 273, solución del ejercicio 6.1)",
+    "txt": "P"
+   }
+  },
+  "dcl-sistemas": {
+   "w": "330",
+   "h": "222",
+   "label": "Sistema de referencia inercial OXYZ, vector de posición r de un punto material en su trayectoria y diagrama del cuerpo libre con dos fuerzas F1 y F2, su resultante F y las componentes tangencial y normal",
+   "pie": "Gráfico completo para las ecuaciones intrínsecas. <b>Sistema de referencia</b>: ejes inerciales $OXYZ$ y la posición $\\vec r=\\overrightarrow{OP}$ del punto. <b>Diagrama del cuerpo libre</b> de $P$: solo las fuerzas reales que actúan sobre él, aquí el peso $\\vec F_1=m\\vec g$ y otra fuerza $\\vec F_2$; su resultante $\\vec F=\\vec F_1+\\vec F_2$ se descompone en $F_t$ (tangente, en el sentido del movimiento) y $F_n$ (hacia el centro de curvatura $C$). Con $\\vec b$ perpendicular al papel, $F_b=0$. Dibujo cualitativo.",
+   "src": {
+    "l": "P",
+    "ref": "Diagrama propio (U §6.3-6.4, pp. 249-251)",
+    "txt": "P"
+   }
+  }
+ },
+ "bloques": [
+  {
+   "t": "parte",
+   "archivo": "en5.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "decide.html"
+  },
+  {
+   "t": "h2",
+   "id": "s1",
+   "n": "1",
+   "titulo": "Introducción: sistemas inerciales y transformación de Galileo",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §6.1, p. 243",
+    "txt": "U p.243"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s1.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "Antes de empezar: las matemáticas que vas a usar",
+   "html": [
+    "<p><b>Derivadas de vectores respecto al tiempo.</b> Si $\\vec r(t)$ es la posición, $\\vec v=d\\vec r/dt$ y $\\vec a=d\\vec v/dt$. La derivada de un producto escalar o vectorial sigue la regla del producto: $\\dfrac{d}{dt}(\\vec a\\wedge\\vec b)=\\dot{\\vec a}\\wedge\\vec b+\\vec a\\wedge\\dot{\\vec b}$. El triedro de Frénet y la aceleración $\\vec a=\\dot v\\,\\vec t+\\frac{v^2}{\\rho}\\vec n$ son del tema 1.</p>",
+    "<p><b>Regla de la cadena en una recta.</b> $\\dfrac{dv}{dt}=\\dfrac{dv}{dx}\\dfrac{dx}{dt}=v\\,\\dfrac{dv}{dx}$: permite pasar de «aceleración en función del tiempo» a «en función de la posición».</p>",
+    "<p><b>Integrales.</b> Ecuaciones de variables separables ($\\int\\frac{dv}{a-bv}$, $\\int\\frac{dv}{1-kv^2}$), y las funciones hiperbólicas $\\operatorname{ch}$, $\\operatorname{sh}$, $\\operatorname{th}$ y sus inversas, que aparecen con la resistencia cuadrática. <b>Producto escalar</b> (trabajo) y <b>vectorial</b> (momento cinético).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Sistema inercial y transformación de Galileo [6.1]",
+   "html": [
+    "<p>Para hablar de movimiento y de fuerzas hace falta un <b>sistema de referencia</b>. La mecánica clásica supone un espacio euclídeo y un tiempo absoluto (el mismo para todos los observadores). Un <b>sistema inercial</b> es aquel en el que un punto material libre (sin fuerzas) se mueve con movimiento uniforme, es decir, en el que se cumple el principio de inercia. Todo sistema que se traslada con velocidad constante respecto de uno inercial es también inercial («sistemas galileanos»). Si el segundo se traslada con velocidad $v$ a lo largo de $OY$, las coordenadas de un mismo punto se relacionan por la <b>transformación de Galileo</b></p>",
+    "$$X=x,\\qquad Y=y+v\\,t,\\qquad Z=z,\\qquad T=t\\qquad[6.1]$$",
+    "<p class=\"sale\"><b>Consecuencia:</b> derivando dos veces respecto de $t$, $\\ddot X=\\ddot x$, $\\ddot Y=\\ddot y$, $\\ddot Z=\\ddot z$: la aceleración es la misma en los dos sistemas, así que las leyes de la dinámica no cambian (principio de relatividad de Galileo).</p>",
+    "<p><b>Ejemplo mínimo:</b> un tren avanza a $20$ m/s en línea recta y constante. Un viajero deja caer una bola: la ve caer en vertical con aceleración $g$. Desde el andén la bola describe una parábola, pero su aceleración también es $g$: las dos descripciones valen.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.1, pp. 243-244",
+    "txt": "U p.243"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "galileo"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: aplicar F = ma en unos ejes que aceleran o giran",
+   "html": [
+    "<p>$\\vec F=m\\vec a$ solo vale, tal cual, en un sistema inercial. Si los ejes tienen aceleración o giran (una plataforma que gira, un vagón que frena), aparecen términos nuevos (fuerzas de inercia): es el tema 12. En estos ejercicios se toma la Tierra como sistema inercial, con muy buena aproximación.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Qué define a un sistema inercial?",
+     "a": "Que en él un punto material libre se mueve con movimiento rectilíneo y uniforme (se cumple el principio de inercia)."
+    },
+    {
+     "q": "Unos ejes se trasladan con velocidad constante $\\vec v$ respecto de un sistema inercial. ¿Son inerciales? ¿Cómo se comparan las aceleraciones de un punto?",
+     "a": "Sí; por [6.1] la aceleración del punto es la misma en ambos sistemas."
+    },
+    {
+     "q": "¿Puedes usar $\\vec F=m\\vec a$ con fuerzas reales en unos ejes que giran?",
+     "a": "No directamente: hay que añadir las fuerzas de inercia (tema 12)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s2",
+   "n": "2",
+   "titulo": "Leyes fundamentales: los tres principios y F = m a",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.2, p. 244",
+    "txt": "U p.244"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s2.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Los tres principios de Newton",
+   "html": [
+    "<p><b>1.º Inercia.</b> Todo cuerpo permanece en reposo o en movimiento rectilíneo y uniforme mientras no actúen fuerzas exteriores que cambien ese estado. Que un cuerpo esté «aislado» no significa que no haya nada alrededor, sino que no está sometido a ninguna fuerza; reposo y movimiento uniforme son equivalentes (no se distinguen con un experimento).</p>",
+    "<p><b>2.º Ley fundamental.</b> La aceleración es proporcional a la fuerza motriz y tiene su misma línea de acción. La constante de proporcionalidad es la <b>masa</b>.</p>",
+    "<p><b>3.º Acción y reacción.</b> Las acciones recíprocas entre dos cuerpos son iguales en módulo, con la misma línea de acción y sentidos opuestos.</p>",
+    "<p><b>Ejemplo mínimo:</b> un libro apoyado en una mesa no acelera: el peso hacia abajo lo equilibra la normal de la mesa (2.º principio con $\\vec a=\\vec 0$); el libro empuja la mesa con una fuerza igual y contraria a la normal (3.º principio).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.2, p. 245",
+    "txt": "U p.245"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Masa inerte y ecuación fundamental de la dinámica [6.4]",
+   "html": [
+    "<p>Idea: si dos cuerpos aislados $A$ y $O$ interaccionan, sus aceleraciones tienen cociente fijo, $a_{A/O}/a_{O/A}=m_O/m_A$ [6.2]; ese cociente define la <b>masa inerte</b>, un número sin más sentido físico que el de un coeficiente (se elige una masa como unidad). La aceleración que produce un conjunto de cuerpos es la suma vectorial de las que produce cada uno (fig. 6.3 de U), y con el tercer principio resulta</p>",
+    "$$\\vec F=m\\,\\vec a\\qquad[6.4]$$",
+    "<p>con $\\vec F$ la <b>resultante</b> de todas las fuerzas sobre el punto. Es la ecuación fundamental de la dinámica del punto material: la fuerza es la causa de la <b>variación</b> del movimiento y la aceleración, el efecto.</p>",
+    "<p><b>Ejemplo mínimo:</b> $m=2$ kg y $\\vec F=(6,0,0)$ N dan $\\vec a=(3,0,0)$ m/s$^2$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.2, pp. 246-247",
+    "txt": "U p.246"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "newton"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Cómo se empieza cualquier problema de dinámica",
+   "html": [
+    "<ol><li><b>Dibuja el punto y todas las fuerzas</b> que actúan sobre él (diagrama del cuerpo libre); suma vectorialmente.</li><li><b>Elige ejes</b> y origen, y di si son inerciales.</li><li>Escribe $\\vec F=m\\vec a$ proyectada, o un teorema que la integra ya una vez (cantidad de movimiento, momento cinético, energía).</li><li>Integra con las condiciones iniciales (posición y velocidad en $t=0$).</li></ol>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: creer que la velocidad va en la dirección de la fuerza",
+   "html": [
+    "<p>La fuerza determina la <b>aceleración</b>, no la velocidad. En un tiro oblicuo la fuerza (el peso) es vertical y la velocidad no; en un frenazo la fuerza va contra la velocidad. Otro fallo: confundir masa y peso ($P=mg$): la masa es constante; el peso depende de $g$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto de $3$ kg está sometido a $\\vec F_1=(4,0)$ N y $\\vec F_2=(0,3)$ N. ¿Cuánto vale su aceleración?",
+     "a": "$\\vec F=(4,3)$ N, $|\\vec F|=5$ N, $a=5/3\\simeq1{,}67$ m/s$^2$, con la dirección de $\\vec F$."
+    },
+    {
+     "q": "¿Qué dice el tercer principio de una pelota que cae sobre el suelo?",
+     "a": "El suelo la empuja con la misma fuerza con que ella lo empuja a él, en sentido contrario."
+    },
+    {
+     "q": "¿Qué es $\\vec F$ en $\\vec F=m\\vec a$?",
+     "a": "La resultante (suma vectorial) de todas las fuerzas que actúan sobre el punto."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s3",
+   "n": "3",
+   "titulo": "Ecuaciones del movimiento del punto libre",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.3, p. 249",
+    "txt": "U p.249"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s3.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Las tres ecuaciones escalares [6.5] y su integración",
+   "html": [
+    "<p>Un <b>punto material</b> es un cuerpo cuyas dimensiones se pueden despreciar frente a las de las trayectorias que describe; se le asocia la masa $m$. Proyectando $\\vec F=m\\vec a$ sobre los ejes $OXYZ$:</p>",
+    "$$F_x(x,y,z,\\dot x,\\dot y,\\dot z,t)=m\\ddot x,\\qquad F_y(\\dots)=m\\ddot y,\\qquad F_z(\\dots)=m\\ddot z\\qquad[6.5]$$",
+    "<p>Son tres ecuaciones diferenciales de segundo orden. Su solución general tiene <b>seis constantes</b>, $x=x(t,C_1,\\dots,C_6)$ (y lo mismo para $y$ y $z$): las <b>ecuaciones generales del movimiento</b>. Las constantes se fijan con las condiciones iniciales (la posición $\\vec r_0$ y la velocidad $\\vec v_0$ en un instante dado): seis ecuaciones con seis incógnitas. Integrando una vez se obtienen <b>integrales primeras</b>, $f(x,y,z,\\dot x,\\dot y,\\dot z,t)=C$; también salen directamente de los teoremas de las secciones siguientes.</p>",
+    "<p><b>Ejemplo mínimo:</b> $m=2$ kg, $\\vec F=(6,0,0)$ N constante, parte del reposo en el origen: $\\ddot x=3$ ⇒ $\\dot x=3t$ ⇒ $x=1{,}5\\,t^2$, y $y=z=0$ (seis condiciones iniciales: tres posiciones y tres velocidades).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.3, pp. 249-250",
+    "txt": "U p.249"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Qué integrar según de qué dependa la fuerza",
+   "html": [
+    "<table><tr><th>Si $F$ depende de…</th><th>Se escribe…</th><th>Se integra…</th></tr><tr><td>solo de $t$</td><td>$m\\,dv=F(t)\\,dt$</td><td>en $t$ (dos veces)</td></tr><tr><td>solo de $v$</td><td>$\\dfrac{m\\,dv}{F(v)}=dt$ o $\\dfrac{m\\,v\\,dv}{F(v)}=dx$</td><td>separando variables (§6.8.2)</td></tr><tr><td>solo de $x$</td><td>$m\\,v\\,dv=F(x)\\,dx$</td><td>energía cinética (§6.8.3)</td></tr></table>",
+    "<p class=\"sale\"><b>Sale de:</b> $m\\,\\dfrac{dv}{dt}=F$ y, por la regla de la cadena, $\\dfrac{dv}{dt}=v\\,\\dfrac{dv}{dx}$.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: integrar en t una aceleración que depende de x",
+   "html": [
+    "<p>Si $\\ddot x=f(x)$ no se puede integrar en $t$ «como si $x$ fuera una constante». Se multiplica por $dx$: $\\dot x\\,d\\dot x=f(x)\\,dx$ (lo haces en el problema X4). Otro fallo: olvidar las condiciones iniciales, que son las que dan un único movimiento entre todos los posibles.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Cuántas constantes tiene la solución general de [6.5] y cómo se fijan?",
+     "a": "Seis; con la posición y la velocidad iniciales (seis condiciones)."
+    },
+    {
+     "q": "Una fuerza que depende solo de $x$ actúa sobre un punto en una recta. ¿Qué ecuación hay que integrar?",
+     "a": "$m\\,v\\,dv=F(x)\\,dx$ (teorema de la energía cinética)."
+    },
+    {
+     "q": "Con $\\ddot x=-g$, $\\dot x(0)=v_0$ y $x(0)=0$, ¿cuánto vale $x(t)$?",
+     "a": "$x=v_0t-\\tfrac12gt^2$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s4",
+   "n": "4",
+   "titulo": "Ecuaciones intrínsecas",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.4, p. 250",
+    "txt": "U p.250"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s4.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Ecuaciones intrínsecas del movimiento [6.6]",
+   "html": [
+    "<p>Se proyecta $\\vec F=m\\vec a$ sobre el triedro de Frénet de la trayectoria ($\\vec t$ tangente, $\\vec n$ normal principal hacia el centro de curvatura, $\\vec b$ binormal):</p>",
+    "$$F_t=m\\frac{dv}{dt},\\qquad F_n=m\\frac{v^2}{\\rho},\\qquad F_b=0\\qquad[6.6]$$",
+    "<p class=\"sale\"><b>Sale de:</b> $\\vec a=\\dfrac{dv}{dt}\\vec t+\\dfrac{v^2}{\\rho}\\vec n$ (tema 1) sustituida en $\\vec F=m\\vec a$, e identificando componentes.</p>",
+    "<p><b>Lectura.</b> La componente <b>tangencial</b> de la fuerza cambia el módulo de la velocidad; la <b>normal</b> la curva. $F_b=0$: la fuerza está contenida en el plano osculador de la trayectoria. <b>Casos particulares:</b> si $F_t=0$, $dv/dt=0$ y $v$ es constante (movimiento uniforme sobre la trayectoria); si $F_n=0$, o bien $v=0$ (no hay movimiento) o bien $\\rho\\to\\infty$ (la trayectoria es recta o tiene una inflexión).</p>",
+    "<p><b>Ejemplo mínimo:</b> en el punto más alto de un tiro en el vacío con $\\vec v_0=(12,16)$ m/s la velocidad es horizontal, $v=12$ m/s, y el peso es normal a ella: $F_t=0$, $F_n=mg$ y $\\rho=v^2/g=14{,}69$ m (ejercicio P1).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.4, pp. 250-251",
+    "txt": "U p.250"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "triedro-fuerza"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Cuándo usar las intrínsecas",
+   "html": [
+    "<p>Cuando el enunciado habla del <b>radio de curvatura</b>, de la componente normal o tangencial de la fuerza, o cuando la trayectoria es conocida (una circunferencia, una parábola) y se piden fuerzas. Con fuerzas dadas en cartesianas y trayectoria incógnita, [6.5] es más cómoda. Si te piden la teoría (cinco preguntas han caído), el dibujo del triedro y la fuerza descompuesta es parte de la respuesta.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: tratar $F_n$ como una fuerza más (la «fuerza centrípeta»)",
+   "html": [
+    "<p>$m\\,v^2/\\rho$ no es una fuerza que se añada al diagrama: es lo que <b>vale la suma de las componentes normales</b> de las fuerzas reales (tensión, normal, peso…). Se dibujan las fuerzas reales, se proyectan sobre $\\vec n$ (positiva hacia el centro de curvatura) y se iguala a $mv^2/\\rho$. Además, si $F_t=0$ no significa que no haya fuerza: en el vértice del tiro toda la fuerza es normal.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto va con $v$ constante por una curva. ¿Qué dice la componente tangencial de la fuerza?",
+     "a": "$F_t=m\\,dv/dt=0$: no hay componente tangencial."
+    },
+    {
+     "q": "Un punto de $2$ kg recorre una circunferencia de radio $0{,}5$ m con $v=3$ m/s. ¿Cuánto vale la fuerza normal?",
+     "a": "$F_n=mv^2/\\rho=2\\cdot9/0{,}5=36$ N, hacia el centro."
+    },
+    {
+     "q": "¿Qué significa $F_b=0$?",
+     "a": "Que la fuerza está en el plano osculador (el de $\\vec t$ y $\\vec n$)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s5",
+   "n": "5",
+   "titulo": "Teorema de la cantidad de movimiento",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.5, p. 251",
+    "txt": "U p.251"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s5.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Cantidad de movimiento e impulso [6.7]-[6.8]",
+   "html": [
+    "<p>La <b>cantidad de movimiento</b> (o momento lineal) de un punto es el vector $\\vec p=m\\vec v$, con la dirección y el sentido de la velocidad. Si $m$ es constante, derivando,</p>",
+    "$$\\frac{d\\vec p}{dt}=\\vec F\\qquad[6.7]$$",
+    "<p class=\"sale\"><b>Sale de:</b> $\\vec F=m\\dfrac{d\\vec v}{dt}=\\dfrac{d(m\\vec v)}{dt}$ (con $m$ constante). Integrando entre dos instantes, $\\Delta\\vec p=\\int\\vec F\\,dt$: el producto $\\vec F\\,dt$ se llama <b>impulso</b> (por eso es también el «teorema del impulso»).</p>",
+    "<p><b>Teorema de la proyección [6.8].</b> Sobre un eje de dirección fija $\\vec u$ ($d\\vec u/dt=\\vec 0$): $\\vec F\\cdot\\vec u=\\dfrac{d}{dt}\\left(m\\vec v\\cdot\\vec u\\right)$, la proyección de la fuerza es la derivada de la proyección de $\\vec p$. Sirve cuando una componente de la fuerza es nula: entonces esa componente de $\\vec p$ se conserva.</p>",
+    "<p>[6.7] puede tomarse como definición general de fuerza; equivale a $\\vec F=m\\vec a$ solo si $m$ es constante. En un cohete, que pierde masa, no se puede usar $\\vec F=m\\vec a$ sin más: hay que contar también la cantidad de movimiento de los gases expulsados. <b>Ejemplo mínimo:</b> un punto de $2$ kg sobre $OX$ con $F=6t$ N y $v(0)=1$ m/s: $2\\,(v-1)=\\int_0^t6t\\,dt=3t^2$, luego $v(2)=7$ m/s (ejercicio P5).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.5, pp. 251-253",
+    "txt": "U p.251"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "impulso"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Cuándo usar este teorema",
+   "html": [
+    "<p>Cuando la fuerza se conoce en función del <b>tiempo</b>, o solo interesa el antes y el después de una acción corta (un golpe, un choque): $\\Delta\\vec p=\\int\\vec F\\,dt$, y de ahí la fuerza media $\\vec F_m=\\Delta\\vec p/\\Delta t$. Si piden distancias en vez de tiempos, suele ser más directa la energía cinética.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: restar módulos en lugar de vectores",
+   "html": [
+    "<p>$\\vec p$ es un vector. Si una pelota llega con $\\vec v_1=(20,0)$ y sale con $\\vec v_2=(-12,9)$, el impulso es $m(\\vec v_2-\\vec v_1)$ componente a componente, no $m(|\\vec v_2|-|\\vec v_1|)$. Otro fallo: olvidar que el peso también es una fuerza (pero en un golpe breve es despreciable frente a la fuerza del contacto).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Qué es el impulso y a qué es igual?",
+     "a": "$\\vec J=\\int\\vec F\\,dt$, igual a la variación de la cantidad de movimiento, $\\vec p_2-\\vec p_1$."
+    },
+    {
+     "q": "Una fuerza constante de $10$ N actúa $3$ s sobre un punto de $5$ kg parado. ¿Qué velocidad adquiere?",
+     "a": "$J=30$ N·s ⇒ $v=J/m=6$ m/s."
+    },
+    {
+     "q": "Si la fuerza no tiene componente según $OX$, ¿qué se conserva?",
+     "a": "La componente $p_x=m\\dot x$ de la cantidad de movimiento."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s6",
+   "n": "6",
+   "titulo": "Teorema del momento cinético",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.6, p. 253",
+    "txt": "U p.253"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s6.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Momento cinético respecto de un punto [6.9]",
+   "html": [
+    "<p>El <b>momento cinético</b> (o momento angular) de un punto respecto de $O$ es el momento de su cantidad de movimiento respecto de $O$:</p>",
+    "$$\\vec L_O=\\overrightarrow{OP}\\wedge\\vec p=\\vec r\\wedge m\\vec v\\qquad[6.9]$$",
+    "<p>Es perpendicular al plano que forman $\\vec r$ y $\\vec v$ y, en módulo, $L_O=m\\,r\\,v\\operatorname{sen}\\varphi$ ($\\varphi$ es el ángulo entre ambos). Si $\\vec v\\perp\\vec r$, $L_O=m\\,r\\,v$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.6, p. 253",
+    "txt": "U p.253"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Teorema del momento cinético [6.11]",
+   "html": [
+    "$$\\frac{d\\vec L_O}{dt}=\\vec r\\wedge\\vec F\\qquad[6.11]$$",
+    "<p>La derivada del momento cinético respecto de un punto es el momento, respecto de ese mismo punto, de la resultante de las fuerzas.</p>",
+    "<p class=\"sale\"><b>Sale de:</b> derivar [6.9], $\\dfrac{d\\vec L_O}{dt}=\\dfrac{d\\vec r}{dt}\\wedge m\\vec v+\\vec r\\wedge m\\dfrac{d\\vec v}{dt}$; el primer sumando es $\\vec v\\wedge m\\vec v=\\vec0$ y el segundo, por [6.4], es $\\vec r\\wedge\\vec F$.</p>",
+    "<p><b>Versión axial.</b> La proyección sobre una recta fija: la derivada del momento cinético respecto de una recta fija es el momento de la resultante respecto de esa recta. Por tanto, <b>si la fuerza es coplanaria con un eje</b> (paralela a él o lo corta), su momento axial es nulo y la <b>proyección de $\\vec L$ sobre ese eje es constante</b>. <b>Fuerza central</b> (pasa siempre por $O$): $\\vec r\\wedge\\vec F=\\vec0$ ⇒ $\\vec L_O$ constante.</p>",
+    "<p><b>Ejemplo mínimo:</b> un punto de $0{,}5$ kg gira en una mesa lisa a $2$ m/s con el hilo de longitud $0{,}8$ m que pasa por un agujero $O$. La tensión pasa siempre por $O$: $L_O=mrv=0{,}8$ kg·m$^2$/s se conserva, y al tirar del hilo hasta $r=0{,}4$ m, $v=4$ m/s (ejercicio P6).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.6, pp. 254-255",
+    "txt": "U p.254"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "momento-cinetico"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: usar L = m r v cuando v no es perpendicular a r, o confundir «L constante» con «energía constante»",
+   "html": [
+    "<p>$L_O=m\\,r\\,v\\operatorname{sen}\\varphi$ en general. Y conservar $\\vec L_O$ no implica conservar la energía cinética: en el ejemplo del hilo que se acorta, $L_O$ se conserva pero $E_c$ pasa de $1$ J a $4$ J (la tensión trabaja, porque la trayectoria ya no es perpendicular a ella).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Cuándo se conserva $\\vec L_O$?",
+     "a": "Cuando $\\vec r\\wedge\\vec F=\\vec0$, por ejemplo con una fuerza central que pasa siempre por $O$."
+    },
+    {
+     "q": "Una fuerza paralela a $OZ$ actúa sobre un punto. ¿Qué componente de $\\vec L_O$ es constante?",
+     "a": "$L_z$, porque la fuerza es coplanaria con el eje (su momento axial es nulo)."
+    },
+    {
+     "q": "Un punto de $1$ kg a $3$ m/s perpendicular a $\\vec r$ con $r=2$ m. ¿Cuánto vale $L_O$?",
+     "a": "$L_O=mrv=6$ kg·m$^2$/s."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s7",
+   "n": "7",
+   "titulo": "Teorema de la energía cinética",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.7, p. 255",
+    "txt": "U p.255"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s7.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Trabajo [6.12]-[6.13]",
+   "html": [
+    "<p>El <b>trabajo elemental</b> de una fuerza $\\vec F$ en un desplazamiento $d\\vec r$ es $dT=\\vec F\\cdot d\\vec r$ [6.12], y el trabajo a lo largo de una curva $\\Gamma$ entre $A$ y $B$ es</p>",
+    "$$T_A^B=\\int_\\Gamma\\vec F\\cdot d\\vec r\\qquad[6.13]$$",
+    "<p>En cartesianas, $dT=F_x\\,dx+F_y\\,dy+F_z\\,dz$. Solo trabaja la componente de la fuerza según la tangente; una fuerza perpendicular al desplazamiento (la normal de una superficie lisa) no trabaja.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.7, p. 255",
+    "txt": "U p.255"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Teorema de la energía cinética [6.16]",
+   "html": [
+    "<p>El <b>teorema de la energía cinética</b> (o de las fuerzas vivas) dice que el trabajo de la fuerza motriz entre dos puntos es la variación de la energía cinética $E_c=\\tfrac12mv^2$:</p>",
+    "$$dT=d\\!\\left(\\tfrac12mv^2\\right)\\qquad\\Longrightarrow\\qquad T_A^B=\\tfrac12mv_B^2-\\tfrac12mv_A^2\\qquad[6.16]$$",
+    "<p class=\"sale\"><b>Sale de:</b> $dT=\\vec F\\cdot d\\vec r=m\\dfrac{d\\vec v}{dt}\\cdot\\vec v\\,dt=m\\vec v\\cdot d\\vec v=d\\!\\left(\\tfrac12m\\,v^2\\right)$, con $v^2=\\vec v\\cdot\\vec v$ (es el cuadrado de la norma de la velocidad).</p>",
+    "<p><b>Ejemplo mínimo:</b> un coche que frena con una fuerza de rozamiento constante $F_r$ hasta pararse en una distancia $d$: $-F_r\\,d=0-\\tfrac12mv^2$, de donde $F_r\\,d=\\tfrac12mv^2$, sin necesidad del tiempo (ejercicio X1).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.7, p. 256",
+    "txt": "U p.256"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Fuerza conservativa: conservación de la energía",
+   "html": [
+    "<p>Si la fuerza deriva de un potencial, $\\vec F=-\\overrightarrow{\\text{grad}}\\,U$ (como el campo gravitatorio), entonces $dT=\\vec F\\cdot d\\vec r=-dU$ y, por [6.16],</p>",
+    "$$\\tfrac12mv_A^2-\\tfrac12mv_B^2=U_B-U_A\\quad\\Longleftrightarrow\\quad\\tfrac12mv^2+U=\\text{cte}$$",
+    "<p>La diferencia de energía cinética entre dos puntos es igual a la de sus potenciales (teorema de conservación de la energía).</p>",
+    "<p><b>Ejemplo mínimo:</b> el peso, $U=mg\\,y$ ($y$ hacia arriba): un punto lanzado a $10$ m/s desde $15$ m de altura llega al suelo a $v=\\sqrt{v_0^2+2gh}=19{,}85$ m/s con cualquier ángulo de tiro (ejercicio P7).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.7, pp. 256-257",
+    "txt": "U p.256"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "trabajo-energia"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Cuándo usar la energía cinética",
+   "html": [
+    "<p>Cuando hay <b>velocidades y distancias</b> pero no se pide (ni se conoce) el tiempo: frenazos, caídas, una fuerza que depende de la posición (§6.8.3). La energía es un escalar: se evita proyectar y, con fuerza conservativa, ni siquiera hay que conocer la trayectoria.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: el signo del trabajo, o conservar la energía con rozamiento",
+   "html": [
+    "<p>El trabajo del rozamiento o de la resistencia es <b>negativo</b> (se opone al desplazamiento). Con fuerzas no conservativas, $E_c+U$ no se conserva: $\\Delta(E_c+U)$ es el trabajo de esas otras fuerzas. Otro fallo: olvidar el factor $\\tfrac12$ o la masa al comparar velocidades.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Un punto de $2$ kg pasa de $3$ a $5$ m/s. ¿Qué trabajo ha hecho la fuerza resultante?",
+     "a": "$T=\\tfrac12\\cdot2\\,(25-9)=16$ J."
+    },
+    {
+     "q": "¿Trabaja la reacción normal de una superficie lisa sobre un punto que se mueve por ella?",
+     "a": "No: es perpendicular al desplazamiento."
+    },
+    {
+     "q": "Se lanza una piedra hacia arriba a $20$ m/s sin aire. ¿Qué altura alcanza? (usa energía)",
+     "a": "$\\tfrac12mv_0^2=mgh$ ⇒ $h=v_0^2/(2g)=20{,}4$ m."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s8",
+   "n": "8",
+   "titulo": "Movimiento rectilíneo: fuerza que depende del tiempo, de la posición o de la velocidad",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.8, p. 257",
+    "txt": "U p.257"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s8.html"
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Movimiento rectilíneo [6.17]",
+   "html": [
+    "<p>Si el punto se mueve sobre una recta (eje $OX$), la fuerza está en ella y se trata como un escalar: $F(x,\\dot x,t)=m\\,\\dfrac{d^2x}{dt^2}$ [6.17]. La solución tiene dos constantes, $x=x(t,C_1,C_2)$. Se estudian los casos en que $F$ depende solo de $t$, solo de $v$ o solo de $x$; en todos se busca una <b>integral primera</b> y se vuelve a integrar.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.8, p. 257",
+    "txt": "U p.257"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "6.8.1 · La fuerza solo depende del tiempo [6.18]",
+   "html": [
+    "<p>$m\\,dv=F(t)\\,dt$. Integrando con $v=v_0$ en $t=t_0$ y luego una segunda vez con $x=x_0$:</p>",
+    "$$m\\,v=\\int_{t_0}^{t}F(t)\\,dt+m\\,v_0,\\qquad x-x_0=\\frac1m\\int_{t_0}^{t}dt\\int_{t_0}^{t}F(t)\\,dt+v_0\\,(t-t_0)$$",
+    "<p><b>Ejemplo mínimo:</b> $F=F_0$ constante: $x-x_0=v_0\\,t+\\dfrac{F_0}{2m}t^2$ (con $t_0=0$).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.8.1, pp. 258-259",
+    "txt": "U p.258"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "6.8.2 · La fuerza solo depende de la velocidad [6.19]",
+   "html": [
+    "<p>$m\\,\\dfrac{dv}{dt}=F(v)$ es de variables separadas: $m\\displaystyle\\int_{v_0}^{v}\\frac{dv}{F(v)}=t-t_0=\\Phi(v)$ (aquí la llamamos $\\Phi$, para no confundirla con el $\\phi$ de la resistencia de §6.9). Se despeja $v=\\Phi^{-1}(t-t_0)$ [6.19] y se integra otra vez: $x=\\displaystyle\\int_{t_0}^{t}\\Phi^{-1}(t-t_0)\\,dt+x_0$.</p>",
+    "<p class=\"sale\"><b>Si piden la posición en función de $v$</b> (no del tiempo): con $dt=dx/v$, $\\dfrac{m\\,v\\,dv}{F(v)}=dx$ (es lo que haces en X5 para la altura).</p>",
+    "<p><b>Ejemplo mínimo:</b> freno viscoso $F=-kv$ con $m=2$ kg, $k=0{,}5$ N·s/m y $v_0=10$ m/s: $v=v_0\\,e^{-kt/m}=10\\,e^{-0{,}25\\,t}$ y el punto no recorre más de $mv_0/k=40$ m, aunque $t\\to\\infty$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.8.2, pp. 259-260",
+    "txt": "U p.259"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "6.8.3 · La fuerza solo depende de la posición",
+   "html": [
+    "<p>$m\\,\\dfrac{d^2x}{dt^2}=F(x)$ no se integra en $t$: se aplica el teorema de la energía cinética, $d\\!\\left(\\tfrac12mv^2\\right)=F(x)\\,dx$, y</p>",
+    "$$v^2=v_0^2+\\frac2m\\int_{x_0}^{x}F(x)\\,dx=\\phi(x),\\qquad t-t_0=\\int_{x_0}^{x}\\frac{dx}{\\sqrt{\\phi(x)}}$$",
+    "<p class=\"sale\"><b>Sale de:</b> $m\\,v\\,dv=F\\,dx$ [regla de la cadena] integrada de $x_0$ a $x$; después, $\\dot x=\\sqrt{\\phi(x)}$ y se separan variables. Si solo piden velocidades en función de la posición, basta la primera igualdad.</p>",
+    "<p>Casos particulares que recoge U: fuerza constante; atractiva o repulsiva <b>proporcional a la distancia</b>; atractiva o repulsiva <b>inversamente proporcional a la distancia</b>; y la fuerza <b>newtoniana</b> ($\\propto1/x^2$, que es la del ejercicio X3). <b>Ejemplo mínimo:</b> resorte $F=-kx$: $v^2=v_0^2-\\dfrac km\\,(x^2-x_0^2)$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.8.3, pp. 260-261",
+    "txt": "U p.260"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "rectilineo-fx"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: elegir mal la variable de integración",
+   "html": [
+    "<p>Con $F(x)$ no se separa $dt$; con $F(v)$ se puede ir a $t$ (para el tiempo) o a $x$ (para la posición), pero no conviene mezclar. Y la raíz $\\dot x=\\pm\\sqrt{\\phi(x)}$ necesita el <b>signo</b> correcto: se elige con el sentido inicial del movimiento y comprobando que $\\phi$ no se anula (X4).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "$F$ solo depende de $v$ y piden la altura alcanzada. ¿Qué ecuación usas?",
+     "a": "$\\dfrac{m\\,v\\,dv}{F(v)}=dx$ (con $dt=dx/v$)."
+    },
+    {
+     "q": "Con $F=-kx$, ¿qué ecuación da $v$ en función de $x$?",
+     "a": "$d\\!\\left(\\tfrac12mv^2\\right)=-kx\\,dx$ ⇒ $v^2=v_0^2-\\frac km(x^2-x_0^2)$."
+    },
+    {
+     "q": "Una fuerza constante $F_0$ actúa sobre un punto parado en $x_0=0$. ¿Cuánto vale $x(t)$?",
+     "a": "$x=\\dfrac{F_0}{2m}t^2$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s9",
+   "n": "9",
+   "titulo": "Medio resistente: velocidad límite",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.9, p. 261",
+    "txt": "U p.261"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s9.html"
+  },
+  {
+   "t": "caja",
+   "k": "intu",
+   "h": "La idea: por qué hay una velocidad límite",
+   "html": [
+    "<p>Un paracaidista (o una gota de lluvia) que cae parte con la aceleración $g$, pero el aire se opone al movimiento cada vez <b>más</b> cuanto más rápido va. Llega un momento en que la resistencia iguala al peso: la fuerza resultante se anula, la velocidad deja de cambiar y el punto sigue con movimiento uniforme. Esa rapidez es la <b>velocidad límite</b> $\\lambda$. Es un tema 🔴: ha caído cuatro veces como pregunta de teoría.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Movimiento descendente y velocidad límite [6.20]-[6.23]",
+   "html": [
+    "<p>Un punto de masa $m$ se mueve en vertical dentro de un fluido que se opone al movimiento con una resistencia $R=R(v)$ de sentido contrario a la velocidad. Con $OX$ <b>vertical ascendente</b> (figura siguiente) y $R=mg\\,\\phi(v)$, con $\\phi(0)=0$. Ojo: $\\phi$ es función del <b>módulo</b> de la velocidad; al bajar es $v=-|v|$ (con $OX$ hacia arriba) y el punto tiende a $v=-\\lambda$:</p>",
+    "$$m\\frac{d^2x}{dt^2}=-mg+R=-mg\\,[1-\\phi(v)]\\qquad[6.20]$$",
+    "<p>Si $\\phi$ crece con $v$ y existe un valor $v=\\lambda$ con $\\phi(\\lambda)=1$, ahí la fuerza se anula, $dv/dt=0$ y el movimiento es uniforme: $\\lambda$ es la <b>velocidad límite</b>. Sustituyendo $1=\\phi(\\lambda)$ en [6.20]:</p>",
+    "$$\\frac{dv}{dt}=-g\\,[\\phi(\\lambda)-\\phi(v)]\\qquad[6.21]$$",
+    "$$-g\\,(t-t_0)=\\int_{v_0}^{v}\\frac{dv}{\\phi(\\lambda)-\\phi(v)}\\qquad[6.22]\\qquad\\qquad -g\\,(x-x_0)=\\int_{v_0}^{v}\\frac{v\\,dv}{\\phi(\\lambda)-\\phi(v)}\\qquad[6.23]$$",
+    "<p class=\"sale\"><b>Sale de:</b> separar variables en [6.21] para [6.22]; para [6.23], $dt=dx/v$, es decir, $v\\,dv/dx=-g[\\phi(\\lambda)-\\phi(v)]$. De ellas se obtienen $t$ y $x$ en función de $v$.</p>",
+    "<p><b>Velocidad límite sin integrar:</b> $R(\\lambda)=mg$, es decir, $\\phi(\\lambda)=1$. Si el punto parte del reposo (o por debajo de $\\lambda$) siempre es $\\phi\\le1$ y acelera hacia $\\lambda$; si se lanza hacia abajo con $|v|\\gt\\lambda$, es $\\phi\\gt1$: la resistencia supera al peso y el punto <b>frena</b> hasta $\\lambda$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.9, pp. 262-263",
+    "txt": "U p.262"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "resistencia-dcl"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Movimiento ascendente",
+   "html": [
+    "<p>Es análogo, pero la resistencia cambia de sentido (ahora va hacia abajo, como el peso) y la ecuación es</p>",
+    "$$m\\frac{d^2x}{dt^2}=-mg\\,[1+\\phi(v)]$$",
+    "<p>de donde $t-t_0=\\displaystyle\\int_{v_0}^{v}\\frac{-dv}{g\\,[1+\\phi(v)]}$ y $x-x_0=\\displaystyle\\int_{v_0}^{v}\\frac{-v\\,dv}{g\\,[1+\\phi(v)]}$. La altura máxima y el tiempo de subida salen con $v$ de $v_0$ a $0$. <b>Subida y bajada son dos problemas distintos</b> (con $R\\propto v^2$, el signo de $R$ no cambia solo), y el enlace entre ambos es la altura (ejercicio P3).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.9 b), p. 264",
+    "txt": "U p.264"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "ex",
+   "h": "Ejemplo: resistencia cuadrática R = m g k v²",
+   "html": [
+    "<p>Descendente, con $\\phi(v)=kv^2$: $\\dfrac{dv}{dt}=-g\\,(1-kv^2)$, y la velocidad límite es $\\lambda=\\dfrac1{\\sqrt k}$ (de $k\\lambda^2=1$). Separando variables: $\\dfrac{dv}{1-kv^2}=-g\\,dt$. Desde el reposo ($|v|\\lt\\lambda$):</p>",
+    "$$v=-\\frac1{\\sqrt k}\\operatorname{th}\\!\\left(\\sqrt k\\,g\\,t\\right),\\qquad x=x_0-\\frac1{kg}\\ln\\operatorname{ch}\\!\\left(\\sqrt k\\,g\\,t\\right)$$",
+    "<p>y $v\\to-\\dfrac1{\\sqrt k}$ cuando $t\\to\\infty$ (signo menos por llevar $OX$ hacia arriba). Si el punto ya baja más deprisa que $\\lambda$ ($\\sqrt k\\,|v_0|\\gt1$), la primitiva es la de la cotangente hiperbólica, $v=-\\dfrac1{\\sqrt k}\\operatorname{cth}\\!\\sqrt k\\,(g\\,t+C)$: $|v|$ disminuye hacia $\\lambda$ (ejercicio P2).</p>",
+    "<p><b>Con $R=mg\\,k\\,|v|$ (lineal)</b> es distinto: $\\lambda=1/k$ y $v=-\\lambda\\,(1-e^{-gt/\\lambda})$ (aquí $\\phi=k|v|=k\\,(-v)$ al bajar).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.9 c), pp. 264-265",
+    "txt": "U p.264"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "velocidad-limite"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Receta para la teoría de la velocidad límite",
+   "html": [
+    "<p>Guion: (1) dibujo con $OX$ hacia arriba, $R$ opuesta a $\\vec v$ y peso; (2) ecuación [6.20]; (3) definición de $\\lambda$ con $\\phi(\\lambda)=1$ y [6.21]; (4) integrales [6.22] y [6.23]; (5) caso ascendente; (6) ejemplo con $\\phi=kv^2$. Ver la respuesta modelo al final.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: dar λ = 1/k con resistencia cuadrática",
+   "html": [
+    "<p>Con $R=mg\\,k\\,v^2$ las dimensiones de $k$ son s$^2$/m$^2$ y la velocidad límite es $\\lambda=1/\\sqrt k$, no $1/k$ (que solo vale con $R=mg\\,k\\,v$). Otro fallo: el signo de $R$ al subir (va hacia abajo) y al bajar (va hacia arriba).</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "$R=mg\\,k\\,v^2$ con $k=0{,}0016$ s$^2$/m$^2$. ¿Cuánto vale la velocidad límite?",
+     "a": "$\\lambda=1/\\sqrt k=25$ m/s."
+    },
+    {
+     "q": "¿Por qué $\\phi(\\lambda)=1$ define la velocidad límite?",
+     "a": "Porque $R=mg\\phi$ iguala al peso ⇒ la fuerza es nula y $dv/dt=0$."
+    },
+    {
+     "q": "En la subida, ¿la resistencia va en el sentido del peso o al contrario?",
+     "a": "En el mismo sentido (hacia abajo): $m\\ddot x=-mg[1+\\phi(v)]$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s10",
+   "n": "10",
+   "titulo": "Movimiento curvilíneo de un punto pesado en el vacío: parábola de seguridad",
+   "prio": 1,
+   "src": {
+    "l": "U",
+    "ref": "U §6.10, p. 265",
+    "txt": "U p.265"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s10.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Trayectoria y ecuaciones horarias",
+   "html": [
+    "<p>Un punto de masa $m$ bajo una fuerza vertical constante $mg$, con velocidad inicial $\\vec v_0$. La trayectoria es plana: se toman los ejes en su plano, con origen en el punto de partida y $OY$ vertical. Con $\\alpha$ el ángulo de $\\vec v_0$ con $OX$:</p>",
+    "$$m\\ddot x=0,\\quad m\\ddot y=-mg\\ \\Longrightarrow\\ x=v_0\\cos\\alpha\\,t,\\qquad y=v_0\\operatorname{sen}\\alpha\\,t-\\tfrac12gt^2$$",
+    "<p>Eliminando $t=x/(v_0\\cos\\alpha)$ se obtiene la <b>parábola de eje vertical</b> que pasa por el origen:</p>",
+    "$$y=(\\operatorname{tg}\\alpha)\\,x-\\frac{g\\,x^2}{2v_0^2\\cos^2\\alpha}$$",
+    "<p class=\"sale\"><b>Sale de:</b> integrar dos veces con $\\dot x(0)=v_0\\cos\\alpha$, $\\dot y(0)=v_0\\operatorname{sen}\\alpha$ y $x(0)=y(0)=0$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.10, pp. 265-266",
+    "txt": "U p.265"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Alcance y los dos ángulos",
+   "html": [
+    "<p>El alcance se obtiene haciendo $y=0$: una solución es el origen y la otra es</p>",
+    "$$x_\\text{máx}=\\frac{2v_0^2\\cos\\alpha\\operatorname{sen}\\alpha}{g}=\\frac{v_0^2\\operatorname{sen}2\\alpha}{g}$$",
+    "<p>Es máximo para $\\operatorname{sen}2\\alpha=1$, es decir, $\\alpha=45^\\circ$. Como $\\operatorname{sen}2\\alpha$ toma el mismo valor para dos ángulos complementarios ($\\operatorname{sen}60^\\circ=\\operatorname{sen}120^\\circ$), un mismo alcance se logra con dos ángulos: el menor de $45^\\circ$ es el <b>tiro rasante</b> y el mayor, el <b>tiro por elevación</b>. <b>Ejemplo mínimo:</b> con $v_0=20$ m/s, $30^\\circ$ y $60^\\circ$ alcanzan $35{,}35$ m y $45^\\circ$ llega a $40{,}82$ m (ejercicio P4).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.10.1, pp. 266-267",
+    "txt": "U p.266"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "tiro-vacio"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Ángulo para batir un punto (x, y)",
+   "html": [
+    "<p>Con $\\dfrac1{\\cos^2\\alpha}=1+\\operatorname{tg}^2\\alpha$, la trayectoria es $y=x\\operatorname{tg}\\alpha-\\dfrac{g\\,x^2\\,(1+\\operatorname{tg}^2\\alpha)}{2v_0^2}$, una ecuación de segundo grado en $\\operatorname{tg}\\alpha$: $g\\,x^2\\operatorname{tg}^2\\alpha-2v_0^2x\\operatorname{tg}\\alpha+2v_0^2y+g\\,x^2=0$, con solución</p>",
+    "$$\\operatorname{tg}\\alpha=\\frac{v_0^2\\pm\\sqrt{v_0^4-g^2x^2-2g\\,v_0^2\\,y}}{g\\,x}$$",
+    "<p>Dos soluciones reales corresponden al tiro rasante y al tiro por elevación; si son imaginarias, el punto no se puede alcanzar con esa $v_0$.</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.10.1, p. 267",
+    "txt": "U p.267"
+   }
+  },
+  {
+   "t": "caja",
+   "k": "def",
+   "h": "Parábola de seguridad",
+   "html": [
+    "<p>La <b>frontera</b> entre los puntos que se pueden batir y los que no se obtiene anulando el radicando, $v_0^4-g^2x^2-2g\\,v_0^2\\,y=0$:</p>",
+    "$$y=\\frac{v_0^4-g^2x^2}{2g\\,v_0^2}$$",
+    "<p>Es una parábola de eje $OY$ (simétrica respecto de él) y es la <b>envolvente</b> de todas las trayectorias con el mismo $v_0$ y distinto $\\alpha$: fuera de ella no se puede batir ningún punto. Su vértice está a $v_0^2/(2g)$ (el tiro vertical) y corta el eje $OX$ en el alcance máximo $v_0^2/g$. <b>Ejemplo mínimo:</b> con $v_0=20$ m/s la parábola vale $15{,}51$ m en $x=20$ m: el punto $(20;\\,18)$ no se alcanza y el $(20;\\,10)$ sí (ejercicio P4).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.10.1, p. 268",
+    "txt": "U p.268"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "parabola-seguridad"
+  },
+  {
+   "t": "parte",
+   "archivo": "interactivo-tiro-seguridad.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: dar un solo ángulo, o confundir la parábola de seguridad con una trayectoria",
+   "html": [
+    "<p>Un punto del interior de la región alcanzable se bate con <b>dos</b> ángulos: $\\operatorname{tg}\\alpha$ sale con $\\pm$. La parábola de seguridad no la recorre ningún proyectil: es la envolvente de las trayectorias, y solo en el vacío. Otro fallo: olvidar $1/\\cos^2\\alpha=1+\\operatorname{tg}^2\\alpha$ y quedarse con una ecuación trigonométrica difícil.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "¿Con qué ángulo es máximo el alcance de un punto lanzado en el vacío y cuánto vale?",
+     "a": "A $45^\\circ$: $x_\\text{máx}=v_0^2/g$."
+    },
+    {
+     "q": "Si el radicando de $\\operatorname{tg}\\alpha$ es negativo, ¿qué ocurre?",
+     "a": "El punto no se puede batir con esa $v_0$ (está fuera de la parábola de seguridad)."
+    },
+    {
+     "q": "$v_0=10$ m/s, $g=9{,}8$ m/s$^2$. ¿Altura del vértice de la parábola de seguridad?",
+     "a": "$v_0^2/(2g)=100/19{,}6=5{,}10$ m."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "s11",
+   "n": "11",
+   "titulo": "Movimiento curvilíneo de un punto pesado en medio resistente",
+   "prio": 2,
+   "src": {
+    "l": "U",
+    "ref": "U §6.11, p. 268",
+    "txt": "U p.268"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "previa-s11.html"
+  },
+  {
+   "t": "caja",
+   "k": "thm",
+   "h": "Planteamiento en el triedro intrínseco [6.24]-[6.31]",
+   "html": [
+    "<p>Sea $\\vec R(v)$ la resistencia del medio, opuesta a la velocidad. Si solo actúan el peso y la resistencia, ambas están en el plano de $\\vec v_0$ y la vertical: el movimiento es plano y se resuelve con las ecuaciones intrínsecas. Con $\\alpha$ el ángulo de la tangente con la horizontal, $R=mg\\,\\phi(v)$ y [6.6]:</p>",
+    "$$m\\frac{dv}{dt}=-R-mg\\operatorname{sen}\\alpha\\ \\ [6.25],\\qquad m\\frac{v^2}{\\rho}=mg\\cos\\alpha\\ \\ [6.26]$$",
+    "$$m\\frac{dv}{dt}=-mg\\,[\\operatorname{sen}\\alpha+\\phi(v)]\\qquad[6.27]$$",
+    "<p>Con $\\dfrac1\\rho=-\\dfrac{d\\alpha}{ds}$ (el ángulo $\\alpha$ disminuye al avanzar) y $\\dfrac{ds}{dt}=v$, [6.26] queda $v\\,\\dfrac{d\\alpha}{dt}=-g\\cos\\alpha$ [6.28]. Dividiendo [6.27] por [6.28]:</p>",
+    "$$\\frac{dv}{v\\,d\\alpha}=\\operatorname{tg}\\alpha+\\frac{\\phi(v)}{\\cos\\alpha}\\qquad[6.29]$$",
+    "<p class=\"sale\"><b>Sale de:</b> [6.6] con las fuerzas reales (peso y resistencia). Integrando [6.29] se halla $v=\\psi(\\alpha)$ (la hodógrafa en polares); con los ejes en el plano del movimiento y $OY$ vertical, $dx=v\\,dt\\cos\\alpha$ y $dy=v\\,dt\\operatorname{sen}\\alpha$ [6.30], y [6.28] da $\\displaystyle\\int_{\\alpha_0}^{\\alpha}\\frac{\\psi(\\alpha)\\,d\\alpha}{\\cos\\alpha}=-g\\,(t-t_0)$ [6.31]. Llevando $dt=-\\dfrac{\\psi(\\alpha)\\,d\\alpha}{g\\cos\\alpha}$ a [6.30]: $dx=-\\dfrac1g\\,\\psi^2(\\alpha)\\,d\\alpha$ y $dy=-\\dfrac1g\\,\\psi^2(\\alpha)\\operatorname{tg}\\alpha\\,d\\alpha$, que con [6.31] resuelven los problemas de tiro con resistencia.</p>",
+    "<p><b>Asíntota.</b> En medio resistente la trayectoria tiene una asíntota: por [6.28], $\\alpha$ varía muy despacio cuando $\\cos\\alpha\\to0$, y al acercarse $\\alpha$ a $-\\pi/2$ el punto cae casi en vertical. <b>Ejemplo mínimo:</b> con $R=mkv$ ($\\phi=kv/g$), cartesianas: $\\ddot x=-k\\dot x$, $\\ddot y=-k\\dot y-g$; la asíntota es $x=v_0\\cos\\alpha/k$ y la velocidad límite, $g/k$ (ejercicio E1).</p>"
+   ],
+   "src": {
+    "l": "U",
+    "ref": "U §6.11, pp. 268-271",
+    "txt": "U p.268"
+   }
+  },
+  {
+   "t": "fig",
+   "ref": "tiro-resistencia"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Error típico: proyectar en cartesianas una resistencia no lineal",
+   "html": [
+    "<p>Con $R=mkv$ las componentes son $-mk\\dot x$ y $-mk\\dot y$: cada eje queda por separado. Con $R=mkv^2$, $R_x=-mk\\,v\\,\\dot x$ mezcla los dos ejes (lleva el módulo $v$) y no se separa: conviene el triedro intrínseco. Y la trayectoria con resistencia no es simétrica: la rama de bajada es más vertical que la de subida.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "test",
+   "titulo": "✍️ Comprueba que lo has entendido (2 min)",
+   "items": [
+    {
+     "q": "Con resistencia $R=mkv$ y lanzamiento oblicuo, ¿a qué valor tiende $x$ cuando $t\\to\\infty$?",
+     "a": "A $v_0\\cos\\alpha/k$: hay una asíntota vertical."
+    },
+    {
+     "q": "¿Qué ángulo tiende a alcanzar la tangente de la trayectoria?",
+     "a": "$\\alpha\\to-\\pi/2$: la caída se hace vertical."
+    },
+    {
+     "q": "¿Por qué el signo menos en [6.28]?",
+     "a": "Porque $\\alpha$ disminuye al avanzar: $1/\\rho=-d\\alpha/ds$."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "id": "ejercicios",
+   "n": "12",
+   "titulo": "Ejercicios resueltos",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "ejercicios-intro.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-nucleo.html"
+  },
+  {
+   "t": "metodos"
+  },
+  {
+   "t": "ej",
+   "ref": "x1"
+  },
+  {
+   "t": "ej",
+   "ref": "x2"
+  },
+  {
+   "t": "ej",
+   "ref": "x3"
+  },
+  {
+   "t": "ej",
+   "ref": "x4"
+  },
+  {
+   "t": "ej",
+   "ref": "x5"
+  },
+  {
+   "t": "ej",
+   "ref": "x6"
+  },
+  {
+   "t": "ej",
+   "ref": "e1"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-practica.html"
+  },
+  {
+   "t": "ej",
+   "ref": "p1"
+  },
+  {
+   "t": "ej",
+   "ref": "p2"
+  },
+  {
+   "t": "ej",
+   "ref": "p3"
+  },
+  {
+   "t": "ej",
+   "ref": "p4"
+  },
+  {
+   "t": "ej",
+   "ref": "p5"
+  },
+  {
+   "t": "ej",
+   "ref": "p6"
+  },
+  {
+   "t": "ej",
+   "ref": "p7"
+  },
+  {
+   "t": "parte",
+   "archivo": "encuentra-error.html"
+  },
+  {
+   "t": "parte",
+   "archivo": "nivel-teoria.html"
+  },
+  {
+   "t": "caja",
+   "k": "tip",
+   "h": "Si te toca una pregunta de teoría",
+   "html": [
+    "<p>Estas son las preguntas que han caído (valen 3 puntos, salvo una de 3,5). Estructura que funciona: definiciones, <b>dibujo</b> (cuando el enunciado lo pide, es obligatorio: en Septiembre 2024 se exige un gráfico con los sistemas de referencia y el diagrama del cuerpo libre), planteamiento, ecuaciones, resultado con interpretación y un ejemplo. Los guiones están en la <b>respuesta modelo</b> de abajo. Las preguntas y los problemas que se apoyan en estas leyes en el tema 10 y en el tema 11 no se repiten aquí.</p>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Guion propio sobre las preguntas de teoría del tema 9 (catálogo de exámenes)",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "respuesta-modelo.html"
+  },
+  {
+   "t": "h2",
+   "id": "chuleta",
+   "n": "13",
+   "titulo": "Chuleta, errores frecuentes y lista de comprobación",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "chuleta-tabla.html"
+  },
+  {
+   "t": "caja",
+   "k": "warn",
+   "h": "Errores que conviene evitar",
+   "html": [
+    "<ul>",
+    "<li>Confundir masa y peso, o escribir $P$ donde va $m$ ($m=P/g$).</li>",
+    "<li>El signo de la resistencia: se opone siempre a $\\vec v$; al subir va hacia abajo y al bajar hacia arriba.</li>",
+    "<li>Integrar en $t$ una aceleración que depende de $x$, o una que depende de $v$ como si fuera constante: usa $\\dot v=v\\,dv/dx$.</li>",
+    "<li>Dar $\\lambda=1/k$ con resistencia cuadrática (es $1/\\sqrt k$), o $\\operatorname{cth}$ desde el reposo.</li>",
+    "<li>Dar un solo ángulo en el tiro, o usar la parábola de seguridad con resistencia.</li>",
+    "<li>Restar módulos en lugar de vectores en la cantidad de movimiento; usar $L=mrv$ sin que $\\vec v\\perp\\vec r$.</li>",
+    "<li>Conservar la energía cinética con rozamiento o resistencia, o con un hilo que se acorta.</li>",
+    "<li>No declarar las hipótesis que falta el enunciado (carretera horizontal, longitud natural del resorte, velocidad inicial, desde dónde se mide «$4R$»). En los problemas, no escribir el planteamiento, que se valora.</li>",
+    "</ul>"
+   ],
+   "src": {
+    "l": "P",
+    "ref": "Explicación propia",
+    "txt": "P"
+   }
+  },
+  {
+   "t": "parte",
+   "archivo": "lista-comprobacion.html"
+  },
+  {
+   "t": "h2",
+   "id": "fuentes",
+   "n": "★",
+   "titulo": "Fuentes de este tema",
+   "prio": null,
+   "src": null
+  },
+  {
+   "t": "parte",
+   "archivo": "panel-fuentes.html"
+  }
+ ],
+ "kick": "Bloque 6 · Tema 9",
+ "titulo": "Dinámica del punto material libre",
+ "descripcion": "Cómo se mueve un punto material bajo las fuerzas que actúan sobre él: la ecuación fundamental, las ecuaciones intrínsecas, los teoremas de la cantidad de movimiento, del momento cinético y de la energía cinética, el movimiento rectilíneo con medio resistente y velocidad límite, y el tiro en el vacío (parábola de seguridad) y con resistencia.",
+ "chips": [
+  "Libro oficial: Artés, Mecánica, cap. 6, §6.1-6.11 (pp. 243-271)",
+  "Ejercicios de examen real: 6 problemas (12 convocatorias) y 6 preguntas de teoría (14 convocatorias)",
+  "Ejercicios del libro (fin de capítulo): 4 (6.1-6.4; el 6.2, el 6.3 y el 6.4 son X6, X3 y X4)",
+  "Ejemplos propios: 7",
+  "⏱ ruta rápida ~4 h · completa ~7 h"
+ ],
+ "pie": "Resumen generado a partir del libro oficial y de los ejercicios indicados. Numeración de páginas: la impresa en U. Los ejemplos numéricos propios están marcados con fuente P.",
+ "titulo_pagina": "Mecánica I · Tema 9 Dinámica del punto material libre",
+ "archivo": "tema_09_dinamica_punto_libre.html",
+ "examenes_requeridos": [
+  "Examen Junio 2010 (2ª semana) P-3",
+  "Examen Septiembre 2010 (reserva) P-1",
+  "Examen Junio 2011 (1ª semana) P-1",
+  "Examen Septiembre 2011 (ordinaria) P-3",
+  "Examen Junio 2012 (1ª semana) P-3",
+  "Examen Junio 2012 (2ª semana) P-1",
+  "Examen Junio 2013 (2ª semana) P-3",
+  "Examen Septiembre 2013 (ordinaria) P-3",
+  "Examen Junio 2015 (1ª semana) P-3",
+  "Examen Junio 2015 (2ª semana) P-3",
+  "Examen Septiembre 2015 (ordinaria) P-1",
+  "Examen Junio 2016 (1ª semana) P-1",
+  "Examen Junio 2016 (2ª semana) P-3",
+  "Examen Septiembre 2016 (reserva) P-1",
+  "Examen Septiembre 2017 (ordinaria) P-3",
+  "Examen Junio 2018 (1ª semana) P-1",
+  "Examen Septiembre 2018 (ordinaria) P-1",
+  "Examen Septiembre 2018 (reserva) P-1",
+  "Examen Junio 2019 (1ª semana) P-3",
+  "Examen Septiembre 2019 (ordinaria) P-1",
+  "Examen Septiembre 2019 (reserva) P-1",
+  "Examen Junio 2022 (1ª semana) P-2",
+  "Examen Septiembre 2022 (ordinaria) P-1",
+  "Examen Septiembre 2024 (ordinaria) P-1",
+  "Examen Septiembre 2025 (ordinaria) P-3",
+  "Examen Septiembre 2026 (ordinaria) P-1"
+ ]
+}

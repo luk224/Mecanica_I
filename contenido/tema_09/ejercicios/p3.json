@@ -1,0 +1,20 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Subida y bajada en medio resistente",
+  "metodo": "Dos problemas distintos ($R$ cambia de sentido); el enlace es la altura"
+ },
+ "id": "p3",
+ "etiqueta": "P3",
+ "titulo": "Subir y volver a bajar con resistencia",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "P",
+  "ref": "Ejemplo propio (aplica U §6.9 b), p. 264)",
+  "txt": "P"
+ },
+ "pistas": [
+  "Al subir, peso y resistencia van hacia abajo.",
+  "Al bajar, la resistencia va hacia arriba: calcula con la misma altura $h$."
+ ]
+}

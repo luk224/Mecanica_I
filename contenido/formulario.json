@@ -43,8 +43,8 @@
   },
   "9": {
    "lema": "Dinámica del punto material libre",
-   "idea": "(pendiente: se escribe al terminar el tema)",
-   "ojo": "(pendiente)"
+   "idea": "Todo sale de $\\vec F=m\\vec a$: proyectada en cartesianas o intrínsecas, o integrada una vez (cantidad de movimiento, momento cinético, energía cinética). En una recta, $F(t)$, $F(v)$ o $F(x)$ se separan variables; con resistencia $R=mg\\phi(v)$ la velocidad límite cumple $\\phi(\\lambda)=1$; el tiro en el vacío es una parábola con alcance $v_0^2\\operatorname{sen}2\\alpha/g$ y parábola de seguridad $y=(v_0^4-g^2x^2)/(2gv_0^2)$.",
+   "ojo": "Signo de la resistencia (siempre opuesta a $\\vec v$), $\\lambda=1/\\sqrt k$ con $R\\propto v^2$, $m=P/g$, restar vectores (no módulos) en el impulso, dos ángulos en el tiro y declarar las hipótesis que falten (carretera horizontal, longitud natural del resorte, desde dónde se mide $4R$)."
   },
   "10": {
    "lema": "Movimiento en un campo de fuerzas centrales",

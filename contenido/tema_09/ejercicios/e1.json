@@ -1,0 +1,21 @@
+{
+ "tabla": {
+  "extra": "",
+  "tipo": "Tiro oblicuo con resistencia $R=mkv$",
+  "metodo": "Proyectar $-mk\\vec v$ en cartesianas, integrar cada eje, eliminar $t$; la asíntota sale de $t\\to\\infty$"
+ },
+ "id": "e1",
+ "etiqueta": "E1",
+ "titulo": "Tiro oblicuo con resistencia proporcional a la velocidad",
+ "prio": "<span class=\"prio p2\">🟡</span>",
+ "src": {
+  "l": "E",
+  "ref": "U Ejercicio 6.1, p. 272 (sol. pp. 273-274)",
+  "txt": "E"
+ },
+ "pistas": [
+  "Descompón $\\vec R=-mk\\vec v$, no su módulo.",
+  "Integra cada eje por separado.",
+  "Haz $t\\to\\infty$ en $x$ y en $y$."
+ ]
+}
